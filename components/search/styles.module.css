@@ -1,0 +1,40 @@
+.area {
+  padding-bottom: 16px;
+  background-color: #fff;
+  z-index: 999;
+}
+
+.container {
+  display: flex;
+  background-color: #f2f2f2;
+  border-radius: 4px;
+  position: relative;
+  align-items: center;
+}
+
+.search {
+  all: unset;
+  flex: 1;
+  border-radius: 4px;
+  font-size: 16px;
+  padding: 16px;
+  font-weight: 700;
+  color: #202020;
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  margin-left: 16px;
+}
+
+.alter {
+  all: unset;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  width: 44px;
+  cursor: pointer;
+  margin-right: 8px;
+}
