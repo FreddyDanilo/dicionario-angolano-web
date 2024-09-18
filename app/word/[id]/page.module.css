@@ -1,0 +1,40 @@
+.area {
+  padding: 16px;
+  display: grid;
+  gap: 16px;
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 24px;
+  text-transform: capitalize;
+}
+
+.means {
+  display: grid;
+  gap: 16px;
+}
+
+.mean_title {
+  font-size: 16px;
+  color: #606060;
+}
+
+.list {
+  padding-left: 16px;
+  display: grid;
+  gap: 16px;
+}
+
+.list_text {
+  font-size: 16px;
+}
+
+.examples {
+  padding-left: 8px;
+  display: grid;
+  gap: 8px;
+  border-left: 2px solid #202020;
+}
