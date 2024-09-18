@@ -6,7 +6,7 @@ export interface Word {
   description?: string;
 }
 
-interface Example {
+export interface Example {
   withKey: string;
   withoutKey: string;
 }

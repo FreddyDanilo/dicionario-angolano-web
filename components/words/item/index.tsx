@@ -9,7 +9,9 @@ interface Props {
 export function Item({ item }: Props) {
   return (
     <Link href={`/word/${item.word}`} className={styles.area}>
-      <span className="text">{item.word}</span>
+      <span className="text" style={{ textTransform: "capitalize" }}>
+        {item.word}
+      </span>
     </Link>
   );
 }

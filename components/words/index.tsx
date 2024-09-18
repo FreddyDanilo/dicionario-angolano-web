@@ -26,15 +26,15 @@ export function Words() {
         words.map((item, index) => <Item item={item} key={index} />)}
 
       {searchByWord && words.length === 0 && (
-        <p className={styles.text}>Oops, sem resultados!</p>
+        <span className="text">Oops, sem resultados!</span>
       )}
 
       {!searchByWord && allMeans.length === 0 && searchValue && (
-        <p className={styles.text}>Oops, sem resultados!</p>
+        <span className="text">Oops, sem resultados!</span>
       )}
 
       {!searchByWord && !searchValue && (
-        <p className={styles.text}>Digite alguma coisa</p>
+        <span className="text">Digite alguma coisa</span>
       )}
 
       {!searchByWord &&
