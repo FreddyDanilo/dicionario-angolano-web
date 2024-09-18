@@ -1,7 +1,7 @@
 "use client";
 
-import { ArrowRightLeft, SearchIcon } from "lucide-react";
 import styles from "./styles.module.css";
+import { ArrowRightLeft, SearchIcon } from "lucide-react";
 import { useApp } from "@/context/AppContext";
 
 export function Search() {
@@ -20,7 +20,7 @@ export function Search() {
 
         <input
           placeholder={placeholder}
-          className={styles.search}
+          className={styles.input}
           value={searchValue}
           onChange={(e) => searchWord(e.currentTarget.value)}
         />

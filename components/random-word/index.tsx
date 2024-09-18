@@ -14,7 +14,9 @@ export function RandomWord() {
         <ArrowRight size={16} color="black" />
       </div>
 
-      <span className="text">{word}</span>
+      <span className="text" style={{ textTransform: "capitalize" }}>
+        {word}
+      </span>
 
       <span className="subtitle">Significados</span>
 
