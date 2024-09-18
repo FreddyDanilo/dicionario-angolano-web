@@ -1,0 +1,4459 @@
+{
+  "words": [
+    {
+      "word": "bwé",
+      "means": ["muito, demasiado"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Estás a comer bwé, por isso estás gordo.",
+          "withoutKey": "Estás a comer muito, por isso estás gordo"
+        },
+        {
+          "withKey": "Ontem voltei da festa bwé tarde.",
+          "withoutKey": "Ontem voltei da festa muito tarde"
+        }
+      ]
+    },
+    {
+      "word": "zungueiro",
+      "means": ["vendedor(a) ambulante"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Peixe seco",
+      "means": ["Cueca, bikini, boxer"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Entalar",
+      "means": ["Engravidar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Ngombelar",
+      "means": ["Violar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kafriki",
+      "means": ["Mata leão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kimbundo",
+      "means": ["uma das línguas nacionais de Angola"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "maka",
+      "means": ["problema, conflito, dikulo, makongo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "dikulo",
+      "means": ["problema, conflito, maka"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "makongo",
+      "means": ["problema, conflito, maka, dikulo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kandengue",
+      "means": ["criança"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "cacimbo",
+      "means": ["estação fria"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "mwangolé",
+      "means": ["natural de Angola"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "jinguba",
+      "means": ["amendoim"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kitandeira",
+      "means": ["vendedora de produtos alimentícios em mercados de rua"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "banga",
+      "means": ["orgulho, vaidade"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kota",
+      "means": ["pessoa mais velha ou respeitável"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Coroa",
+      "means": ["Pessoa mais velha ou respeitável"],
+      "author": "Albano Tomé"
+    },
+    {
+      "word": "Arraso",
+      "means": ["Mulher/homem usada(o) para sexo", "Pagante"],
+      "author": "Albano Tomé",
+      "examples": [
+        {
+          "withKey": "Esse é o meu papoite do arraso.",
+          "withoutKey": "Esse é o meu kota que me pera/kota que me paga as contas."
+        },
+        {
+          "withKey": "Tenho duas damas do arraso.",
+          "withoutKey": "Tenho duas damas apenas para perar."
+        }
+      ]
+    },
+    {
+      "word": "kadongueiro",
+      "means": ["veículo de transporte coletivo, táxi"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "mucubal",
+      "means": ["membro de um grupo étnico de Angola"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kizomba",
+      "means": ["gênero musical e dança de Angola"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "mboa",
+      "means": ["mulher, namorada"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kuia",
+      "means": ["que é bom"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kuduro",
+      "means": ["gênero musical e dança de Angola"],
+      "author": "Freddy Danilo",
+      "description": "Estilo musical criado por Tony Amado"
+    },
+    {
+      "word": "njinga",
+      "means": ["nome de uma rainha histórica angolana"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Banda",
+      "means": ["cidade, vila, bandula, gueto, diministria, bairro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Baju",
+      "means": ["Mentiroso, aldrabão, intrujão"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Bajulador."
+    },
+    {
+      "word": "Bilingue",
+      "means": ["Mentira, babete, bungle bang"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bilingueiro",
+      "means": ["Mentiroso, aldrabão, intrujão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bajulador",
+      "means": ["Mentiroso, aldrabão, intrujão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bajular",
+      "means": ["Mentir, entrar na mente"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bajulação",
+      "means": ["Mentira, bungle bang"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Beka",
+      "means": ["Pouco, koxito"],
+      "author": "Albano Tomé"
+    },
+    {
+      "word": "Cobele",
+      "means": [
+        "Cobrador do táxi",
+        "Risla, papel usado para fumar liamba",
+        "Kubeli",
+        "Talha"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Trezó",
+      "means": ["Pessoa que corta cabelo", "Barbeiro", "Cabelereiro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Belera",
+      "means": ["Cabelo", "Pelo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kubeli",
+      "means": [
+        "Cobrador do táxi",
+        "Risla, papel usado para fumar liamba",
+        "Talha",
+        "Cobele"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Estar de Molho",
+      "means": ["Menstruação, TPM, estar de período", "Estar com mal estar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Talhar",
+      "means": ["Ferir/aleijar alguém"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Talha",
+      "means": ["Risla, papel usado para fumar liamba"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Talho",
+      "means": ["Machucado, ferida, cicatriz"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mbica",
+      "means": ["Alguém com umbigo grande"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Ficar no show",
+      "means": ["Ficar num problema/confusão"],
+      "author": "Freddy Danilo"
+    },
+
+    {
+      "word": "Diministria",
+      "means": ["cidade, vila, bandula, gueto, banda, bairro"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Qual é a tua diministria?",
+          "withoutKey": "Qual é o teu bairro?"
+        }
+      ]
+    },
+    {
+      "word": "Wowo",
+      "means": ["E aí, mekiê, comekiê"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bandula",
+      "means": ["cidade, vila, gueto, diministria, banda, bairro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Gueto",
+      "means": ["cidade, vila, bandula, banda, diministria, bairro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Guetão",
+      "means": ["cidade, vila, bandula, banda, diministria, bairro"],
+      "author": "Freddy Danilo",
+      "description": "Tem origem da palavra gueto"
+    },
+    {
+      "word": "kaluanda",
+      "means": ["natural de Luanda"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kukinar",
+      "means": ["dançar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kinar",
+      "means": ["Comer, pitar, papar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kino",
+      "means": ["comida"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Baúca",
+      "means": ["Pele esbranquiçada"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Origon",
+      "means": ["Original", "De origem"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Gato",
+      "means": ["Falso", "Pessoa ruim"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "tchilo",
+      "means": ["festa, apupu", "diversão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "apupu",
+      "means": ["festa, tchilo", "diversão"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Aputaro."
+    },
+    {
+      "word": "Aputaro",
+      "means": ["festa, tchilo", "diversão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Aputarado",
+      "means": ["Alguém que curte muito de festas", "Extrovertido", "Doidão"],
+      "author": "Freddy Danilo"
+    },
+    { "word": "Estala", "means": ["Armadilha"], "author": "Freddy Danilo" },
+    {
+      "word": "Ngombidi",
+      "means": ["Mais velho que faz sexo com crianças"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kamba",
+      "means": ["amigo, camarada"],
+      "author": "Freddy Danilo"
+    },
+
+    {
+      "word": "ngonguenha",
+      "means": ["leite com farinha e açucar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "musseque",
+      "means": ["bairro da periferia, favela"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kilera",
+      "means": ["Pasta, mochila"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Contenção",
+      "means": ["Reserva", "Local estratégico"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kilapi",
+      "means": ["dívida, calote"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O Realdino faz muitos kilapis.",
+          "withoutKey": "O Realdino faz muitas dívidas."
+        }
+      ]
+    },
+    {
+      "word": "matumbo",
+      "means": ["pessoa lenta, desajeitada", "sem modos", "não sabe estar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O meu namorado é muito matumbo.",
+          "withoutKey": "O meu namorado não sabe estar."
+        }
+      ]
+    },
+    {
+      "word": "kinguila",
+      "means": ["cambista"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "marimbondo",
+      "means": ["membro corrupto do governo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mil",
+      "means": ["Muito"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Debanho",
+      "means": ["Quarto de banho, wc, casa de banho"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pia",
+      "means": ["Sanita, privada"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Raspagem",
+      "means": ["Remover gravidez"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pungo",
+      "means": ["Masturbação masculina, punheta"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Caso",
+      "means": ["Exercício"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kuzú",
+      "means": ["Cadeia, prisão, beksi"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Cabular",
+      "means": ["Copiar, fazer cola na prova"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Lembido",
+      "means": ["Alguém mal falado", "Descoberto"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kassumuna",
+      "means": ["Formiga grande"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Xuxar",
+      "means": ["Excluir alguém"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Muxima",
+      "means": ["Coração"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tchuna",
+      "means": ["Calção curto"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nzambi",
+      "means": ["Deus, Ngana"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Ngana",
+      "means": ["Deus, Nzambi"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Rafeiro",
+      "means": [
+        "Cão de rua",
+        "Pessoa arruaceira",
+        "Alguém que está sempre mal ajeitado"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Fodido",
+      "means": ["Pessoa admirável", "Alguém em maus lençóis", "Lixado"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Esse kota é fodido, comprou todas as casas deste bairro.",
+          "withoutKey": "Esse kota é rico/duro/alguém inspirador, comprou todas as casas deste bairro."
+        },
+        {
+          "withKey": "Fiz acidente com o carro da empresa, agora estou fodido.",
+          "withoutKey": "Fiz acidente com o carro da empresa, agora terei problemas com a empresa."
+        },
+        {
+          "withKey": "Fodido, o Kota bem mal no bairro, que manda em todas placas.",
+          "withoutKey": "Rico/Mais velho/, o Kota bem mal no bairro, que manda em todas placas."
+        }
+      ]
+    },
+    {
+      "word": "Lixado",
+      "means": ["Alguém em maus lençóis", "Fodido"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Reprovei, estou lixado.",
+          "withoutKey": "Reprovei, estou em maus lençóis."
+        }
+      ]
+    },
+    {
+      "word": "Chumbar",
+      "means": ["Reprovar", "Soldar", "Tratar cáries"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Manguitar",
+      "means": ["Malhar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Manguito",
+      "means": ["Halteres"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Peso",
+      "means": ["Comida, kino, piteu"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Piteu",
+      "means": ["Comida, kino, peso"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pesar",
+      "means": ["Comer, kinar, pitar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Chumbo",
+      "means": ["Disparo, tiro", "Pesado, duro, rijo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "matabicho",
+      "means": ["café da manhã, pequeno almoço"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Matako",
+      "means": ["Vagina, orgão sexual femenino, cona, xuxuta, xobota, choco"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Xuxuta",
+      "means": ["Vagina, orgão sexual femenino, xobota, cona, matako, choco"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Baga",
+      "means": [
+        "Pénis, orgão sexual masculino, pipito, piloló, piça, pila, kilonga"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bagar",
+      "means": ["Colocar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Coloca",
+      "means": ["Posição sexual"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bangão",
+      "means": ["Vaidoso"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Boda",
+      "means": ["Festa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Boyado",
+      "means": ["Bêbado"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pacotes",
+      "means": ["Matabela, rabo, bunda, bumbum, nádegas, peitos, seios, xuxa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Sair do armário",
+      "means": ["Assumir ser gay pela primeira vez"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Amarelar",
+      "means": ["Vacilar, mayar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Feijão",
+      "means": ["Clítores"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Rede",
+      "means": ["Sinal do telefone"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Arrebentar",
+      "means": [
+        "Rebentar",
+        "Estragar",
+        "Fazer sexo, foder, abater, perar, tirar água do joelho, cunar"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Descascar",
+      "means": ["Cascar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Desgastar",
+      "means": ["Gastar, lixar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Descair",
+      "means": ["Descer"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pedido",
+      "means": ["Casamento Tradicional"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Borno",
+      "means": ["Soco"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Lambreta",
+      "means": ["Chapada, galheta, mbaia"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Sapar",
+      "means": ["Ir embora, ir"],
+      "author": "Freddy Danilo"
+    },
+
+    {
+      "word": "Nené",
+      "means": ["Bebé"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Matabela",
+      "means": [
+        "Órgãos sexuais feminino, rabo, cona, bunda, xobota, xuxuta, xuxa"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Cabaz",
+      "means": ["Cesta básica ou cesta de natal"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Calhar",
+      "means": ["Ao acaso"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Cabrité",
+      "means": ["Grelhado de cabrito feito"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kalundu",
+      "means": ["Espiríto"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Caxico",
+      "means": ["Criado"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pong",
+      "means": ["Estilo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Compincha",
+      "means": ["Cúmplice"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Curibota",
+      "means": ["Fofoqueiro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Dar cabo",
+      "means": ["Destruir, estragar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Dipanda",
+      "means": ["Independência"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Fardo",
+      "means": ["Roupas das feiras"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Esquadra",
+      "means": ["Delegacia policial"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Fezada",
+      "means": ["Sorte, cazola"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Fuba",
+      "means": ["Farinha de milho", "Farinha de mandioca"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Gigoló",
+      "means": ["Garoto de programa"],
+      "author": "Freddy Danilo"
+    },
+    { "word": "Nelay", "means": ["Chinelas"], "author": "Freddy Danilo" },
+    { "word": "Gelado", "means": ["Sorvete"], "author": "Freddy Danilo" },
+    {
+      "word": "gelo",
+      "means": [
+        "Hit, benga, sucesso, pedrada",
+        "bom, bem, boa",
+        "Mulher gostosa, vitaminada, rabuda",
+        "bebida"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Gelar",
+      "means": ["Beber álcool, nhanhar, torrar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Divisão",
+      "means": ["Músculo definido"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Chupangui",
+      "means": ["Menino de rua, mendigo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Katujão",
+      "means": ["Bebida fermentada em grande quantia"],
+      "author": "Freddy Danilo"
+    },
+    { "word": "Bica", "means": ["Ponta do pé"], "author": "Freddy Danilo" },
+    { "word": "Pilo", "means": ["Um"], "author": "Freddy Danilo" },
+    { "word": "Duki", "means": ["Dois"], "author": "Freddy Danilo" },
+    { "word": "Terno", "means": ["Três"], "author": "Freddy Danilo" },
+    { "word": "Kina", "means": ["Cinco"], "author": "Freddy Danilo" },
+    {
+      "word": "Skidilson",
+      "means": ["Coisa, mambo, kit"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Penale",
+      "means": [
+        "cidade, vila, bandula, banda, diministria, bairro, gueto, guetão"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Picolé",
+      "means": ["Sorvete com palito"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Gajo",
+      "means": ["Rapaz"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Jikulumessu",
+      "means": ["Abrir os olhos", "Ficar atento"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Madié",
+      "means": ["Rapaz"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mangonheiro",
+      "means": ["Preguiçoso"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mangonhar",
+      "means": ["Preguiçoso"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nabo",
+      "means": ["Estúpido, desastrado, boelo, sem jeito, desajeitado"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Panca",
+      "means": ["Atração por alguém", "Uma puxada fumando liamba"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Partir o braço",
+      "means": ["Extorquir, tirar vantagem, chular"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Chular",
+      "means": ["Extorquir, tirar vantagem, partir o braço"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Chulo",
+      "means": ["Garoto de programa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pula",
+      "means": ["Branco"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kilombo",
+      "means": ["Albino"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kitaba",
+      "means": ["Pasta de jinguba/amendoim"],
+      "author": "Freddy Danilo"
+    },
+    { "word": "Sumo", "means": ["Suco"], "author": "Freddy Danilo" },
+    {
+      "word": "Salo",
+      "means": ["Trabalho, emprego, worki"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Worki",
+      "means": ["Trabalho, emprego, salo"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Work."
+    },
+    {
+      "word": "Tuga",
+      "means": ["Portugal", "Natural de Portugal"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Zuca",
+      "means": ["Natural do Brasil"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bibi",
+      "means": ["Camisola, camisa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Langa",
+      "means": ["Natural do Congo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mamadu",
+      "means": ["Natural do Mali ou Senegal"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Catinga",
+      "means": ["Cheiro ruim nas axilas/sovaco"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Sovaco",
+      "means": ["Axilas"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Caçula",
+      "means": ["Filho mais novo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Cambuta",
+      "means": ["Pessoa baixa, baixinha, baixinho"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Djopilangá",
+      "means": ["Pessoa alta"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kimbanda",
+      "means": ["Feitiçeiro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Muzumbo",
+      "means": ["Boca"],
+      "author": "Freddy Danilo",
+      "description": "Muitas das vezes usada para se referenciar a pessoas com boca grande."
+    },
+    {
+      "word": "Fobado",
+      "means": ["Com fome"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Aiué",
+      "means": ["Expressão de dor ou aflição", "Momento de tristeza"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tezo",
+      "means": ["Excitado"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Aldrabar",
+      "means": ["Enganar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Cambaio",
+      "means": ["Pessoa com pernas tortas"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bombó molhou",
+      "means": ["Deu errado"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bafocar",
+      "means": ["Esmagar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bluza",
+      "means": ["Camisola feminina, camisa feminina"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Barriguinha",
+      "means": ["Camisola curta, camisa curta, t-shirt curta"],
+      "author": "Freddy Danilo",
+      "description": "Para homens é quado a t-shirt já não serve e a barriga fica à mostra."
+    },
+    {
+      "word": "Cutar",
+      "means": ["T-shirt que ficou justa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mbila",
+      "means": ["Camisola, camisa, t-shirt, bibi, bibeira"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Boléia",
+      "means": ["Carona"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Confartador",
+      "means": ["Alguém que falta respeito"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Yabará",
+      "means": ["Garota de programa, prostituta, puta"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Puta",
+      "means": [
+        "Garota de programa, prostituta, yabará, zaranza, habilidosa, vampira, voadora"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Habilidosa",
+      "means": [
+        "Garota de programa, prostituta, yabará, zaranza, vampira, voadora, puta"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Minete",
+      "means": ["Chupar vágina"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pitiscar",
+      "means": ["Comer pouco", "Provar uma comida"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kanibal",
+      "means": ["Ciente", "Gatuno", "Gangsta", "Badjabu", "Pertubado"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bobó",
+      "means": ["Chupar pénis"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Broche."
+    },
+    {
+      "word": "Broche",
+      "means": ["Chupar pénis"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Cunete",
+      "means": ["Chupar o ânus"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Jolar",
+      "means": [
+        "Atirar com elástico",
+        "Fazer sexo, foder, abater, perar, tirar água do joelho",
+        "Bater"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Gera",
+      "means": ["Muitos homens fazendo sexo com uma mulher, comboio, orgia"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Comboio",
+      "means": ["Muitos homens fazendo sexo com uma mulher, gera, orgia"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Geraldo",
+      "means": ["Muitos homens fazendo sexo com uma mulher, orgia"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Gera, muitas das vezes usado para se referir ao filho originado de uma orgia/gera"
+    },
+    {
+      "word": "Xaxar",
+      "means": ["Conquistar, paquerar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Xaxo",
+      "means": ["Papo, dicas para conquistar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kafoia",
+      "means": ["Invesojo, reira"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Reira",
+      "means": ["Invesojo, odiador, que não presta, falso"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Hater"
+    },
+    {
+      "word": "Vuzar",
+      "means": ["Fazer às pressas"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Buja",
+      "means": ["Pénis, orgão sexual masculino, pila, baga, kilonga, piça"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Turrum",
+      "means": ["Motorizada"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Sebem",
+      "means": ["Estar bem"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Zombar",
+      "means": ["Abusar, brincar com a cara de alguém"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Punheta",
+      "means": ["Masturbação masculina, pungo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Truta",
+      "means": ["Inteligente"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tropunkuna",
+      "means": ["Grupo de amigos"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tramancar",
+      "means": ["Assaltar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Totolar",
+      "means": ["Bater com os dedos na dobradiça de alguma porta"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "De ketchup",
+      "means": ["Mulher de período"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Vender vinho",
+      "means": ["Mulher de período"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pikete",
+      "means": ["Controlar", "Ficar atento", "Ficar em pé"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Plantão",
+      "means": ["Ficar a controlar", "Ficar atento", "Pikete"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Teketar",
+      "means": ["Tremer"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Medinho",
+      "means": ["Meno"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tejo",
+      "means": ["Burro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Sussa",
+      "means": ["Mijar, urinar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Rochar",
+      "means": ["Falhar, decepcionar, não atingir os objetivo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Raço",
+      "means": ["Negócio"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Raias",
+      "means": ["Óculos de sol"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pitar",
+      "means": ["Comer, kinar, papar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Fion",
+      "means": ["Nho, conversa fiada"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Patar",
+      "means": ["Entrar num evento sem autorização"],
+      "author": "Freddy Danilo",
+      "description": "Em geral acontece em festas."
+    },
+    {
+      "word": "Paiar",
+      "means": ["Vender"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nguirra",
+      "means": ["Pouco"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nhanhar",
+      "means": ["Beber álcool, gelar, torrar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nhanhado",
+      "means": ["Bêbado, embriagado, dado"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Ngimbola",
+      "means": ["Pessoa com nuca grande"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Ngimbo",
+      "means": ["Nuca"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nganza",
+      "means": ["Droga"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nduta",
+      "means": ["Motorista"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Naite",
+      "means": ["Cigarro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mirmã",
+      "means": ["Minha irmã"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Broto",
+      "means": ["Bonito", "Gostoso"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Broca",
+      "means": ["Bonita", "Gostosa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mimo",
+      "means": ["Carinho", "Gostosa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Micheiro",
+      "means": ["Intermediário", "Homem que vive de pequenos trabalhos"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Biscateiro",
+      "means": ["Homem que vive de pequenos trabalhos"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Roboteiro",
+      "means": [
+        "Quem faz pequenos serviços nas praças/bairros, bagageiro, kandja"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mbaco",
+      "means": ["Que não faz filho, estéril"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mormão",
+      "means": ["Meu irmão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mulumba",
+      "means": ["Inflamação", "Relevo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nuceque",
+      "means": ["Desculpa desfarrapada"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Rabar",
+      "means": ["Ralhar", "Reclamar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Remar",
+      "means": ["Movimento feito no sexo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mbaia",
+      "means": ["Chapada, galheta", "Ultrapassagem na rodovia"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mayar",
+      "means": ["Vacilar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tuji",
+      "means": ["Merda"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Manguitar",
+      "means": ["Treinar musculação"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Dê braço",
+      "means": ["Flexão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Guda",
+      "means": ["Grande"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Sardão",
+      "means": ["Burro, buluzento"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Fogosa",
+      "means": ["Viciada em sexo", "Mulher gostosa, vitaminada, rabuda"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Malembe",
+      "means": ["Devagar", "Vai com calma"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Wafu",
+      "means": ["Morreu"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Dibinguilé",
+      "means": ["Óbito, funeral"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Wassa",
+      "means": ["Não me tocou", "Não me afeta"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Da bonita",
+      "means": ["Bem, bom, cuia"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pula pula",
+      "means": [
+        "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça, pipito"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tutu",
+      "means": [
+        "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça, pipito",
+        "Feio"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mikate",
+      "means": [
+        "Bolinho, bolo pequeno que parece bola de berlim",
+        "Kafriki, mata leão"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Coisinho",
+      "means": ["Alguém que não sabes o nome, fulano, cicrano, zé"],
+      "author": "Freddy Danilo"
+    },
+    { "word": "Bulukutu", "means": ["Chá"], "author": "Freddy Danilo" },
+    { "word": "Biba", "means": ["Irritante"], "author": "Freddy Danilo" },
+    {
+      "word": "Babi",
+      "means": ["Dinheiro"],
+      "author": "Freddy Danilo",
+      "description": "Em geral se refere a casa dos 1000, 7babi - 7 mil kwanzas."
+    },
+    {
+      "word": "Pipito",
+      "means": [
+        "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Latona",
+      "means": ["Mulher de pele clara"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Laton",
+      "means": ["Homem de pele clara"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mulata",
+      "means": ["Mulher de pele clara"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Sereia",
+      "means": ["Pessoa com cabeça grande"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kamabwin",
+      "means": ["Pessoa sem dente"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kubar",
+      "means": ["Morrer, dar o caldo, entregar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Entregar",
+      "means": ["Morrer, dar o caldo, kubar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Dar o caldo",
+      "means": ["Morrer, kubar"],
+      "author": "Freddy Danilo"
+    },
+    { "word": "kunga", "means": ["Castigo"], "author": "Freddy Danilo" },
+    { "word": "kunanga", "means": ["Desempregado"], "author": "Freddy Danilo" },
+    {
+      "word": "kuarra",
+      "means": ["Prostituta, puta, garota de programa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Koxito",
+      "means": ["Muito pouco, beka"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kilí",
+      "means": ["Cliente"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kimbo",
+      "means": ["Zona Rural"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kenga",
+      "means": ["Prostituta, puta, garota de programa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Jibar",
+      "means": ["Dar com força"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Neré",
+      "means": ["Energia"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Inuvé",
+      "means": ["Está bem"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Intrujão",
+      "means": ["Mentiroso, aldrabão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Batata",
+      "means": ["Bícepes"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Grife",
+      "means": ["Roupa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Chipala",
+      "means": ["Cabeça"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Djigubili",
+      "means": ["Mendigo", "Pessoa que pede muito"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Xobota",
+      "means": ["Vagina, xuxuta, cona, choco, orgão sexual femenino"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bucha",
+      "means": [
+        "Pão, breda",
+        "Perna, coxa grossa",
+        "Agachamentos",
+        "Bunda, bumbum, nádegas"
+      ],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Rei lobo",
+      "means": ["Homem que faz muito agachamento, lobaksi"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Lobaksi",
+      "means": ["Homem que faz muito agachamento, rei lobo"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Choco",
+      "means": [
+        "Vagina, xuxuta, cona, orgão sexual femenino, xobota",
+        "Mulher com bunda grande, gostosa, vitaminada",
+        "Mulher"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Xobotice",
+      "means": ["Falta de respeito", "Ousadia"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kadia",
+      "means": ["Pessoa à toa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kandja",
+      "means": [
+        "Lavador de carros",
+        "Quem faz o serviço de acarretar/cartar água"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kapanga",
+      "means": ["Guarda costas"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "cagar",
+      "means": ["Defecar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bumbar",
+      "means": ["Trabalhar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Xuxuado",
+      "means": ["Colã que marca a cona/rabo/vagina"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Biolo",
+      "means": ["Negócio, bizno"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Betume",
+      "means": ["Maquilhagem"],
+      "author": "Freddy Danilo",
+      "description": "Geralmente usada para se referir ao excesso de maquilhagem."
+    },
+    {
+      "word": "Bidon",
+      "means": ["Garrafa de plástico"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Benga",
+      "means": ["Bom", "Sucesso", "Música famosa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bebucho",
+      "means": ["Gordo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Finingó",
+      "means": ["Magro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Fininho",
+      "means": ["Magro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Auá",
+      "means": ["Caramba"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Lume",
+      "means": ["Isqueiro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bifar",
+      "means": ["Abusar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bondar",
+      "means": ["Matar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Buluzento",
+      "means": ["Burro", "Bobo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Gilson",
+      "means": ["Burro", "À toa", "Mal feito"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Balar",
+      "means": ["Lutar"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Cair de mota",
+      "means": ["Apanhar VIH"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Panó",
+      "means": ["Pornografia, porno, pocoyo, makuku"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bluetooth",
+      "means": ["Caixa de som/coluna sem fios"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Makuku",
+      "means": ["Pornografia, porno, pocoyo, panó"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pocoyo",
+      "means": ["Pornografia, porno, panó, makuku"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Cabulo",
+      "means": ["Pessoa com orelha feia/pequena"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Skimini",
+      "means": ["Inimizade"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Draivar",
+      "means": ["Conduzir"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Guiar",
+      "means": ["Andar de bicicleta"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Salaboatar",
+      "means": ["Falar à toa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bukar",
+      "means": ["Estudar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Ladjum",
+      "means": ["Dentro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Buki",
+      "means": ["Estudos", "Bloco"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Buloko",
+      "means": ["Bloco, buki", "Sucesso"],
+      "author": "Freddy Danilo"
+    },
+    { "word": "Facada", "means": ["Apunhalado"], "author": "Freddy Danilo" },
+    {
+      "word": "Pedrada",
+      "means": ["Hit, benga, sucesso, gelo"],
+      "author": "Freddy Danilo"
+    },
+    { "word": "Bega", "means": ["Hambúrguer"], "author": "Freddy Danilo" },
+    {
+      "word": "Trochuda",
+      "means": ["Mulher gostosa, vitaminada, rabuda"],
+      "author": "Freddy Danilo"
+    },
+    { "word": "Uni", "means": ["Universidade"], "author": "Freddy Danilo" },
+    { "word": "Sculão", "means": ["Escola"], "author": "Freddy Danilo" },
+    {
+      "word": "Sulão",
+      "means": ["Escola", "Praia do mussulo"],
+      "author": "Freddy Danilo"
+    },
+    { "word": "Susu", "means": ["Escola"], "author": "Freddy Danilo" },
+    { "word": "Ngulo", "means": ["Porco"], "author": "Freddy Danilo" },
+    { "word": "Nguto", "means": ["Cheiro"], "author": "Freddy Danilo" },
+    { "word": "Ngutar", "means": ["Cheirar mal"], "author": "Freddy Danilo" },
+    {
+      "word": "Balo",
+      "means": ["Luta, conflito"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Toloba",
+      "means": ["Prostituta, puta, garota de programa, yabará, sucupira"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Diboba",
+      "means": ["Homem mascarado"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Buni",
+      "means": ["Telefone, smartphone, buba"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Skwata",
+      "means": ["Mandar um cão morder alguém"],
+      "author": "Freddy Danilo"
+    },
+    { "word": "Mwá", "means": ["Beijo"], "author": "Freddy Danilo" },
+    {
+      "word": "Cimeira",
+      "means": ["Bairro bom", "Cidade"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Baxeira",
+      "means": ["Bairro ruim", "periferia"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Catorze Quinze",
+      "means": ["Aleijada", "Deficiente"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Ciente",
+      "means": ["Gatuno", "Gangsta", "Badjabu", "Pertubado"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Badjabu",
+      "means": ["Gatuno", "Gangsta", "Ciente", "Pertubado"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Pertubado",
+      "means": [
+        "Gatuno",
+        "Gangsta",
+        "Ciente",
+        "Badjabu",
+        "Delinquente",
+        "Surumbado"
+      ],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Aprumar",
+      "means": ["Vestir bem"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Aleijada",
+      "means": ["Catorze Quinze", "Deficiente"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Jacaré",
+      "means": ["Mulherengo", "Que namora muito", "Faz muito sexo"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Quedzé",
+      "means": ["Isto é"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Borla",
+      "means": ["Grátis", "Livre"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Cuyuyu",
+      "means": ["Muito bom"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mindaje",
+      "means": ["Paturrilha"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "jardada",
+      "means": ["Mulher de bunda grande, obtida com procedimentos estéticos"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kambwá",
+      "means": ["Cão, cachorro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kibuto",
+      "means": ["Muito"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kibuzo",
+      "means": ["Mal hálito, cheiro ruím na boca"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Catanar",
+      "means": ["Diminuir a idade"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kit",
+      "means": [
+        "Mulher que fica com qualquer um",
+        "Namorada não oficial",
+        "Mulher oferecida",
+        "Coisa, mambo, skidilson"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kixikila",
+      "means": [
+        "Espécie de crediário feito em grupo, onde mensalmente um membro do grupo é beneficiado, crédito em grupo"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kupapata",
+      "means": [
+        "Moto com carroceria",
+        "Moto de duas rodas que faz serviço de táxi"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Lábia",
+      "means": ["Conversa fiada"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mulato",
+      "means": ["Homem de pele clara"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mayuya",
+      "means": ["Coisa não de origem, falso", "Coisa que não presta"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Xuxu",
+      "means": ["Mulher próxima"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Agarrado",
+      "means": [
+        "Alguém que não gosta de colaborar",
+        "Mão de vaca",
+        "Alguém que não dá dinheiro na namorada"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Lisa",
+      "means": ["Lisboa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Xinguilar",
+      "means": ["Entrar em transe", "Ser atingido pelos espíritos"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Xinha",
+      "means": ["Resto da liamba/cigarro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tamu",
+      "means": ["Estamos"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nomalanga",
+      "means": ["Não vacila, não maya"],
+      "author": "Freddy Danilo"
+    },
+
+    {
+      "word": "Swag",
+      "means": ["Estilo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Gestora",
+      "means": [
+        "Garota de programa, prostituta, puta, sucupira, yabará",
+        "Mulher com mais de um namorado"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mãe grande",
+      "means": ["Namorada principal", "Esposa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Numa",
+      "means": ["Bem, bom, boa, purial, levar ovo, mbeta"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Purial",
+      "means": [
+        "Bem, bom, boa, numa, mbeta, levar ovo",
+        "Original, oficial, origon"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Salafraia",
+      "means": ["Fofoqueira, xibu, falsa, judas"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Gasilha",
+      "means": ["Refrigerante", "Suborno"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bakoba",
+      "means": ["Saliva nos cantos dos lábios"],
+      "author": "Freddy Danilo"
+    },
+    { "word": "Birutar", "means": ["Se chatear"], "author": "Freddy Danilo" },
+    {
+      "word": "Mana madó",
+      "means": ["Fofoqueira"],
+      "author": "Freddy Danilo",
+      "description": "Muitas das vezes usada para se referenciar a mulheres, que gostam de aparecer"
+    },
+    {
+      "word": "Madó",
+      "means": ["Fofoqueira"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Mana Madó."
+    },
+    {
+      "word": "Mbiembiembié",
+      "means": ["magia", "armadilha", "que não é possível", "mentira", "azar"],
+      "examples": [
+        {
+          "withKey": "A prova estava difícil, pensamos que era mbiembiembié.",
+          "withoutKey": "A prova estava difícil, pensamos que era azar/armadilha."
+        }
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "aputarar",
+      "means": ["Se divertir", "Festejar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ontem me aputarei muito na festa do Bonifácio.",
+          "withoutKey": "Ontem me diverti muito na festa do Bonifácio."
+        }
+      ],
+      "description": "Verbo usado geralmente pela população mais jovem."
+    },
+    {
+      "word": "Panina",
+      "means": ["Homosexual"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Maria rapaz",
+      "means": ["Lésbica"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Rabuda",
+      "means": ["Mulher com bunda grande, gostosa, vitaminada"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Rabo",
+      "means": ["Bunda, bumbum, nádegas"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Desbuenenar",
+      "means": ["Defecar, cagar, tirar o Ti Mingo da cadeia"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tirar o ti Mingo da cadeia",
+      "means": ["Defecar, cagar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Ti",
+      "means": ["Tio, txu"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Txu",
+      "means": ["Tio, ti"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Domboló",
+      "means": ["Toque de dança no estilo kuduro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tapado",
+      "means": ["Alguém não atento", "Bobo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tabú",
+      "means": [
+        "Liamba, djamba, boy, marijuana, maconha",
+        "Preconceito da sociedade"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bumbi",
+      "means": ["Pessoa com testículos grandes", "Érnia"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Mbumbi"
+    },
+    { "word": "Ndin", "means": ["bom, bem, boa"], "author": "Freddy Danilo" },
+    {
+      "word": "Mbanje",
+      "means": ["Casa, apartamento, kubico, tchubi"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Xtrubulho",
+      "means": ["Testículos"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Xbolas",
+      "means": ["Testículos"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mbunzo",
+      "means": ["Musculoso, alguém no shape, yoga, sarado"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O Dr. Alessandrão está mbunzo.",
+          "withoutKey": "O Dr. Alessandrão está sarado."
+        }
+      ]
+    },
+    {
+      "word": "Bunzo",
+      "means": ["Musculoso, alguém no shape, yoga, sarado"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Mbunzo"
+    },
+    {
+      "word": "Yoga",
+      "means": ["Musculoso, alguém no shape, mbunzo, sarado"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Mbunzo"
+    },
+    {
+      "word": "Mbumbi",
+      "means": ["Pessoa com testículos grandes", "Érnia"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tundimbo",
+      "means": ["Sexo, cuno, pocopoco, pero"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Dei um tundimbo de manhã.",
+          "withoutKey": "Fiz sexo de manhã."
+        }
+      ]
+    },
+    {
+      "word": "Cuno",
+      "means": ["Sexo, tundimbo, pocopoco, pero"],
+      "examples": [
+        {
+          "withKey": "Falta de cuno causa estresse.",
+          "withoutKey": "Falta de sexo causa estresse."
+        }
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Perar",
+      "means": ["Fazer sexo, foder, cunar"],
+      "examples": [
+        {
+          "withKey": "A Halona Vog pera muito bem.",
+          "withoutKey": "A Halona Vog faz sexo muito bem."
+        }
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kilamu",
+      "means": ["Diminuitivo do nome Cláudio"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Kibulo",
+      "means": ["Problema, conflito, dikulo, makongo"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Waridu",
+      "means": ["Olá, tudo bem?, comekiê"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Whatsiru",
+      "means": ["Qual é a ideia?"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Feibí",
+      "means": ["Facebook"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Zé",
+      "means": [
+        "Hey",
+        "Nome para alguém que não conheces",
+        "Nome de alguém que conheces mas não queres chamar pelo seu nome",
+        "Burro, buluzento"
+      ],
+      "author": "Alessandro de Almeida, Albano Tomé"
+    },
+    {
+      "word": "Liamba",
+      "means": ["Djamba, boy, marijuana, maconha, kuxi"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Djamba",
+      "means": ["Liamba, boy, marijuana, maconha, kuxi"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Boy",
+      "means": ["Liamba, djamba, marijuana, maconha, kuxi"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kuxi",
+      "means": ["Liamba, djamba, marijuana, boy, maconha"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Piloto",
+      "means": ["Motoqueiro", "Motorista ágil"],
+      "author": "Freddy Danilo"
+    },
+    { "word": "Birra", "means": ["Cerveja"], "author": "Freddy Danilo" },
+    { "word": "Torra", "means": ["Bebedeira"], "author": "Freddy Danilo" },
+    {
+      "word": "Torrar",
+      "means": ["Beber álcool, gelar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tirar água do joelho",
+      "means": ["Fazer sexo, foder"],
+      "author": "Freddy Danilo",
+      "description": "Em alguns casos é usada para se referenciar ao acto de fazer xixi."
+    },
+    {
+      "word": "Comekiê",
+      "means": ["Tudo bem?", "Olá!", "Estás bem?"],
+      "author": "Freddy Danilo",
+      "description": "De origem da frase 'Como é que é?', muito usada como 'Estás bem?' em Angola."
+    },
+    {
+      "word": "Mekiê",
+      "means": ["Tudo bem?", "Olá!", "Estás bem?"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Comekiê."
+    },
+    {
+      "word": "Mundinho",
+      "means": ["Nova geração da população"],
+      "author": "Freddy Danilo",
+      "description": "Muitas vezes usada para se referir a quem começou a cantar rap recentemente e é jovem."
+    },
+    { "word": "Espragata", "means": ["Escapate"], "author": "Freddy Danilo" },
+    {
+      "word": "pelar",
+      "means": ["Jogar futebol", "jogar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ontem pelamos contra a equipa do Gibelé.",
+          "withoutKey": "Ontem jogamos contra a equipa do Gibelé."
+        }
+      ]
+    },
+    {
+      "word": "Bakobar",
+      "means": ["Preparar a liamba para pôr no cobele"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tamujuntos",
+      "means": ["Adeus, até amanhã, nos vemos, até breve, tchau"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Laminagem",
+      "means": ["Alinhamento do cabelo após o cortar"],
+      "author": "Freddy Danilo",
+      "description": "Geralmente feita com lamina/navalha."
+    },
+    {
+      "word": "Tropa",
+      "means": ["Amigo, militar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O Simão é um tropa muito fixe.",
+          "withoutKey": "O Simão é um amigo muito fixe."
+        },
+        {
+          "withKey": "Ser tropa é duro.",
+          "withoutKey": "Ser militar é difícil."
+        }
+      ]
+    },
+    {
+      "word": "Duro",
+      "means": ["Inteligente", "Rico"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O Gilberto é o mais duro da turma.",
+          "withoutKey": "O Gilberto é o mais inteligente da turma."
+        },
+        {
+          "withKey": "O Gilberto é bem duro, comprou o último modelo da linha S da Samsung.",
+          "withoutKey": "O Gilberto é rico, comprou o último modelo da linha S da Samsung."
+        }
+      ]
+    },
+    {
+      "word": "Mutchupako",
+      "means": ["Idiota, estúpido, burro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mamoite",
+      "means": ["Mãe, mama"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Papoite",
+      "means": ["Pai, papá"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Velho",
+      "means": ["Pai, papá, papoite"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Wawa",
+      "means": ["Autocarro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "ruca",
+      "means": ["Carro, carrinha"],
+      "author": "Freddy Danilo"
+    },
+
+    {
+      "word": "Barraba",
+      "means": ["Careca, sem cabelo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Careca",
+      "means": ["Barraba, sem cabelo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pincho",
+      "means": ["Carne de porco ou vaca grelhada no espeto"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Teipe",
+      "means": ["Televisão, plasma"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Buba",
+      "means": ["Telefone, smartphone"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Digital",
+      "means": ["Ecrã de telefone"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "jindungo",
+      "means": ["Malagueta, piripíri"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Cú doce",
+      "means": ["Se achar", "Considerar-se superior"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "A minha vizinha faz muito cú doce.",
+          "withoutKey": "A minha vizinha se acha muito."
+        },
+        {
+          "withKey": "Fui tratar o meu BI, o atendente estava a fazer muito cú doce.",
+          "withoutKey": "Fui tratar o meu BI o atendente estava a se sentir muito superior."
+        }
+      ]
+    },
+    {
+      "word": "Sakamadesso",
+      "means": ["Peixe com kizaka e feijão"],
+      "author": "Freddy Danilo",
+      "description": "A sua grafia correcta é N'saka Madesu, mas é pouco usada, ela é uma das receitas mais apreciadas da gastronomia angolana."
+    },
+    {
+      "word": "Comando",
+      "means": ["Joystick, controle de playstation"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Esculachar",
+      "means": [
+        "Meter uma outra pessoa numa posição inferior",
+        "Denegrir",
+        "Rebaixar",
+        "Tirar pontos",
+        "Faltar respeito",
+        "Ralhar"
+      ],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "A tua mãe ainda te esculacha assim.",
+          "withoutKey": "A tua mãe ainda te ralha assim."
+        },
+        {
+          "withKey": "Aquela dama me esculhachou muito.",
+          "withoutKey": "Aquela dama me rebaixou muito."
+        }
+      ]
+    },
+    {
+      "word": "Xibu",
+      "means": ["Traidor", "Fofoqueiro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pakistão",
+      "means": ["Quarto, tucha, palé"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tucha",
+      "means": ["Quarto, pakistão, palé", "Metade"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Levei a minha dama no tucha.",
+          "withoutKey": "Levei a minha namorada no quarto."
+        },
+        {
+          "withKey": "Minha mãe me serviu uma tucha de frango.",
+          "withoutKey": "Minha mãe me seviu uma metade de frango."
+        }
+      ]
+    },
+    {
+      "word": "Abutar",
+      "means": ["Andar a pé, matotinar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kibiona",
+      "means": ["Picar dedo na cona"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Cona",
+      "means": ["Vagina, buceta, xobota, xuxuta"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pila",
+      "means": ["Pénis"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Piça",
+      "means": ["Pénis"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Piloló",
+      "means": [
+        "Pénis, orgão sexual masculino, buja, kilonga, pila, piça, pipito"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kandongueiro",
+      "means": ["Táxi"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Makumba",
+      "means": ["Feitiço, magia negra"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Guarita",
+      "means": ["Segurança, operativo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Operativo",
+      "means": ["Segurança, guarita"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pambala",
+      "means": ["Negócio, bizno, biolo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kiston",
+      "means": ["Cena, coisa, mambo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kizé",
+      "means": ["Dinheiro", "Cena", "Mambo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bizno",
+      "means": ["Pambala, negócio, pambala"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Business"
+    },
+    {
+      "word": "Matotinar",
+      "means": ["Andar a pé, abutar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Samerda",
+      "means": ["Porcaria", "Merda", "Lixo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bubutar",
+      "means": ["Bater alguém", "Inflamar alguém"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bubuta",
+      "means": ["Inflamação", "Caroço no corpo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pacular",
+      "means": ["Clarear a pele"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Gasosa",
+      "means": ["Suborno", "Refrigerante"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kiksi",
+      "means": ["Dar arranque na moto", "Dar o tranco na moto"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Desenrascar",
+      "means": ["Resolver uma situação difícil"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Desmontar",
+      "means": ["Roubar, assaltar, tramancar, bizar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Scurimbwin",
+      "means": ["Pessoa de tom de pele muito escura, kizaka preta, negro"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Kizaka Preta",
+      "means": ["Pessoa de tom de pele muito escura, scurimbwin, negro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Criminal",
+      "means": ["Grupo de amigos, tropas"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Quentinho",
+      "means": ["Recém-chegado, novo, último grito"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Último grito",
+      "means": ["Recém-chegado, novo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tapar",
+      "means": ["Esconder", "Disfarçar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Lombongo",
+      "means": ["Dinheiro", "Guito"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Guito",
+      "means": ["Dinheiro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Jabá",
+      "means": ["Dinheiro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Faz-me rir",
+      "means": ["Dinheiro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bedame",
+      "means": ["Faca"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tanuma",
+      "means": ["Está bem, ok, está fixe,  sem problemas"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Vambazar",
+      "means": ["Ir embora, ir"],
+      "author": "Realdino Francisco",
+      "description": "De origem da palavra Bazar"
+    },
+    {
+      "word": "Do babulo",
+      "means": ["Amigo próximo"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Babular",
+      "means": ["Fugir", "Escapar"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Babulo",
+      "means": ["Luta, conflito"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kumbú",
+      "means": ["Dinheiro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Burlador",
+      "means": ["Mentiroso, aldrabão", "Quem dá golpe em pessoas"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Cena",
+      "means": ["Coisa, mambo, skidilson, kit, kibi", "Seis"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mambo",
+      "means": ["Cena, coisa, kit, skidilson, kibi"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mambo",
+      "means": ["Cena, coisa, Kibi"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kibi",
+      "means": ["Cena, coisa, mambo, kit, skidilson, kizé"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Xcalar",
+      "means": ["Escamar peixe"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Boyar",
+      "means": ["Flutuar na água", "Não servir"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Fodelhão",
+      "means": ["Homem que fode muito/faz muito sexo, mulherengo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Fliki",
+      "means": ["Salto mortal"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Gatuno",
+      "means": ["Ladrão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Batuqueiro",
+      "means": ["Ladrão de carros"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Patada",
+      "means": ["Pista", "Conselho", "Dicas"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Peladeiro",
+      "means": ["Quem joga muito futebol"],
+      "author": "Freddy Danilo"
+    },
+    { "word": "Guleiro", "means": ["Viciado"], "author": "Freddy Danilo" },
+    {
+      "word": "Canoa",
+      "means": ["Pão, ténis feio, ténis grande"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Rala",
+      "means": ["Cumprimento"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Ralar",
+      "means": ["Ir embora, ir", "Fugir, espacar, sabalar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Peke",
+      "means": ["Chapéu, loya"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Toca",
+      "means": ["Gorro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Loya",
+      "means": ["Chapéu, peke"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bufo",
+      "means": ["Peido, gases", "Fofoqueiro, xibu"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bufar",
+      "means": ["Lançar gases, peidar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Smirrar",
+      "means": ["Ejacular"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Gozeta",
+      "means": ["Secreção vaginal após o orgasmo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Angolino",
+      "means": ["Natural de angola"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nguelé",
+      "means": ["Igreja"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nguelu",
+      "means": ["Igreja"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Vem às 14h",
+      "means": ["Vamos fazer sexo, foder", "Bom clima para fazer sexo, foder"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Xibú",
+      "means": ["Autocarro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Babete",
+      "means": ["Mentira, bungle bang"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Do game",
+      "means": ["Prostituta, puta, garota de programa, yabará"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Game",
+      "means": ["Prostituição", "Esquema de assalto"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Movimento",
+      "means": ["Coisa por fazer", "Esquema de assalto", "Prostituição"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Mulumba",
+      "means": ["Inflamação"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pica",
+      "means": ["Liamba, djamba, boy, marijuana, maconha, kuxi", "Injeção"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Fisga",
+      "means": ["Estilingue"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Piri",
+      "means": ["Polícia"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mano",
+      "means": ["Amigo", "Irmão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Caipirinha",
+      "means": ["Suco de fruta com álcool"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Xé",
+      "means": ["Interjeição de surpresa ou espanto"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Breda",
+      "means": ["Pão"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Bread"
+    },
+    {
+      "word": "Papucho",
+      "means": ["Comida, kino"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Makulo",
+      "means": ["Oxiuros", "Infeção anal"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kwanhama",
+      "means": ["Matador", "Ciente", "Sem medo", "Delinquente"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Farinhento",
+      "means": ["Pobre, sem dinheiro"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Sambapito",
+      "means": ["Chupa chupa"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Trigo limpo",
+      "means": ["Sexo sem preservativo"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Trigueira",
+      "means": ["Sexo sem preservativo"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Chandula",
+      "means": ["Pão com frango, magoga"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Cucu",
+      "means": ["Cunhado, cunhada, cucsi, irmão de luxo, irmã de luxo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Cucsi",
+      "means": ["Cunhado, cunhada, cucu, irmão de luxo, irmã de luxo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "irmã de luxo",
+      "means": ["Cunhada, cucu, cucsi"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mulumbeiro",
+      "means": ["Corcunda, mukuna"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mukuna",
+      "means": ["Corcunda, mulumbeiro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "irmão de luxo",
+      "means": ["Cunhado, cucu, cucsi, nhado"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nhado",
+      "means": ["Cunhado, cucu, cucsi, irmão de luxo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Rata",
+      "means": ["Vagina, buceta, xobota, xuxuta, cona, matako, choco"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bumbu",
+      "means": ["Negro, scurimbwin", "Forte"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Ngapa",
+      "means": [
+        "Feitiçeiro",
+        "Invesojo, odiador, que não presta, falso, reira"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Dibengo",
+      "means": ["Burro, buluzento, cawisso", "Cocô, fezes"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kilonga",
+      "means": ["Pénis grande"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Franguité",
+      "means": ["Churrasco de frango"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Piçudo",
+      "means": ["Pénis grande"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Água do chefe",
+      "means": ["Bebida fermentada", "Água ardente"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tumba",
+      "means": ["Coxa de frango"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Surumbado",
+      "means": ["Maluco(a)", "Delinquente", "Kwanhama"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Quadradinho",
+      "means": ["Táxi azul e branco", "Rebolar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Dibo",
+      "means": ["Delinquente", "Kwanhama", "Kamabal", "Ciente"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kamabal",
+      "means": ["Delinquente", "Kwanhama", "Dibo", "Ciente"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Rula",
+      "means": ["Relógio"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nu Xtragó Nada",
+      "means": ["Está bem, ok, está fixe,  sem problemas"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Magoga",
+      "means": ["Pão com frango, chandula"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Vovoite",
+      "means": ["Avó, avô"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Batimento",
+      "means": ["Desconto"],
+      "examples": [
+        {
+          "withKey": "Naquela loja fazem batimento.",
+          "withoutKey": "Naquela loja fazem desconto."
+        }
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nóia",
+      "means": ["Ideia"],
+      "examples": [
+        {
+          "withKey": "Bro, estou com umas nóias.",
+          "withoutKey": "Bro, estou com umas ideias."
+        }
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Vitaminada",
+      "means": ["Mulher gostosa", "Esbelta"],
+      "examples": [
+        {
+          "withKey": "Aquela dama é vitaminada.",
+          "withoutKey": "Aquela dama é gostosa."
+        }
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pocopoco",
+      "means": ["Sexo, cuno, tundimbo, pero"],
+      "examples": [
+        {
+          "withKey": "No final de ano em geral tem muito pocopoco.",
+          "withoutKey": "No final de ano em geral fazem muito sexo."
+        }
+      ],
+      "author": "Freddy Danilo"
+    },
+
+    {
+      "word": "Chuinga",
+      "means": ["Chiclete, pastilha elástica"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kinhunga",
+      "means": ["Pénis com prepúcio"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "vampira",
+      "means": ["Prostituta, puta"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Voadora",
+      "means": ["Prostituta, puta"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Da via",
+      "means": ["Prostituta, puta", "Ladrão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Muzúbia",
+      "means": ["Mulher"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Micha",
+      "means": ["Comissão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Piso",
+      "means": ["Andar de um prédio", "Sapato, ténis"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pão",
+      "means": ["Sapato feio"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bolo",
+      "means": ["Sapato feio", "Pessoa muito calma"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bina",
+      "means": ["Bicicleta"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bazar",
+      "means": ["Ir embora, ir"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Né",
+      "means": ["Certo?"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Amanhã vamos à praia né?",
+          "withoutKey": "Amanhà vamos à praia, certo?"
+        }
+      ]
+    },
+    {
+      "word": "Kubico",
+      "means": ["Casa, apartamento, tchubi"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Blaiya",
+      "means": ["Mboa, betinha, miúda"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Beta",
+      "means": ["Filhinho(a) de papai e mamãe", "Menino(a) reservado(a)"],
+      "author": "Alessandro de Almeida",
+      "description": "De origem da palavra Betinha(o)."
+    },
+    {
+      "word": "Betinha",
+      "means": ["Filhinha(o) de papai e mamãe", "Menina(o) reservada(o)"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Tchubi",
+      "means": ["Casa, apartamento, kubico"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Panax",
+      "means": ["Bardeia", "Lento", "Bobo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bardeia",
+      "means": ["Panax", "Andar à toa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pacotinho",
+      "means": ["Bebida quente dos pacotes"],
+      "author": "Freddy Danilo",
+      "description": "Em geral é whisky"
+    },
+    {
+      "word": "Kinaile",
+      "means": ["Cueca, calcinha, boxer"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Wy",
+      "means": ["Amigo, brada, bro"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Wey"
+    },
+    {
+      "word": "Wey",
+      "means": ["Amigo, brada, bro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pila doce",
+      "means": ["Calção curto"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Bungle Bang",
+      "means": ["Mentira"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Colabacardi",
+      "means": ["Alguém que segue muito outra pessoa por interesse"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Seguilhão",
+      "means": ["Puto, kandengue", "Alguém mais novo"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Puto",
+      "means": ["Seguilhão, kandengue", "Alguém mais novo"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Calção do Pelé",
+      "means": ["Calção desportivo"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Pin puk",
+      "means": ["Polícia", "Dois amigos que andam sempre juntos"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Kikonda",
+      "means": ["Curva, bolacha, rotunda"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Bolacha",
+      "means": ["Chapada", "Curva, kikonda, rotunda"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Naina",
+      "means": ["Homosexual, gay, panina"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Placa",
+      "means": ["Local para pausar, quebrada"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Maica",
+      "means": ["Local onde vendem/fumam liamba"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "Bokuar",
+      "means": ["Apanhar", "Bater"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "A polícia ontem bokuou o Marcelo.",
+          "withoutKey": "A polícia ontem apanhou o Marcelo."
+        },
+        {
+          "withKey": "Minha mãe me bokuou bem mal.",
+          "withoutKey": "Minha mãe me bateu muito."
+        }
+      ]
+    },
+    {
+      "word": "Atrapick",
+      "means": ["Atrapalhado", "Assustado", "Se bater"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "O Tio Jojo está atrapick com aquela dama.",
+          "withoutKey": "O Tio Jojo está atrapalhado/está a se bater com aquela dama."
+        }
+      ]
+    },
+
+    {
+      "word": "Banzelar",
+      "means": ["Parar", "Ficar Calmo", "Relaxar", "Curtir"],
+      "author": "Realdino Francisco",
+      "examples": [
+        {
+          "withKey": "Estás muito alterado wy, banzela ainda um pouco.",
+          "withoutKey": "Estás muito alterado wy, fica um pouco calmo."
+        }
+      ]
+    },
+
+    {
+      "word": "Azimbora",
+      "means": ["Vamos embora"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Kamone",
+      "means": ["Irmão", "Amigo"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Sabalar",
+      "means": ["Ir", "Ir embora", "Dançar", "Roubar, pinar, bizar"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Conscici",
+      "means": ["Estar ciente de algo."],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Mamelar",
+      "means": ["Pausar", "Ficar calmo"],
+      "author": "Realdino Francisco",
+      "examples": [
+        {
+          "withKey": "Estás muito nervoso, mamela.",
+          "withoutKey": "Estás muito nervoso, fica calmo"
+        }
+      ]
+    },
+    {
+      "word": "Pausar",
+      "means": ["Mamelar", "Ficar calmo", "Relaxar", "Banzelar"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Turanha",
+      "means": ["Ter olhos", "Querer mais", "Agarrado"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Estalo",
+      "means": ["Comportamento", "Forma de agir em determinado momento"],
+      "author": "Realdino Francisco"
+    },
+
+    {
+      "word": "Scarrar",
+      "means": ["Fumar, mafar"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Mafar",
+      "means": ["Fumar, scarrar"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Tchimpar",
+      "means": ["Fumar, scarrar, mafar"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Numa",
+      "means": ["Estar bem"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Numaia",
+      "means": ["Não vacila", "Faz mesmo"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Yha",
+      "means": ["Sim"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Curú",
+      "means": ["Outras coisas, etc"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Pilhar",
+      "means": ["Ajudar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nguesso",
+      "means": ["50 kwanzas"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Cawisso",
+      "means": ["Burro, buluzento, dibengo"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Debandado",
+      "means": ["Admirado"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Malaike",
+      "means": ["Alguém que te deixa mal", "Ficar sem entender"],
+      "author": "Realdino Francisco"
+    },
+
+    {
+      "word": "Pilha",
+      "means": ["Pode significar ter coragem de fazer algo"],
+      "author": "Realdino Francisco",
+      "examples": [
+        {
+          "withKey": "Txê wy, tens buedé pilha. Foste mesmo sozinho no Cazenga?",
+          "withoutKey": ""
+        }
+      ]
+    },
+    {
+      "word": "Cazola",
+      "means": ["Sorte, fezada"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Pilhante",
+      "means": ["Pessoa que tem coragem"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Ansudo",
+      "means": ["Atrevido", "Precipitado"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Ngunga",
+      "means": ["Igreja, nguelé"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Vunga",
+      "means": ["Mãe", "Pai"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Yunguidi",
+      "means": ["Sim"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Tchabu",
+      "means": ["Prostituta, puta"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Crecretché",
+      "means": ["Prostituta, puta"],
+      "author": "Realdino Francisco"
+    },
+
+    {
+      "word": "Litana",
+      "means": ["Catana", "Faca grande"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Ngwami",
+      "means": ["Pistola, arma, revolver"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Gamar",
+      "means": ["Roubar, assaltar, tramancar"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Pinar",
+      "means": ["Roubar, assaltar, tramancar", "Saltar na piscina"],
+      "author": "Realdino Francisco"
+    },
+    { "word": "Pis Pis", "means": ["Piscina"], "author": "Freddy Danilo" },
+    { "word": "Monglas", "means": ["Mongoloide"], "author": "Freddy Danilo" },
+    { "word": "Disparatar", "means": ["Ofender"], "author": "Freddy Danilo" },
+    {
+      "word": "Galheta",
+      "means": ["Chapada, mbaia"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Furuto",
+      "means": ["Buraco, orifício"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Népias",
+      "means": ["Nenhuma"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Rabão",
+      "means": ["Burro, buluzento"],
+      "author": "Albano Tomé"
+    },
+    {
+      "word": "Tirar Rabão",
+      "means": ["Roubar, assaltar, tramancar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pilota",
+      "means": ["Pénis, orgão sexual masculino, piloló, pila, piça"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Guedelha",
+      "means": ["Cabelo"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Pentelho",
+      "means": ["Pelos íntimos"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Zaranza",
+      "means": ["Maluco(a)", "Louco(a)", "Prostituta, puta"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Mirlar",
+      "means": ["Ficar maluco"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Drone",
+      "means": ["Maluco(a)", "Louco(a)", "Bêbado"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Campar",
+      "means": ["Dormir"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Kima",
+      "means": ["Pasta, mochila"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Yuki",
+      "means": ["Calça"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "skinny",
+      "means": ["Calça apertada"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Apelido",
+      "means": ["Alcunha, vulgo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pepsodente",
+      "means": ["Pasta de dente"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tambi",
+      "means": ["Óbito, funeral"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Quadrar",
+      "means": ["Morrer"],
+      "author": "Realdino Francisco"
+    },
+
+    {
+      "word": "Pambaleiro",
+      "means": ["Pessoa que vende algo", "Micro-empreendedor"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Bizar",
+      "means": ["Roubar, assaltar, tramancar", "Dar com força"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Fofar",
+      "means": ["Faltar respeito"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tija",
+      "means": ["Botija, botijão de gás, coração de casa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Coração de casa",
+      "means": ["Botija, botijão de gás, coração de casa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Sapupu",
+      "means": ["Caroço do milho"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Da fonte",
+      "means": ["Falso, não original, réplica"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Txobolar",
+      "means": ["Aleijar, fatigar", "Cair"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Fatigar",
+      "means": ["Aleijar, txobolar, talhar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Fatigado",
+      "means": ["Talhado, fodido, alguém que lhe bateram", "Cansado"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pipocar",
+      "means": ["Fazer sucesso, ir muito bem"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bizante",
+      "means": ["Gatuno, ladrão, assaltante"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Palé",
+      "means": ["Quarto, tucha, pakistão"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Baba",
+      "means": ["Polícia", "Saliva"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Biva",
+      "means": ["Casa, apartamento, kubico, tchubi"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Sucupira",
+      "means": ["Prostituta, puta, garota de programa, yabará"],
+      "author": "Realdino Francisco"
+    },
+    {
+      "word": "Cassule",
+      "means": ["Último filho(a)", "Puto, criança"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Abater",
+      "means": [
+        "Fazer sexo, foder, cunar, perar, tirar água do joelho",
+        "Comer, kinar"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Papar",
+      "means": [
+        "Fazer sexo, foder, cunar, perar, tirar água do joelho",
+        "Comer, kinar, pitar"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Cunar",
+      "means": ["Fazer sexo, foder, abater, perar, tirar água do joelho"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bulangiu",
+      "means": ["Idiota, estúpido, burro", "Chupador de pau", "Buluzento"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kule",
+      "means": ["Cumprimentar com os punhos fechados"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Reto",
+      "means": ["Soco do peito"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Boicote",
+      "means": [
+        "Invesojo, odiador, que não presta, falso",
+        "Falar mal de algo",
+        "Não apoiar"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Boicotar",
+      "means": ["Reirar, falar mal de algo, invejar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tapado",
+      "means": [
+        "Burro, buluzento, cawisso, dibengo, rabão, rato",
+        "Não atento"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Lamparina",
+      "means": ["Chapada, galheta, mbaia, bofatada"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bofatada",
+      "means": ["Chapada, galheta, mbaia, lamparina"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bofa",
+      "means": ["Chapada, galheta, mbaia, lamparina"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Bofatada."
+    },
+    {
+      "word": "Paneleiro",
+      "means": ["Panax, panina, gay, homosexual"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mestre",
+      "means": [
+        "Técnico",
+        "Quem repara telefone",
+        "Quem dá aulas de artes marciais"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Sosó",
+      "means": ["Sogro, sogra"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Panke",
+      "means": ["Corte de cabelo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Rato",
+      "means": ["Burro, buluzento, cawisso, dibengo, rabão, tapado"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Panicar",
+      "means": ["Lutar, fazer confusão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pânico",
+      "means": ["Luta, confusão, problema"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Disflizar",
+      "means": ["Desfrisar, fazer pemanente no cabelo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Facar",
+      "means": ["Roubar, assaltar, tramancar, bizar", "Burlar, dar golpe"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Ferrar",
+      "means": ["Dormir, campar", "Servir pouca comida para alguém"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Vida de grupo",
+      "means": ["Vida de luta nas ruas, vida de assaltos, vida de gangues"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bibeira",
+      "means": ["Camisola, camisa, t-shirt, bibi, mbila"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tezudo",
+      "means": ["Viciado em sexo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Embroksitudiu",
+      "means": ["Coisa, mambo, skidilson, kit, kibi"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Texas",
+      "means": ["Bairro Cassenda"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Murrão",
+      "means": ["Bairro Morro Bento"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Soltar",
+      "means": ["Sair da cadeia/prisão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Soltura",
+      "means": ["Liberdade após a cadeia/prisão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Beksi",
+      "means": ["Cadeia, prisão, kuzú"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nganzado",
+      "means": ["Drogado, dado"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Dado",
+      "means": ["Drogado, embriagado, nganzado, fumado"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Fumado",
+      "means": ["Estado após fumar liamba/djamba/maconha"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Lamento",
+      "means": ["Música em homenagem a quem faleceu"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Dúnia",
+      "means": ["Perfume dos mortos"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Dúnia",
+      "means": ["Perfume dos mortos"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Djoba",
+      "means": ["Fome"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Djobado",
+      "means": ["Esfomeado, com fome, faminto"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Diogo",
+      "means": ["Vómito"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Diogar",
+      "means": ["Vomitar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Roleta",
+      "means": ["Infeção no pénis/pila/pipito", "Movimento no matraquilho"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tala",
+      "means": ["Mina tradicional", "Infeção grave na perna"],
+      "author": "Freddy Danilo",
+      "description": "Muitas das vezes apontada como feitiço"
+    },
+    {
+      "word": "Giba",
+      "means": ["Peito de pombo, deformação nos ossos do tronco"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Chodó",
+      "means": ["Algo feito muito bem, incrível, bom, boa"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Fotar",
+      "means": ["Tirar foto, fotografar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nhempá",
+      "means": ["Quinhentos, 500"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Matador",
+      "means": ["Kamabal, ciente, gangsta"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Safoda",
+      "means": ["Manda lixar, estou nem aí"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kamabatela",
+      "means": ["Gangue, kamabal, grupo perigoso, grupo, staff"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Ingomblock",
+      "means": ["Distrito das Ingombotas"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Zengá",
+      "means": ["Bairro Cazenga"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tarú",
+      "means": ["Tarado, viciado em sexo, tezudo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mirla",
+      "means": ["Maluco(a), louco(a)"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Banhar",
+      "means": ["Tomar banho"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Garantia",
+      "means": ["Jóias de ouro/prata falsas"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tentén",
+      "means": ["Movimento dos bebês ao tentarem ficar em pé"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Faite",
+      "means": ["Lutar"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Fight"
+    },
+    {
+      "word": "Leguado",
+      "means": ["Drogado, dado"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Légua",
+      "means": ["Diazepam"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Boa noite cinderela",
+      "means": ["Remédio/comprimido para fazer mulheres dormirem"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Jolamiongo",
+      "means": ["Estimulante sexual para homens, pau de Cabinda"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pau de Cabinda",
+      "means": ["Estimulante sexual para homens, jolamiongo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mbeta",
+      "means": ["Muito bom, bem, muito boa, levar ovo, pausado, numa, purial"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Levar ovo",
+      "means": ["Muito bom, bem, muito boa, mbeta, pausado, numa, purial"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pausado",
+      "means": ["Muito bom, bem, muito boa, mbeta, levar ovo, numa, purial"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Xepa",
+      "means": ["Fofoqueira", "Irritante, biba"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Biznar",
+      "means": ["Roubar, assaltar, tramancar, bizar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tsitsa",
+      "means": ["Vagina, yaba, buceta, xobota, xuxuta, cona, matako, choco"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Yaba",
+      "means": ["Vagina, tsitsa, buceta, xobota, xuxuta, cona, matako, choco"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Funge",
+      "means": ["Comida feita com farinha/fuba de milho/madioca"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Xocotona",
+      "means": [
+        "Mulher que se sente superior",
+        "Nome pejorativo psra mulheres"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Xocoteiro",
+      "means": ["Homem que se sente superior", "Mentiroso, aldrabão, intrujão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Achas achas",
+      "means": ["Tens certeza?"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Cossar",
+      "means": ["Fazer sucesso"],
+      "author": "Bonifácio Tchivole"
+    },
+    {
+      "word": "Cossado",
+      "means": ["Muito bom, levar ovo, pausado, numa, purial"],
+      "author": "Bonifácio Tchivole"
+    },
+    {
+      "word": "Milindroso",
+      "means": ["Perigoso"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bade",
+      "means": ["Kamabal, ciente, gangsta, sem medo, tropa, militar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "De botão",
+      "means": ["Telefone sem tela digital/touchscreen"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Metucha",
+      "means": ["Metade"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bumbado",
+      "means": ["Que recebeu feitiço"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Maike",
+      "means": ["Microfone"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Mic."
+    },
+    {
+      "word": "Cú",
+      "means": ["Toba, ânus, rabo, nádegas, bunda, bumbum"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Caché",
+      "means": [
+        "Dinheiro recebido após uma atuação",
+        "Preço da atuação de um artista",
+        "Dinheiro, jabá, lombongo, kizé"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Galo",
+      "means": ["Inflamação"],
+      "author": "Freddy Danilo",
+      "description": "Geralmente usada para se referir à inflamações na cabeça."
+    },
+    {
+      "word": "Frunco",
+      "means": ["Furúnculo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pregar",
+      "means": ["Evangelizar, falar da palavra de Deus"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Lonango",
+      "means": ["Resto de cocô que fica na cueca/boxer/bikini"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bikini",
+      "means": ["Cueca, boxer, roupa interior"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Carololo",
+      "means": ["Parte queimada da comida que fica na panela"],
+      "description": "Muitas das vezes chamada de Corololo",
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Corololo",
+      "means": ["Parte queimada da comida que fica na panela"],
+      "description": "Muitas das vezes chamada de Carololo",
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mele",
+      "means": [
+        "Melaço, mel",
+        "Bom, bem, boa",
+        "Que cuia, que faz bem",
+        "Gozeta"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Guita",
+      "means": ["Dinheiro, jabá, lombongo, kizé, guito"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Paksi",
+      "means": ["Passageiro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Rapar",
+      "means": ["Cortar cabelo/pelos", "Cantar", "Fazer freestyle"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Desenho",
+      "means": ["Laminagem", "Alinhamento do cabelo após o cortar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tango",
+      "means": ["Disparo, tiro, balazo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Balazo",
+      "means": ["Disparo, tiro, tango"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tanga",
+      "means": ["Cueca, boxer, roupa interior, bikini"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "D4",
+      "means": ["Posição sexual DoggyStyle", "Moto de 4 rodas"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Brincar de papá e mamá",
+      "means": ["Fazer sexo, foder"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Rompimento",
+      "means": ["Batalha de freestyle"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Catar",
+      "means": ["Remover piolho"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Rotora",
+      "means": ["Moto mafiada que faz muito barulho"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Espumar",
+      "means": ["Terminar a relação"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mafiar",
+      "means": ["Artilhar/decorar a moto", "Falsificar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Artilhar",
+      "means": ["Decorar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Cartar água",
+      "means": ["Acarretar água"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Cartar água",
+      "means": ["Acarretar água"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bagageiro",
+      "means": [
+        "Quem faz pequenos serviços nas praças/bairros, roboteiro, kandja"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Paka",
+      "means": ["Dinheiro, jabá, lombongo, kizé"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Muniki",
+      "means": ["Casa de prostituição"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kadiapata",
+      "means": ["Deficiente"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Descomprimir",
+      "means": ["Vestir bem"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Gota",
+      "means": ["Epilepsia"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Taxinho",
+      "means": ["Táxi"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pimpão",
+      "means": ["Palhaço", "Brincalhão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Katubaku",
+      "means": ["Feia"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tabariu",
+      "means": ["Está bem, ok, está fixe,  sem problemas"],
+      "author": "Josué da Silva"
+    },
+    {
+      "word": "Xaxautumba",
+      "means": ["Mentira, babete, bungle bang"],
+      "author": "Josué da Silva"
+    },
+    {
+      "word": "Barai",
+      "means": ["Queda", "Kota"],
+      "author": "Josué da Silva"
+    },
+    {
+      "word": "Tutano",
+      "means": ["Cabeça"],
+      "author": "Josué da Silva"
+    },
+    {
+      "word": "Aparecidor",
+      "means": ["Quem quer ser sempre o centro das atenções"],
+      "author": "Josué da Silva"
+    },
+    {
+      "word": "Bodogan",
+      "means": [
+        "Pénis, orgão sexual masculino, buja, kilonga, pila, piça, pipito, piloló"
+      ],
+      "author": "Josué da Silva"
+    },
+    {
+      "word": "Ule",
+      "means": ["Luta de papelão"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tchuco",
+      "means": ["Sexo, tundimbo, pocopoco, pero, cuno"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Tantan",
+      "means": ["Maluco(a)"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bolado",
+      "means": ["Com muito dinheiro"],
+      "author": "Josué da Silva"
+    },
+    {
+      "word": "Lombucho",
+      "means": ["Burro, buluzento, cawisso, dibengo, rabão, rato"],
+      "author": "Josué da Silva"
+    },
+    {
+      "word": "Guira",
+      "means": ["Pouco, koxito"],
+      "author": "Josué da Silva",
+      "description": "De origem da palavra Nguirra."
+    },
+    {
+      "word": "Congelar",
+      "means": [
+        "Debandar",
+        "Ficar debandado",
+        "Ficar sem fazer nada",
+        "Ficar com medo"
+      ],
+      "author": "Josué da Silva"
+    },
+    {
+      "word": "Embarrar",
+      "means": ["Guardar só para si"],
+      "author": "Josué da Silva"
+    },
+    {
+      "word": "Tábua",
+      "means": ["Dinheiro, jabá, lombongo, kizé"],
+      "author": "Josué da Silva"
+    },
+    {
+      "word": "Tabuado",
+      "means": ["Rico, bolado"],
+      "author": "Josué da Silva"
+    },
+    {
+      "word": "Popolar",
+      "means": ["Bater alguém"],
+      "author": "Josué da Silva"
+    },
+    {
+      "word": "Pagante",
+      "means": [
+        "Aquele que paga para fazer sexo",
+        "Quem namora com alguém e pagas todas as contas"
+      ],
+      "author": "Josué da Silva"
+    },
+    {
+      "word": "Xaramapetxe",
+      "means": ["Cala a boca"],
+      "author": "Nelson Campos"
+    },
+    {
+      "word": "Diarrumba",
+      "means": ["Diarreia, disenteria"],
+      "author": "Nelson Campos"
+    }
+  ]
+}
