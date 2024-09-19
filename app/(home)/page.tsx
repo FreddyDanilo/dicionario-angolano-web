@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "Dicionário de Português de Angola - Angolino",
     siteName: "Angolino",
-    images: [],
+    images: ["https://angolino.freddydanilo.com/banner.png"],
   },
   keywords: ["angolino", "angolano", "dicionário", "angola", "mwangolé"],
   metadataBase: new URL("https://angolino.freddydanilo.com/"),
