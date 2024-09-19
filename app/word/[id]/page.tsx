@@ -16,6 +16,8 @@ export function generateMetadata({ params: { id } }: Props): Metadata {
 
   if (!word) return { title: "Palavra não encontrada" };
 
+  const { source } = generateImage(word.word);
+
   return {
     title: word.word,
     description: `A palavra ${word.word} significa - ${word.means[0]}`,
@@ -24,7 +26,7 @@ export function generateMetadata({ params: { id } }: Props): Metadata {
       type: "website",
       title: word.word,
       siteName: "Angolino",
-      images: [generateImage(word.word)],
+      images: [source],
     },
     keywords: word.means.join(", "),
     metadataBase: new URL(

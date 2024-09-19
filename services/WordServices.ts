@@ -1,4 +1,5 @@
 import { words } from "@/assets/database/words.json";
+import { createCanvas } from "canvas";
 
 export function WordServices() {
   const getWord = ({ word }: { word?: string | string[] }) => {
@@ -20,10 +21,9 @@ export function WordServices() {
     const fontSize = 32;
     const textColor = "#202020";
     const backgroundColor = "#f2f2f2";
-    const fontFamily = "Space Grotesk";
 
-    const canvas = document.createElement("canvas");
-    const ctx = canvas.getContext("2d")!;
+    const canvas = createCanvas(canvasWidth, canvasHeight);
+    const ctx = canvas.getContext("2d");
 
     canvas.width = canvasWidth;
     canvas.height = canvasHeight;
@@ -32,7 +32,7 @@ export function WordServices() {
     ctx.fillRect(0, 0, canvasWidth, canvasHeight);
 
     ctx.fillStyle = textColor;
-    ctx.font = `${fontSize}px ${fontFamily}`;
+    ctx.font = `${fontSize}px`;
     ctx.textAlign = "left";
     ctx.textBaseline = "top";
 
@@ -40,7 +40,7 @@ export function WordServices() {
 
     const dataUrl = canvas.toDataURL("image/png");
 
-    return dataUrl;
+    return { source: dataUrl };
   }
 
   return { getWord, generateImage };
