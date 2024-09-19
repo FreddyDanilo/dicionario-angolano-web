@@ -1,5 +1,5 @@
 import path from "path";
-import { createCanvas, registerFont } from "canvas";
+import { createCanvas, registerFont, loadImage } from "canvas";
 import { promises as fs } from "fs";
 
 registerFont(path.resolve("fonts/SpaceGrotesk-Bold.ttf"), {
@@ -7,52 +7,75 @@ registerFont(path.resolve("fonts/SpaceGrotesk-Bold.ttf"), {
   weight: "700",
 });
 
-async function generateThumbs(text) {
-  const capitalizedText = text.replace(/\b\w/g, (char) => char.toUpperCase());
+const CANVAS_WIDTH = 1200;
+const CANVAS_HEIGHT = 630;
 
-  const canvasWidth = 1200;
-  const canvasHeight = 630;
-  const padding = 64;
-  const fontSize = 128;
-  const textColor = "#202020";
-  const backgroundColor = "#f2f2f2";
+const PADDING = 64;
+const FONT_SIZE = 128;
+const TITLE_FONT_SIZE = 70;
 
-  const canvas = createCanvas(canvasWidth, canvasHeight);
+const TEXT_COLOR = "#202020";
+const BACKGROUND_COLOR = "#fff";
+const ICON_SIZE = 164;
+const TITLE_TEXT = "Dicionário Angolano";
+const ICON_PATH = path.resolve("app/favicon.ico");
+const JSON_PATH = "./assets/database/words.json";
+const OUTPUT_DIR = path.resolve("public/words");
+
+function normalizeText(text) {
+  const [firstChar, ...restChars] = text;
+  return firstChar.toUpperCase() + restChars.join("");
+}
+
+async function generateThumbnail(text) {
+  const normalizedText = normalizeText(text);
+
+  const canvas = createCanvas(CANVAS_WIDTH, CANVAS_HEIGHT);
   const ctx = canvas.getContext("2d");
 
-  canvas.width = canvasWidth;
-  canvas.height = canvasHeight;
+  ctx.fillStyle = BACKGROUND_COLOR;
+  ctx.fillRect(0, 0, CANVAS_WIDTH, CANVAS_HEIGHT);
 
-  ctx.fillStyle = backgroundColor;
-  ctx.fillRect(0, 0, canvasWidth, canvasHeight);
-
-  ctx.fillStyle = textColor;
-  ctx.font = `700 ${fontSize}px "Space Grotesk"`;
+  ctx.fillStyle = TEXT_COLOR;
+  ctx.font = `700 ${FONT_SIZE}px "Space Grotesk"`;
   ctx.textAlign = "left";
   ctx.textBaseline = "top";
+  ctx.fillText(normalizedText, PADDING + 16, PADDING);
 
-  ctx.fillText(capitalizedText, padding, padding);
+  const iconImage = await loadImage(ICON_PATH);
+  ctx.drawImage(
+    iconImage,
+    PADDING - 16,
+    CANVAS_HEIGHT - ICON_SIZE - 32,
+    ICON_SIZE,
+    ICON_SIZE
+  );
+
+  ctx.textAlign = "right";
+  ctx.font = `700 ${TITLE_FONT_SIZE}px "Space Grotesk"`;
+  ctx.fillText(
+    TITLE_TEXT,
+    CANVAS_WIDTH - 64,
+    CANVAS_HEIGHT - 80 - TITLE_FONT_SIZE
+  );
 
   return canvas.toBuffer("image/png");
 }
 
-async function saveThumbs() {
-  const outputDir = path.resolve("public/words");
-  await fs.mkdir(outputDir, { recursive: true });
+async function saveThumbnails() {
+  await fs.mkdir(OUTPUT_DIR, { recursive: true });
 
-  const data = await fs.readFile("./assets/database/words.json", "utf8");
-  const jsonData = JSON.parse(data);
+  const data = await fs.readFile(JSON_PATH, "utf8");
+  const { words } = JSON.parse(data);
 
-  const words = jsonData.words;
+  for (const { word } of words) {
+    console.log(`Processando a palavra: ${word}`);
 
-  for (const word of words) {
-    console.log(`Processando a palavra: ${word.word}`);
-
-    const imageBuffer = await generateThumbs(word.word);
-    const filePath = path.join(outputDir, `${word.word}.png`);
+    const imageBuffer = await generateThumbnail(word);
+    const filePath = path.join(OUTPUT_DIR, `${word}.png`);
     await fs.writeFile(filePath, imageBuffer);
     console.log(`Imagem salva: ${filePath}`);
   }
 }
 
-saveThumbs().catch(console.error);
+saveThumbnails().catch(console.error);
