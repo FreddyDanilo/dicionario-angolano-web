@@ -2,7 +2,7 @@ import path from "path";
 import { createCanvas, registerFont, loadImage } from "canvas";
 import { promises as fs } from "fs";
 
-registerFont(path.resolve("fonts/SpaceGrotesk-Bold.ttf"), {
+registerFont(path.resolve("..fonts/SpaceGrotesk-Bold.ttf"), {
   family: "Space Grotesk",
   weight: "700",
 });
