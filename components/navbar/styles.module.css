@@ -1,0 +1,25 @@
+.area {
+  margin: 0 auto;
+  width: 100%;
+  margin: 0 auto;
+  max-width: 720px;
+  padding: 0 16px;
+  padding-top: 16px;
+}
+
+.container {
+  border: 1px solid #ddd;
+  padding: 16px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #202020;
+  cursor: pointer;
+}
