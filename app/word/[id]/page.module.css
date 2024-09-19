@@ -38,3 +38,13 @@
   gap: 8px;
   border-left: 2px solid #202020;
 }
+
+.word {
+  cursor: pointer;
+  text-decoration: none;
+  color: #202020;
+}
+
+.word:hover {
+  text-decoration: underline;
+}

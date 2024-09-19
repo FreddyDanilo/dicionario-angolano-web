@@ -1,17 +1,39 @@
 import styles from "./page.module.css";
-// import { ShareWord } from "@/components/share-word";
+import Link from "next/link";
 import { WordServices } from "@/services/WordServices";
 import { RandomWord } from "@/components/random-word";
 import { Example } from "@/interfaces/word";
 import { Download } from "@/components/download";
-// import { Download } from "@/components/download";
-// import { Back } from '@/components/back';
-
+import { Metadata } from "next";
 interface Props {
   params: { id: string };
 }
 
-const { getWord } = WordServices();
+const { getWord, generateImage } = WordServices();
+
+export function generateMetadata({ params: { id } }: Props): Metadata {
+  const { word } = getWord({ word: id });
+
+  if (!word) return { title: "Palavra não encontrada" };
+
+  return {
+    title: word.word,
+    description: `A palavra ${word.word} significa - ${word.means[0]}`,
+    openGraph: {
+      url: `https://angolino.freddydanilo.com/word/${word.word}`,
+      type: "website",
+      title: word.word,
+      siteName: "Angolino",
+      images: [generateImage(word.word)],
+    },
+    keywords: word.means.join(", "),
+    metadataBase: new URL(
+      "https://angolino.freddydanilo.com/word/" + word.word
+    ),
+    alternates: { canonical: "/" },
+    authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
+  };
+}
 
 export default function WordPage({ params: { id } }: Props) {
   const { word } = getWord({ word: id });
@@ -23,12 +45,12 @@ export default function WordPage({ params: { id } }: Props) {
     return value + plural;
   };
 
-  // const onClick = (value: string) => {
-  // const selected = value.split(",")[0].trim();
-  // console.log(selected);
-  // const result = getWord({ word: selected });
-  // if (result.word) router.push(`/word/${result.word.word}`);
-  // };
+  const checkLink = (item: string) => {
+    const selected = item.split(",")[0].trim();
+    const result = getWord({ word: selected });
+    if (result.word) return `/word/${result.word.word}`;
+    return `/word/${id}`;
+  };
 
   return (
     <div className={styles.area}>
@@ -45,14 +67,14 @@ export default function WordPage({ params: { id } }: Props) {
           {word.means.map((mean, index) => (
             <span key={index + mean} className="text">
               {index + 1}.{" "}
-              {mean.split(",").map((item, idx, array) => (
-                <span
-                  // onClick={() => onClick(item)}
-                  key={idx + item}
-                  style={{ cursor: "pointer" }}
+              {mean.split(",").map((item, i, array) => (
+                <Link
+                  href={checkLink(item)}
+                  key={i + item}
+                  className={styles.word}
                 >
-                  {item + (idx + 1 !== array.length ? ", " : "")}
-                </span>
+                  {item + (i + 1 !== array.length ? ", " : "")}
+                </Link>
               ))}
             </span>
           ))}
