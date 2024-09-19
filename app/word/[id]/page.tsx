@@ -9,14 +9,12 @@ interface Props {
   params: { id: string };
 }
 
-const { getWord, generateImage } = WordServices();
+const { getWord } = WordServices();
 
 export function generateMetadata({ params: { id } }: Props): Metadata {
   const { word } = getWord({ word: id });
 
   if (!word) return { title: "Palavra não encontrada" };
-
-  const { source } = generateImage(word.word);
 
   return {
     title: word.word,
@@ -26,7 +24,7 @@ export function generateMetadata({ params: { id } }: Props): Metadata {
       type: "website",
       title: word.word,
       siteName: "Angolino",
-      images: [source],
+      images: [`https://angolino.freddydanilo.com/words/${word.word}.png`],
     },
     keywords: word.means.join(", "),
     metadataBase: new URL(
@@ -57,8 +55,6 @@ export default function WordPage({ params: { id } }: Props) {
   return (
     <div className={styles.area}>
       <h1 className={styles.title}>{word?.word}</h1>
-
-      {/* <ShareWord word={word} /> */}
 
       <div className={styles.means}>
         <h2 className={styles.mean_title}>
