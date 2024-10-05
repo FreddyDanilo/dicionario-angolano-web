@@ -1910,11 +1910,6 @@
       "author": "Freddy Danilo"
     },
     {
-      "word": "kibuzo",
-      "means": ["Mal hálito, cheiro ruím na boca"],
-      "author": "Freddy Danilo"
-    },
-    {
       "word": "Catanar",
       "means": ["Diminuir a idade"],
       "author": "Freddy Danilo"
@@ -4457,6 +4452,16 @@
       "word": "Diarrumba",
       "means": ["Diarreia, disenteria"],
       "author": "Nelson Campos"
+    },
+    {
+      "word": "Bafo",
+      "means": ["Mau hálito, cheiro ruim da boca, kibuzo", "Ralhete"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kibuzo",
+      "means": ["Mau hálito, cheiro ruim da boca, bafo"],
+      "author": "Freddy Danilo"
     }
   ]
 }
