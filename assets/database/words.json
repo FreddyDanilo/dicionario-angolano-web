@@ -116,7 +116,7 @@
       ]
     },
     {
-      "word": "kadongueiro",
+      "word": "kandongueiro",
       "means": ["veículo de transporte coletivo, táxi"],
       "author": "Freddy Danilo"
     },
@@ -147,8 +147,8 @@
       "description": "Estilo musical criado por Tony Amado"
     },
     {
-      "word": "njinga",
-      "means": ["nome de uma rainha histórica angolana"],
+      "word": "Nzinga Mbandi",
+      "means": ["Nome de uma rainha histórica angolana"],
       "author": "Freddy Danilo"
     },
     {
@@ -2537,11 +2537,7 @@
       ],
       "author": "Freddy Danilo"
     },
-    {
-      "word": "kandongueiro",
-      "means": ["Táxi"],
-      "author": "Freddy Danilo"
-    },
+
     {
       "word": "Makumba",
       "means": ["Feitiço, magia negra"],
@@ -4461,6 +4457,31 @@
     {
       "word": "Kibuzo",
       "means": ["Mau hálito, cheiro ruim da boca, bafo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Brugo",
+      "means": ["Dinheiro, jabá, lombongo, kizé, guito"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bumbar poster",
+      "means": ["Assaltar", "Burlar, dar golpe"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Quadradinho",
+      "means": ["Táxi grande", "Twerk, rebolar"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Bumbo",
+      "means": ["Escuro, negro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Miké Miké",
+      "means": ["Notas de dinheiro pequenas"],
       "author": "Freddy Danilo"
     }
   ]

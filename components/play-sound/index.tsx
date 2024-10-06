@@ -1,0 +1,37 @@
+"use client";
+
+import styles from "./styles.module.css";
+import { useRef } from "react";
+import { getAudio } from "@/assets/database/audios";
+import { Volume2 } from "lucide-react";
+
+interface Props {
+  word: string;
+}
+
+export function PlaySound({ word }: Props) {
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+
+  const result = getAudio(word);
+
+  if (!result) return null;
+
+  const handlePlaySoundClick = () => {
+    if (audioRef.current) {
+      audioRef.current.play();
+    }
+  };
+
+  return (
+    <div>
+      <audio ref={audioRef}>
+        <source src={result.audio} type="audio/mpeg" />O seu navegador não
+        suporta o elemento de áudio.
+      </audio>
+
+      <button onClick={handlePlaySoundClick} className={styles.button}>
+        <Volume2 size={22} color="rgb(20,20,20)" />
+      </button>
+    </div>
+  );
+}

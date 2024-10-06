@@ -5,6 +5,7 @@ import { RandomWord } from "@/components/random-word";
 import { Example } from "@/interfaces/word";
 import { Download } from "@/components/download";
 import { Metadata } from "next";
+import { PlaySound } from "@/components/play-sound";
 interface Props {
   params: { id: string };
 }
@@ -54,7 +55,10 @@ export default function WordPage({ params: { id } }: Props) {
 
   return (
     <div className={styles.area}>
-      <h1 className={styles.title}>{word?.word}</h1>
+      <div className={styles.header}>
+        <h1 className={styles.title}>{word?.word}</h1>
+        <PlaySound word={word.word} />
+      </div>
 
       <div className={styles.means}>
         <h2 className={styles.mean_title}>
