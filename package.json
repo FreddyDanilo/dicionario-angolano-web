@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "postbuild": "node generate-thumbs",
     "start": "next start",
     "lint": "next lint"
   },
