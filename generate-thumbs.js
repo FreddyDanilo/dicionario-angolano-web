@@ -74,6 +74,7 @@ async function saveThumbnails() {
     const imageBuffer = await generateThumbnail(word);
     const filePath = path.join(OUTPUT_DIR, `${word}.png`);
     await fs.writeFile(filePath, imageBuffer);
+
     console.log(`Imagem salva: ${filePath}`);
   }
 }
