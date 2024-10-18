@@ -60,6 +60,7 @@
 @media screen and (max-width: 420px) {
   .area {
     text-align: center;
+    gap: 16px;
   }
 
   .profile_area {
