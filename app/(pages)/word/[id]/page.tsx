@@ -6,6 +6,7 @@ import { Example } from "@/interfaces/word";
 import { Download } from "@/components/download";
 import { Metadata } from "next";
 import { PlaySound } from "@/components/play-sound";
+import { Dudopost } from "@/components/dudopost";
 interface Props {
   params: { id: string };
 }
@@ -122,6 +123,8 @@ export default function WordPage({ params: { id } }: Props) {
       </div>
 
       <RandomWord />
+
+      <Dudopost />
     </div>
   );
 }
