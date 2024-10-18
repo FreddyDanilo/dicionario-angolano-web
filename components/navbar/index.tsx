@@ -1,6 +1,7 @@
 import { MenuIcon } from "lucide-react";
 import styles from "./styles.module.css";
 import Link from "next/link";
+import { URL } from "@/contants/urls";
 
 export function Navbar() {
   return (
@@ -10,7 +11,25 @@ export function Navbar() {
           Português de Angola
         </Link>
 
-        <MenuIcon size={22} color="#202020" />
+        <div className={styles.menu}>
+          <MenuIcon size={22} color="#202020" />
+
+          <div className={styles.dropdown}>
+            <Link href={"/"} className={styles.link}>
+              Página Inicial
+            </Link>
+            <Link
+              href={URL.google_play}
+              target="_blank"
+              className={styles.link}
+            >
+              Aplicativo na Google Play
+            </Link>
+            <Link href={URL.privace_policy} className={styles.link}>
+              Política de Privacidade
+            </Link>
+          </div>
+        </div>
       </div>
     </div>
   );
