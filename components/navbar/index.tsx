@@ -2,13 +2,26 @@ import { MenuIcon } from "lucide-react";
 import styles from "./styles.module.css";
 import Link from "next/link";
 import { URL } from "@/contants/urls";
+import Image from "next/image";
 
 export function Navbar() {
   return (
     <div className={styles.area}>
       <div className={styles.container}>
         <Link className={styles.title} href="/">
-          Português de Angola
+          <div className={styles.brand}>
+            <Image
+              src="/logo.png"
+              width={28}
+              height={28}
+              alt="Dicionário de Português de Angola - Angolino"
+              sizes="100vw"
+              style={{ borderRadius: 4 }}
+              title="Angolino"
+            />
+
+            <span>Português de Angola</span>
+          </div>
         </Link>
 
         <div className={styles.menu}>

@@ -65,8 +65,18 @@
   background-color: #ddd;
 }
 
+.brand {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
 @media screen and (max-width: 420px) {
   .menu {
     width: 32px;
+  }
+
+  .title {
+    font-size: 18px;
   }
 }
