@@ -3337,4 +3337,71 @@ export const AUDIOS = [
   //   word: "kibuzo",
   //   audio: "/audios/kibuzo.mp3",
   // },
+
+
+
+   //   {
+  //     word: "brugo",
+  //     audio: "/audios/brugo.mp3"
+  //   },
+  //   {
+  //     word: "fununar",
+  //     audio: "/audios/fununar.mp3"
+  //   },
+  //   {
+  //     word: "melaúla",
+  //     audio: "/audios/melaula.mp3"
+  //   },
+  //   {
+  //     word: "vavata",
+  //     audio: "/audios/vavata.mp3"
+  //   },
+  //   {
+  //     word: "bumbar poster",
+  //     audio: "/audios/numbar_poster.mp3"
+  //   },
+  //   {
+  //     word: "quadradinho",
+  //     audio: "/audios/quadradinho.mp3"
+  //   },
+  //   {
+  //     word: "bumbo",
+  //     audio: "/audios/bumbo.mp3"
+  //   },
+  //   {
+  //     word: "miké miké",
+  //     audio: "/audios/mike_mike.mp3"
+  //   },
+    //   {
+  //     word: "cobra",
+  //     audio: "/audios/cobra.mp3"
+  //   },
+    //   {
+  //     word: "kimbelekieta",
+  //     audio: "/audios/kimbelekieta.mp3"
+  //   },
+    //   {
+  //     word: "ficar no show",
+  //     audio: "/audios/ficar_no_show.mp3"
+  //   },
+    //   {
+  //     word: "promaika",
+  //     audio: "/audios/promaika.mp3"
+  //   },   
+   //   {
+  //     word: "caboco",
+  //     audio: "/audios/caboco.mp3"
+  //   },
+     //   {
+  //     word: "catronga",
+  //     audio: "/audios/catronga.mp3"
+  //   },
+     //   {
+  //     word: "massambissambi",
+  //     audio: "/audios/massambissambi.mp3"
+  //   },
+     //   {
+  //     word: "dar",
+  //     audio: "/audios/dar.mp3"
+  //   },
 ];
