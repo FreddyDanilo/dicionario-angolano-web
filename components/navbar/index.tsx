@@ -31,6 +31,11 @@ export function Navbar() {
             <Link href={"/"} className={styles.link}>
               Página Inicial
             </Link>
+
+            <Link href={URL.about_us} className={styles.link}>
+              Sobre
+            </Link>
+
             <Link
               href={URL.google_play}
               target="_blank"
@@ -38,6 +43,7 @@ export function Navbar() {
             >
               Aplicativo na Google Play
             </Link>
+
             <Link href={URL.privace_policy} className={styles.link}>
               Política de Privacidade
             </Link>

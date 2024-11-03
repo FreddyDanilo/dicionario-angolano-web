@@ -6,4 +6,9 @@
   padding: 16px;
   border: 1px solid #ddd;
   border-radius: 4px;
+  transition: 0.5s;
+}
+
+.area:hover {
+  border: 1px solid #aaa;
 }

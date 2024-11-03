@@ -7,6 +7,11 @@
   position: relative;
   text-decoration: none;
   display: grid;
+  transition: 0.5s;
+}
+
+.area:hover {
+  border: 1px solid #aaa;
 }
 
 .button {
