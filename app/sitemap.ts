@@ -3,7 +3,7 @@
 import { WORDS } from "@/assets/database/database";
 
 const URL = "https://angolino.freddydanilo.com/";
-const date = new Date(2024, 8, 19);
+const date = new Date(2024, 10, 4);
 
 export default async function sitemap() {
   try {
