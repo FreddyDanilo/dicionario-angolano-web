@@ -8,9 +8,14 @@ const date = new Date(2024, 10, 4);
 export default async function sitemap() {
   try {
     const staticPages = [
-      { url: URL, lastModified: date, changeFrequency: "yearly", priority: 1 },
       {
-        url: URL + "privacy-policy/",
+        url: "https://angolino.freddydanilo.com",
+        lastModified: date,
+        changeFrequency: "yearly",
+        priority: 1,
+      },
+      {
+        url: URL + "privacy-policy",
         lastModified: date,
         changeFrequency: "yearly",
         priority: 0.8,
@@ -18,7 +23,7 @@ export default async function sitemap() {
     ];
 
     const words = WORDS.map(({ word }) => ({
-      url: URL + "word/" + word + "/",
+      url: URL + "word/" + word,
       lastModified: date,
       changeFrequency: "weekly",
       priority: 0.8,
