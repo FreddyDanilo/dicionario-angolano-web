@@ -5,9 +5,16 @@ import { URL } from "@/contants/urls";
 export function Dudopost() {
   return (
     <div className={styles.area}>
-      <span style={{ fontSize: 18, color: "#fff", fontWeight: 600 }}>
-        Conheça o nosso editor de imagens para dar asas à sua criatividade!
-      </span>
+      <div>
+        <span style={{ fontSize: 18, color: "#fff", fontWeight: 600 }}>
+          Dificuldades para criar conteúdos nas redes sociais?
+        </span>
+
+        <p style={{ fontSize: 14, color: "#ccc", marginTop: 8 }}>
+          Com o DudoPost, acabou-se! Baixe agora e transforme suas postagens em
+          verdadeiros sucessos.
+        </p>
+      </div>
 
       <div className={styles.profile_area}>
         <div className={styles.profile}>
