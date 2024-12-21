@@ -43,6 +43,14 @@ export function Navbar() {
             >
               Aplicativo na Google Play
             </Link>
+
+            <Link href={URL.privacy_policy} className={styles.link}>
+              Política de Privacidade
+            </Link>
+
+            <Link href={URL.terms_of_use} className={styles.link}>
+              Termos de Uso
+            </Link>
           </div>
         </div>
       </div>

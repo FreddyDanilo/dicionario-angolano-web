@@ -1,164 +1,140 @@
+import { Metadata } from "next";
 import styles from "./page.module.css";
+
+export const metadata: Metadata = {
+  title: "Política de Privacidade - Angolino",
+  description:
+    "Mergulhe nas expressões vibrantes e únicas do português angolano com o nosso dicionário exclusivo. Surpreenda-se ao descobrir o verdadeiro significado por trás das palavras que dão vida à cultura de Angola. Seja você estudante, professor, pesquisador, jornalista ou tradutor, esta ferramenta essencial vai te conectar profundamente com a alma linguística e cultural do país. Não perca a chance de enriquecer seu vocabulário e entender Angola como nunca antes!",
+  openGraph: {
+    url: "https://angolino.freddydanilo.com",
+    type: "website",
+    title: "Política de Privacidade - Angolino",
+    siteName: "Angolino",
+    images: ["https://angolino.freddydanilo.com/banner.png"],
+  },
+  keywords: ["angolino", "angolano", "dicionário", "angola", "mwangolé"],
+  metadataBase: new URL("https://angolino.freddydanilo.com/"),
+  alternates: { canonical: "/" },
+  authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
+};
 
 export default function PrivacyPolicyPage() {
   return (
     <div className={styles.area}>
-      <span className={styles.title}>Política de Privacidade</span>
-
-      <span className="text">
-        O Angolino valoriza a privacidade de seus usuários e está comprometido
-        em proteger as informações pessoais coletadas através de nosso
-        aplicativo de dicionário. Esta Política de Privacidade explica como
+      <h1 className={styles.title}>Política de Privacidade</h1>
+      <p className="text">
+        O Angolino valoriza a privacidade de seus usuários e se compromete a
+        proteger as informações pessoais coletadas através de nosso site e
+        aplicativo de dicionário. Esta política de privacidade descreve como
         coletamos, utilizamos, armazenamos e protegemos os dados dos usuários.
-        Ao utilizar o aplicativo Angolino, você concorda com as práticas
-        descritas nesta política.
-      </span>
+        Ao utilizar o Angolino, você concorda com os termos descritos nesta
+        política.
+      </p>
 
-      <span className={styles.title}>1. Coleta de Informações</span>
+      <h2 className={styles.title}>1. Coleta de Informações</h2>
+      <h3 className={styles.subtitle}>
+        1.1. Informações fornecidas pelos usuários
+      </h3>
+      <p className="text">
+        Podemos coletar informações pessoais fornecidas diretamente por você,
+        como nome, endereço de e-mail ou outras informações necessárias para
+        funcionalidades específicas, como criar uma conta ou fornecer feedback.
+      </p>
+      <h3 className={styles.subtitle}>
+        1.2. Informações coletadas automaticamente
+      </h3>
+      <p className="text">
+        Durante o uso do Angolino, podemos coletar automaticamente:
+      </p>
+      <ul style={{ listStylePosition: "inside" }}>
+        <li className="text">
+          Dados de uso: tempo de utilização, consultas realizadas no dicionário,
+          interações com o conteúdo.
+        </li>
+        <li className="text">
+          Informações do dispositivo: modelo, sistema operacional, endereço IP.
+        </li>
+        <li className="text">
+          Dados de localização aproximada: caso você permita o acesso às
+          configurações de localização do dispositivo.
+        </li>
+      </ul>
 
-      <span className="text">
-        Podemos coletar informações pessoais que você fornece diretamente ao
-        usar o aplicativo, como nome, e-mail ou outras informações de contato
-        que podem ser necessárias para funcionalidades específicas, como criação
-        de uma conta ou feedback.
-      </span>
+      <h2 className={styles.title}>2. Uso das Informações</h2>
+      <p className="text">Utilizamos as informações coletadas para:</p>
+      <ul style={{ listStylePosition: "inside" }}>
+        <li className="text">
+          Fornecer e melhorar a funcionalidade do site e do aplicativo Angolino.
+        </li>
+        <li className="text">
+          Personalizar a experiência do usuário com base em suas interações.
+        </li>
+        <li className="text">
+          Enviar notificações importantes, como atualizações, ou materiais
+          promocionais, mediante consentimento.
+        </li>
+        <li className="text">
+          Analisar o uso do site e aplicativo para melhorar os conteúdos e
+          funcionalidades.
+        </li>
+      </ul>
 
-      <span className={styles.title}>
-        1.2 Informações coletadas automaticamente:
-      </span>
+      <h2 className={styles.title}>3. Compartilhamento de Informações</h2>
+      <p className="text">
+        Não vendemos, alugamos ou compartilhamos suas informações pessoais para
+        fins comerciais. No entanto, podemos compartilhar dados:
+      </p>
+      <ul style={{ listStylePosition: "inside" }}>
+        <li className="text">
+          Com prestadores de serviços que auxiliam na operação do site ou
+          aplicativo.
+        </li>
+        <li className="text">
+          Quando exigido por lei ou para responder a solicitações legais.
+        </li>
+        <li className="text">
+          Para proteger os direitos, a propriedade ou a segurança do Angolino e
+          de seus usuários.
+        </li>
+      </ul>
 
-      <span className="text">
-        Durante o uso do aplicativo, podemos coletar automaticamente informações
-        como:
-      </span>
-
-      <div className={styles.credit}>
-        <span className="text">
-          Dados de uso (tempo de utilização, consultas feitas no dicionário,
-          etc).
-        </span>
-      </div>
-
-      <div className={styles.credit}>
-        <span className="text">
-          Informações sobre o dispositivo (modelo, sistema operacional, endereço
-          IP).
-        </span>
-      </div>
-
-      <div className={styles.credit}>
-        <span className="text">
-          Dados de localização aproximada (se o usuário permitir o acesso).
-        </span>
-      </div>
-
-      <span className={styles.title}>2. Uso das Informaçõess</span>
-
-      <span className="text">
-        Utilizamos as informações coletadas para os seguintes propósitos:
-      </span>
-
-      <div className={styles.credit}>
-        <span className="text">
-          Fornecer e melhorar o funcionamento do aplicativo Angolino.
-        </span>
-      </div>
-
-      <div className={styles.credit}>
-        <span className="text">Personalizar a experiência do usuário.</span>
-      </div>
-
-      <div className={styles.credit}>
-        <span className="text">
-          Enviar notificações importantes ou materiais promocionais (quando
-          permitido).
-        </span>
-      </div>
-
-      <div className={styles.credit}>
-        <span className="text">
-          Analisar o uso do aplicativo para otimizar a experiência e o conteúdo.
-        </span>
-      </div>
-
-      <span className={styles.title}>3. Compartilhamento de Informações</span>
-
-      <span className="text">
-        Não vendemos, alugamos ou compartilhamos suas informações pessoais com
-        terceiros para fins comerciais. No entanto, podemos compartilhar dados:
-      </span>
-
-      <div className={styles.credit}>
-        <span className="text">
-          Com prestadores de serviços que ajudam a operar o aplicativo (por
-          exemplo, serviços de hospedagem de dados).
-        </span>
-      </div>
-
-      <div className={styles.credit}>
-        <span className="text">
-          Quando exigido por lei ou em resposta a solicitações legais.
-        </span>
-      </div>
-
-      <div className={styles.credit}>
-        <span className="text">
-          Para proteger os direitos e a segurança do aplicativo e de seus
-          usuários.
-        </span>
-      </div>
-
-      <span className={styles.title}>
+      <h2 className={styles.title}>
         4. Armazenamento e Segurança das Informações
-      </span>
-
-      <span className="text">
+      </h2>
+      <p className="text">
         Armazenamos suas informações em servidores seguros e utilizamos medidas
-        técnicas e organizacionais adequadas para proteger os dados contra
-        acessos não autorizados, perdas ou alterações. No entanto, nenhuma
-        transmissão de dados pela internet é totalmente segura, e não podemos
-        garantir a segurança absoluta dos dados transmitidos ao nosso
-        aplicativo.
-      </span>
+        técnicas e organizacionais adequadas para protegê-las. No entanto,
+        nenhuma transmissão de dados pela internet é totalmente segura. Fazemos
+        o possível para proteger seus dados, mas não podemos garantir segurança
+        absoluta.
+      </p>
 
-      <span className={styles.title}>5. Cookies e Tecnologias Similares</span>
+      <h2 className={styles.title}>5. Cookies e Tecnologias Semelhantes</h2>
+      <p className="text">
+        O Angolino utiliza cookies e tecnologias semelhantes para melhorar a
+        navegação, analisar o uso do site e personalizar o conteúdo. Você pode
+        gerenciar ou desativar cookies diretamente nas configurações do seu
+        navegador ou dispositivo.
+      </p>
 
-      <span className="text">
-        O aplicativo Angolino pode utilizar cookies ou tecnologias semelhantes
-        para melhorar a navegação, analisar o uso do aplicativo e personalizar o
-        conteúdo. Você pode gerenciar as preferências de cookies diretamente nas
-        configurações do seu dispositivo.
-      </span>
-
-      <span className={styles.title}>
+      <h2 className={styles.title}>
         6. Alterações a Esta Política de Privacidade
-      </span>
+      </h2>
+      <p className="text">
+        Podemos atualizar esta política periodicamente. Notificaremos os
+        usuários sobre mudanças significativas por meio de avisos no site,
+        aplicativo ou por e-mail. Recomendamos que você revise esta política
+        regularmente para se manter informado.
+      </p>
 
-      <span className="text">
-        Reservamo-nos o direito de atualizar esta Política de Privacidade a
-        qualquer momento. Notificaremos sobre alterações substanciais por meio
-        de atualizações no aplicativo ou por e-mail. Recomendamos que você
-        revise periodicamente esta política para estar ciente de quaisquer
-        mudanças.
-      </span>
+      <h2 className={styles.title}>7. Contato</h2>
+      <p className="text">
+        Em caso de dúvidas sobre esta política de privacidade ou sobre como
+        tratamos seus dados pessoais, entre em contato conosco:
+      </p>
+      <p className="text">E-mail: freddydanilo2001@gmail.com</p>
 
-      <span className={styles.title}>7. Contato</span>
-
-      <span className="text">
-        Se você tiver qualquer dúvida sobre esta Política de Privacidade ou
-        sobre como tratamos suas informações, entre em contato conosco através
-        do e-mail:
-      </span>
-
-      <div className={styles.credit}>
-        <span className="subtitle">freddydanilo2001@gmail.com</span>
-      </div>
-
-      <div className={styles.credit}>
-        <span className="subtitle">
-          Última atualização 06 de Setembro de 2024
-        </span>
-      </div>
+      <p className="text">Última atualização: 21 de dezembro de 2024</p>
     </div>
   );
 }

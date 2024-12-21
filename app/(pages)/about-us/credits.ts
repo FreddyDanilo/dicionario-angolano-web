@@ -7,11 +7,11 @@ export const CREDITS = [
   {
     name: "Alessandro de Almeida",
     link: "https://www.instagram.com/lssndr_13?igsh=YzljYTk1ODg3Zg==",
-    role: "Editor",
+    role: "Contribuidor",
   },
   {
     name: "Realdino Francisco",
     link: "https://www.facebook.com/dinooquase.famoso.9/",
-    role: "Editor",
+    role: "Contribuidor",
   },
 ];
