@@ -1,0 +1,10 @@
+.formGroup {
+  display: grid;
+  gap: 8px;
+}
+
+.input,
+.textarea {
+  padding: 8px;
+  resize: vertical;
+}
