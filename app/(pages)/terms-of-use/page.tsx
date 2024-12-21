@@ -1,5 +1,7 @@
 import { Metadata } from "next";
 import styles from "./page.module.css";
+import { URL as URLS } from "@/contants/urls";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Termos de Uso - Angolino",
@@ -73,7 +75,8 @@ export default function TermsOfUsePage() {
 
       <h2 className={styles.title}>5. Política de Privacidade</h2>
       <p className="text">
-        O uso do Angolino está sujeito à nossa Política de Privacidade, que
+        O uso do Angolino está sujeito à nossa &nbsp;
+        <Link href={URLS.privacy_policy}>Política de Privacidade</Link>, que
         explica como coletamos, utilizamos e protegemos suas informações
         pessoais.
       </p>

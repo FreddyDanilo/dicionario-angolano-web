@@ -60,18 +60,47 @@ export function Footer() {
       </div>
 
       <div className={styles.legal}>
-        <Link href={URL.privacy_policy}>
-          <p style={{ fontSize: 12, color: "#606060", fontWeight: 600 }}>
-            Política de privacidade
-          </p>
+        <Link
+          href={URL.privacy_policy}
+          style={{ fontSize: 12, color: "#606060", fontWeight: 600 }}
+        >
+          Política de Privacidade
         </Link>
 
-        <p style={{ color: "#606060", fontSize: 12 }}>•</p>
+        <span style={{ color: "#606060", fontSize: 12 }}>•</span>
 
-        <Link href={URL.terms_of_use}>
-          <p style={{ fontSize: 12, color: "#606060", fontWeight: 600 }}>
-            Termos de uso
-          </p>
+        <Link
+          href={URL.terms_of_use}
+          style={{ fontSize: 12, color: "#606060", fontWeight: 600 }}
+        >
+          Termos de Uso
+        </Link>
+
+        <span style={{ color: "#606060", fontSize: 12 }}>•</span>
+
+        <Link
+          href={URL.transparency}
+          style={{ fontSize: 12, color: "#606060", fontWeight: 600 }}
+        >
+          Transparência
+        </Link>
+
+        <span style={{ color: "#606060", fontSize: 12 }}>•</span>
+
+        <Link
+          href={URL.about_us}
+          style={{ fontSize: 12, color: "#606060", fontWeight: 600 }}
+        >
+          Sobre
+        </Link>
+
+        <span style={{ color: "#606060", fontSize: 12 }}>•</span>
+
+        <Link
+          href={URL.contact}
+          style={{ fontSize: 12, color: "#606060", fontWeight: 600 }}
+        >
+          Contato
         </Link>
       </div>
     </div>
