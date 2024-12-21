@@ -1,14 +1,23 @@
 .area {
   text-decoration: none;
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
   gap: 8px;
   padding: 16px;
   border: 1px solid #ddd;
   border-radius: 4px;
-  transition: 0.5s;
+  transition: 0.25s;
+  /* background-image: linear-gradient(10deg, #fff, #dddddd2c); */
 }
 
 .area:hover {
   border: 1px solid #aaa;
+}
+
+
+.details{
+  display: flex;
+  align-items: center;
+  gap: 4px;
 }
