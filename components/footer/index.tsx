@@ -44,6 +44,17 @@ export function Footer() {
           </p>
 
           <Profile />
+
+          <p
+            style={{
+              fontSize: 12,
+              color: "#606060",
+              marginTop: 8,
+              marginBottom: 8,
+            }}
+          >
+            &copy; Angolino 2024. Todos direitos reservados
+          </p>
         </div>
 
         <div className={styles.add_ons}>

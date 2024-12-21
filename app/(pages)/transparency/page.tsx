@@ -97,7 +97,7 @@ export default function TransparencyPage() {
       </p>
       <p className="text">E-mail: freddydanilo2001@gmail.com</p>
 
-      <p className="text">Última atualização: 06 de setembro de 2024</p>
+      <p className="text">Última atualização: 21 de dezembro de 2024</p>
     </div>
   );
 }

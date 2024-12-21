@@ -27,29 +27,22 @@ export function Words() {
         words.map((item, index) => <Item item={item} key={index} />)}
 
       {searchByWord && words.length === 0 && (
-        <>
-          <span className="text">Oops, sem resultados!</span>
-          <Dudopost />
-        </>
+        <span className="text">Oops, sem resultados!</span>
       )}
 
       {!searchByWord && allMeans.length === 0 && searchValue && (
-        <>
-          <span className="text">Oops, sem resultados!</span>
-          <Dudopost />
-        </>
+        <span className="text">Oops, sem resultados!</span>
       )}
 
       {!searchByWord && !searchValue && (
-        <>
-          <span className="text">Digite alguma coisa!</span>
-          <Dudopost />
-        </>
+        <span className="text">Digite alguma coisa!</span>
       )}
 
       {!searchByWord &&
         searchValue &&
         allMeans.map((item, index) => <ItemMean item={item} key={index} />)}
+
+      <Dudopost />
     </div>
   );
 }

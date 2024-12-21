@@ -14,10 +14,3 @@
 .area:hover {
   border: 1px solid #aaa;
 }
-
-
-.details{
-  display: flex;
-  align-items: center;
-  gap: 4px;
-}

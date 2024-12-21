@@ -18,15 +18,21 @@ export function Item({ item }: Props) {
         {item.word}
       </span>
 
-      <div className={styles.details}>
+      <div style={{ display: "flex", alignItems: "center", gap: 4 }}>
         {hasExample && (
-          <div title="Exemplos disponíveis">
+          <div
+            title="Exemplos disponíveis"
+            style={{ display: "flex", alignItems: "center", gap: 4 }}
+          >
             <MessageCircleMoreIcon size={16} color="rgb(60,60,60)" />
           </div>
         )}
 
         {hasAudio && (
-          <div title="Áudio disponível">
+          <div
+            title="Áudio disponível"
+            style={{ display: "flex", alignItems: "center", gap: 4 }}
+          >
             <Volume2Icon size={16} color="rgb(60,60,60)" />
           </div>
         )}
