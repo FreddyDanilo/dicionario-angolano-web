@@ -4287,11 +4287,6 @@
       "author": "Freddy Danilo"
     },
     {
-      "word": "Cartar água",
-      "means": ["Acarretar água"],
-      "author": "Freddy Danilo"
-    },
-    {
       "word": "Bagageiro",
       "means": [
         "Quem faz pequenos serviços nas praças/bairros, roboteiro, kandja"
@@ -4538,6 +4533,18 @@
       "word": "Dar",
       "means": ["Bazar, ir"],
       "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mekako",
+      "means": ["Sabonete clareador da pele"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Floriado",
+      "means": [
+        "Pessoa que gosta de embelezar as palavras para sair bem nos seus discuross"
+      ],
+      "author": "Teka Gonçalves"
     }
   ]
 }

@@ -3210,10 +3210,6 @@ export const AUDIOS = [
   //   audio: "/audios/cartar água.mp3",
   // },
   // {
-  //   word: "cartar água",
-  //   audio: "/audios/cartar água.mp3",
-  // },
-  // {
   //   word: "bagageiro",
   //   audio: "/audios/bagageiro.mp3",
   // },
@@ -3338,9 +3334,7 @@ export const AUDIOS = [
   //   audio: "/audios/kibuzo.mp3",
   // },
 
-
-
-   //   {
+  //   {
   //     word: "brugo",
   //     audio: "/audios/brugo.mp3"
   //   },
@@ -3372,36 +3366,43 @@ export const AUDIOS = [
   //     word: "miké miké",
   //     audio: "/audios/mike_mike.mp3"
   //   },
-    //   {
+  //   {
   //     word: "cobra",
   //     audio: "/audios/cobra.mp3"
   //   },
-    //   {
+  //   {
   //     word: "kimbelekieta",
   //     audio: "/audios/kimbelekieta.mp3"
   //   },
-    //   {
+  //   {
   //     word: "ficar no show",
   //     audio: "/audios/ficar_no_show.mp3"
   //   },
-    //   {
+  //   {
   //     word: "promaika",
   //     audio: "/audios/promaika.mp3"
-  //   },   
-   //   {
+  //   },
+  //   {
   //     word: "caboco",
   //     audio: "/audios/caboco.mp3"
   //   },
-     //   {
+  //   {
   //     word: "catronga",
   //     audio: "/audios/catronga.mp3"
   //   },
-     //   {
+  //   {
   //     word: "massambissambi",
   //     audio: "/audios/massambissambi.mp3"
   //   },
-     //   {
+  //   {
   //     word: "dar",
   //     audio: "/audios/dar.mp3"
+  //   },
+  //     word: "Mekako",
+  //     audio: "/audios/mekako.mp3"
+  //   },
+  //   {
+  //     word: "Floriado",
+  //     audio: "/audios/Floriado.mp3"
   //   },
 ];
