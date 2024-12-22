@@ -20,6 +20,30 @@ export default async function sitemap() {
         changeFrequency: "yearly",
         priority: 0.8,
       },
+      {
+        url: URL + "terms-of-use",
+        lastModified: date,
+        changeFrequency: "yearly",
+        priority: 0.8,
+      },
+      {
+        url: URL + "contact",
+        lastModified: date,
+        changeFrequency: "yearly",
+        priority: 0.8,
+      },
+      {
+        url: URL + "transparency",
+        lastModified: date,
+        changeFrequency: "yearly",
+        priority: 0.8,
+      },
+      {
+        url: URL + "about-us",
+        lastModified: date,
+        changeFrequency: "yearly",
+        priority: 0.8,
+      },
     ];
 
     const words = WORDS.map(({ word }) => ({
