@@ -1,17 +1,15 @@
 import styles from "./page.module.css";
 import Link from "next/link";
-import { WordServices } from "@/services/WordServices";
 import { RandomWord } from "@/components/random-word";
 import { Example } from "@/interfaces/word";
 import { Download } from "@/components/download";
 import { Metadata } from "next";
 import { PlaySound } from "@/components/play-sound";
 import { Dudopost } from "@/components/dudopost";
+import { getWord } from "@/data-access/get-word";
 interface Props {
   params: { id: string };
 }
-
-const { getWord } = WordServices();
 
 export function generateMetadata({ params: { id } }: Props): Metadata {
   const { word } = getWord({ word: id });
@@ -30,7 +28,7 @@ export function generateMetadata({ params: { id } }: Props): Metadata {
     },
     keywords: word.means.join(", "),
     metadataBase: new URL(
-      "https://angolino.freddydanilo.com/word/" + word.word
+      "https://angolino.freddydanilo.com/word/" + word.word,
     ),
     alternates: { canonical: "/" },
     authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
