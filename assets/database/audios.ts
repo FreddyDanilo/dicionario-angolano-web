@@ -3398,11 +3398,11 @@ export const AUDIOS = [
   //     word: "dar",
   //     audio: "/audios/dar.mp3"
   //   },
-  //     word: "Mekako",
+  //     word: "mekako",
   //     audio: "/audios/mekako.mp3"
   //   },
   //   {
-  //     word: "Floriado",
-  //     audio: "/audios/Floriado.mp3"
+  //     word: "floriado",
+  //     audio: "/audios/floriado.mp3"
   //   },
 ];

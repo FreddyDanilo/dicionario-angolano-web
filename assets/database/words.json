@@ -7,98 +7,199 @@
       "examples": [
         {
           "withKey": "Estás a comer bwé, por isso estás gordo.",
-          "withoutKey": "Estás a comer muito, por isso estás gordo"
+          "withoutKey": "Estás a comer muito, por isso estás gordo."
         },
         {
           "withKey": "Ontem voltei da festa bwé tarde.",
-          "withoutKey": "Ontem voltei da festa muito tarde"
+          "withoutKey": "Ontem voltei da festa muito tarde."
         }
       ]
     },
     {
       "word": "zungueiro",
       "means": ["vendedor(a) ambulante"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "As zungueiras sustentam a economia de Angola.",
+          "withoutKey": "As vendedoras ambulantes sustentam a economia de Angola."
+        }
+      ]
     },
     {
       "word": "Peixe seco",
       "means": ["Cueca, bikini, boxer"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Manda o teu irmão ir lavar os seus peixe seco.",
+          "withoutKey": "Manda o teu irmão ir lavar as suas cuecas."
+        }
+      ]
     },
     {
       "word": "Entalar",
       "means": ["Engravidar"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Durante a véspera de ano novo muitas mulheres são entaladas.",
+          "withoutKey": "Durante a vépsera de ano novo muitas mulheres são engravidadas."
+        }
+      ]
     },
     {
       "word": "Ngombelar",
-      "means": ["Violar"],
-      "author": "Freddy Danilo"
+      "means": ["Violar, estuprar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Não ande de madrugada para não correr o risco de ser ngombelada.",
+          "withoutKey": "Não ande de madrugada para não correr o risco de ser estuprada."
+        }
+      ]
     },
     {
       "word": "Kafriki",
       "means": ["Mata leão"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Um lutador do UFC lhe meteram no kafriki.",
+          "withoutKey": "Um lutador do UFC lhe meteram no mata leão."
+        }
+      ]
     },
     {
       "word": "kimbundo",
-      "means": ["uma das línguas nacionais de Angola"],
+      "means": ["Uma das línguas nacionais de Angola"],
       "author": "Freddy Danilo"
     },
     {
       "word": "maka",
       "means": ["problema, conflito, dikulo, makongo"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "No meu bairro existe muitas makas.",
+          "withoutKey": "No meu bairro existe muito problemas."
+        }
+      ]
     },
     {
       "word": "dikulo",
       "means": ["problema, conflito, maka"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Meu amigo Gilberto está cheio de dikulos.",
+          "withoutKey": "Meu amigo Gilberto está cheio de problemas."
+        }
+      ]
     },
     {
       "word": "makongo",
       "means": ["problema, conflito, maka, dikulo"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O Bonifácio teve um makongo muito grande ontem.",
+          "withoutKey": "O Bonifácio teve um problema muito grande ontem."
+        }
+      ]
     },
     {
       "word": "kandengue",
       "means": ["criança"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O Jaden é um kandengue muito alegre.",
+          "withoutKey": "O Jaden é uma criança muito alegre."
+        }
+      ]
     },
     {
       "word": "cacimbo",
-      "means": ["estação fria"],
-      "author": "Freddy Danilo"
+      "means": ["estação fria, tempo de frio"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Durante o cacimbo apenas todo banho de noite.",
+          "withoutKey": "Durante a estação fria/tempo de frio apenas tomo banho de noite."
+        }
+      ]
     },
     {
       "word": "mwangolé",
       "means": ["natural de Angola"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O criador deste dicionário é mwangolé.",
+          "withoutKey": "O criador deste dicionáio é natural de Angola."
+        }
+      ]
     },
     {
       "word": "jinguba",
       "means": ["amendoim"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Muita gente não sabe como se diz jinguba em inglês.",
+          "withoutKey": "Muita gente não sabe como se diz amendoim em inglês."
+        }
+      ]
     },
     {
       "word": "kitandeira",
       "means": ["vendedora de produtos alimentícios em mercados de rua"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Minha mãe foi kitandeira no antigo Mercado do Rock.",
+          "withoutKey": "Minha mãe foi vendedora de comida no antigo Mercado do Rock."
+        }
+      ]
     },
     {
       "word": "banga",
       "means": ["orgulho, vaidade"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Minha irmã mais velha tem muita banga.",
+          "withoutKey": "Minha irmã mais velha é muito vaidosa/orgulhosa."
+        }
+      ],
+      "description": "Dependendo do contexto será fácil de idenficar se a pessoa se referiu a orgulho ou vaidade."
     },
     {
       "word": "kota",
       "means": ["pessoa mais velha ou respeitável"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "A tua mãe é uma kota muito boa, sempre ajuda os mais necessitados.",
+          "withoutKey": "A tua mãe é muito amável, sempre ajuda os mais necessitados."
+        },
+        {
+          "withKey": "Meu kota é meu mais velho de 3 anos.",
+          "withoutKey": "Meu irmão mais velho é 3 anos mais velho do que eu."
+        }
+      ]
     },
     {
       "word": "Coroa",
       "means": ["Pessoa mais velha ou respeitável"],
-      "author": "Albano Tomé"
+      "author": "Albano Tomé",
+      "examples": [
+        {
+          "withKey": "Uma coroa do meu prédio me contratou para pintar a seu apartamento.",
+          "withoutKey": "Uma senhora do meu prédio me contratou para pintar o seu apartamento."
+        }
+      ]
     },
     {
       "word": "Arraso",
@@ -118,11 +219,19 @@
     {
       "word": "kandongueiro",
       "means": ["veículo de transporte coletivo, táxi"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Para ir trabalhar eu pego um kandongueiro.",
+          "withoutKey": "Para ir trabalhar eu pego um táxi."
+        }
+      ]
     },
     {
       "word": "mucubal",
-      "means": ["membro de um grupo étnico de Angola"],
+      "means": [
+        "membro de um grupo étnico de Angola localizados maioritariamente na província do Namibe"
+      ],
       "author": "Freddy Danilo"
     },
     {
@@ -133,18 +242,31 @@
     {
       "word": "mboa",
       "means": ["mulher, namorada"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Minha mboa é muito bonita.",
+          "withoutKey": "Minha namorada é muito bonita."
+        }
+      ]
     },
     {
       "word": "kuia",
       "means": ["que é bom"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O sumo de laranja kuia muito.",
+          "withoutKey": "O sumo de laranja é muito bom."
+        }
+      ],
+      "description": "Houve um época em Angola que o governo estava com uma campanha para acabar com a pólio, um desafio foi de convencer as crianças a optarem por ela, então tiveram a brilhante ideia de nomear a vacina como estrelinha, e usaram o slogan 'A estrelinha kuia como sambapito'."
     },
     {
       "word": "kuduro",
       "means": ["gênero musical e dança de Angola"],
       "author": "Freddy Danilo",
-      "description": "Estilo musical criado por Tony Amado"
+      "description": "Estilo musical criado por Tony Amado nos anos 80, atualmente também conta com subgêneros e um dos mais destacados é o 'Adoço'."
     },
     {
       "word": "Nzinga Mbandi",
@@ -154,43 +276,91 @@
     {
       "word": "Banda",
       "means": ["cidade, vila, bandula, gueto, diministria, bairro"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "A minha banda é muito organizada.",
+          "withoutKey": "A minha cidade é muito organizada."
+        }
+      ]
     },
     {
       "word": "Baju",
       "means": ["Mentiroso, aldrabão, intrujão"],
       "author": "Freddy Danilo",
-      "description": "De origem da palavra Bajulador."
+      "description": "De origem da palavra Bajulador.",
+      "examples": [
+        {
+          "withKey": "Em Angola alguns se tornam baju para cair na graça do povo.",
+          "withoutKey": "Em Angola alguns se tornam mentirosos para cair na graça do povo."
+        }
+      ]
     },
     {
       "word": "Bilingue",
       "means": ["Mentira, babete, bungle bang"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Meu tio quando não quer me dar alguma coisa coisa ele me dá um bilingue.",
+          "withoutKey": "Meu tio quando não quer me dar alguma coisa ele me conta uma mentira."
+        }
+      ]
     },
     {
       "word": "Bilingueiro",
       "means": ["Mentiroso, aldrabão, intrujão"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Meu vizinho é muito bilingueiro.",
+          "withoutKey": "Meu vizinho é muito mentiroso."
+        }
+      ]
     },
     {
       "word": "Bajulador",
       "means": ["Mentiroso, aldrabão, intrujão"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Meu irmão mais novo é o bajulador de casa.",
+          "withoutKey": "Meu irmão mais novo é o mais mentiroso de casa."
+        }
+      ]
     },
     {
       "word": "Bajular",
       "means": ["Mentir, entrar na mente"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Bajular não é algo bom.",
+          "withoutKey": "Mentir não é algo bom."
+        }
+      ]
     },
     {
       "word": "Bajulação",
       "means": ["Mentira, bungle bang"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O discurso desse cantor é uma autêntica bajulação.",
+          "withoutKey": "O discurso desse cantor é uma autêntica mentira."
+        }
+      ]
     },
     {
       "word": "Beka",
       "means": ["Pouco, koxito"],
-      "author": "Albano Tomé"
+      "author": "Albano Tomé",
+      "examples": [
+        {
+          "withKey": "Minha mãe hoje no almoço me serviu uma beka.",
+          "withoutKey": "Minha mãe hoje no almoço me serviu apenas um pouco."
+        }
+      ]
     },
     {
       "word": "Cobele",
@@ -200,17 +370,39 @@
         "Kubeli",
         "Talha"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O cobele está a cobrar 300kz.",
+          "withoutKey": "O cobrador do táxi está a cobrar 300kz."
+        },
+        {
+          "withKey": "O Angelo vende o cobele muito barato.",
+          "withoutKey": "O Angelo vende a risla muito barato."
+        }
+      ]
     },
     {
       "word": "Trezó",
       "means": ["Pessoa que corta cabelo", "Barbeiro", "Cabelereiro"],
-      "author": "Freddy Danilo"
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "O trezó da curva corta muito bem.",
+          "withoutKey": "O barbeiro próximo daqui de casa corta muito bem."
+        }
+      ]
     },
     {
       "word": "Belera",
       "means": ["Cabelo", "Pelo"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Minha namorada hoje cortou a belera.",
+          "withoutKey": "Minha namorada hoje fez delipação."
+        }
+      ]
     },
     {
       "word": "Kubeli",
@@ -220,32 +412,68 @@
         "Talha",
         "Cobele"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Não usa muito kubeli, por vezes deves dar uma pausa.",
+          "withoutKey": "Não fume muita liamba, por vezes deves dar uma pausa."
+        }
+      ]
     },
     {
       "word": "Estar de Molho",
       "means": ["Menstruação, TPM, estar de período", "Estar com mal estar"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Minha namorada veio às 14h de molho.",
+          "withoutKey": "Minha namorada veio às 14h de TPM."
+        }
+      ]
     },
     {
       "word": "Talhar",
       "means": ["Ferir/aleijar alguém"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Me talhei ao preparar o frango.",
+          "withoutKey": "Me cortei ao preparar o frango."
+        }
+      ]
     },
     {
       "word": "Talha",
       "means": ["Risla, papel usado para fumar liamba"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Comprei apenas 5 talhas.",
+          "withoutKey": "Comprei apenas 5 risla."
+        }
+      ]
     },
     {
       "word": "Talho",
       "means": ["Machucado, ferida, cicatriz"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Esse teu talho está muito grande.",
+          "withoutKey": "Essa tua ferida está muito grande."
+        }
+      ]
     },
     {
       "word": "Mbica",
       "means": ["Alguém com umbigo grande"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Eu era mbico, mas fiz operação para diminuir.",
+          "withoutKey": "Eu tinha umbigo grande, mas fiz operação para diminuir."
+        }
+      ]
     },
     {
       "word": "Ficar no show",
