@@ -1,6 +1,6 @@
-import { Navbar } from "@/components/navbar";
 import "./globals.css";
-import { GoogleAnalitics } from "@/components/google-analitics";
+import { Navbar } from "@/components/navbar";
+import { GoogleAnalytics } from "@/components/google-analytics";
 import { Footer } from "@/components/footer";
 
 export default function RootLayout({
@@ -20,7 +20,7 @@ export default function RootLayout({
         <Navbar />
         {children}
         <Footer />
-        <GoogleAnalitics />
+        <GoogleAnalytics />
       </body>
     </html>
   );

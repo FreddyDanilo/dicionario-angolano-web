@@ -8,7 +8,7 @@ interface Props {
 export function ItemMean({ item }: Props) {
   return (
     <Link href={`/word/${item.word}`} className={styles.area}>
-      <span className="text" style={{ textTransform: "capitalize" }}>
+      <span className="font-bold" style={{ textTransform: "capitalize" }}>
         {item.word}
       </span>
       <span className="subtitle">{item.mean}</span>

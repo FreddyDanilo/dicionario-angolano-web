@@ -14,13 +14,13 @@ export function RandomWord() {
         <ArrowRight size={16} color="black" />
       </div>
 
-      <span className="text" style={{ textTransform: "capitalize" }}>
+      <span className="font-bold" style={{ textTransform: "capitalize" }}>
         {word}
       </span>
 
       <span className="subtitle">Significados</span>
 
-      <span className="text">{means[0]}</span>
+      <span className="font-bold">{means[0]}</span>
     </Link>
   );
 }

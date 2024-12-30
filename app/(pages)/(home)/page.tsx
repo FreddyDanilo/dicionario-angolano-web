@@ -3,7 +3,7 @@ import { AppProvider } from "@/context/AppContext";
 import { RandomWord } from "@/components/random-word";
 import { Search } from "@/components/search";
 import { Words } from "@/components/words";
-import { Categories } from "../../../components/categories";
+import { Categories } from "@/components/categories";
 
 export const metadata: Metadata = {
   title: "Dicionário de Português de Angola - Angolino",
@@ -28,7 +28,7 @@ export default function HomePage() {
       <div className="mx-auto grid w-full max-w-[1080px]">
         <Categories />
 
-        <div style={{ padding: 16 }}>
+        <div className="p-4">
           <RandomWord />
           <Search />
           <Words />

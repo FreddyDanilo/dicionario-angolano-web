@@ -1,11 +1,15 @@
 "use server";
 
-import { WORDS } from "@/assets/database/database";
+import { getCategories } from "@/data-access/get-categories";
+import { getWords } from "@/data-access/get-words";
 
 const URL = "https://angolino.freddydanilo.com/";
-const date = new Date(2024, 10, 4);
+const date = new Date(2024, 12, 30);
 
 export default async function sitemap() {
+  const { words } = getWords();
+  const { categories } = getCategories();
+
   try {
     const staticPages = [
       {
@@ -46,14 +50,21 @@ export default async function sitemap() {
       },
     ];
 
-    const words = WORDS.map(({ word }) => ({
+    const allWords = words.map(({ word }) => ({
       url: URL + "word/" + word,
       lastModified: date,
       changeFrequency: "weekly",
       priority: 0.8,
     }));
 
-    const allpages = [...staticPages, ...words];
+    const allCategories = categories.map((category) => ({
+      url: URL + "category/" + category,
+      lastModified: date,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    }));
+
+    const allpages = [...staticPages, ...allWords, ...allCategories];
 
     return allpages;
   } catch (error) {

@@ -1,47 +1,14 @@
 @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap");
 
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 * {
-  padding: 0;
-  margin: 0;
-  box-sizing: border-box;
   font-family: "Space Grotesk";
 }
 
-.text {
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 24px;
-  color: #202020;
-}
-
-.subtitle {
-  font-size: 12px;
-  font-weight: 600;
-  color: #606060;
-}
-
-.button {
-  background-color: #ddd;
-  font-size: 14px;
-  padding: 8px 12px;
-  border-radius: 4px;
-  font-weight: 600;
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  position: relative;
-  color: #202020;
-  cursor: pointer;
-  transition: 0.25s;
-}
-
-
-
-.button:hover {
-  background-color: #eee;
+#scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+  overflow-x: auto;
 }

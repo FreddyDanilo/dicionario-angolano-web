@@ -55,7 +55,7 @@ export default function WordPage({ params: { id } }: Props) {
 
   return (
     <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
-      <div className="grid items-center gap-4">
+      <div className="flex flex-col gap-4 md:min-h-[70vh]">
         <div className="flex items-center gap-2">
           <h1 className="text-2xl font-bold">{word?.word}</h1>
           <PlaySound word={word.word} />
@@ -89,7 +89,7 @@ export default function WordPage({ params: { id } }: Props) {
                   <Link
                     href={checkLink(item)}
                     key={i + item}
-                    className="cursor-pointer text-gray-800 hover:underline"
+                    className="cursor-pointer hover:underline"
                   >
                     {item + (i + 1 !== array.length ? ", " : "")}
                   </Link>
@@ -107,7 +107,7 @@ export default function WordPage({ params: { id } }: Props) {
 
             <div className="grid gap-2 pl-2">
               {word.examples.map((example, index) => (
-                <div className="border-l-2 border-gray-700 pl-2" key={index}>
+                <div className="border-l-2 border-black pl-2" key={index}>
                   <p className="font-bold">{example.withKey}</p>
                   <p className="font-bold">{example.withoutKey}</p>
                 </div>

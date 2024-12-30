@@ -1,9 +1,6 @@
 .area {
   padding: 16px 0;
   background-color: #fff;
-  z-index: 999;
-  position: sticky;
-  top: 0;
 }
 
 .container {

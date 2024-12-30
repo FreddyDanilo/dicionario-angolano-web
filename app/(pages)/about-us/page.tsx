@@ -73,12 +73,12 @@ export default function AboutUsPage() {
             key={index}
             target="_blank"
           >
-            <div className="flex flex-col gap-1">
+            <div className="flex flex-col">
               <p className="font-bold">{user.name}</p>
               <p className="text-sm font-semibold text-gray-700">{user.role}</p>
             </div>
 
-            <p className="rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold">
+            <p className="rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold hover:bg-gray-300">
               Seguir
             </p>
           </Link>
