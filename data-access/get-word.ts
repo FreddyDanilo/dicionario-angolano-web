@@ -1,6 +1,6 @@
 import { words } from "@/assets/database/words.json";
 
-export const getWord = ({ word }: { word?: string | string[] }) => {
+export function getWord({ word }: { word?: string | string[] }) {
   return {
     word: words.find(
       (item) =>
@@ -8,4 +8,4 @@ export const getWord = ({ word }: { word?: string | string[] }) => {
         decodeURIComponent(String(word))?.toLocaleString().toLocaleLowerCase(),
     ),
   };
-};
+}
