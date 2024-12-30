@@ -1,0 +1,27 @@
+.area {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  padding: 0 16px;
+  margin-top: 16px;
+}
+
+.area::-webkit-scrollbar {
+  display: none;
+}
+
+.item {
+  aspect-ratio: 1/1;
+  border-radius: 100%;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.item:hover {
+  background-color: #ddd;
+}
