@@ -4,6 +4,7 @@ export interface Word {
   author: string;
   examples?: Example[];
   description?: string;
+  isSensitive?: true;
 }
 
 export interface Example {

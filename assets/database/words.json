@@ -57,7 +57,8 @@
           "withKey": "Não ande de madrugada para não correr o risco de ser ngombelada.",
           "withoutKey": "Não ande de madrugada para não correr o risco de ser estuprada."
         }
-      ]
+      ],
+      "isSensitive": true
     },
     {
       "word": "Kafriki",
@@ -214,7 +215,8 @@
           "withKey": "Tenho duas damas do arraso.",
           "withoutKey": "Tenho duas damas apenas para perar."
         }
-      ]
+      ],
+      "isSensitive": true
     },
     {
       "word": "kandongueiro",
@@ -555,6 +557,7 @@
     },
     {
       "word": "apupu",
+      "isSensitive": true,
       "means": ["festa, tchilo", "diversão"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Aputaro."
@@ -562,12 +565,14 @@
     {
       "word": "Aputaro",
       "means": ["festa, tchilo", "diversão"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Aputarado",
       "means": ["Alguém que curte muito de festas", "Extrovertido", "Doidão"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     { "word": "Estala", "means": ["Armadilha"], "author": "Freddy Danilo" },
     {
@@ -651,12 +656,14 @@
     {
       "word": "Raspagem",
       "means": ["Remover gravidez"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Pungo",
       "means": ["Masturbação masculina, punheta"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Caso",
@@ -790,19 +797,22 @@
     {
       "word": "Matako",
       "means": ["Vagina, orgão sexual femenino, cona, xuxuta, xobota, choco"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Xuxuta",
       "means": ["Vagina, orgão sexual femenino, xobota, cona, matako, choco"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Baga",
       "means": [
         "Pénis, orgão sexual masculino, pipito, piloló, piça, pila, kilonga"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Bagar",
@@ -832,12 +842,14 @@
     {
       "word": "Pacotes",
       "means": ["Matabela, rabo, bunda, bumbum, nádegas, peitos, seios, xuxa"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Sair do armário",
       "means": ["Assumir ser gay pela primeira vez"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Amarelar",
@@ -847,7 +859,8 @@
     {
       "word": "Feijão",
       "means": ["Clítores"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Rede",
@@ -909,7 +922,8 @@
       "means": [
         "Órgãos sexuais feminino, rabo, cona, bunda, xobota, xuxuta, xuxa"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Cabaz",
@@ -984,7 +998,8 @@
     {
       "word": "Gigoló",
       "means": ["Garoto de programa"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     { "word": "Nelay", "means": ["Chinelas"], "author": "Freddy Danilo" },
     { "word": "Gelado", "means": ["Sorvete"], "author": "Freddy Danilo" },
@@ -1011,7 +1026,8 @@
     {
       "word": "Chupangui",
       "means": ["Menino de rua, mendigo"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Katujão",
@@ -1088,7 +1104,8 @@
     {
       "word": "Chulo",
       "means": ["Garoto de programa"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Pula",
@@ -1134,11 +1151,13 @@
     },
     {
       "word": "Langa",
+      "isSensitive": true,
       "means": ["Natural do Congo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mamadu",
+      "isSensitive": true,
       "means": ["Natural do Mali ou Senegal"],
       "author": "Freddy Danilo"
     },
@@ -1246,11 +1265,13 @@
     },
     {
       "word": "Yabará",
+      "isSensitive": true,
       "means": ["Garota de programa, prostituta, puta"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Puta",
+      "isSensitive": true,
       "means": [
         "Garota de programa, prostituta, yabará, zaranza, habilidosa, vampira, voadora"
       ],
@@ -1258,6 +1279,7 @@
     },
     {
       "word": "Habilidosa",
+      "isSensitive": true,
       "means": [
         "Garota de programa, prostituta, yabará, zaranza, vampira, voadora, puta"
       ],
@@ -1265,6 +1287,7 @@
     },
     {
       "word": "Minete",
+      "isSensitive": true,
       "means": ["Chupar vágina"],
       "author": "Freddy Danilo"
     },
@@ -1280,22 +1303,26 @@
     },
     {
       "word": "Bobó",
+      "isSensitive": true,
       "means": ["Chupar pénis"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Broche."
     },
     {
       "word": "Broche",
+      "isSensitive": true,
       "means": ["Chupar pénis"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cunete",
+      "isSensitive": true,
       "means": ["Chupar o ânus"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Jolar",
+      "isSensitive": true,
       "means": [
         "Atirar com elástico",
         "Fazer sexo, foder, abater, perar, tirar água do joelho",
@@ -1305,16 +1332,19 @@
     },
     {
       "word": "Gera",
+      "isSensitive": true,
       "means": ["Muitos homens fazendo sexo com uma mulher, comboio, orgia"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Comboio",
+      "isSensitive": true,
       "means": ["Muitos homens fazendo sexo com uma mulher, gera, orgia"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Geraldo",
+      "isSensitive": true,
       "means": ["Muitos homens fazendo sexo com uma mulher, orgia"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Gera, muitas das vezes usado para se referir ao filho originado de uma orgia/gera"
@@ -1348,7 +1378,8 @@
     {
       "word": "Buja",
       "means": ["Pénis, orgão sexual masculino, pila, baga, kilonga, piça"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Turrum",
@@ -1368,7 +1399,8 @@
     {
       "word": "Punheta",
       "means": ["Masturbação masculina, pungo"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Truta",
@@ -1392,12 +1424,12 @@
     },
     {
       "word": "De ketchup",
-      "means": ["Mulher de período"],
+      "means": ["Mulher de período, mulher de TPM"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Vender vinho",
-      "means": ["Mulher de período"],
+      "means": ["Mulher de período, mulher de TPM"],
       "author": "Freddy Danilo"
     },
     {
@@ -1611,7 +1643,8 @@
     {
       "word": "Fogosa",
       "means": ["Viciada em sexo", "Mulher gostosa, vitaminada, rabuda"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Malembe",
@@ -1643,7 +1676,8 @@
       "means": [
         "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça, pipito"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Tutu",
@@ -1651,7 +1685,8 @@
         "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça, pipito",
         "Feio"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Mikate",
@@ -1679,7 +1714,8 @@
       "means": [
         "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Latona",
@@ -1726,7 +1762,8 @@
     {
       "word": "kuarra",
       "means": ["Prostituta, puta, garota de programa"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Koxito",
@@ -1746,7 +1783,8 @@
     {
       "word": "kenga",
       "means": ["Prostituta, puta, garota de programa"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Jibar",
@@ -1791,7 +1829,8 @@
     {
       "word": "Xobota",
       "means": ["Vagina, xuxuta, cona, choco, orgão sexual femenino"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Bucha",
@@ -1820,12 +1859,14 @@
         "Mulher com bunda grande, gostosa, vitaminada",
         "Mulher"
       ],
+      "isSensitive": true,
       "author": "Freddy Danilo"
     },
     {
       "word": "Xobotice",
       "means": ["Falta de respeito", "Ousadia"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Kadia",
@@ -1858,7 +1899,8 @@
     {
       "word": "Xuxuado",
       "means": ["Colã que marca a cona/rabo/vagina"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Biolo",
@@ -1934,12 +1976,14 @@
     {
       "word": "Cair de mota",
       "means": ["Apanhar VIH"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "isSensitive": true
     },
     {
       "word": "Panó",
       "means": ["Pornografia, porno, pocoyo, makuku"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Bluetooth",
@@ -1949,12 +1993,14 @@
     {
       "word": "Makuku",
       "means": ["Pornografia, porno, pocoyo, panó"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Pocoyo",
       "means": ["Pornografia, porno, panó, makuku"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Cabulo",
@@ -1969,7 +2015,8 @@
     {
       "word": "Draivar",
       "means": ["Conduzir"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "description": "Tem origem do verbo em inglês 'To drive'"
     },
     {
       "word": "Guiar",
@@ -2063,7 +2110,8 @@
     {
       "word": "Catorze Quinze",
       "means": ["Aleijada", "Deficiente"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "isSensitive": true
     },
     {
       "word": "Ciente",
@@ -2095,7 +2143,8 @@
     {
       "word": "Aleijada",
       "means": ["Catorze Quinze", "Deficiente"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "isSensitive": true
     },
     {
       "word": "Jacaré",
@@ -2150,7 +2199,8 @@
         "Mulher oferecida",
         "Coisa, mambo, skidilson"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Kixikila",
@@ -2233,7 +2283,8 @@
         "Garota de programa, prostituta, puta, sucupira, yabará",
         "Mulher com mais de um namorado"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Mãe grande",
@@ -2295,6 +2346,7 @@
     {
       "word": "aputarar",
       "means": ["Se divertir", "Festejar"],
+      "isSensitive": true,
       "author": "Freddy Danilo",
       "examples": [
         {
@@ -2307,12 +2359,14 @@
     {
       "word": "Panina",
       "means": ["Homosexual"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Maria rapaz",
       "means": ["Lésbica"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Rabuda",
@@ -2376,11 +2430,13 @@
     },
     {
       "word": "Xtrubulho",
+      "isSensitive": true,
       "means": ["Testículos"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Xbolas",
+      "isSensitive": true,
       "means": ["Testículos"],
       "author": "Freddy Danilo"
     },
@@ -2414,6 +2470,7 @@
     },
     {
       "word": "Tundimbo",
+      "isSensitive": true,
       "means": ["Sexo, cuno, pocopoco, pero"],
       "author": "Freddy Danilo",
       "examples": [
@@ -2425,6 +2482,7 @@
     },
     {
       "word": "Cuno",
+      "isSensitive": true,
       "means": ["Sexo, tundimbo, pocopoco, pero"],
       "examples": [
         {
@@ -2437,6 +2495,7 @@
     {
       "word": "Perar",
       "means": ["Fazer sexo, foder, cunar"],
+      "isSensitive": true,
       "examples": [
         {
           "withKey": "A Halona Vog pera muito bem.",
@@ -2515,6 +2574,7 @@
     {
       "word": "Tirar água do joelho",
       "means": ["Fazer sexo, foder"],
+      "isSensitive": true,
       "author": "Freddy Danilo",
       "description": "Em alguns casos é usada para se referenciar ao acto de fazer xixi."
     },
@@ -2673,7 +2733,8 @@
           "withKey": "Fui tratar o meu BI, o atendente estava a fazer muito cú doce.",
           "withoutKey": "Fui tratar o meu BI o atendente estava a se sentir muito superior."
         }
-      ]
+      ],
+      "isSensitive": true
     },
     {
       "word": "Sakamadesso",
@@ -2741,29 +2802,34 @@
     {
       "word": "Kibiona",
       "means": ["Picar dedo na cona"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Cona",
       "means": ["Vagina, buceta, xobota, xuxuta"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Pila",
       "means": ["Pénis"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Piça",
       "means": ["Pénis"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Piloló",
       "means": [
         "Pénis, orgão sexual masculino, buja, kilonga, pila, piça, pipito"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
 
     {
@@ -2810,7 +2876,8 @@
     {
       "word": "Samerda",
       "means": ["Porcaria", "Merda", "Lixo"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Bubutar",
@@ -2850,12 +2917,14 @@
     {
       "word": "Scurimbwin",
       "means": ["Pessoa de tom de pele muito escura, kizaka preta, negro"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "isSensitive": true
     },
     {
       "word": "Kizaka Preta",
       "means": ["Pessoa de tom de pele muito escura, scurimbwin, negro"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Criminal",
@@ -2949,11 +3018,6 @@
       "author": "Freddy Danilo"
     },
     {
-      "word": "Mambo",
-      "means": ["Cena, coisa, Kibi"],
-      "author": "Freddy Danilo"
-    },
-    {
       "word": "Kibi",
       "means": ["Cena, coisa, mambo, kit, skidilson, kizé"],
       "author": "Freddy Danilo"
@@ -2971,7 +3035,8 @@
     {
       "word": "Fodelhão",
       "means": ["Homem que fode muito/faz muito sexo, mulherengo"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Fliki",
@@ -3042,12 +3107,14 @@
     {
       "word": "Smirrar",
       "means": ["Ejacular"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Gozeta",
       "means": ["Secreção vaginal após o orgasmo"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Angolino",
@@ -3067,7 +3134,8 @@
     {
       "word": "Vem às 14h",
       "means": ["Vamos fazer sexo, foder", "Bom clima para fazer sexo, foder"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "isSensitive": true
     },
     {
       "word": "Xibú",
@@ -3082,12 +3150,14 @@
     {
       "word": "Do game",
       "means": ["Prostituta, puta, garota de programa, yabará"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "isSensitive": true
     },
     {
       "word": "Game",
       "means": ["Prostituição", "Esquema de assalto"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "isSensitive": true
     },
     {
       "word": "Movimento",
@@ -3163,12 +3233,14 @@
     {
       "word": "Trigo limpo",
       "means": ["Sexo sem preservativo"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "isSensitive": true
     },
     {
       "word": "Trigueira",
       "means": ["Sexo sem preservativo"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "isSensitive": true
     },
     {
       "word": "Chandula",
@@ -3213,12 +3285,14 @@
     {
       "word": "Rata",
       "means": ["Vagina, buceta, xobota, xuxuta, cona, matako, choco"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Bumbu",
       "means": ["Negro, scurimbwin", "Forte"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Ngapa",
@@ -3246,7 +3320,8 @@
     {
       "word": "Piçudo",
       "means": ["Pénis grande"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "isSensitive": true
     },
     {
       "word": "Água do chefe",
@@ -3340,7 +3415,8 @@
           "withoutKey": "No final de ano em geral fazem muito sexo."
         }
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
 
     {
@@ -3351,22 +3427,26 @@
     {
       "word": "kinhunga",
       "means": ["Pénis com prepúcio"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "vampira",
       "means": ["Prostituta, puta"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Voadora",
       "means": ["Prostituta, puta"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Da via",
       "means": ["Prostituta, puta", "Ladrão"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Muzúbia",
@@ -3475,7 +3555,8 @@
     {
       "word": "Pila doce",
       "means": ["Calção curto"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "isSensitive": true
     },
     {
       "word": "Bungle Bang",
@@ -3685,8 +3766,8 @@
       "author": "Realdino Francisco",
       "examples": [
         {
-          "withKey": "Txê wy, tens buedé pilha. Foste mesmo sozinho no Cazenga?",
-          "withoutKey": ""
+          "withKey": "Tens muita pilha. Foste mesmo sozinho no Cazenga?",
+          "withoutKey": "Tens muita coragem. Foste mesmo sozinho no Cazenga?"
         }
       ]
     },
@@ -3723,12 +3804,14 @@
     {
       "word": "Tchabu",
       "means": ["Prostituta, puta"],
-      "author": "Realdino Francisco"
+      "author": "Realdino Francisco",
+      "isSensitive": true
     },
     {
       "word": "Crecretché",
       "means": ["Prostituta, puta"],
-      "author": "Realdino Francisco"
+      "author": "Realdino Francisco",
+      "isSensitive": true
     },
 
     {
@@ -3782,7 +3865,8 @@
     {
       "word": "Pilota",
       "means": ["Pénis, orgão sexual masculino, piloló, pila, piça"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Guedelha",
@@ -3928,7 +4012,8 @@
     {
       "word": "Sucupira",
       "means": ["Prostituta, puta, garota de programa, yabará"],
-      "author": "Realdino Francisco"
+      "author": "Realdino Francisco",
+      "isSensitive": true
     },
     {
       "word": "Cassule",
@@ -3941,7 +4026,8 @@
         "Fazer sexo, foder, cunar, perar, tirar água do joelho",
         "Comer, kinar"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Papar",
@@ -3949,17 +4035,20 @@
         "Fazer sexo, foder, cunar, perar, tirar água do joelho",
         "Comer, kinar, pitar"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Cunar",
       "means": ["Fazer sexo, foder, abater, perar, tirar água do joelho"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Bulangiu",
       "means": ["Idiota, estúpido, burro", "Chupador de pau", "Buluzento"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Kule",
@@ -4012,7 +4101,8 @@
     {
       "word": "Paneleiro",
       "means": ["Panax, panina, gay, homosexual"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Mestre",
@@ -4076,7 +4166,8 @@
     {
       "word": "Tezudo",
       "means": ["Viciado em sexo"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Embroksitudiu",
@@ -4126,11 +4217,6 @@
     {
       "word": "Lamento",
       "means": ["Música em homenagem a quem faleceu"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Dúnia",
-      "means": ["Perfume dos mortos"],
       "author": "Freddy Danilo"
     },
     {
@@ -4195,12 +4281,14 @@
     {
       "word": "Matador",
       "means": ["Kamabal, ciente, gangsta"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Safoda",
       "means": ["Manda lixar, estou nem aí"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Kamabatela",
@@ -4220,7 +4308,8 @@
     {
       "word": "Tarú",
       "means": ["Tarado, viciado em sexo, tezudo"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Mirla",
@@ -4266,7 +4355,8 @@
     {
       "word": "Jolamiongo",
       "means": ["Estimulante sexual para homens, pau de Cabinda"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Pau de Cabinda",
@@ -4301,12 +4391,14 @@
     {
       "word": "Tsitsa",
       "means": ["Vagina, yaba, buceta, xobota, xuxuta, cona, matako, choco"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Yaba",
       "means": ["Vagina, tsitsa, buceta, xobota, xuxuta, cona, matako, choco"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Funge",
@@ -4317,7 +4409,7 @@
       "word": "Xocotona",
       "means": [
         "Mulher que se sente superior",
-        "Nome pejorativo psra mulheres"
+        "Nome pejorativo para mulheres"
       ],
       "author": "Freddy Danilo"
     },
@@ -4375,7 +4467,8 @@
     {
       "word": "Cú",
       "means": ["Toba, ânus, rabo, nádegas, bunda, bumbum"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Caché",
@@ -4432,7 +4525,8 @@
         "Que cuia, que faz bem",
         "Gozeta"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Guita",
@@ -4472,7 +4566,8 @@
     {
       "word": "D4",
       "means": ["Posição sexual DoggyStyle", "Moto de 4 rodas"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Brincar de papá e mamá",
@@ -4529,7 +4624,8 @@
     {
       "word": "Muniki",
       "means": ["Casa de prostituição"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Kadiapata",
@@ -4591,7 +4687,8 @@
       "means": [
         "Pénis, orgão sexual masculino, buja, kilonga, pila, piça, pipito, piloló"
       ],
-      "author": "Josué da Silva"
+      "author": "Josué da Silva",
+      "isSensitive": true
     },
     {
       "word": "Ule",
@@ -4601,7 +4698,8 @@
     {
       "word": "Tchuco",
       "means": ["Sexo, tundimbo, pocopoco, pero, cuno"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Tantan",
@@ -4665,7 +4763,8 @@
     {
       "word": "Xaramapetxe",
       "means": ["Cala a boca"],
-      "author": "Nelson Campos"
+      "author": "Nelson Campos",
+      "isSensitive": true
     },
     {
       "word": "Diarrumba",
@@ -4690,7 +4789,8 @@
     {
       "word": "Fununar",
       "means": ["Brincar com o prepúcio"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Melaúla",
@@ -4700,7 +4800,8 @@
     {
       "word": "Vavata",
       "means": ["Vagina, cona"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Bumbar poster",
