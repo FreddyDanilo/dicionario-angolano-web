@@ -32,7 +32,7 @@ export function ContactForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="grid gap-2 rounded border-[1px] border-gray-300 p-4"
+      className="grid gap-2 rounded border border-gray-300 p-4"
     >
       <div className="grid gap-2">
         <label htmlFor="name" className="font-bold">
@@ -43,7 +43,7 @@ export function ContactForm() {
           id="name"
           name="name"
           required
-          className="rounded border-[1px] border-gray-300 p-2"
+          className="rounded border border-gray-300 p-2"
           placeholder="Digite seu nome"
           value={data.name}
           onChange={handleChange}
@@ -61,7 +61,7 @@ export function ContactForm() {
           id="email"
           name="email"
           required
-          className="rounded border-[1px] border-gray-300 p-2"
+          className="rounded border border-gray-300 p-2"
           placeholder="Digite seu e-mail"
           value={data.email}
           onChange={handleChange}
@@ -77,7 +77,7 @@ export function ContactForm() {
           autoComplete="off"
           name="message"
           required
-          className="rounded border-[1px] border-gray-300 p-2"
+          className="rounded border border-gray-300 p-2"
           placeholder="Digite sua mensagem"
           value={data.message}
           onChange={handleChange}

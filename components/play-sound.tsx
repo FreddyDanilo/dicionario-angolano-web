@@ -1,6 +1,5 @@
 "use client";
 
-import styles from "./styles.module.css";
 import { useRef } from "react";
 import { getAudio } from "@/assets/database/audios";
 import { Volume2 } from "lucide-react";
@@ -29,7 +28,11 @@ export function PlaySound({ word }: Props) {
         suporta o elemento de áudio.
       </audio>
 
-      <button onClick={handlePlaySoundClick} className={styles.button}>
+      <button
+        onClick={handlePlaySoundClick}
+        aria-label="Ouvir palavra"
+        className="grid h-9 w-9 cursor-pointer place-items-center rounded-full border border-gray-300 hover:bg-gray-300"
+      >
         <Volume2 size={22} color="rgb(20,20,20)" />
       </button>
     </div>

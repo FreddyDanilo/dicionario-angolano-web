@@ -1,0 +1,24 @@
+import Link from "next/link";
+import { ROUTES } from "@/contants/urls";
+import { getCategories } from "@/data-access/get-categories";
+
+export function Categories() {
+  const { categories } = getCategories();
+
+  return (
+    <div className="flex gap-1 overflow-x-auto px-4 pt-4" id="scrollbar-hidden">
+      {categories.map((category, index) => (
+        <Link
+          href={ROUTES.category + `/${category}`}
+          key={category}
+          className={`flex aspect-square min-w-[44px] flex-1 items-center justify-center rounded-full text-sm font-semibold uppercase text-gray-700 hover:bg-gray-100 md:min-w-fit ${
+            index === 0 ? "bg-gray-100" : ""
+          }`}
+          title={`Ver palavras que iniciam com ${category.toUpperCase()}`}
+        >
+          {category}
+        </Link>
+      ))}
+    </div>
+  );
+}
