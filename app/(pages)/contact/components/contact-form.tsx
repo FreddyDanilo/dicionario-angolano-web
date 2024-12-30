@@ -1,7 +1,6 @@
 "use client";
 
 import { ChangeEvent, useState } from "react";
-import styles from "./styles.module.css";
 
 export function ContactForm() {
   const [data, setData] = useState({ name: "", email: "", message: "" });
@@ -31,48 +30,54 @@ export function ContactForm() {
   };
 
   return (
-    <form onSubmit={handleSubmit} style={{ display: "grid", gap: 16 }}>
-      <div className={styles.formGroup}>
-        <label htmlFor="name" className="text">
+    <form
+      onSubmit={handleSubmit}
+      className="grid gap-2 rounded border-[1px] border-gray-300 p-4"
+    >
+      <div className="grid gap-2">
+        <label htmlFor="name" className="font-bold">
           Nome:
         </label>
         <input
-          type="text"
+          type="font-bold"
           id="name"
           name="name"
           required
-          className={styles.input}
+          className="rounded border-[1px] border-gray-300 p-2"
           placeholder="Digite seu nome"
           value={data.name}
           onChange={handleChange}
+          autoComplete="off"
         />
       </div>
 
-      <div className={styles.formGroup}>
-        <label htmlFor="email" className="text">
+      <div className="grid gap-2">
+        <label htmlFor="email" className="font-bold">
           E-mail:
         </label>
         <input
           type="email"
+          autoComplete="off"
           id="email"
           name="email"
           required
-          className={styles.input}
+          className="rounded border-[1px] border-gray-300 p-2"
           placeholder="Digite seu e-mail"
           value={data.email}
           onChange={handleChange}
         />
       </div>
 
-      <div className={styles.formGroup}>
-        <label htmlFor="message" className="text">
+      <div className="grid gap-2">
+        <label htmlFor="message" className="font-bold">
           Mensagem:
         </label>
         <textarea
           id="message"
+          autoComplete="off"
           name="message"
           required
-          className={styles.textarea}
+          className="rounded border-[1px] border-gray-300 p-2"
           placeholder="Digite sua mensagem"
           value={data.message}
           onChange={handleChange}

@@ -1,5 +1,5 @@
+import Link from "next/link";
 import { ContactForm } from "./components/contact-form";
-import styles from "./page.module.css";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -29,43 +29,51 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <div className={styles.area}>
-      <h1 className={styles.title}>Entre em Contato</h1>
-
-      <p className="text">
-        Se você tiver dúvidas, sugestões ou comentários sobre o Angolino,
-        ficaremos felizes em ouvir você. Preencha o formulário abaixo para
-        entrar em contato conosco.
-      </p>
+    <div className="mx-auto grid w-full max-w-[1080px] gap-4 p-4">
+      <div className="grid gap-2">
+        <h1 className="text-xl font-bold text-gray-700">Entre em Contato</h1>
+        <p className="font-bold">
+          Se você tiver dúvidas, sugestões ou comentários sobre o Angolino,
+          ficaremos felizes em ouvir você. Preencha o formulário abaixo para
+          entrar em contato conosco.
+        </p>
+      </div>
 
       <ContactForm />
 
-      <h2 className={styles.subtitle}>Outras Formas de Contato</h2>
+      <div className="grid gap-2">
+        <h2 className="font-bold text-gray-700">Outras Formas de Contato</h2>
 
-      <p className="text">
-        Você também pode entrar em contato conosco por e-mail ou redes sociais:
-      </p>
+        <p className="text">
+          Você também pode entrar em contato conosco por e-mail ou redes
+          sociais:
+        </p>
 
-      <ul style={{ listStylePosition: "inside" }}>
-        <li className="text">
-          <strong>E-mail:</strong>{" "}
-          <a href="mailto:freddydanilo2001@gmail.com">
+        <p className="text">
+          <span>E-mail:</span>{" "}
+          <Link href="mailto:freddydanilo2001@gmail.com" className="underline">
             freddydanilo2001@gmail.com
-          </a>
-        </li>
-        <li className="text">
-          <strong>Facebook:</strong>{" "}
-          <a href="https://www.facebook.com/freddudo.danilo/">
+          </Link>
+        </p>
+        <p className="text">
+          <span>Facebook:</span>{" "}
+          <Link
+            href="https://www.facebook.com/freddudo.danilo/"
+            className="underline"
+          >
             facebook.com/freddudo.danilo
-          </a>
-        </li>
-        <li className="text">
-          <strong>Instagram:</strong>{" "}
-          <a href="https://instagram.com/freddy.danilo">
+          </Link>
+        </p>
+        <p className="text">
+          <span>Instagram:</span>{" "}
+          <Link
+            href="https://instagram.com/freddy.danilo"
+            className="underline"
+          >
             instagram.com/freddy_danilo
-          </a>
-        </li>
-      </ul>
+          </Link>
+        </p>
+      </div>
     </div>
   );
 }

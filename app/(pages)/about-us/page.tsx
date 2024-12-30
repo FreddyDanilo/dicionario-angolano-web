@@ -1,7 +1,6 @@
-import { WORDS } from "@/assets/database/database";
-import styles from "./page.module.css";
-import { CREDITS } from "./credits";
 import Link from "next/link";
+import { WORDS } from "@/assets/database/database";
+import { CREDITS } from "./credits";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -31,53 +30,60 @@ export const metadata: Metadata = {
 
 export default function AboutUsPage() {
   return (
-    <div className={styles.area}>
-      <h1 className={styles.title}>Sobre</h1>
+    <div className="mx-auto grid w-full max-w-[1080px] gap-4 p-4">
+      <div className="grid gap-2">
+        <h1 className="text-xl font-bold text-gray-700">Sobre</h1>
 
-      <p className="text">
-        O Angolino é um projeto dedicado à preservação e promoção do português
-        angolano. Nosso objetivo é fornecer uma plataforma para que todos possam
-        aprender e entender melhor as palavras e expressões que fazem parte da
-        rica cultura linguística de Angola.
-      </p>
+        <p className="font-bold">
+          O Angolino é um projeto dedicado à preservação e promoção do português
+          angolano. Nosso objetivo é fornecer uma plataforma para que todos
+          possam aprender e entender melhor as palavras e expressões que fazem
+          parte da rica cultura linguística de Angola.
+        </p>
 
-      <p className="text">
-        Não se trata de gírias, mas de palavras autênticas do nosso português,
-        muitas das quais têm origem nas línguas nacionais de Angola. É
-        importante ressaltar que estas palavras fazem parte da identidade e
-        cultura de nosso povo, e não devem ser tratadas como gírias.
-      </p>
+        <p className="font-bold">
+          Não se trata de gírias, mas de palavras autênticas do nosso português,
+          muitas das quais têm origem nas línguas nacionais de Angola. É
+          importante ressaltar que estas palavras fazem parte da identidade e
+          cultura de nosso povo, e não devem ser tratadas como gírias.
+        </p>
 
-      <p className="text">
-        Atualmente, contamos com aproximadamente {WORDS.length} palavras
-        registradas em nossa plataforma, e estamos constantemente trabalhando
-        para expandir nosso conteúdo e trazer mais riqueza para a nossa língua.
-      </p>
+        <p className="font-bold">
+          Atualmente, contamos com aproximadamente {WORDS.length} palavras
+          registradas em nossa plataforma, e estamos constantemente trabalhando
+          para expandir nosso conteúdo e trazer mais riqueza para a nossa
+          língua.
+        </p>
+      </div>
 
-      <h2 className={styles.title}>Créditos</h2>
+      <div className="grid gap-2">
+        <h2 className="font-bold text-gray-700">Créditos</h2>
 
-      <p className="text">
-        O Angolino não seria possível sem a colaboração de várias pessoas que
-        contribuíram com seu tempo e conhecimento. Agradecemos imensamente a
-        todos os envolvidos na construção deste projeto. Aqui estão alguns dos
-        nossos colaboradores:
-      </p>
+        <p className="font-bold">
+          O Angolino não seria possível sem a colaboração de várias pessoas que
+          contribuíram com seu tempo e conhecimento. Agradecemos imensamente a
+          todos os envolvidos na construção deste projeto. Aqui estão alguns dos
+          nossos colaboradores:
+        </p>
 
-      {CREDITS.map((user, index) => (
-        <Link
-          className={styles.credit}
-          href={user.link}
-          key={index}
-          target="_blank"
-        >
-          <div className={styles.user}>
-            <span className="text">{user.name}</span>
-            <span className={styles.subtitle}>{user.role}</span>
-          </div>
+        {CREDITS.map((user, index) => (
+          <Link
+            className="text-decoration-none flex items-center justify-between gap-2 rounded-md border border-gray-300 p-4"
+            href={user.link}
+            key={index}
+            target="_blank"
+          >
+            <div className="flex flex-col gap-1">
+              <p className="font-bold">{user.name}</p>
+              <p className="text-sm font-semibold text-gray-700">{user.role}</p>
+            </div>
 
-          <span className="button">Seguir</span>
-        </Link>
-      ))}
+            <p className="rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold">
+              Seguir
+            </p>
+          </Link>
+        ))}
+      </div>
     </div>
   );
 }

@@ -1,9 +1,9 @@
-import styles from "./page.module.css";
 import type { Metadata } from "next";
 import { AppProvider } from "@/context/AppContext";
 import { RandomWord } from "@/components/random-word";
 import { Search } from "@/components/search";
 import { Words } from "@/components/words";
+import { Categories } from "../../../components/categories";
 
 export const metadata: Metadata = {
   title: "Dicionário de Português de Angola - Angolino",
@@ -25,10 +25,14 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <AppProvider>
-      <div className={styles.area}>
-        <RandomWord />
-        <Search />
-        <Words />
+      <div className="mx-auto grid w-full max-w-[1080px]">
+        <Categories />
+
+        <div style={{ padding: 16 }}>
+          <RandomWord />
+          <Search />
+          <Words />
+        </div>
       </div>
     </AppProvider>
   );
