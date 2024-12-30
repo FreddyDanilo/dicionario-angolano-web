@@ -1,5 +1,14 @@
 .button {
   all: unset;
   cursor: pointer;
-  padding-top: 4px;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 100%;
+  border: 1px solid #ddd;
+}
+
+.button:hover {
+  background-color: #ddd;
 }
