@@ -1421,7 +1421,7 @@
     },
     {
       "word": "Totolar",
-      "means": ["Bater com os dedos na dobradiça de alguma porta"],
+      "means": ["Ficar com o dedo preso na dobradiça da porta"],
       "author": "Freddy Danilo"
     },
     {
@@ -1620,7 +1620,8 @@
     {
       "word": "Tuji",
       "means": ["Merda"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Manguitar",

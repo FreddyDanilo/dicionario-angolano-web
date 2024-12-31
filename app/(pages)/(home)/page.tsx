@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { AppProvider } from "@/context/AppContext";
 import { RandomWord } from "@/components/random-word";
-import { Words } from "@/components/words";
+// import { Words } from "@/components/words";
 import { Categories } from "@/components/categories";
+import { Dudopost } from "@/components/dudopost";
 
 export const metadata: Metadata = {
   title: "Dicionário de Português de Angola - Angolino",
@@ -23,15 +23,18 @@ export const metadata: Metadata = {
 
 export default function HomePage() {
   return (
-    <AppProvider>
-      <div className="mx-auto grid w-full max-w-[1080px]">
-        <Categories />
+    <div className="mx-auto grid w-full max-w-[1080px]">
+      <Categories />
 
-        <div className="p-4">
+      <div className="grid gap-4 p-4 md:grid-cols-[1fr_360px]">
+        <div>algumas palavras</div>
+
+        <div className="grid gap-4">
           <RandomWord />
-          <Words />
+          <Dudopost />
         </div>
+        {/* <Words /> */}
       </div>
-    </AppProvider>
+    </div>
   );
 }

@@ -2,7 +2,11 @@ import Link from "next/link";
 import { ROUTES } from "@/constants/urls";
 import { getCategories } from "@/data-access/get-categories";
 
-export function Categories() {
+interface Props {
+  current?: string;
+}
+
+export function Categories({ current }: Props) {
   const { categories } = getCategories();
 
   return (
@@ -10,9 +14,9 @@ export function Categories() {
       {categories.map((category, index) => (
         <Link
           href={ROUTES.category + `/${category}`}
-          key={category}
+          key={category + index}
           className={`flex aspect-square min-w-[44px] flex-1 items-center justify-center rounded-full text-sm font-semibold uppercase text-gray-700 hover:bg-gray-100 md:min-w-fit ${
-            index === 0 ? "bg-gray-100" : ""
+            category === current ? "bg-gray-100" : ""
           }`}
           title={`Ver palavras que iniciam com ${category.toUpperCase()}`}
         >
