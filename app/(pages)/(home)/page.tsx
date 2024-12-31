@@ -24,6 +24,7 @@ export const metadata: Metadata = {
 
 export default function HomePage() {
   const { words } = getWords();
+  // const wordsOrdered = words.sort(() => Math.random() - 0.5).slice(0, 20);
   const wordsOrdered = words.sort((a, b) => a.word.localeCompare(b.word));
 
   return (

@@ -55,15 +55,10 @@ export function Navbar() {
         <div className="flex items-center gap-2 lg:hidden">
           <SearchMobileItem />
 
-          <div className="group relative flex items-center">
-            <button
-              type="button"
-              className="h-11 w-11 place-items-center rounded-md bg-gray-100 hover:bg-gray-200"
-            >
-              <CgMenuRightAlt size={22} color="#202020" />
-            </button>
+          <div className="group relative grid h-11 w-11 cursor-pointer place-items-center rounded-md bg-gray-100 hover:bg-gray-200">
+            <CgMenuRightAlt size={22} color="#202020" />
 
-            <div className="absolute right-0 top-7 hidden min-w-60 rounded-md border border-gray-300 bg-white group-hover:grid">
+            <div className="absolute right-0 top-[100%] hidden min-w-60 rounded-md border border-gray-300 bg-white text-left group-hover:grid">
               <Link
                 href={"/"}
                 className="px-4 py-2 font-semibold hover:bg-gray-100"
