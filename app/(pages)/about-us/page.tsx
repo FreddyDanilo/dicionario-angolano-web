@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { WORDS } from "@/assets/database/database";
 import { CREDITS } from "./credits";
 import { Metadata } from "next";
+import { getTotalWords } from "@/data-access/get-total-words";
 
 export const metadata: Metadata = {
   title: "Sobre - Angolino",
@@ -29,6 +29,8 @@ export const metadata: Metadata = {
 };
 
 export default function AboutUsPage() {
+  const { totalWords } = getTotalWords();
+
   return (
     <div className="mx-auto grid w-full max-w-[1080px] gap-4 p-4">
       <div className="grid gap-2">
@@ -49,7 +51,7 @@ export default function AboutUsPage() {
         </p>
 
         <p className="font-bold">
-          Atualmente, contamos com aproximadamente {WORDS.length} palavras
+          Atualmente, contamos com aproximadamente {totalWords} palavras
           registradas em nossa plataforma, e estamos constantemente trabalhando
           para expandir nosso conteúdo e trazer mais riqueza para a nossa
           língua.

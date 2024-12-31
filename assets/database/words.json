@@ -3127,8 +3127,15 @@
     },
     {
       "word": "Angolino",
-      "means": ["Natural de angola"],
-      "author": "Freddy Danilo"
+      "means": ["Natural de angola, angolano, mangurra"],
+      "author": "Freddy Danilo",
+      "description": "Termo muito usado como zoeira para chamar um angolano"
+    },
+
+    {
+      "word": "Mangurra",
+      "means": ["Natural de angola, angolano, angolino"],
+      "author": "Rubem Manuel"
     },
     {
       "word": "Nguelé",

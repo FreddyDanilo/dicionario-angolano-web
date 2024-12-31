@@ -1,12 +1,9 @@
 import Link from "next/link";
-import { WORDS } from "@/assets/database/database";
 import { ArrowRight, TriangleAlertIcon } from "lucide-react";
-import { getWords } from "@/data-access/get-words";
+import { getRandomWord } from "@/data-access/get-random-word";
 
 export function RandomWord() {
-  const { words } = getWords();
-  const { word, means, isSensitive } =
-    words[Math.floor(Math.random() * WORDS.length)];
+  const { word, means, isSensitive } = getRandomWord();
 
   return (
     <Link
@@ -25,16 +22,14 @@ export function RandomWord() {
           </div>
         </div>
 
-        <p className="font-bold" style={{ textTransform: "capitalize" }}>
-          {word}
-        </p>
+        <p className="font-bold capitalize">{word}</p>
       </div>
 
       {isSensitive !== true && (
         <div>
           <p className="text-sm font-semibold text-gray-700">Significados</p>
 
-          <p className="font-bold">{means[0]}</p>
+          <p className="font-bold capitalize">{means[0]}</p>
         </div>
       )}
 

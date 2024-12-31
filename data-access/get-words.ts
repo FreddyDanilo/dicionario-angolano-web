@@ -1,5 +1,5 @@
-import { words } from "@/assets/database/words.json";
+import data from "@/assets/database/words.json";
 
 export function getWords() {
-  return { words };
+  return { words: data.words };
 }

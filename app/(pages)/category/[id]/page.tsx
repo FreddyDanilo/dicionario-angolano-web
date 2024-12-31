@@ -54,16 +54,24 @@ export default async function CategoryPage(props: Props) {
       <Categories current={category} />
 
       <div className="grid grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
-        <div className="flex flex-col gap-4 md:min-h-[70vh]">
-          {words.length > 1 && (
-            <div className="grid gap-4 md:grid-cols-2">
-              {filteredWords.map((item, index) => (
-                <WordItem item={item} key={index + item.word} />
-              ))}
-            </div>
+        <div className="grid gap-4">
+          {category && (
+            <h1 className="flex items-center justify-between gap-2 rounded border border-gray-300 p-4 font-bold text-gray-700">
+              Categoria {category.toLocaleUpperCase()}
+            </h1>
           )}
 
-          <Download />
+          <div className="flex flex-col gap-4 md:min-h-[70vh]">
+            {words.length > 1 && (
+              <div className="grid gap-4 md:grid-cols-2">
+                {filteredWords.map((item, index) => (
+                  <WordItem item={item} key={index + item.word} />
+                ))}
+              </div>
+            )}
+
+            <Download />
+          </div>
         </div>
 
         <div className="flex flex-col gap-4">

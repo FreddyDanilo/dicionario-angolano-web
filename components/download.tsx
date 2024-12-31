@@ -4,7 +4,7 @@ import { URL } from "@/constants/urls";
 export function Download() {
   return (
     <Link
-      className="text-decoration-none flex items-center justify-between gap-2 rounded-md border border-gray-300 p-4"
+      className="text-decoration-none flex items-center justify-between gap-2 rounded-md border border-gray-300 p-4 transition duration-200 hover:border-gray-500"
       href={URL.google_play}
       target="_blank"
     >
