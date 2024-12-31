@@ -1,4 +1,3 @@
-import styles from "./styles.module.css";
 import Link from "next/link";
 import { Word } from "@/interfaces/word";
 import {
@@ -6,47 +5,45 @@ import {
   TriangleAlertIcon,
   Volume2Icon,
 } from "lucide-react";
-import { getAudio } from "@/assets/database/audios";
+import { getAudio } from "@/data-access/get-audio";
+import { ROUTES } from "@/contants/urls";
 
 interface Props {
   item: Word;
 }
 
 export function Item({ item }: Props) {
-  const hasAudio = getAudio(item.word);
+  const hasAudio = getAudio({ word: item.word });
   const hasExample = item.examples;
 
   return (
-    <Link href={`/word/${item.word}`} className={styles.area}>
-      <span className="font-bold" style={{ textTransform: "capitalize" }}>
+    <Link
+      href={ROUTES.word + `/${item.word}`}
+      className={
+        "flex items-center justify-between gap-2 rounded border border-gray-300 p-4 transition duration-200 hover:border-gray-500"
+      }
+      title={item.isSensitive && "Palavra sensível"}
+    >
+      <span className="flex items-center gap-2 font-bold capitalize">
         {item.word}
       </span>
 
-      <div style={{ display: "flex", alignItems: "center", gap: 4 }}>
+      <div className="flex items-center gap-1">
         {item.isSensitive && (
-          <div
-            title="Palavra sensível"
-            style={{ display: "flex", alignItems: "center", gap: 4 }}
-          >
-            <TriangleAlertIcon size={16} color="rgb(60,60,60)" />
+          <div title="Palavra sensível" className="flex items-center gap-1">
+            <TriangleAlertIcon size={16} className="text-yellow-500" />
           </div>
         )}
 
         {hasExample && (
-          <div
-            title="Exemplos disponíveis"
-            style={{ display: "flex", alignItems: "center", gap: 4 }}
-          >
-            <MessageCircleMoreIcon size={16} color="rgb(60,60,60)" />
+          <div title="Exemplos disponíveis" className="flex items-center gap-1">
+            <MessageCircleMoreIcon size={16} className="text-gray-700" />
           </div>
         )}
 
-        {hasAudio && (
-          <div
-            title="Áudio disponível"
-            style={{ display: "flex", alignItems: "center", gap: 4 }}
-          >
-            <Volume2Icon size={16} color="rgb(60,60,60)" />
+        {hasAudio?.audio && (
+          <div title="Áudio disponível" className="flex items-center gap-1">
+            <Volume2Icon size={16} className="text-gray-700" />
           </div>
         )}
       </div>

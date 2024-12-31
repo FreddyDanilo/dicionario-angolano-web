@@ -57,14 +57,14 @@ export default function WordPage({ params: { id } }: Props) {
     <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
       <div className="flex flex-col gap-4 md:min-h-[70vh]">
         <div className="flex items-center gap-2">
-          <h1 className="text-2xl font-bold">{word?.word}</h1>
+          <h1 className="text-2xl font-bold capitalize">{word?.word}</h1>
           <PlaySound word={word.word} />
         </div>
 
         {word.isSensitive && (
           <div className="grid gap-2">
             <h2 className="flex items-center gap-1 text-lg font-bold text-gray-700">
-              <TriangleAlertIcon size={22} color="#606060" />
+              <TriangleAlertIcon size={22} className="text-yellow-500" />
               Alerta
             </h2>
             <p className="font-bold">

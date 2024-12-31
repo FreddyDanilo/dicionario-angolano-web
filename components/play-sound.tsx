@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import { getAudio } from "@/assets/database/audios";
+import { getAudio } from "@/data-access/get-audio";
 import { Volume2 } from "lucide-react";
 
 interface Props {
@@ -11,9 +11,9 @@ interface Props {
 export function PlaySound({ word }: Props) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
-  const result = getAudio(word);
+  const result = getAudio({ word });
 
-  if (!result) return null;
+  if (!result?.audio) return null;
 
   const handlePlaySoundClick = () => {
     if (audioRef.current) {

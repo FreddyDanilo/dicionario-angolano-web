@@ -1,4 +1,8 @@
-export const getAudio = (word: string) => {
+interface Props {
+  word: string;
+}
+
+export const getAudio = ({ word }: Props) => {
   return AUDIOS.find((item) => item.word === word.toLocaleLowerCase());
 };
 
