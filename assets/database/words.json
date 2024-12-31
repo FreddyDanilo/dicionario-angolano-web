@@ -1116,7 +1116,8 @@
     {
       "word": "Kilombo",
       "means": ["Albino"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Kitaba",
@@ -2216,7 +2217,8 @@
         "Moto com carroceria",
         "Moto de duas rodas que faz serviço de táxi"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo, Rubem Manuel",
+      "description": "A palavra kupapata é orianda da língua Umbundu e significa apalpar/empaputar, quando você desce da moto de táxi a primeira coisa que você faz é tirar o dinheiro do bolso."
     },
     {
       "word": "Lábia",
@@ -3602,7 +3604,8 @@
     {
       "word": "Naina",
       "means": ["Homosexual, gay, panina"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "isSensitive": true
     },
     {
       "word": "Placa",
