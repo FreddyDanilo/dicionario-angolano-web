@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { URL } from "@/contants/urls";
+import { URL } from "@/constants/urls";
 import { FaFacebook, FaInstagram, FaLinkedin, FaYoutube } from "react-icons/fa";
 
 export function Profile() {

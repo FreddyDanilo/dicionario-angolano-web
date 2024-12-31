@@ -1,5 +1,5 @@
 import data from "@/assets/database/words.json";
-import { Word } from "@/interfaces/word";
+import { Mean } from "@/interfaces/word";
 
 interface Props {
   query: string;
@@ -41,7 +41,23 @@ const replaceVariants = (query: string): string[] => {
 
 const normalizeString = (value: string) => value.toLowerCase().trim();
 
-export function getWordsSearched({ query }: Props): { words: Word[] } {
+const allMeans: Mean[] = [];
+
+data.words.map(({ means, word, examples, isSensitive }) => {
+  means.map((mean) => {
+    const meanArray = mean.split(",");
+    meanArray.map((value) =>
+      allMeans.push({
+        word,
+        mean: value.toLocaleLowerCase().trim(),
+        examples,
+        isSensitive,
+      }),
+    );
+  });
+});
+
+export function getWordsSearched({ query }: Props) {
   const normalizedQuery = normalizeString(query);
   const queryVariants = replaceVariants(normalizedQuery).map(normalizeString);
 
@@ -49,6 +65,11 @@ export function getWordsSearched({ query }: Props): { words: Word[] } {
     words: data.words.filter(({ word }) =>
       queryVariants.some((variant) =>
         normalizeString(word).startsWith(variant),
+      ),
+    ),
+    means: allMeans.filter(({ mean }) =>
+      queryVariants.some((variant) =>
+        normalizeString(mean).startsWith(variant),
       ),
     ),
   };

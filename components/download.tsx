@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { URL } from "@/contants/urls";
+import { URL } from "@/constants/urls";
 
 export function Download() {
   return (

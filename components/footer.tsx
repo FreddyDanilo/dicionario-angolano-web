@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Profile } from "./profile";
-import { URL, ROUTES } from "@/contants/urls";
+import { URL, ROUTES } from "@/constants/urls";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -43,7 +43,10 @@ export function Footer() {
 
           <div className="flex-1 md:text-right">
             <p className="text-sm font-semibold text-gray-900">Recomendações</p>
-            <Link href={URL.google_play_dudopost} className="no-underline">
+            <Link
+              href={URL.google_play_dudopost}
+              className="no-underline hover:underline"
+            >
               <p className="text-xs font-semibold text-gray-700">Dudopost</p>
             </Link>
           </div>

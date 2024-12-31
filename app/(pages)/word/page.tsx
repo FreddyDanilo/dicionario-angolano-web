@@ -1,0 +1,94 @@
+import { Download } from "@/components/download";
+import { Dudopost } from "@/components/dudopost";
+import { RandomWord } from "@/components/random-word";
+import { WordItem } from "@/components/word-item";
+import { WordWithMeanItem } from "@/components/word-with-mean-item";
+import { getWordsSearched } from "@/data-access/get-words-searched";
+import { SearchIcon } from "lucide-react";
+import { Metadata } from "next";
+import { WordDetails } from "./components/word-details";
+
+interface Props {
+  searchParams: Promise<{ query: string }>;
+}
+
+export async function generateMetadata(props: Props): Promise<Metadata> {
+  const { query } = await props.searchParams;
+
+  return {
+    title: query + " - resultados da busca",
+    description: `Resultados da busca ${query}`,
+    openGraph: {
+      url: `https://angolino.freddydanilo.com/word?query=${query}`,
+      type: "website",
+      title: query + " - resultados da busca",
+      siteName: "Angolino",
+      images: [`https://angolino.freddydanilo.com/banner.png`],
+    },
+    keywords: query,
+    metadataBase: new URL(
+      `https://angolino.freddydanilo.com/word?query=${query}`,
+    ),
+    alternates: { canonical: "/" },
+    authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
+  };
+}
+
+export default async function WordPage({ searchParams }: Props) {
+  const { query } = await searchParams;
+  const { words, means } = getWordsSearched({ query });
+
+  const isWithS = words.length === 1 ? "" : "s";
+
+  return (
+    <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
+      <div className="flex flex-col gap-4 md:min-h-[70vh]">
+        <div className="grid gap-2">
+          <h1 className="text-xl font-bold text-gray-700">Busca por {query}</h1>
+          <p className="font-bold md:flex md:items-center md:gap-2">
+            <SearchIcon size={22} className="hidden md:inline-block" />
+            {words.length === 1 ? "Foi" : "Foram"} encontrada{isWithS}{" "}
+            {words.length} palavra{isWithS} na busca por{" "}
+            <span className="text-gray-700">{query}</span>
+          </p>
+        </div>
+
+        {words.length > 1 && (
+          <div className="grid gap-4 md:grid-cols-2">
+            {words.map((item, index) => (
+              <WordItem key={index + item.word} item={item} />
+            ))}
+          </div>
+        )}
+
+        {words.length === 1 && (
+          <div className="grid gap-4 rounded-md border border-gray-300 p-4">
+            <WordDetails word={words[0]} />
+          </div>
+        )}
+
+        {means.length > 0 && (
+          <div className="grid gap-2">
+            <p className="flex items-center gap-2 font-bold">
+              Busca baseada nos significados
+            </p>
+            <div
+              className={`grid gap-4 ${means.length === 1 ? "" : "md:grid-cols-2"}`}
+            >
+              {means.map((item, index) => (
+                <WordWithMeanItem key={item.word + index} item={item} />
+              ))}
+            </div>
+          </div>
+        )}
+
+        <Download />
+      </div>
+
+      <div className="flex flex-col gap-4">
+        <RandomWord />
+        <Dudopost />
+      </div>
+    </div>
+  );
+}

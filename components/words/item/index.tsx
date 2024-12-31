@@ -6,7 +6,7 @@ import {
   Volume2Icon,
 } from "lucide-react";
 import { getAudio } from "@/data-access/get-audio";
-import { ROUTES } from "@/contants/urls";
+import { ROUTES } from "@/constants/urls";
 
 interface Props {
   item: Word;

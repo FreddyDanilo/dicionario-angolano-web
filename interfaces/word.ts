@@ -4,10 +4,17 @@ export interface Word {
   author: string;
   examples?: Example[];
   description?: string;
-  isSensitive?: true;
+  isSensitive?: boolean;
 }
 
 export interface Example {
   withKey: string;
   withoutKey: string;
+}
+
+export interface Mean {
+  word: string;
+  mean: string;
+  examples?: Example[];
+  isSensitive?: boolean;
 }

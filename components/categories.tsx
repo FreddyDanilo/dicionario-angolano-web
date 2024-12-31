@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ROUTES } from "@/contants/urls";
+import { ROUTES } from "@/constants/urls";
 import { getCategories } from "@/data-access/get-categories";
 
 export function Categories() {

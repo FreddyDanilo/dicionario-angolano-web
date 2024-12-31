@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { AppProvider } from "@/context/AppContext";
 import { RandomWord } from "@/components/random-word";
-import { Search } from "@/components/search";
 import { Words } from "@/components/words";
 import { Categories } from "@/components/categories";
 
@@ -30,7 +29,6 @@ export default function HomePage() {
 
         <div className="p-4">
           <RandomWord />
-          <Search />
           <Words />
         </div>
       </div>

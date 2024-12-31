@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Metadata } from "next";
-import { ROUTES } from "@/contants/urls";
+import { ROUTES } from "@/constants/urls";
 
 export const metadata: Metadata = {
   title: "Termos de Uso - Angolino",

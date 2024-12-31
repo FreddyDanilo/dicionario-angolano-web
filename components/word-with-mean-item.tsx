@@ -6,7 +6,7 @@ import {
 } from "lucide-react";
 import { getAudio } from "@/data-access/get-audio";
 import { ROUTES } from "@/constants/urls";
-import { Mean } from "@/data-access/get-words-searched";
+import { Mean } from "@/interfaces/word";
 
 interface Props {
   item: Mean;

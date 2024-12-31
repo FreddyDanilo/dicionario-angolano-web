@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { ROUTES } from "@/contants/urls";
+import { ROUTES } from "@/constants/urls";
 import Link from "next/link";
 
 export const metadata: Metadata = {
