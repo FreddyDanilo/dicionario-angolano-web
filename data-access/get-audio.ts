@@ -3409,4 +3409,12 @@ export const AUDIOS = [
   //     word: "floriado",
   //     audio: "/audios/floriado.mp3"
   //   },
+  //   {
+  //     word: "magala",
+  //     audio: "/audios/magala.mp3"
+  //   },
+  //{
+  //     word: "dizumba",
+  //     audio: "/audios/dizumba.mp3"
+  //   },
 ];
