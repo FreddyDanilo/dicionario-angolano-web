@@ -22,7 +22,7 @@ export function Dudopost() {
         </div>
 
         <Link
-          className="cursor-pointer rounded bg-white px-4 py-2 text-sm font-medium transition hover:bg-gray-200"
+          className="cursor-pointer rounded bg-white px-4 py-2 text-sm font-medium transition hover:bg-gray-100"
           href={URL.google_play_dudopost}
           target="_blank"
         >
