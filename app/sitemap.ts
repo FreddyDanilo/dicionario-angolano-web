@@ -4,7 +4,7 @@ import { getCategories } from "@/data-access/get-categories";
 import { getWords } from "@/data-access/get-words";
 
 const URL = "https://angolino.freddydanilo.com/";
-const date = new Date(2024, 12, 30);
+const date = new Date(2024, 11, 31);
 
 export default async function sitemap() {
   const { words } = getWords();
