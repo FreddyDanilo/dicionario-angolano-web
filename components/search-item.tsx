@@ -3,12 +3,17 @@
 import { SearchIcon } from "lucide-react";
 import { useSearch } from "@/hooks/use-search";
 
-export function SearchItem() {
-  const { handleSearchFormSubmit } = useSearch();
+interface Props {
+  isMobile?: boolean;
+  onSubmit?: () => void;
+}
+
+export function SearchItem({ isMobile, onSubmit }: Props) {
+  const { handleSearchFormSubmit } = useSearch({ onSubmit });
 
   return (
     <form
-      className="group relative hidden md:inline"
+      className={`group relative md:inline ${isMobile ? "" : "hidden"}`}
       onSubmit={handleSearchFormSubmit}
     >
       <button type="submit">
@@ -23,7 +28,7 @@ export function SearchItem() {
         maxLength={32}
         required
         autoComplete="off"
-        className="w-[240px] rounded bg-gray-100 py-2 pl-12 pr-4 font-semibold text-black transition-all placeholder:font-semibold placeholder:text-gray-700 valid:w-[320px] valid:bg-gray-100 focus:outline-gray-300 group-hover:w-[320px] group-hover:bg-gray-100"
+        className="w-[240px] rounded bg-gray-100 py-2 pl-12 pr-4 font-semibold text-black transition-all placeholder:font-semibold placeholder:text-gray-700 valid:w-[320px] valid:bg-gray-100 focus:outline-gray-300 group-hover:bg-gray-100 group-hover:md:w-[320px]"
       />
     </form>
   );

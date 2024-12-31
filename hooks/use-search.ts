@@ -2,7 +2,11 @@ import { ROUTES } from "@/constants/urls";
 import { useRouter } from "next/navigation";
 import { FormEvent } from "react";
 
-export function useSearch() {
+interface Props {
+  onSubmit?: () => void;
+}
+
+export function useSearch({ onSubmit }: Props) {
   const route = useRouter();
 
   const handleSearchFormSubmit = (event: FormEvent) => {
@@ -13,6 +17,7 @@ export function useSearch() {
 
     if (query.length >= 2) {
       form.reset();
+      onSubmit?.();
       route.push(ROUTES.word + `?query=${query}`);
     }
   };
