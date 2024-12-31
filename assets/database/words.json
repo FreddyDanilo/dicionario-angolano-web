@@ -550,6 +550,7 @@
       "means": ["Falso", "Pessoa ruim"],
       "author": "Freddy Danilo"
     },
+    { "word": "Gingongo", "means": ["Gêmeos"], "author": "Rubem Manuel" },
     {
       "word": "tchilo",
       "means": ["festa, apupu", "diversão"],
@@ -4875,11 +4876,7 @@
       "means": ["Kalundu, feitiço"],
       "author": "Alessandro de Almeida"
     },
-    {
-      "word": "Dar",
-      "means": ["Bazar, ir"],
-      "author": "Freddy Danilo"
-    },
+    { "word": "Dar", "means": ["Bazar, ir"], "author": "Freddy Danilo" },
     {
       "word": "Mekako",
       "means": ["Sabonete clareador da pele"],

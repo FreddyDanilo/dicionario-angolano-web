@@ -74,7 +74,7 @@ export default async function CategoryPage(props: Props) {
           </div>
         </div>
 
-        <div className="flex flex-col gap-4">
+        <div className="grid gap-4 md:sticky md:top-[96px]">
           <RandomWord />
           <Dudopost />
         </div>

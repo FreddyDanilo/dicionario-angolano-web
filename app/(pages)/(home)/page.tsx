@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { RandomWord } from "@/components/random-word";
-// import { Words } from "@/components/words";
 import { Categories } from "@/components/categories";
 import { Dudopost } from "@/components/dudopost";
+import { WordItem } from "@/components/word-item";
+import { getWords } from "@/data-access/get-words";
 
 export const metadata: Metadata = {
   title: "Dicionário de Português de Angola - Angolino",
@@ -22,18 +23,24 @@ export const metadata: Metadata = {
 };
 
 export default function HomePage() {
+  const { words } = getWords();
+  const wordsOrdered = words.sort((a, b) => a.word.localeCompare(b.word));
+
   return (
     <div className="mx-auto grid w-full max-w-[1080px]">
       <Categories />
 
-      <div className="grid gap-4 p-4 md:grid-cols-[1fr_360px]">
-        <div>algumas palavras</div>
+      <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
+        <div className="grid gap-4 md:grid-cols-2">
+          {wordsOrdered.map((item, index) => (
+            <WordItem item={item} key={index + item.word} />
+          ))}
+        </div>
 
-        <div className="grid gap-4">
+        <div className="grid gap-4 md:sticky md:top-[96px]">
           <RandomWord />
           <Dudopost />
         </div>
-        {/* <Words /> */}
       </div>
     </div>
   );

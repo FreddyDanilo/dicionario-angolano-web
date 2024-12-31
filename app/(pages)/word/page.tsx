@@ -85,7 +85,7 @@ export default async function WordPage({ searchParams }: Props) {
         <Download />
       </div>
 
-      <div className="flex flex-col gap-4">
+      <div className="grid gap-4 md:sticky md:top-[96px]">
         <RandomWord />
         <Dudopost />
       </div>
