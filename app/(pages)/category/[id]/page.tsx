@@ -9,10 +9,14 @@ import { getWord } from "@/data-access/get-word";
 import { TriangleAlertIcon } from "lucide-react";
 
 interface Props {
-  params: { id: string };
+  params: Promise<{ id: string }>;
 }
 
-export function generateMetadata({ params: { id } }: Props): Metadata {
+export async function generateMetadata(props: Props): Promise<Metadata> {
+  const params = await props.params;
+
+  const { id } = params;
+
   const { word } = getWord({ word: id });
 
   if (!word) return { title: "Palavra não encontrada" };
@@ -36,7 +40,11 @@ export function generateMetadata({ params: { id } }: Props): Metadata {
   };
 }
 
-export default function WordPage({ params: { id } }: Props) {
+export default async function WordPage(props: Props) {
+  const params = await props.params;
+
+  const { id } = params;
+
   const { word } = getWord({ word: id });
 
   if (!word) return <p>{decodeURIComponent(id)}</p>;
