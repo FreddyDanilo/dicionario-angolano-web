@@ -44,18 +44,18 @@ export default function ContactPage() {
       <div className="grid gap-2">
         <h2 className="font-bold text-gray-700">Outras Formas de Contato</h2>
 
-        <p className="text">
+        <p className="font-bold">
           Você também pode entrar em contato conosco por e-mail ou redes
           sociais:
         </p>
 
-        <p className="text">
+        <p className="font-bold">
           <span>E-mail:</span>{" "}
           <Link href="mailto:freddydanilo2001@gmail.com" className="underline">
             freddydanilo2001@gmail.com
           </Link>
         </p>
-        <p className="text">
+        <p className="font-bold">
           <span>Facebook:</span>{" "}
           <Link
             href="https://www.facebook.com/freddudo.danilo/"
@@ -64,7 +64,7 @@ export default function ContactPage() {
             facebook.com/freddudo.danilo
           </Link>
         </p>
-        <p className="text">
+        <p className="font-bold">
           <span>Instagram:</span>{" "}
           <Link
             href="https://instagram.com/freddy.danilo"
