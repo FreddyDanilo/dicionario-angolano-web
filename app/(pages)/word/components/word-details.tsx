@@ -25,16 +25,25 @@ export function WordDetails({ word }: Props) {
 
   return (
     <Fragment>
-      <div className="flex items-center gap-2">
-        <h1 className="text-2xl font-bold capitalize">
-          <Link
-            href={ROUTES.word + `/${word?.word}`}
-            className="hover:underline"
-          >
-            {word?.word}
-          </Link>
-        </h1>
-        <PlaySound word={word.word} />
+      <div>
+        <div className="flex items-center gap-2">
+          <h1 className="text-2xl font-bold capitalize">
+            <Link
+              href={ROUTES.word + `/${word?.word}`}
+              className="hover:underline"
+            >
+              {word?.word}
+            </Link>
+          </h1>
+          <PlaySound word={word.word} />
+        </div>
+
+        <p
+          className="pl-4 text-sm font-bold text-gray-700"
+          title="Separação silábica"
+        >
+          • {word.syllables}
+        </p>
       </div>
 
       {word.isSensitive && (

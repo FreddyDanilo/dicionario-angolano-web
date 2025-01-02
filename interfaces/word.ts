@@ -5,6 +5,7 @@ export interface Word {
   examples?: Example[];
   description?: string;
   isSensitive?: boolean;
+  syllables?: string;
 }
 
 export interface Example {

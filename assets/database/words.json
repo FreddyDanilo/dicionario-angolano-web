@@ -2,6 +2,7 @@
   "words": [
     {
       "word": "bwé",
+      "syllables": "bwé",
       "means": ["muito, demasiado"],
       "author": "Freddy Danilo",
       "examples": [
@@ -17,6 +18,7 @@
     },
     {
       "word": "zungueiro",
+      "syllables": "zun-guei-ro",
       "means": ["vendedor(a) ambulante"],
       "author": "Freddy Danilo",
       "examples": [
@@ -28,6 +30,7 @@
     },
     {
       "word": "Peixe seco",
+      "syllables": "pei-xe se-co",
       "means": ["Cueca, bikini, boxer"],
       "author": "Freddy Danilo",
       "examples": [
@@ -39,6 +42,7 @@
     },
     {
       "word": "Entalar",
+      "syllables": "en-ta-lar",
       "means": ["Engravidar"],
       "author": "Freddy Danilo",
       "examples": [
@@ -50,6 +54,7 @@
     },
     {
       "word": "Ngombelar",
+      "syllables": "ngom-be-lar",
       "means": ["Violar, estuprar"],
       "author": "Freddy Danilo",
       "examples": [
@@ -62,6 +67,7 @@
     },
     {
       "word": "Kafriki",
+      "syllables": "ka-fri-ki",
       "means": ["Mata leão"],
       "author": "Freddy Danilo",
       "examples": [
@@ -73,11 +79,13 @@
     },
     {
       "word": "kimbundo",
+      "syllables": "kim-bun-do",
       "means": ["Uma das línguas nacionais de Angola"],
       "author": "Freddy Danilo"
     },
     {
       "word": "maka",
+      "syllables": "ma-ka",
       "means": ["problema, conflito, dikulo, makongo"],
       "author": "Freddy Danilo",
       "examples": [
@@ -89,11 +97,13 @@
     },
     {
       "word": "dizumba",
+      "syllables": "di-zum-ba",
       "means": ["problema, conflito, maka, dikulo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "dikulo",
+      "syllables": "di-ku-lo",
       "means": ["problema, conflito, maka"],
       "author": "Freddy Danilo",
       "examples": [
@@ -105,6 +115,7 @@
     },
     {
       "word": "makongo",
+      "syllables": "ma-kon-go",
       "means": ["problema, conflito, maka, dikulo"],
       "author": "Freddy Danilo",
       "examples": [
@@ -116,6 +127,7 @@
     },
     {
       "word": "kandengue",
+      "syllables": "kan-den-gue",
       "means": ["criança"],
       "author": "Freddy Danilo",
       "examples": [
@@ -127,6 +139,7 @@
     },
     {
       "word": "cacimbo",
+      "syllables": "ca-cim-bo",
       "means": ["estação fria, tempo de frio"],
       "author": "Freddy Danilo",
       "examples": [
@@ -138,6 +151,7 @@
     },
     {
       "word": "mwangolé",
+      "syllables": "mwan-go-lé",
       "means": ["natural de Angola"],
       "author": "Freddy Danilo",
       "examples": [
@@ -149,6 +163,7 @@
     },
     {
       "word": "jinguba",
+      "syllables": "jin-gu-ba",
       "means": ["amendoim"],
       "author": "Freddy Danilo",
       "examples": [
@@ -160,6 +175,7 @@
     },
     {
       "word": "kitandeira",
+      "syllables": "ki-tan-dei-ra",
       "means": ["vendedora de produtos alimentícios em mercados de rua"],
       "author": "Freddy Danilo",
       "examples": [
@@ -171,6 +187,7 @@
     },
     {
       "word": "banga",
+      "syllables": "ban-ga",
       "means": ["orgulho, vaidade"],
       "author": "Freddy Danilo",
       "examples": [
@@ -183,6 +200,7 @@
     },
     {
       "word": "kota",
+      "syllables": "ko-ta",
       "means": ["pessoa mais velha ou respeitável"],
       "author": "Freddy Danilo",
       "examples": [
@@ -198,6 +216,7 @@
     },
     {
       "word": "Coroa",
+      "syllables": "co-roa",
       "means": ["Pessoa mais velha ou respeitável"],
       "author": "Albano Tomé",
       "examples": [
@@ -209,6 +228,7 @@
     },
     {
       "word": "Arraso",
+      "syllables": "ar-ra-so",
       "means": ["Mulher/homem usada(o) para sexo", "Pagante"],
       "author": "Albano Tomé",
       "examples": [
@@ -225,6 +245,7 @@
     },
     {
       "word": "kandongueiro",
+      "syllables": "kan-don-guei-ro",
       "means": ["veículo de transporte coletivo, táxi"],
       "author": "Freddy Danilo",
       "examples": [
@@ -236,6 +257,7 @@
     },
     {
       "word": "mucubal",
+      "syllables": "mu-cu-bal",
       "means": [
         "membro de um grupo étnico de Angola localizados maioritariamente na província do Namibe"
       ],
@@ -243,11 +265,13 @@
     },
     {
       "word": "kizomba",
+      "syllables": "ki-zom-ba",
       "means": ["gênero musical e dança de Angola"],
       "author": "Freddy Danilo"
     },
     {
       "word": "mboa",
+      "syllables": "mboa",
       "means": ["mulher, namorada"],
       "author": "Freddy Danilo",
       "examples": [
@@ -259,6 +283,7 @@
     },
     {
       "word": "kuia",
+      "syllables": "kuia",
       "means": ["que é bom"],
       "author": "Freddy Danilo",
       "examples": [
@@ -271,17 +296,20 @@
     },
     {
       "word": "kuduro",
+      "syllables": "ku-du-ro",
       "means": ["gênero musical e dança de Angola"],
       "author": "Freddy Danilo",
       "description": "Estilo musical criado por Tony Amado nos anos 80, atualmente também conta com subgêneros e um dos mais destacados é o 'Adoço'."
     },
     {
       "word": "Nzinga Mbandi",
+      "syllables": "nzin-ga mban-di",
       "means": ["Nome de uma rainha histórica angolana"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Banda",
+      "syllables": "ban-da",
       "means": ["cidade, vila, bandula, gueto, diministria, bairro"],
       "author": "Freddy Danilo",
       "examples": [
@@ -293,6 +321,7 @@
     },
     {
       "word": "Baju",
+      "syllables": "ba-ju",
       "means": ["Mentiroso, aldrabão, intrujão"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Bajulador.",
@@ -305,6 +334,7 @@
     },
     {
       "word": "Bilingue",
+      "syllables": "bi-lin-gue",
       "means": ["Mentira, babete, bungle bang"],
       "author": "Freddy Danilo",
       "examples": [
@@ -316,6 +346,7 @@
     },
     {
       "word": "Bilingueiro",
+      "syllables": "bi-lin-guei-ro",
       "means": ["Mentiroso, aldrabão, intrujão"],
       "author": "Freddy Danilo",
       "examples": [
@@ -327,6 +358,7 @@
     },
     {
       "word": "Bajulador",
+      "syllables": "ba-ju-la-dor",
       "means": ["Mentiroso, aldrabão, intrujão"],
       "author": "Freddy Danilo",
       "examples": [
@@ -338,6 +370,7 @@
     },
     {
       "word": "Bajular",
+      "syllables": "ba-ju-lar",
       "means": ["Mentir, entrar na mente"],
       "author": "Freddy Danilo",
       "examples": [
@@ -349,6 +382,7 @@
     },
     {
       "word": "Bajulação",
+      "syllables": "ba-ju-la-ção",
       "means": ["Mentira, bungle bang"],
       "author": "Freddy Danilo",
       "examples": [
@@ -360,6 +394,7 @@
     },
     {
       "word": "Beka",
+      "syllables": "be-ka",
       "means": ["Pouco, koxito"],
       "author": "Albano Tomé",
       "examples": [
@@ -371,6 +406,7 @@
     },
     {
       "word": "Cobele",
+      "syllables": "co-be-le",
       "means": [
         "Cobrador do táxi",
         "Risla, papel usado para fumar liamba",
@@ -391,6 +427,7 @@
     },
     {
       "word": "Trezó",
+      "syllables": "tre-zó",
       "means": ["Pessoa que corta cabelo", "Barbeiro", "Cabelereiro"],
       "author": "Alessandro de Almeida",
       "examples": [
@@ -402,6 +439,7 @@
     },
     {
       "word": "Belera",
+      "syllables": "be-le-ra",
       "means": ["Cabelo", "Pelo"],
       "author": "Freddy Danilo",
       "examples": [
@@ -413,6 +451,7 @@
     },
     {
       "word": "Kubeli",
+      "syllables": "ku-be-li",
       "means": [
         "Cobrador do táxi",
         "Risla, papel usado para fumar liamba",
@@ -429,6 +468,7 @@
     },
     {
       "word": "Estar de Molho",
+      "syllables": "es-tar de mo-lho",
       "means": ["Menstruação, TPM, estar de período", "Estar com mal estar"],
       "author": "Freddy Danilo",
       "examples": [
@@ -440,6 +480,7 @@
     },
     {
       "word": "Talhar",
+      "syllables": "ta-lhar",
       "means": ["Ferir/aleijar alguém"],
       "author": "Freddy Danilo",
       "examples": [
@@ -451,6 +492,7 @@
     },
     {
       "word": "Talha",
+      "syllables": "ta-lha",
       "means": ["Risla, papel usado para fumar liamba"],
       "author": "Freddy Danilo",
       "examples": [
@@ -462,6 +504,7 @@
     },
     {
       "word": "Talho",
+      "syllables": "ta-lho",
       "means": ["Machucado, ferida, cicatriz"],
       "author": "Freddy Danilo",
       "examples": [
@@ -473,6 +516,7 @@
     },
     {
       "word": "Mbica",
+      "syllables": "mbi-ca",
       "means": ["Alguém com umbigo grande"],
       "author": "Freddy Danilo",
       "examples": [
@@ -484,12 +528,14 @@
     },
     {
       "word": "Ficar no show",
+      "syllables": "fi-car no show",
       "means": ["Ficar num problema/confusão"],
       "author": "Freddy Danilo"
     },
 
     {
       "word": "Diministria",
+      "syllables": "di-mi-nis-tria",
       "means": ["cidade, vila, bandula, gueto, banda, bairro"],
       "author": "Freddy Danilo",
       "examples": [
@@ -501,68 +547,86 @@
     },
     {
       "word": "Wowo",
+      "syllables": "wo-wo",
       "means": ["E aí, mekiê, comekiê"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bandula",
+      "syllables": "ban-du-la",
       "means": ["cidade, vila, gueto, diministria, banda, bairro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Gueto",
+      "syllables": "gue-to",
       "means": ["cidade, vila, bandula, banda, diministria, bairro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Guetão",
+      "syllables": "gue-tão",
       "means": ["cidade, vila, bandula, banda, diministria, bairro"],
       "author": "Freddy Danilo",
       "description": "Tem origem da palavra gueto"
     },
     {
       "word": "kaluanda",
+      "syllables": "ka-lu-an-da",
       "means": ["natural de Luanda"],
       "author": "Freddy Danilo"
     },
     {
       "word": "kukinar",
+      "syllables": "ku-ki-nar",
       "means": ["dançar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "kinar",
+      "syllables": "ki-nar",
       "means": ["Comer, pitar, papar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "kino",
+      "syllables": "ki-no",
       "means": ["comida"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Baúca",
+      "syllables": "ba-ú-ca",
       "means": ["Pele esbranquiçada"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Origon",
+      "syllables": "o-ri-gon",
       "means": ["Original", "De origem"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Gato",
+      "syllables": "ga-to",
       "means": ["Falso", "Pessoa ruim"],
       "author": "Freddy Danilo"
     },
-    { "word": "Gingongo", "means": ["Gêmeos"], "author": "Rubem Manuel" },
+    {
+      "word": "Gingongo",
+      "syllables": "gin-gon-go",
+      "means": ["Gêmeos"],
+      "author": "Rubem Manuel"
+    },
     {
       "word": "tchilo",
+      "syllables": "tchi-lo",
       "means": ["festa, apupu", "diversão"],
       "author": "Freddy Danilo"
     },
     {
       "word": "apupu",
+      "syllables": "a-pu-pu",
       "isSensitive": true,
       "means": ["festa, tchilo", "diversão"],
       "author": "Freddy Danilo",
@@ -570,50 +634,65 @@
     },
     {
       "word": "Aputaro",
+      "syllables": "a-pu-ta-ro",
       "means": ["festa, tchilo", "diversão"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Aputarado",
+      "syllables": "a-pu-ta-ra-do",
       "means": ["Alguém que curte muito de festas", "Extrovertido", "Doidão"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
-    { "word": "Estala", "means": ["Armadilha"], "author": "Freddy Danilo" },
     {
-      "word": "Ngombidi",
-      "means": ["Mais velho que faz sexo com crianças"],
+      "word": "Estala",
+      "syllables": "es-ta-la",
+      "means": ["Armadilha"],
       "author": "Freddy Danilo"
     },
     {
+      "word": "Ngombidi",
+      "syllables": "ngom-bi-di",
+      "means": ["Mais velho que faz sexo com crianças"],
+      "author": "Freddy Danilo",
+      "isSensitive": true
+    },
+    {
       "word": "kamba",
+      "syllables": "kam-ba",
       "means": ["amigo, camarada"],
       "author": "Freddy Danilo"
     },
 
     {
       "word": "ngonguenha",
+      "syllables": "ngon-gue-nha",
       "means": ["leite com farinha e açucar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "musseque",
+      "syllables": "mus-se-que",
       "means": ["bairro da periferia, favela"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kilera",
+      "syllables": "ki-le-ra",
       "means": ["Pasta, mochila"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Contenção",
+      "syllables": "con-ten-ção",
       "means": ["Reserva", "Local estratégico"],
       "author": "Freddy Danilo"
     },
     {
       "word": "kilapi",
+      "syllables": "ki-la-pi",
       "means": ["dívida, calote"],
       "author": "Freddy Danilo",
       "examples": [
@@ -625,6 +704,7 @@
     },
     {
       "word": "matumbo",
+      "syllables": "ma-tum-bo",
       "means": ["pessoa lenta, desajeitada", "sem modos", "não sabe estar"],
       "author": "Freddy Danilo",
       "examples": [
@@ -636,93 +716,111 @@
     },
     {
       "word": "kinguila",
+      "syllables": "kin-gui-la",
       "means": ["cambista"],
       "author": "Freddy Danilo"
     },
     {
       "word": "marimbondo",
+      "syllables": "ma-rim-bon-do",
       "means": ["membro corrupto do governo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mil",
+      "syllables": "mil",
       "means": ["Muito"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Debanho",
+      "syllables": "de-ba-nho",
       "means": ["Quarto de banho, wc, casa de banho"],
       "author": "Freddy Danilo"
     },
     {
-      "word": "Pia",
+      "word": "Pi-a",
+      "syllables": "pia",
       "means": ["Sanita, privada"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Raspagem",
+      "syllables": "ras-pa-gem",
       "means": ["Remover gravidez"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Pungo",
+      "syllables": "pun-go",
       "means": ["Masturbação masculina, punheta"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Caso",
+      "syllables": "ca-so",
       "means": ["Exercício"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kuzú",
+      "syllables": "ku-zú",
       "means": ["Cadeia, prisão, beksi"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cabular",
+      "syllables": "ca-bu-lar",
       "means": ["Copiar, fazer cola na prova"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Lembido",
+      "syllables": "lem-bi-do",
       "means": ["Alguém mal falado", "Descoberto"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kassumuna",
+      "syllables": "kas-su-mu-na",
       "means": ["Formiga grande"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Xuxar",
+      "syllables": "xu-xar",
       "means": ["Excluir alguém"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Muxima",
+      "syllables": "mu-xi-ma",
       "means": ["Coração"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tchuna",
+      "syllables": "tchu-na",
       "means": ["Calção curto"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Nzambi",
+      "syllables": "nzam-bi",
       "means": ["Deus, Ngana"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Ngana",
+      "syllables": "nga-na",
       "means": ["Deus, Nzambi"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Rafeiro",
+      "syllables": "ra-fei-ro",
       "means": [
         "Cão de rua",
         "Pessoa arruaceira",
@@ -732,6 +830,7 @@
     },
     {
       "word": "Fodido",
+      "syllables": "fo-di-do",
       "means": ["Pessoa admirável", "Alguém em maus lençóis", "Lixado"],
       "author": "Freddy Danilo",
       "examples": [
@@ -747,10 +846,12 @@
           "withKey": "Fodido, o Kota bem mal no bairro, que manda em todas placas.",
           "withoutKey": "Rico/Mais velho/, o Kota bem mal no bairro, que manda em todas placas."
         }
-      ]
+      ],
+      "isSensitive": true
     },
     {
       "word": "Lixado",
+      "syllables": "li-xa-do",
       "means": ["Alguém em maus lençóis", "Fodido"],
       "author": "Freddy Danilo",
       "examples": [
@@ -758,62 +859,74 @@
           "withKey": "Reprovei, estou lixado.",
           "withoutKey": "Reprovei, estou em maus lençóis."
         }
-      ]
+      ],
+      "isSensitive": true
     },
     {
       "word": "Chumbar",
+      "syllables": "chum-bar",
       "means": ["Reprovar", "Soldar", "Tratar cáries"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Manguitar",
+      "syllables": "man-gui-tar",
       "means": ["Malhar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Manguito",
+      "syllables": "man-gui-to",
       "means": ["Halteres"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Peso",
+      "syllables": "pe-so",
       "means": ["Comida, kino, piteu"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Piteu",
+      "syllables": "pi-teu",
       "means": ["Comida, kino, peso"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pesar",
+      "syllables": "pe-sar",
       "means": ["Comer, kinar, pitar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Chumbo",
+      "syllables": "chum-bo",
       "means": ["Disparo, tiro", "Pesado, duro, rijo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "matabicho",
+      "syllables": "ma-ta-bi-cho",
       "means": ["café da manhã, pequeno almoço"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Matako",
+      "syllables": "ma-ta-ko",
       "means": ["Vagina, orgão sexual femenino, cona, xuxuta, xobota, choco"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Xuxuta",
+      "syllables": "xu-xu-ta",
       "means": ["Vagina, orgão sexual femenino, xobota, cona, matako, choco"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Baga",
+      "syllables": "ba-ga",
       "means": [
         "Pénis, orgão sexual masculino, pipito, piloló, piça, pila, kilonga"
       ],
@@ -822,59 +935,70 @@
     },
     {
       "word": "Bagar",
+      "syllables": "ba-gar",
       "means": ["Colocar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Coloca",
+      "syllables": "co-lo-car",
       "means": ["Posição sexual"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bangão",
+      "syllables": "ban-gão",
       "means": ["Vaidoso"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Boda",
+      "syllables": "bo-da",
       "means": ["Festa"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Boyado",
+      "syllables": "bo-ya-do",
       "means": ["Bêbado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pacotes",
+      "syllables": "pa-co-tes",
       "means": ["Matabela, rabo, bunda, bumbum, nádegas, peitos, seios, xuxa"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Sair do armário",
+      "syllables": "sa-ir do ar-má-rio",
       "means": ["Assumir ser gay pela primeira vez"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Amarelar",
+      "syllables": "a-ma-le-rar",
       "means": ["Vacilar, mayar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Feijão",
+      "syllables": "fei-jão",
       "means": ["Clítores"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Rede",
+      "syllables": "re-de",
       "means": ["Sinal do telefone"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Arrebentar",
+      "syllables": "ar-re-ben-tar",
       "means": [
         "Rebentar",
         "Estragar",
@@ -885,47 +1009,56 @@
     },
     {
       "word": "Descascar",
+      "syllables": "des-car-car",
       "means": ["Cascar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Desgastar",
+      "syllables": "des-gas-tar",
       "means": ["Gastar, lixar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Descair",
+      "syllables": "des-ca-ir",
       "means": ["Descer"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pedido",
+      "syllables": "pe-di-do",
       "means": ["Casamento Tradicional"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Borno",
+      "syllables": "bor-no",
       "means": ["Soco"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Lambreta",
+      "syllables": "lam-bre-ta",
       "means": ["Chapada, galheta, mbaia"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Sapar",
+      "syllables": "sa-par",
       "means": ["Ir embora, ir"],
       "author": "Freddy Danilo"
     },
 
     {
       "word": "Nené",
+      "syllables": "ne-né",
       "means": ["Bebé"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Matabela",
+      "syllables": "ma-ta-be-la",
       "means": [
         "Órgãos sexuais feminino, rabo, cona, bunda, xobota, xuxuta, xuxa"
       ],
@@ -934,84 +1067,110 @@
     },
     {
       "word": "Cabaz",
+      "syllables": "ca-baz",
       "means": ["Cesta básica ou cesta de natal"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Calhar",
+      "syllables": "ca-lhar",
       "means": ["Ao acaso"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cabrité",
+      "syllables": "ca-bri-té",
       "means": ["Grelhado de cabrito feito"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kalundu",
+      "syllables": "ka-lun-du",
       "means": ["Espiríto"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Caxico",
+      "syllables": "ca-xi-co",
       "means": ["Criado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pong",
+      "syllables": "pong",
       "means": ["Estilo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Compincha",
+      "syllables": "com-pin-cha",
       "means": ["Cúmplice"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Curibota",
+      "syllables": "cu-ri-bo-ta",
       "means": ["Fofoqueiro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Dar cabo",
+      "syllables": "dar ca-bo",
       "means": ["Destruir, estragar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Dipanda",
+      "syllables": "di-pan-da",
       "means": ["Independência"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Fardo",
+      "syllables": "far-do",
       "means": ["Roupas das feiras"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Esquadra",
+      "syllables": "es-qua-dra",
       "means": ["Delegacia policial"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Fezada",
+      "syllables": "fe-za-da",
       "means": ["Sorte, cazola"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Fuba",
+      "syllables": "fu-ba",
       "means": ["Farinha de milho", "Farinha de mandioca"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Gigoló",
+      "syllables": "gi-go-ló",
       "means": ["Garoto de programa"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
-    { "word": "Nelay", "means": ["Chinelas"], "author": "Freddy Danilo" },
-    { "word": "Gelado", "means": ["Sorvete"], "author": "Freddy Danilo" },
+    {
+      "word": "Nelay",
+      "syllables": "ne-lay",
+      "means": ["Chinelas"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Gelado",
+      "syllables": "ge-la-do",
+      "means": ["Sorvete"],
+      "author": "Freddy Danilo"
+    },
     {
       "word": "gelo",
+      "syllables": "ge-lo",
       "means": [
         "Hit, benga, sucesso, pedrada",
         "bom, bem, boa",
@@ -1022,37 +1181,68 @@
     },
     {
       "word": "Gelar",
+      "syllables": "ge-lar",
       "means": ["Beber álcool, nhanhar, torrar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Divisão",
+      "syllables": "di-vi-são",
       "means": ["Músculo definido"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Chupangui",
+      "syllables": "chu-pan-gui",
       "means": ["Menino de rua, mendigo"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Katujão",
+      "syllables": "ka-tu-jão",
       "means": ["Bebida fermentada em grande quantia"],
       "author": "Freddy Danilo"
     },
-    { "word": "Bica", "means": ["Ponta do pé"], "author": "Freddy Danilo" },
-    { "word": "Pilo", "means": ["Um"], "author": "Freddy Danilo" },
-    { "word": "Duki", "means": ["Dois"], "author": "Freddy Danilo" },
-    { "word": "Terno", "means": ["Três"], "author": "Freddy Danilo" },
-    { "word": "Kina", "means": ["Cinco"], "author": "Freddy Danilo" },
+    {
+      "word": "Bica",
+      "syllables": "bi-ca",
+      "means": ["Ponta do pé"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Pilo",
+      "syllables": "pi-lo",
+      "means": ["Um"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Duki",
+      "syllables": "du-ki",
+      "means": ["Dois"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Terno",
+      "syllables": "ter-no",
+      "means": ["Três"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Kina",
+      "syllables": "ki-na",
+      "means": ["Cinco"],
+      "author": "Freddy Danilo"
+    },
     {
       "word": "Skidilson",
+      "syllables": "ski-dil-son",
       "means": ["Coisa, mambo, kit"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Penale",
+      "syllables": "pe-na-le",
       "means": [
         "cidade, vila, bandula, banda, diministria, bairro, gueto, guetão"
       ],
@@ -1060,225 +1250,274 @@
     },
     {
       "word": "Picolé",
+      "syllables": "pi-co-lé",
       "means": ["Sorvete com palito"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Gajo",
+      "syllables": "ga-jo",
       "means": ["Rapaz"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Jikulumessu",
+      "syllables": "ji-ku-lu-mes-su",
       "means": ["Abrir os olhos", "Ficar atento"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Madié",
+      "syllables": "ma-di-é",
       "means": ["Rapaz"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mangonheiro",
+      "syllables": "man-go-nhei-ro",
       "means": ["Preguiçoso"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mangonhar",
+      "syllables": "man-go-nhar",
       "means": ["Preguiçoso"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Nabo",
+      "syllables": "na-bo",
       "means": ["Estúpido, desastrado, boelo, sem jeito, desajeitado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Panca",
+      "syllables": "pan-ca",
       "means": ["Atração por alguém", "Uma puxada fumando liamba"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Partir o braço",
+      "syllables": "par-tir o bra-ço",
       "means": ["Extorquir, tirar vantagem, chular"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Chular",
+      "syllables": "chu-lar",
       "means": ["Extorquir, tirar vantagem, partir o braço"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Chulo",
+      "syllables": "chu-lo",
       "means": ["Garoto de programa"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Pula",
+      "syllables": "pu-la",
       "means": ["Branco"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kilombo",
+      "syllables": "ki-lom-bo",
       "means": ["Albino"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Kitaba",
+      "syllables": "ki-ta-ba",
       "means": ["Pasta de jinguba/amendoim"],
       "author": "Freddy Danilo"
     },
-    { "word": "Sumo", "means": ["Suco"], "author": "Freddy Danilo" },
+    {
+      "word": "Sumo",
+      "syllables": "su-mo",
+      "means": ["Suco"],
+      "author": "Freddy Danilo"
+    },
     {
       "word": "Salo",
+      "syllables": "sa-lo",
       "means": ["Trabalho, emprego, worki"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Worki",
+      "syllables": "wor-ki",
       "means": ["Trabalho, emprego, salo"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Work."
     },
     {
       "word": "Tuga",
+      "syllables": "tu-ga",
       "means": ["Portugal", "Natural de Portugal"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Zuca",
+      "syllables": "zu-ca",
       "means": ["Natural do Brasil"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bibi",
+      "syllables": "bi-bi",
       "means": ["Camisola, camisa"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Langa",
+      "syllables": "lan-ga",
       "isSensitive": true,
       "means": ["Natural do Congo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mamadu",
+      "syllables": "ma-ma-du",
       "isSensitive": true,
       "means": ["Natural do Mali ou Senegal"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Catinga",
+      "syllables": "ca-tin-ga",
       "means": ["Cheiro ruim nas axilas/sovaco"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Sovaco",
+      "syllables": "so-va-co",
       "means": ["Axilas"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Caçula",
+      "syllables": "ca-çu-la",
       "means": ["Filho mais novo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cambuta",
+      "syllables": "cam-bu-ta",
       "means": ["Pessoa baixa, baixinha, baixinho"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Djopilangá",
+      "syllables": "djo-pi-lan-gá",
       "means": ["Pessoa alta"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kimbanda",
+      "syllables": "kim-ban-da",
       "means": ["Feitiçeiro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Muzumbo",
+      "syllables": "mu-zum-bo",
       "means": ["Boca"],
       "author": "Freddy Danilo",
       "description": "Muitas das vezes usada para se referenciar a pessoas com boca grande."
     },
     {
       "word": "Fobado",
+      "syllables": "fo-ba-do",
       "means": ["Com fome"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Aiué",
+      "syllables": "ai-u-é",
       "means": ["Expressão de dor ou aflição", "Momento de tristeza"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tezo",
+      "syllables": "te-zo",
       "means": ["Excitado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Aldrabar",
+      "syllables": "al-dra-bar",
       "means": ["Enganar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cambaio",
+      "syllables": "cam-bai-o",
       "means": ["Pessoa com pernas tortas"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Bombó molhou",
+      "syllables": "bom-bó mo-lhou",
       "means": ["Deu errado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bafocar",
+      "syllables": "ba-fo-car",
       "means": ["Esmagar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bluza",
+      "syllables": "blu-za",
       "means": ["Camisola feminina, camisa feminina"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Barriguinha",
+      "syllables": "bar-ri-gui-nha",
       "means": ["Camisola curta, camisa curta, t-shirt curta"],
       "author": "Freddy Danilo",
       "description": "Para homens é quado a t-shirt já não serve e a barriga fica à mostra."
     },
     {
       "word": "Cutar",
+      "syllables": "cu-tar",
       "means": ["T-shirt que ficou justa"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mbila",
+      "syllables": "mbi-la",
       "means": ["Camisola, camisa, t-shirt, bibi, bibeira"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Boléia",
+      "syllables": "bo-léi-a",
       "means": ["Carona"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Confartador",
+      "syllables": "con-far-ta-dor",
       "means": ["Alguém que falta respeito"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Yabará",
+      "syllables": "ya-ba-rá",
       "isSensitive": true,
       "means": ["Garota de programa, prostituta, puta"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Puta",
+      "syllables": "pu-ta",
       "isSensitive": true,
       "means": [
         "Garota de programa, prostituta, yabará, zaranza, habilidosa, vampira, voadora"
@@ -1287,6 +1526,7 @@
     },
     {
       "word": "Habilidosa",
+      "syllables": "ha-bi-li-do-sa",
       "isSensitive": true,
       "means": [
         "Garota de programa, prostituta, yabará, zaranza, vampira, voadora, puta"
@@ -1295,22 +1535,26 @@
     },
     {
       "word": "Minete",
+      "syllables": "mi-ne-te",
       "isSensitive": true,
       "means": ["Chupar vágina"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pitiscar",
+      "syllables": "pi-tis-car",
       "means": ["Comer pouco", "Provar uma comida"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kanibal",
+      "syllables": "ka-ni-bal",
       "means": ["Ciente", "Gatuno", "Gangsta", "Badjabu", "Pertubado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bobó",
+      "syllables": "bo-bó",
       "isSensitive": true,
       "means": ["Chupar pénis"],
       "author": "Freddy Danilo",
@@ -1318,18 +1562,21 @@
     },
     {
       "word": "Broche",
+      "syllables": "bro-che",
       "isSensitive": true,
       "means": ["Chupar pénis"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cunete",
+      "syllables": "cu-ne-te",
       "isSensitive": true,
       "means": ["Chupar o ânus"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Jolar",
+      "syllables": "jo-lar",
       "isSensitive": true,
       "means": [
         "Atirar com elástico",
@@ -1340,18 +1587,21 @@
     },
     {
       "word": "Gera",
+      "syllables": "ge-ra",
       "isSensitive": true,
       "means": ["Muitos homens fazendo sexo com uma mulher, comboio, orgia"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Comboio",
+      "syllables": "com-boi-o",
       "isSensitive": true,
       "means": ["Muitos homens fazendo sexo com uma mulher, gera, orgia"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Geraldo",
+      "syllables": "ge-ral-do",
       "isSensitive": true,
       "means": ["Muitos homens fazendo sexo com uma mulher, orgia"],
       "author": "Freddy Danilo",
@@ -1359,225 +1609,269 @@
     },
     {
       "word": "Xaxar",
+      "syllables": "xa-xar",
       "means": ["Conquistar, paquerar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Xaxo",
+      "syllables": "xa-xo",
       "means": ["Papo, dicas para conquistar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kafoia",
+      "syllables": "ka-fo-i-a",
       "means": ["Invesojo, reira"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Reira",
+      "syllables": "rei-ra",
       "means": ["Invesojo, odiador, que não presta, falso"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Hater"
     },
     {
       "word": "Vuzar",
+      "syllables": "vu-zar",
       "means": ["Fazer às pressas"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Buja",
+      "syllables": "bu-ja",
       "means": ["Pénis, orgão sexual masculino, pila, baga, kilonga, piça"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Turrum",
+      "syllables": "tur-rum",
       "means": ["Motorizada"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Sebem",
+      "syllables": "se-bem",
       "means": ["Estar bem"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Zombar",
+      "syllables": "zom-bar",
       "means": ["Abusar, brincar com a cara de alguém"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Punheta",
+      "syllables": "pu-nhe-ta",
       "means": ["Masturbação masculina, pungo"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Truta",
+      "syllables": "tru-ta",
       "means": ["Inteligente"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tropunkuna",
+      "syllables": "tro-pun-ku-na",
       "means": ["Grupo de amigos"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tramancar",
+      "syllables": "tra-man-car",
       "means": ["Assaltar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Totolar",
+      "syllables": "to-to-lar",
       "means": ["Ficar com o dedo preso na dobradiça da porta"],
       "author": "Freddy Danilo"
     },
     {
       "word": "De ketchup",
+      "syllables": "de ketch-up",
       "means": ["Mulher de período, mulher de TPM"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Vender vinho",
+      "syllables": "ven-der vi-nho",
       "means": ["Mulher de período, mulher de TPM"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pikete",
+      "syllables": "pi-ke-te",
       "means": ["Controlar", "Ficar atento", "Ficar em pé"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Plantão",
+      "syllables": "plan-tão",
       "means": ["Ficar a controlar", "Ficar atento", "Pikete"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Teketar",
+      "syllables": "te-ke-tar",
       "means": ["Tremer"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Medinho",
+      "syllables": "me-di-nho",
       "means": ["Meno"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tejo",
+      "syllables": "te-jo",
       "means": ["Burro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Sussa",
+      "syllables": "sus-sa",
       "means": ["Mijar, urinar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Rochar",
+      "syllables": "ro-char",
       "means": ["Falhar, decepcionar, não atingir os objetivo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Raço",
+      "syllables": "ra-ço",
       "means": ["Negócio"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Raias",
+      "syllables": "rai-as",
       "means": ["Óculos de sol"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pitar",
+      "syllables": "pi-tar",
       "means": ["Comer, kinar, papar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Fion",
+      "syllables": "fi-on",
       "means": ["Nho, conversa fiada"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Patar",
+      "syllables": "pa-tar",
       "means": ["Entrar num evento sem autorização"],
       "author": "Freddy Danilo",
       "description": "Em geral acontece em festas."
     },
     {
       "word": "Paiar",
+      "syllables": "pai-ar",
       "means": ["Vender"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Nguirra",
+      "syllables": "nguir-ra",
       "means": ["Pouco"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Nhanhar",
+      "syllables": "nha-nhar",
       "means": ["Beber álcool, gelar, torrar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Nhanhado",
+      "syllables": "nha-nha-do",
       "means": ["Bêbado, embriagado, dado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Ngimbola",
+      "syllables": "nguim-bo-la",
       "means": ["Pessoa com nuca grande"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Ngimbo",
+      "syllables": "nguim-bo",
       "means": ["Nuca"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Nganza",
+      "syllables": "ngan-za",
       "means": ["Droga"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Nduta",
+      "syllables": "ndu-ta",
       "means": ["Motorista"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Naite",
+      "syllables": "nai-te",
       "means": ["Cigarro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mirmã",
+      "syllables": "mir-mã",
       "means": ["Minha irmã"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Broto",
+      "syllables": "bro-to",
       "means": ["Bonito", "Gostoso"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Broca",
+      "syllables": "bro-ca",
       "means": ["Bonita", "Gostosa"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mimo",
+      "syllables": "mi-mo",
       "means": ["Carinho", "Gostosa"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Micheiro",
+      "syllables": "mi-chei-ro",
       "means": ["Intermediário", "Homem que vive de pequenos trabalhos"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Biscateiro",
+      "syllables": "bis-ca-tei-ro",
       "means": ["Homem que vive de pequenos trabalhos"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Roboteiro",
+      "syllables": "ro-bo-tei-ro",
       "means": [
         "Quem faz pequenos serviços nas praças/bairros, bagageiro, kandja"
       ],
@@ -1585,103 +1879,123 @@
     },
     {
       "word": "Mbaco",
+      "syllables": "mba-co",
       "means": ["Que não faz filho, estéril"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mormão",
+      "syllables": "mor-mão",
       "means": ["Meu irmão"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mulumba",
+      "syllables": "mu-lum-ba",
       "means": ["Inflamação", "Relevo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Nuceque",
+      "syllables": "nu-ce-que",
       "means": ["Desculpa desfarrapada"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Rabar",
+      "syllables": "ra-bar",
       "means": ["Ralhar", "Reclamar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Remar",
+      "syllables": "re-mar",
       "means": ["Movimento feito no sexo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mbaia",
+      "syllables": "mba-i-a",
       "means": ["Chapada, galheta", "Ultrapassagem na rodovia"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mayar",
+      "syllables": "ma-yar",
       "means": ["Vacilar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tuji",
+      "syllables": "tu-ji",
       "means": ["Merda"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Manguitar",
+      "syllables": "man-gui-tar",
       "means": ["Treinar musculação"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Dê braço",
+      "syllables": "dê bra-ço",
       "means": ["Flexão"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Guda",
+      "syllables": "gu-da",
       "means": ["Grande"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Sardão",
+      "syllables": "sar-dão",
       "means": ["Burro, buluzento"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Fogosa",
+      "syllables": "fo-go-sa",
       "means": ["Viciada em sexo", "Mulher gostosa, vitaminada, rabuda"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Malembe",
+      "syllables": "ma-lem-be",
       "means": ["Devagar", "Vai com calma"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Wafu",
+      "syllables": "wa-fu",
       "means": ["Morreu"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Dibinguilé",
+      "syllables": "di-bin-gui-lé",
       "means": ["Óbito, funeral"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Wassa",
+      "syllables": "was-sa",
       "means": ["Não me tocou", "Não me afeta"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Da bonita",
+      "syllables": "da bo-ni-ta",
       "means": ["Bem, bom, cuia"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pula pula",
+      "syllables": "pu-la pu-la",
       "means": [
         "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça, pipito"
       ],
@@ -1690,6 +2004,7 @@
     },
     {
       "word": "Tutu",
+      "syllables": "tu-tu",
       "means": [
         "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça, pipito",
         "Feio"
@@ -1699,6 +2014,7 @@
     },
     {
       "word": "Mikate",
+      "syllables": "mi-ka-te",
       "means": [
         "Bolinho, bolo pequeno que parece bola de berlim",
         "Kafriki, mata leão"
@@ -1707,19 +2023,32 @@
     },
     {
       "word": "Coisinho",
+      "syllables": "coi-si-nho",
       "means": ["Alguém que não sabes o nome, fulano, cicrano, zé"],
       "author": "Freddy Danilo"
     },
-    { "word": "Bulukutu", "means": ["Chá"], "author": "Freddy Danilo" },
-    { "word": "Biba", "means": ["Irritante"], "author": "Freddy Danilo" },
+    {
+      "word": "Bulukutu",
+      "syllables": "bu-lu-ku-tu",
+      "means": ["Chá"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Biba",
+      "syllables": "bi-ba",
+      "means": ["Irritante"],
+      "author": "Alessandro de Almeida"
+    },
     {
       "word": "Babi",
+      "syllables": "ba-bi",
       "means": ["Dinheiro"],
       "author": "Freddy Danilo",
       "description": "Em geral se refere a casa dos 1000, 7babi - 7 mil kwanzas."
     },
     {
       "word": "Pipito",
+      "syllables": "pi-pi-to",
       "means": [
         "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça"
       ],
@@ -1728,121 +2057,154 @@
     },
     {
       "word": "Latona",
-      "means": ["Mulher de pele clara"],
+      "syllables": "la-to-na",
+      "means": ["Mulher de pele clara, mulata"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Laton",
+      "syllables": "la-ton",
       "means": ["Homem de pele clara"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mulata",
-      "means": ["Mulher de pele clara"],
+      "syllables": "mu-la-ta",
+      "means": ["Mulher de pele clara, lapapa"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Sereia",
+      "syllables": "se-rei-a",
       "means": ["Pessoa com cabeça grande"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kamabwin",
+      "syllables": "ka-ma-bwin",
       "means": ["Pessoa sem dente"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kubar",
+      "syllables": "ku-bar",
       "means": ["Morrer, dar o caldo, entregar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Entregar",
+      "syllables": "en-tre-gar",
       "means": ["Morrer, dar o caldo, kubar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Dar o caldo",
+      "syllables": "dar o cal-do",
       "means": ["Morrer, kubar"],
+      "author": "Alessandro de Almeida"
+    },
+    {
+      "word": "kunga",
+      "syllables": "kun-ga",
+      "means": ["Castigo"],
       "author": "Freddy Danilo"
     },
-    { "word": "kunga", "means": ["Castigo"], "author": "Freddy Danilo" },
-    { "word": "kunanga", "means": ["Desempregado"], "author": "Freddy Danilo" },
     {
-      "word": "kuarra",
+      "word": "kunanga",
+      "syllables": "ku-nan-ga",
+      "means": ["Desempregado"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kwarra",
+      "syllables": "kwar-ra",
       "means": ["Prostituta, puta, garota de programa"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Koxito",
+      "syllables": "ko-xi-to",
       "means": ["Muito pouco, beka"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kilí",
+      "syllables": "ki-lí",
       "means": ["Cliente"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kimbo",
+      "syllables": "kim-bo",
       "means": ["Zona Rural"],
       "author": "Freddy Danilo"
     },
     {
       "word": "kenga",
+      "syllables": "ken-ga",
       "means": ["Prostituta, puta, garota de programa"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Jibar",
+      "syllables": "ji-bar",
       "means": ["Dar com força"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Neré",
+      "syllables": "ne-ré",
       "means": ["Energia"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Inuvé",
+      "syllables": "i-nu-vé",
       "means": ["Está bem"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Intrujão",
+      "syllables": "in-tru-jão",
       "means": ["Mentiroso, aldrabão"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Batata",
+      "syllables": "ba-ta-ta",
       "means": ["Bícepes"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Grife",
+      "syllables": "gri-fe",
       "means": ["Roupa"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Chipala",
+      "syllables": "chi-pa-la",
       "means": ["Cabeça"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Djigubili",
+      "syllables": "dji-gu-bi-li",
       "means": ["Mendigo", "Pessoa que pede muito"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Xobota",
+      "syllables": "xo-bo-ta",
       "means": ["Vagina, xuxuta, cona, choco, orgão sexual femenino"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Bucha",
+      "syllables": "bu-cha",
       "means": [
         "Pão, breda",
         "Perna, coxa grossa",
@@ -1853,16 +2215,19 @@
     },
     {
       "word": "Rei lobo",
+      "syllables": "rei lo-bo",
       "means": ["Homem que faz muito agachamento, lobaksi"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Lobaksi",
+      "syllables": "lo-ba-ksi",
       "means": ["Homem que faz muito agachamento, rei lobo"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Choco",
+      "syllables": "cho-co",
       "means": [
         "Vagina, xuxuta, cona, orgão sexual femenino, xobota",
         "Mulher com bunda grande, gostosa, vitaminada",
@@ -1873,17 +2238,20 @@
     },
     {
       "word": "Xobotice",
+      "syllables": "xo-bo-ti-ce",
       "means": ["Falta de respeito", "Ousadia"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Kadia",
+      "syllables": "ka-dia",
       "means": ["Pessoa à toa"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kandja",
+      "syllables": "kan-dja",
       "means": [
         "Lavador de carros",
         "Quem faz o serviço de acarretar/cartar água"
@@ -1892,248 +2260,340 @@
     },
     {
       "word": "kapanga",
+      "syllables": "ka-pan-ga",
       "means": ["Guarda costas"],
       "author": "Freddy Danilo"
     },
     {
       "word": "cagar",
+      "syllables": "ca-gar",
       "means": ["Defecar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bumbar",
+      "syllables": "bum-bar",
       "means": ["Trabalhar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Xuxuado",
+      "syllables": "xu-xu-a-do",
       "means": ["Colã que marca a cona/rabo/vagina"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Biolo",
+      "syllables": "bi-o-lo",
       "means": ["Negócio, bizno"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Betume",
+      "syllables": "be-tu-me",
       "means": ["Maquilhagem"],
       "author": "Freddy Danilo",
       "description": "Geralmente usada para se referir ao excesso de maquilhagem."
     },
     {
       "word": "Bidon",
+      "syllables": "bi-don",
       "means": ["Garrafa de plástico"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Benga",
+      "syllables": "ben-ga",
       "means": ["Bom", "Sucesso", "Música famosa"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bebucho",
+      "syllables": "be-bu-cho",
       "means": ["Gordo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Finingó",
-      "means": ["Magro"],
+      "syllables": "fi-nin-gó",
+      "means": ["Magro, fininho"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Fininho",
-      "means": ["Magro"],
+      "syllables": "fi-ni-nho",
+      "means": ["Magro, finingó"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Auá",
+      "syllables": "a-uá",
       "means": ["Caramba"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Lume",
+      "syllables": "lu-me",
       "means": ["Isqueiro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bifar",
+      "syllables": "bi-far",
       "means": ["Abusar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bondar",
+      "syllables": "bon-dar",
       "means": ["Matar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Buluzento",
+      "syllables": "bu-lu-zen-to",
       "means": ["Burro", "Bobo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Gilson",
+      "syllables": "gil-son",
       "means": ["Burro", "À toa", "Mal feito"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Balar",
+      "syllables": "ba-lar",
       "means": ["Lutar"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Cair de mota",
+      "syllables": "ca-ir de mo-ta",
       "means": ["Apanhar VIH"],
       "author": "Alessandro de Almeida",
       "isSensitive": true
     },
     {
       "word": "Panó",
+      "syllables": "pa-nó",
       "means": ["Pornografia, porno, pocoyo, makuku"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Bluetooth",
+      "syllables": "blue-tooth",
       "means": ["Caixa de som/coluna sem fios"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Makuku",
+      "syllables": "ma-ku-ku",
       "means": ["Pornografia, porno, pocoyo, panó"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Pocoyo",
+      "syllables": "po-co-yo",
       "means": ["Pornografia, porno, panó, makuku"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Cabulo",
+      "syllables": "ca-bu-lo",
       "means": ["Pessoa com orelha feia/pequena"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Skimini",
+      "syllables": "ski-mi-ni",
       "means": ["Inimizade"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Draivar",
+      "syllables": "drai-var",
       "means": ["Conduzir"],
       "author": "Freddy Danilo",
       "description": "Tem origem do verbo em inglês 'To drive'"
     },
     {
       "word": "Guiar",
+      "syllables": "gui-ar",
       "means": ["Andar de bicicleta"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Salaboatar",
+      "syllables": "sa-la-bo-a-tar",
       "means": ["Falar à toa"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bukar",
+      "syllables": "bu-kar",
       "means": ["Estudar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Ladjum",
+      "syllables": "la-djum",
       "means": ["Dentro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Buki",
+      "syllables": "bu-ki",
       "means": ["Estudos", "Bloco"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Buloko",
+      "syllables": "bu-lo-ko",
       "means": ["Bloco, buki", "Sucesso"],
       "author": "Freddy Danilo"
     },
-    { "word": "Facada", "means": ["Apunhalado"], "author": "Freddy Danilo" },
+    {
+      "word": "Facada",
+      "syllables": "fa-ca-da",
+      "means": ["Apunhalado"],
+      "author": "Freddy Danilo"
+    },
     {
       "word": "Pedrada",
+      "syllables": "pe-dra-da",
       "means": ["Hit, benga, sucesso, gelo"],
       "author": "Freddy Danilo"
     },
-    { "word": "Bega", "means": ["Hambúrguer"], "author": "Freddy Danilo" },
+    {
+      "word": "Bega",
+      "syllables": "ba-ga",
+      "means": ["Hambúrguer"],
+      "author": "Freddy Danilo"
+    },
     {
       "word": "Trochuda",
+      "syllables": "tro-chu-da",
       "means": ["Mulher gostosa, vitaminada, rabuda"],
       "author": "Freddy Danilo"
     },
-    { "word": "Uni", "means": ["Universidade"], "author": "Freddy Danilo" },
-    { "word": "Sculão", "means": ["Escola"], "author": "Freddy Danilo" },
     {
-      "word": "Sulão",
-      "means": ["Escola", "Praia do mussulo"],
+      "word": "Uni",
+      "syllables": "u-ni",
+      "means": ["Universidade"],
       "author": "Freddy Danilo"
     },
-    { "word": "Susu", "means": ["Escola"], "author": "Freddy Danilo" },
-    { "word": "Ngulo", "means": ["Porco"], "author": "Freddy Danilo" },
-    { "word": "Nguto", "means": ["Cheiro"], "author": "Freddy Danilo" },
-    { "word": "Ngutar", "means": ["Cheirar mal"], "author": "Freddy Danilo" },
+    {
+      "word": "Sculão",
+      "syllables": "scu-lão",
+      "means": ["Escola"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Sulão",
+      "syllables": "su-lão",
+      "means": ["Escola", "Praia do Mussulo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Susu",
+      "syllables": "su-su",
+      "means": ["Escola"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Ngulo",
+      "syllables": "ngu-lo",
+      "means": ["Porco"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Nguto",
+      "syllables": "ngu-to",
+      "means": ["Cheiro"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Ngutar",
+      "syllables": "ngu-tar",
+      "means": ["Cheirar mal"],
+      "author": "Freddy Danilo"
+    },
     {
       "word": "Balo",
+      "syllables": "ba-lo",
       "means": ["Luta, conflito"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Toloba",
+      "syllables": "to-lo-ba",
       "means": ["Prostituta, puta, garota de programa, yabará, sucupira"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Diboba",
+      "syllables": "di-bo-ba",
       "means": ["Homem mascarado"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Buni",
+      "syllables": "bu-ni",
       "means": ["Telefone, smartphone, buba"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Skwata",
+      "syllables": "skwa-ta",
       "means": ["Mandar um cão morder alguém"],
+      "author": "Freddy Danilo",
+      "description": "A palavra skwata é orianda da língua Umbundu e significa agarrar/dar corrida/atacar."
+    },
+    {
+      "word": "Mwá",
+      "syllables": "mwá",
+      "means": ["Beijo"],
       "author": "Freddy Danilo"
     },
-    { "word": "Mwá", "means": ["Beijo"], "author": "Freddy Danilo" },
     {
       "word": "Cimeira",
+      "syllables": "ci-mei-ra",
       "means": ["Bairro bom", "Cidade"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Baxeira",
+      "syllables": "ba-xei-ra",
       "means": ["Bairro ruim", "periferia"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Catorze Quinze",
+      "syllables": "ca-tor-ze quin-ze",
       "means": ["Aleijada", "Deficiente"],
       "author": "Alessandro de Almeida",
       "isSensitive": true
     },
     {
       "word": "Ciente",
+      "syllables": "ci-en-te",
       "means": ["Gatuno", "Gangsta", "Badjabu", "Pertubado"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Badjabu",
+      "syllables": "ba-dja-bu",
       "means": ["Gatuno", "Gangsta", "Ciente", "Pertubado"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Pertubado",
+      "syllables": "per-tu-ba-do",
       "means": [
         "Gatuno",
         "Gangsta",
@@ -2146,62 +2606,75 @@
     },
     {
       "word": "Aprumar",
+      "syllables": "a-pru-mar",
       "means": ["Vestir bem"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Aleijada",
+      "syllables": "a-lei-ja-da",
       "means": ["Catorze Quinze", "Deficiente"],
       "author": "Alessandro de Almeida",
       "isSensitive": true
     },
     {
       "word": "Jacaré",
+      "syllables": "ja-ca-ré",
       "means": ["Mulherengo", "Que namora muito", "Faz muito sexo"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "isSensitive": true
     },
     {
       "word": "Quedzé",
+      "syllables": "que-dzé",
       "means": ["Isto é"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Borla",
+      "syllables": "bor-la",
       "means": ["Grátis", "Livre"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cuyuyu",
+      "syllables": "cu-yu-yu",
       "means": ["Muito bom"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mindaje",
+      "syllables": "min-da-je",
       "means": ["Paturrilha"],
       "author": "Freddy Danilo"
     },
     {
       "word": "jardada",
+      "syllables": "jar-da-da",
       "means": ["Mulher de bunda grande, obtida com procedimentos estéticos"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kambwá",
+      "syllables": "kam-bwá",
       "means": ["Cão, cachorro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "kibuto",
+      "syllables": "ki-bu-to",
       "means": ["Muito"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Catanar",
-      "means": ["Diminuir a idade"],
+      "syllables": "ca-ta-nar",
+      "means": ["Diminuir a idade", "Falhar um chute na bola"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kit",
+      "syllables": "kit",
       "means": [
         "Mulher que fica com qualquer um",
         "Namorada não oficial",
@@ -2213,6 +2686,7 @@
     },
     {
       "word": "Kixikila",
+      "syllables": "ki-xi-ki-la",
       "means": [
         "Espécie de crediário feito em grupo, onde mensalmente um membro do grupo é beneficiado, crédito em grupo"
       ],
@@ -2220,6 +2694,7 @@
     },
     {
       "word": "Kupapata",
+      "syllables": "ku-pa-pa-ta",
       "means": [
         "Moto com carroceria",
         "Moto de duas rodas que faz serviço de táxi"
@@ -2229,26 +2704,31 @@
     },
     {
       "word": "Lábia",
+      "syllables": "lá-bia",
       "means": ["Conversa fiada"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mulato",
+      "syllables": "mu-la-to",
       "means": ["Homem de pele clara"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mayuya",
+      "syllables": "ma-yu-ya",
       "means": ["Coisa não de origem, falso", "Coisa que não presta"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Xuxu",
+      "syllables": "xu-xu",
       "means": ["Mulher próxima"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Agarrado",
+      "syllables": "a-ga-rra-do",
       "means": [
         "Alguém que não gosta de colaborar",
         "Mão de vaca",
@@ -2258,42 +2738,51 @@
     },
     {
       "word": "Lisa",
+      "syllables": "li-sa",
       "means": ["Lisboa"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Magala",
+      "syllables": "ma-ga-la",
       "means": ["Polícia", "Invesojo, odiador, que não presta, falso"],
       "author": "Rubem Manuel"
     },
     {
       "word": "Xinguilar",
+      "syllables": "xin-gui-lar",
       "means": ["Entrar em transe", "Ser atingido pelos espíritos"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Xinha",
+      "syllables": "xi-nha",
       "means": ["Resto da liamba/cigarro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tamu",
+      "syllables": "ta-mu",
       "means": ["Estamos"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Nomalanga",
+      "syllables": "no-ma-lan-ga",
       "means": ["Não vacila, não maya"],
       "author": "Freddy Danilo"
     },
 
     {
       "word": "Swag",
+      "syllables": "swag",
       "means": ["Estilo"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra em inglês Swagg."
     },
     {
       "word": "Gestora",
+      "syllables": "ges-to-ra",
       "means": [
         "Garota de programa, prostituta, puta, sucupira, yabará",
         "Mulher com mais de um namorado"
@@ -2303,16 +2792,19 @@
     },
     {
       "word": "Mãe grande",
+      "syllables": "mãe gran-de",
       "means": ["Namorada principal", "Esposa"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Numa",
+      "syllables": "nu-ma",
       "means": ["Bem, bom, boa, purial, levar ovo, mbeta"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Purial",
+      "syllables": "pu-ri-al",
       "means": [
         "Bem, bom, boa, numa, mbeta, levar ovo",
         "Original, oficial, origon"
@@ -2321,34 +2813,45 @@
     },
     {
       "word": "Salafraia",
+      "syllables": "sa-la-fra-i-a",
       "means": ["Fofoqueira, xibu, falsa, judas"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Gasilha",
+      "syllables": "ga-si-lha",
       "means": ["Refrigerante", "Suborno"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bakoba",
+      "syllables": "ba-ko-ba",
       "means": ["Saliva nos cantos dos lábios"],
       "author": "Freddy Danilo"
     },
-    { "word": "Birutar", "means": ["Se chatear"], "author": "Freddy Danilo" },
+    {
+      "word": "Birutar",
+      "syllables": "bi-ru-tar",
+      "means": ["Se chatear"],
+      "author": "Freddy Danilo"
+    },
     {
       "word": "Mana madó",
+      "syllables": "ma-na ma-dó",
       "means": ["Fofoqueira"],
       "author": "Freddy Danilo",
       "description": "Muitas das vezes usada para se referenciar a mulheres, que gostam de aparecer"
     },
     {
       "word": "Madó",
+      "syllables": "ma-dó",
       "means": ["Fofoqueira"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Mana Madó."
     },
     {
       "word": "Mbiembiembié",
+      "syllables": "mbie-mbie-mbié",
       "means": ["magia", "armadilha", "que não é possível", "mentira", "azar"],
       "examples": [
         {
@@ -2360,6 +2863,7 @@
     },
     {
       "word": "aputarar",
+      "syllables": "a-pu-ta-rar",
       "means": ["Se divertir", "Festejar"],
       "isSensitive": true,
       "author": "Freddy Danilo",
@@ -2373,58 +2877,69 @@
     },
     {
       "word": "Panina",
+      "syllables": "pa-ni-na",
       "means": ["Homosexual"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Maria rapaz",
+      "syllables": "ma-ri-a ra-paz",
       "means": ["Lésbica"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Rabuda",
+      "syllables": "ra-bu-da",
       "means": ["Mulher com bunda grande, gostosa, vitaminada"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Rabo",
+      "syllables": "",
       "means": ["Bunda, bumbum, nádegas"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Desbuenenar",
+      "syllables": "des-bue-ne-nar",
       "means": ["Defecar, cagar, tirar o Ti Mingo da cadeia"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tirar o ti Mingo da cadeia",
+      "syllables": "ti-rar o ti min-go da ca-dei-a",
       "means": ["Defecar, cagar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Ti",
+      "syllables": "ti",
       "means": ["Tio, txu"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Txu",
+      "syllables": "txu",
       "means": ["Tio, ti"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Domboló",
+      "syllables": "dom-bo-ló",
       "means": ["Toque de dança no estilo kuduro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tapado",
+      "syllables": "ta-pa-do",
       "means": ["Alguém não atento", "Bobo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tabú",
+      "syllables": "ta-bú",
       "means": [
         "Liamba, djamba, boy, marijuana, maconha",
         "Preconceito da sociedade"
@@ -2433,30 +2948,40 @@
     },
     {
       "word": "Bumbi",
+      "syllables": "bum-bi",
       "means": ["Pessoa com testículos grandes", "Érnia"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Mbumbi"
     },
-    { "word": "Ndin", "means": ["bom, bem, boa"], "author": "Freddy Danilo" },
+    {
+      "word": "Ndin",
+      "syllables": "ndin",
+      "means": ["bom, bem, boa"],
+      "author": "Freddy Danilo"
+    },
     {
       "word": "Mbanje",
+      "syllables": "mban-je",
       "means": ["Casa, apartamento, kubico, tchubi"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Xtrubulho",
+      "syllables": "",
       "isSensitive": true,
       "means": ["Testículos"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Xbolas",
+      "syllables": "xbo-las",
       "isSensitive": true,
       "means": ["Testículos"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mbunzo",
+      "syllables": "mbun-zo",
       "means": ["Musculoso, alguém no shape, yoga, sarado"],
       "author": "Freddy Danilo",
       "examples": [
@@ -2468,23 +2993,27 @@
     },
     {
       "word": "Bunzo",
+      "syllables": "bun-zo",
       "means": ["Musculoso, alguém no shape, yoga, sarado"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Mbunzo"
     },
     {
       "word": "Yoga",
+      "syllables": "yo-ga",
       "means": ["Musculoso, alguém no shape, mbunzo, sarado"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Mbunzo"
     },
     {
       "word": "Mbumbi",
+      "syllables": "mbum-bi",
       "means": ["Pessoa com testículos grandes", "Érnia"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tundimbo",
+      "syllables": "tun-dim-bo",
       "isSensitive": true,
       "means": ["Sexo, cuno, pocopoco, pero"],
       "author": "Freddy Danilo",
@@ -2497,6 +3026,7 @@
     },
     {
       "word": "Cuno",
+      "syllables": "cu-no",
       "isSensitive": true,
       "means": ["Sexo, tundimbo, pocopoco, pero"],
       "examples": [
@@ -2509,6 +3039,7 @@
     },
     {
       "word": "Perar",
+      "syllables": "pe-rar",
       "means": ["Fazer sexo, foder, cunar"],
       "isSensitive": true,
       "examples": [
@@ -2521,31 +3052,37 @@
     },
     {
       "word": "Kilamu",
+      "syllables": "ki-la-mu",
       "means": ["Diminuitivo do nome Cláudio"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Kibulo",
+      "syllables": "ki-bu-lo",
       "means": ["Problema, conflito, dikulo, makongo"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Waridu",
+      "syllables": "wa-ri-du",
       "means": ["Olá, tudo bem?, comekiê"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Whatsiru",
+      "syllables": "wha-tsi-ru",
       "means": ["Qual é a ideia?"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Feibí",
+      "syllables": "fei-bí",
       "means": ["Facebook"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Zé",
+      "syllables": "zé",
       "means": [
         "Hey",
         "Nome para alguém que não conheces",
@@ -2556,38 +3093,55 @@
     },
     {
       "word": "Liamba",
+      "syllables": "li-am-ba",
       "means": ["Djamba, boy, marijuana, maconha, kuxi"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Djamba",
+      "syllables": "djam-ba",
       "means": ["Liamba, boy, marijuana, maconha, kuxi"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Boy",
+      "syllables": "boy",
       "means": ["Liamba, djamba, marijuana, maconha, kuxi"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kuxi",
+      "syllables": "ku-xi",
       "means": ["Liamba, djamba, marijuana, boy, maconha"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Piloto",
+      "syllables": "pi-lo-to",
       "means": ["Motoqueiro", "Motorista ágil"],
       "author": "Freddy Danilo"
     },
-    { "word": "Birra", "means": ["Cerveja"], "author": "Freddy Danilo" },
-    { "word": "Torra", "means": ["Bebedeira"], "author": "Freddy Danilo" },
+    {
+      "word": "Birra",
+      "syllables": "bir-ra",
+      "means": ["Cerveja"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Torra",
+      "syllables": "tor-ra",
+      "means": ["Bebedeira"],
+      "author": "Freddy Danilo"
+    },
     {
       "word": "Torrar",
+      "syllables": "tor-rar",
       "means": ["Beber álcool, gelar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tirar água do joelho",
+      "syllables": "ti-rar á-gua do jo-e-lho",
       "means": ["Fazer sexo, foder"],
       "isSensitive": true,
       "author": "Freddy Danilo",
@@ -2595,25 +3149,34 @@
     },
     {
       "word": "Comekiê",
+      "syllables": "co-me-kiê",
       "means": ["Tudo bem?", "Olá!", "Estás bem?"],
       "author": "Freddy Danilo",
       "description": "De origem da frase 'Como é que é?', muito usada como 'Estás bem?' em Angola."
     },
     {
       "word": "Mekiê",
+      "syllables": "me-kiê",
       "means": ["Tudo bem?", "Olá!", "Estás bem?"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Comekiê."
     },
     {
       "word": "Mundinho",
+      "syllables": "mun-di-nho",
       "means": ["Nova geração da população"],
       "author": "Freddy Danilo",
       "description": "Muitas vezes usada para se referir a quem começou a cantar rap recentemente e é jovem."
     },
-    { "word": "Espragata", "means": ["Escapate"], "author": "Freddy Danilo" },
+    {
+      "word": "Espragata",
+      "syllables": "es=pra-ga-ta",
+      "means": ["Escapate"],
+      "author": "Freddy Danilo"
+    },
     {
       "word": "pelar",
+      "syllables": "pe-lar",
       "means": ["Jogar futebol", "jogar"],
       "author": "Freddy Danilo",
       "examples": [
@@ -2625,22 +3188,26 @@
     },
     {
       "word": "Bakobar",
+      "syllables": "ba-ko-bar",
       "means": ["Preparar a liamba para pôr no cobele"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tamujuntos",
+      "syllables": "ta-mu jun-tos",
       "means": ["Adeus, até amanhã, nos vemos, até breve, tchau"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Laminagem",
+      "syllables": "la-mi-na-gem",
       "means": ["Alinhamento do cabelo após o cortar"],
       "author": "Freddy Danilo",
       "description": "Geralmente feita com lamina/navalha."
     },
     {
       "word": "Tropa",
+      "syllables": "tro-pa",
       "means": ["Amigo, militar"],
       "author": "Freddy Danilo",
       "examples": [
@@ -2656,6 +3223,7 @@
     },
     {
       "word": "Duro",
+      "syllables": "du-ro",
       "means": ["Inteligente", "Rico"],
       "author": "Freddy Danilo",
       "examples": [
@@ -2671,72 +3239,86 @@
     },
     {
       "word": "Mutchupako",
+      "syllables": "mu-tchu-pa-ko",
       "means": ["Idiota, estúpido, burro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mamoite",
+      "syllables": "ma-moi-te",
       "means": ["Mãe, mama"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Papoite",
+      "syllables": "pa-poi-te",
       "means": ["Pai, papá"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Velho",
+      "syllables": "ve-lho",
       "means": ["Pai, papá, papoite"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Wawa",
+      "syllables": "wa-wa",
       "means": ["Autocarro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "ruca",
+      "syllables": "ru-ca",
       "means": ["Carro, carrinha"],
       "author": "Freddy Danilo"
     },
 
     {
       "word": "Barraba",
+      "syllables": "bar-ra-ca",
       "means": ["Careca, sem cabelo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Careca",
+      "syllables": "ca-re-ca",
       "means": ["Barraba, sem cabelo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pincho",
+      "syllables": "pin-cho",
       "means": ["Carne de porco ou vaca grelhada no espeto"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Teipe",
+      "syllables": "tei-pe",
       "means": ["Televisão, plasma"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Buba",
+      "syllables": "bu-ca",
       "means": ["Telefone, smartphone"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Digital",
+      "syllables": "di-gi-tal",
       "means": ["Ecrã de telefone"],
       "author": "Freddy Danilo"
     },
     {
       "word": "jindungo",
+      "syllables": "jin-dun-go",
       "means": ["Malagueta, piripíri"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cú doce",
+      "syllables": "cú do-ce",
       "means": ["Se achar", "Considerar-se superior"],
       "author": "Freddy Danilo",
       "examples": [
@@ -2753,17 +3335,20 @@
     },
     {
       "word": "Sakamadesso",
+      "syllables": "sa-ka-ma-des-so",
       "means": ["Peixe com kizaka e feijão"],
       "author": "Freddy Danilo",
       "description": "A sua grafia correcta é N'saka Madesu, mas é pouco usada, ela é uma das receitas mais apreciadas da gastronomia angolana."
     },
     {
       "word": "Comando",
+      "syllables": "co-man-do",
       "means": ["Joystick, controle de playstation"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Esculachar",
+      "syllables": "es-cu-la-char",
       "means": [
         "Meter uma outra pessoa numa posição inferior",
         "Denegrir",
@@ -2786,16 +3371,19 @@
     },
     {
       "word": "Xibu",
+      "syllables": "xi-bu",
       "means": ["Traidor", "Fofoqueiro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pakistão",
+      "syllables": "pa-kis-tão",
       "means": ["Quarto, tucha, palé"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tucha",
+      "syllables": "tu-cha",
       "means": ["Quarto, pakistão, palé", "Metade"],
       "author": "Freddy Danilo",
       "examples": [
@@ -2811,35 +3399,41 @@
     },
     {
       "word": "Abutar",
+      "syllables": "a-bu-tar",
       "means": ["Andar a pé, matotinar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kibiona",
-      "means": ["Picar dedo na cona"],
+      "syllables": "ki-bi-o-na",
+      "means": ["Picar dedo na vagina"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Cona",
+      "syllables": "co-na",
       "means": ["Vagina, buceta, xobota, xuxuta"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Pila",
-      "means": ["Pénis"],
+      "syllables": "pi-la",
+      "means": ["Pénis, buja, kilonga, bodogan, pipito, piça"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Piça",
-      "means": ["Pénis"],
+      "syllables": "pi-ça",
+      "means": ["Pénis, buja, kilonga, bodogan, pipito, pila"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Piloló",
+      "syllables": "pi-lo-ló",
       "means": [
         "Pénis, orgão sexual masculino, buja, kilonga, pila, piça, pipito"
       ],
@@ -2849,290 +3443,351 @@
 
     {
       "word": "Makumba",
+      "syllables": "ma-kum-ba",
       "means": ["Feitiço, magia negra"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Guarita",
+      "syllables": "gua-ri-ta",
       "means": ["Segurança, operativo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Operativo",
+      "syllables": "o-pe-ra-ti-vo",
       "means": ["Segurança, guarita"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pambala",
+      "syllables": "pam-ba-la",
       "means": ["Negócio, bizno, biolo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kiston",
+      "syllables": "kis-ton",
       "means": ["Cena, coisa, mambo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kizé",
+      "syllables": "ki-zé",
       "means": ["Dinheiro", "Cena", "Mambo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bizno",
+      "syllables": "biz-no",
       "means": ["Pambala, negócio, pambala"],
       "author": "Freddy Danilo",
-      "description": "De origem da palavra Business"
+      "description": "De origem da palavra em inglês Business."
     },
     {
       "word": "Matotinar",
+      "syllables": "ma-to-ti-nar",
       "means": ["Andar a pé, abutar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Samerda",
+      "syllables": "sa-mer-da",
       "means": ["Porcaria", "Merda", "Lixo"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Bubutar",
+      "syllables": "bu-bu-tar",
       "means": ["Bater alguém", "Inflamar alguém"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bubuta",
+      "syllables": "bu-bu-ta",
       "means": ["Inflamação", "Caroço no corpo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pacular",
+      "syllables": "pa-cu-lar",
       "means": ["Clarear a pele"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Gasosa",
+      "syllables": "ga-so-sa",
       "means": ["Suborno", "Refrigerante"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kiksi",
+      "syllables": "ki-ksi",
       "means": ["Dar arranque na moto", "Dar o tranco na moto"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Desenrascar",
+      "syllables": "de-sen-ras-car",
       "means": ["Resolver uma situação difícil"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Desmontar",
+      "syllables": "des-mon-tar",
       "means": ["Roubar, assaltar, tramancar, bizar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Scurimbwin",
+      "syllables": "scu-ri-mbwin",
       "means": ["Pessoa de tom de pele muito escura, kizaka preta, negro"],
       "author": "Alessandro de Almeida",
       "isSensitive": true
     },
     {
       "word": "Kizaka Preta",
+      "syllables": "ki-za-ka pre-ta",
       "means": ["Pessoa de tom de pele muito escura, scurimbwin, negro"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Criminal",
+      "syllables": "cri-mi-nal",
       "means": ["Grupo de amigos, tropas"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Quentinho",
+      "syllables": "quen-ti-nho",
       "means": ["Recém-chegado, novo, último grito"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Último grito",
+      "syllables": "úl-ti-mo gri-to",
       "means": ["Recém-chegado, novo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tapar",
+      "syllables": "ta-par",
       "means": ["Esconder", "Disfarçar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Lombongo",
+      "syllables": "lom-bon-go",
       "means": ["Dinheiro", "Guito"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Guito",
+      "syllables": "gui-to",
       "means": ["Dinheiro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Jabá",
+      "syllables": "ja-bá",
       "means": ["Dinheiro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Faz-me rir",
+      "syllables": "faz-me rir",
       "means": ["Dinheiro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bedame",
+      "syllables": "be-da-me",
       "means": ["Faca"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tanuma",
+      "syllables": "ta-nu-ma",
       "means": ["Está bem, ok, está fixe,  sem problemas"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Vambazar",
+      "syllables": "vam-ba-zar",
       "means": ["Ir embora, ir"],
       "author": "Realdino Francisco",
       "description": "De origem da palavra Bazar"
     },
     {
       "word": "Do babulo",
+      "syllables": "do ba-bu-lo",
       "means": ["Amigo próximo"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Babular",
+      "syllables": "ba-bu-lar",
       "means": ["Fugir", "Escapar"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Babulo",
+      "syllables": "ba-bu-lo",
       "means": ["Luta, conflito"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kumbú",
+      "syllables": "kum-bú",
       "means": ["Dinheiro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Burlador",
+      "syllables": "bur-la-dor",
       "means": ["Mentiroso, aldrabão", "Quem dá golpe em pessoas"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cena",
+      "syllables": "ce-na",
       "means": ["Coisa, mambo, skidilson, kit, kibi", "Seis"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mambo",
+      "syllables": "mam-bo",
       "means": ["Cena, coisa, kit, skidilson, kibi"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kibi",
+      "syllables": "ki-bi",
       "means": ["Cena, coisa, mambo, kit, skidilson, kizé"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Xcalar",
+      "syllables": "xca-lar",
       "means": ["Escamar peixe"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Boyar",
+      "syllables": "bo-yar",
       "means": ["Flutuar na água", "Não servir"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Fodelhão",
+      "syllables": "fo-de-lhão",
       "means": ["Homem que fode muito/faz muito sexo, mulherengo"],
-      "author": "Freddy Danilo",
+      "author": "Alessandro de Almeida",
       "isSensitive": true
     },
     {
       "word": "Fliki",
+      "syllables": "fli-ki",
       "means": ["Salto mortal"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Gatuno",
+      "syllables": "ga-tu-no",
       "means": ["Ladrão"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Batuqueiro",
+      "syllables": "ba-tu-quei-ro",
       "means": ["Ladrão de carros"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Patada",
+      "syllables": "pa-ta-da",
       "means": ["Pista", "Conselho", "Dicas"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Peladeiro",
+      "syllables": "pe-la-dei-ro",
       "means": ["Quem joga muito futebol"],
       "author": "Freddy Danilo"
     },
-    { "word": "Guleiro", "means": ["Viciado"], "author": "Freddy Danilo" },
+    {
+      "word": "Guleiro",
+      "syllables": "gu-lei-ro",
+      "means": ["Viciado"],
+      "author": "Freddy Danilo"
+    },
     {
       "word": "Canoa",
+      "syllables": "ca-no-a",
       "means": ["Pão, ténis feio, ténis grande"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Rala",
+      "syllables": "ra-la",
       "means": ["Cumprimento"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Ralar",
+      "syllables": "ra-lar",
       "means": ["Ir embora, ir", "Fugir, espacar, sabalar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Peke",
+      "syllables": "pe-ke",
       "means": ["Chapéu, loya"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Toca",
+      "syllables": "to-ca",
       "means": ["Gorro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Loya",
+      "syllables": "lo-ya",
       "means": ["Chapéu, peke"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bufo",
+      "syllables": "bu-fo",
       "means": ["Peido, gases", "Fofoqueiro, xibu"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bufar",
+      "syllables": "bu-far",
       "means": ["Lançar gases, peidar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Smirrar",
+      "syllables": "smir-rar",
       "means": ["Ejacular"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Gozeta",
+      "syllables": "go-ze-ta",
       "means": ["Secreção vaginal após o orgasmo"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Angolino",
+      "syllables": "an-go-li-no",
       "means": ["Natural de angola, angolano, mangurra"],
       "author": "Freddy Danilo",
       "description": "Termo muito usado como zoeira para chamar um angolano"
@@ -3140,184 +3795,219 @@
 
     {
       "word": "Mangurra",
+      "syllables": "man-gur-ra",
       "means": ["Natural de angola, angolano, angolino"],
       "author": "Rubem Manuel"
     },
     {
       "word": "Nguelé",
+      "syllables": "ngue-lé",
       "means": ["Igreja"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Nguelu",
+      "syllables": "nhgue-lu",
       "means": ["Igreja"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Vem às 14h",
+      "syllables": "vem às 14h",
       "means": ["Vamos fazer sexo, foder", "Bom clima para fazer sexo, foder"],
       "author": "Alessandro de Almeida",
       "isSensitive": true
     },
     {
       "word": "Xibú",
+      "syllables": "xi-bú",
       "means": ["Autocarro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Babete",
+      "syllables": "ba-be-te",
       "means": ["Mentira, bungle bang"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Do game",
+      "syllables": "do ga-me",
       "means": ["Prostituta, puta, garota de programa, yabará"],
       "author": "Alessandro de Almeida",
       "isSensitive": true
     },
     {
       "word": "Game",
+      "syllables": "ga-me",
       "means": ["Prostituição", "Esquema de assalto"],
       "author": "Alessandro de Almeida",
       "isSensitive": true
     },
     {
       "word": "Movimento",
+      "syllables": "mo-vi-men-to",
       "means": ["Coisa por fazer", "Esquema de assalto", "Prostituição"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Mulumba",
+      "syllables": "mu-lum-ba",
       "means": ["Inflamação"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pica",
+      "syllables": "pi-ca",
       "means": ["Liamba, djamba, boy, marijuana, maconha, kuxi", "Injeção"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Fisga",
+      "syllables": "fis-ga",
       "means": ["Estilingue"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Piri",
+      "syllables": "pi-ri",
       "means": ["Polícia"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mano",
+      "syllables": "ma-no",
       "means": ["Amigo", "Irmão"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Caipirinha",
+      "syllables": "cai-pi-ri-nha",
       "means": ["Suco de fruta com álcool"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Xé",
+      "syllables": "xé",
       "means": ["Interjeição de surpresa ou espanto"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Breda",
+      "syllables": "bre-da",
       "means": ["Pão"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Bread"
     },
     {
       "word": "Papucho",
+      "syllables": "pa-pu-cho",
       "means": ["Comida, kino"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Makulo",
+      "syllables": "ma-ku-lo",
       "means": ["Oxiuros", "Infeção anal"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kwanhama",
+      "syllables": "kwa-nha-ma",
       "means": ["Matador", "Ciente", "Sem medo", "Delinquente"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Farinhento",
+      "syllables": "fa-ri-nhen-to",
       "means": ["Pobre, sem dinheiro"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Sambapito",
+      "syllables": "sam-ba-pi-to",
       "means": ["Chupa chupa"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Trigo limpo",
+      "syllables": "tri-go lim-po",
       "means": ["Sexo sem preservativo"],
       "author": "Alessandro de Almeida",
       "isSensitive": true
     },
     {
       "word": "Trigueira",
+      "syllables": "tri-guei-ra",
       "means": ["Sexo sem preservativo"],
       "author": "Alessandro de Almeida",
       "isSensitive": true
     },
     {
       "word": "Chandula",
+      "syllables": "chan-du-la",
       "means": ["Pão com frango, magoga"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cucu",
+      "syllables": "cu-cu",
       "means": ["Cunhado, cunhada, cucsi, irmão de luxo, irmã de luxo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cucsi",
+      "syllables": "cu-csi",
       "means": ["Cunhado, cunhada, cucu, irmão de luxo, irmã de luxo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "irmã de luxo",
+      "syllables": "ir-mã de lu-xo",
       "means": ["Cunhada, cucu, cucsi"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mulumbeiro",
+      "syllables": "mu-lum-bei-ro",
       "means": ["Corcunda, mukuna"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mukuna",
+      "syllables": "mu-ku-na",
       "means": ["Corcunda, mulumbeiro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "irmão de luxo",
+      "syllables": "ir-mão de lu-xo",
       "means": ["Cunhado, cucu, cucsi, nhado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Nhado",
+      "syllables": "nha-do",
       "means": ["Cunhado, cucu, cucsi, irmão de luxo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Rata",
+      "syllables": "ra-ta",
       "means": ["Vagina, buceta, xobota, xuxuta, cona, matako, choco"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
-      "word": "Bumbu",
+      "word": "Bumbo",
+      "syllables": "bum-bo",
       "means": ["Negro, scurimbwin", "Forte"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Ngapa",
+      "syllables": "nga-pa",
       "means": [
         "Feitiçeiro",
         "Invesojo, odiador, que não presta, falso, reira"
@@ -3326,77 +4016,87 @@
     },
     {
       "word": "Dibengo",
+      "syllables": "di-ben-go",
       "means": ["Burro, buluzento, cawisso", "Cocô, fezes"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kilonga",
+      "syllables": "ki-lon-ga",
       "means": ["Pénis grande"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Franguité",
+      "syllables": "fran-gui-té",
       "means": ["Churrasco de frango"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Piçudo",
+      "syllables": "pi-çu-do",
       "means": ["Pénis grande"],
       "author": "Alessandro de Almeida",
       "isSensitive": true
     },
     {
       "word": "Água do chefe",
+      "syllables": "á-gua do che-fe",
       "means": ["Bebida fermentada", "Água ardente"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tumba",
+      "syllables": "tum-ba",
       "means": ["Coxa de frango"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Surumbado",
+      "syllables": "su-rum-ba-do",
       "means": ["Maluco(a)", "Delinquente", "Kwanhama"],
       "author": "Freddy Danilo"
     },
-    {
-      "word": "Quadradinho",
-      "means": ["Táxi azul e branco", "Rebolar"],
-      "author": "Freddy Danilo"
-    },
+
     {
       "word": "Dibo",
+      "syllables": "",
       "means": ["Delinquente", "Kwanhama", "Kamabal", "Ciente"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kamabal",
+      "syllables": "ka-ma-bal",
       "means": ["Delinquente", "Kwanhama", "Dibo", "Ciente"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Rula",
+      "syllables": "ru-la",
       "means": ["Relógio"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Nu Xtragó Nada",
+      "syllables": "nu xtra-gó na-da",
       "means": ["Está bem, ok, está fixe,  sem problemas"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Magoga",
+      "syllables": "ma-go-ga",
       "means": ["Pão com frango, chandula"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Vovoite",
+      "syllables": "vo-voi-te",
       "means": ["Avó, avô"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Batimento",
+      "syllables": "ba-ti-men-to",
       "means": ["Desconto"],
       "examples": [
         {
@@ -3407,11 +4107,12 @@
       "author": "Freddy Danilo"
     },
     {
-      "word": "Nóia",
+      "word": "Noia",
+      "syllables": "noi-a",
       "means": ["Ideia"],
       "examples": [
         {
-          "withKey": "Bro, estou com umas nóias.",
+          "withKey": "Bro, estou com umas noias.",
           "withoutKey": "Bro, estou com umas ideias."
         }
       ],
@@ -3419,6 +4120,7 @@
     },
     {
       "word": "Vitaminada",
+      "syllables": "vi-ta-mi-na-da",
       "means": ["Mulher gostosa", "Esbelta"],
       "examples": [
         {
@@ -3430,6 +4132,7 @@
     },
     {
       "word": "Pocopoco",
+      "syllables": "po-co-po-co",
       "means": ["Sexo, cuno, tundimbo, pero"],
       "examples": [
         {
@@ -3443,70 +4146,84 @@
 
     {
       "word": "Chuinga",
+      "syllables": "chu-in-ga",
       "means": ["Chiclete, pastilha elástica"],
       "author": "Freddy Danilo"
     },
     {
       "word": "kinhunga",
+
+      "syllables": "ki-nhun-ga",
       "means": ["Pénis com prepúcio"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "vampira",
+      "syllables": "vam-pi-ra",
       "means": ["Prostituta, puta"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Voadora",
+      "syllables": "voa-do-ra",
       "means": ["Prostituta, puta"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Da via",
+      "syllables": "da vi-a",
       "means": ["Prostituta, puta", "Ladrão"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Muzúbia",
+      "syllables": "mu-zú-bia",
       "means": ["Mulher"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Micha",
+      "syllables": "mi-cha",
       "means": ["Comissão"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Piso",
+      "syllables": "pi-so",
       "means": ["Andar de um prédio", "Sapato, ténis"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pão",
+      "syllables": "pão",
       "means": ["Sapato feio"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bolo",
+      "syllables": "bo-lo",
       "means": ["Sapato feio", "Pessoa muito calma"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bina",
+      "syllables": "bi-na",
       "means": ["Bicicleta"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bazar",
+      "syllables": "ba-zar",
       "means": ["Ir embora, ir"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Né",
+      "syllables": "né",
       "means": ["Certo?"],
       "author": "Freddy Danilo",
       "examples": [
@@ -3518,126 +4235,150 @@
     },
     {
       "word": "Kubico",
+      "syllables": "ku-bi-co",
       "means": ["Casa, apartamento, tchubi"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Blaiya",
+      "syllables": "blai-ya",
       "means": ["Mboa, betinha, miúda"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Beta",
+      "syllables": "be-ta",
       "means": ["Filhinho(a) de papai e mamãe", "Menino(a) reservado(a)"],
       "author": "Alessandro de Almeida",
       "description": "De origem da palavra Betinha(o)."
     },
     {
       "word": "Betinha",
+      "syllables": "be-ti-nha",
       "means": ["Filhinha(o) de papai e mamãe", "Menina(o) reservada(o)"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Tchubi",
+      "syllables": "tchu-bi",
       "means": ["Casa, apartamento, kubico"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Panax",
+      "syllables": "pa-nax",
       "means": ["Bardeia", "Lento", "Bobo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bardeia",
+      "syllables": "bar-de-ia",
       "means": ["Panax", "Andar à toa"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pacotinho",
+      "syllables": "pa-co-ti-nho",
       "means": ["Bebida quente dos pacotes"],
       "author": "Freddy Danilo",
       "description": "Em geral é whisky"
     },
     {
       "word": "Kinaile",
+      "syllables": "ki-nai-le",
       "means": ["Cueca, calcinha, boxer"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Wy",
+      "syllables": "wy",
       "means": ["Amigo, brada, bro"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Wey"
     },
     {
       "word": "Wey",
+      "syllables": "wey",
       "means": ["Amigo, brada, bro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pila doce",
+      "syllables": "pi-la do-ce",
       "means": ["Calção curto"],
       "author": "Alessandro de Almeida",
       "isSensitive": true
     },
     {
       "word": "Bungle Bang",
+      "syllables": "bun-gle bang",
       "means": ["Mentira"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Colabacardi",
+      "syllables": "co-la-ba-car-di",
       "means": ["Alguém que segue muito outra pessoa por interesse"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Seguilhão",
+      "syllables": "se-gui-lhão",
       "means": ["Puto, kandengue", "Alguém mais novo"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Puto",
+      "syllables": "pu-to",
       "means": ["Seguilhão, kandengue", "Alguém mais novo"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Calção do Pelé",
+      "syllables": "cal-ção do pe-lé",
       "means": ["Calção desportivo"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Pin puk",
+      "syllables": "pin puk",
       "means": ["Polícia", "Dois amigos que andam sempre juntos"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Kikonda",
+      "syllables": "ki-kon-da",
       "means": ["Curva, bolacha, rotunda"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Bolacha",
+      "syllables": "bo-la-cha",
       "means": ["Chapada", "Curva, kikonda, rotunda"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Naina",
+      "syllables": "nai-na",
       "means": ["Homosexual, gay, panina"],
       "author": "Alessandro de Almeida",
       "isSensitive": true
     },
     {
       "word": "Placa",
+      "syllables": "pla-ca",
       "means": ["Local para pausar, quebrada", "Prótese de implante dentário"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Maica",
+      "syllables": "mai-ca",
       "means": ["Local onde vendem/fumam liamba"],
       "author": "Alessandro de Almeida"
     },
     {
       "word": "Bokuar",
+      "syllables": "bo-kuar",
       "means": ["Apanhar", "Bater"],
       "author": "Alessandro de Almeida",
       "examples": [
@@ -3653,6 +4394,7 @@
     },
     {
       "word": "Atrapick",
+      "syllables": "a-tra-pi-ck",
       "means": ["Atrapalhado", "Assustado", "Se bater"],
       "author": "Alessandro de Almeida",
       "examples": [
@@ -3665,6 +4407,7 @@
 
     {
       "word": "Banzelar",
+      "syllables": "ban-ze-lar",
       "means": ["Parar", "Ficar Calmo", "Relaxar", "Curtir"],
       "author": "Realdino Francisco",
       "examples": [
@@ -3677,26 +4420,31 @@
 
     {
       "word": "Azimbora",
+      "syllables": "a-zim-bo-ra",
       "means": ["Vamos embora"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Kamone",
+      "syllables": "ka-mo-ne",
       "means": ["Irmão", "Amigo"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Sabalar",
+      "syllables": "sa-ba-lar",
       "means": ["Ir", "Ir embora", "Dançar", "Roubar, pinar, bizar"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Conscici",
+      "syllables": "cons-ci-ci",
       "means": ["Estar ciente de algo."],
       "author": "Realdino Francisco"
     },
     {
       "word": "Mamelar",
+      "syllables": "ma-me-lar",
       "means": ["Pausar", "Ficar calmo"],
       "author": "Realdino Francisco",
       "examples": [
@@ -3708,83 +4456,99 @@
     },
     {
       "word": "Pausar",
+      "syllables": "pau-sar",
       "means": ["Mamelar", "Ficar calmo", "Relaxar", "Banzelar"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Turanha",
+      "syllables": "tu-ra-nha",
       "means": ["Ter olhos", "Querer mais", "Agarrado"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Estalo",
+      "syllables": "es-ta-lo",
       "means": ["Comportamento", "Forma de agir em determinado momento"],
       "author": "Realdino Francisco"
     },
 
     {
       "word": "Scarrar",
+      "syllables": "scar-rar",
       "means": ["Fumar, mafar"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Mafar",
+      "syllables": "ma-far",
       "means": ["Fumar, scarrar"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Tchimpar",
+      "syllables": "tchim-par",
       "means": ["Fumar, scarrar, mafar"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Numa",
+      "syllables": "nu-ma",
       "means": ["Estar bem"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Numaia",
+      "syllables": "nu-ma-i-a",
       "means": ["Não vacila", "Faz mesmo"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Yha",
+      "syllables": "yha",
       "means": ["Sim"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Curú",
+      "syllables": "cu-rú",
       "means": ["Outras coisas, etc"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Pilhar",
+      "syllables": "pi-lhar",
       "means": ["Ajudar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Nguesso",
+      "syllables": "ngues-so",
       "means": ["50 kwanzas"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Cawisso",
+      "syllables": "ca-wis-so",
       "means": ["Burro, buluzento, dibengo"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Debandado",
+      "syllables": "de-ban-da-do",
       "means": ["Admirado"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Malaike",
+      "syllables": "ma-lai-ke",
       "means": ["Alguém que te deixa mal", "Ficar sem entender"],
       "author": "Realdino Francisco"
     },
 
     {
       "word": "Pilha",
+      "syllables": "pi-lha",
       "means": ["Pode significar ter coragem de fazer algo"],
       "author": "Realdino Francisco",
       "examples": [
@@ -3796,42 +4560,50 @@
     },
     {
       "word": "Cazola",
+      "syllables": "ca-zo-la",
       "means": ["Sorte, fezada"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Pilhante",
+      "syllables": "pi-lhan-te",
       "means": ["Pessoa que tem coragem"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Ansudo",
+      "syllables": "an-su-do",
       "means": ["Atrevido", "Precipitado"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Ngunga",
+      "syllables": "ngu-nga",
       "means": ["Igreja, nguelé"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Vunga",
+      "syllables": "vun-ga",
       "means": ["Mãe", "Pai"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Yunguidi",
+      "syllables": "yun-ghi-di",
       "means": ["Sim"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Tchabu",
+      "syllables": "tcha-bu",
       "means": ["Prostituta, puta"],
       "author": "Realdino Francisco",
       "isSensitive": true
     },
     {
       "word": "Crecretché",
+      "syllables": "cre-cre-tché",
       "means": ["Prostituta, puta"],
       "author": "Realdino Francisco",
       "isSensitive": true
@@ -3839,212 +4611,262 @@
 
     {
       "word": "Litana",
+      "syllables": "li-ta-na",
       "means": ["Catana", "Faca grande"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Ngwami",
+      "syllables": "ngwa-mi",
       "means": ["Pistola, arma, revolver"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Gamar",
+      "syllables": "ga-mar",
       "means": ["Roubar, assaltar, tramancar"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Pinar",
+      "syllables": "pi-nar",
       "means": ["Roubar, assaltar, tramancar", "Saltar na piscina"],
       "author": "Realdino Francisco"
     },
-    { "word": "Pis Pis", "means": ["Piscina"], "author": "Freddy Danilo" },
-    { "word": "Monglas", "means": ["Mongoloide"], "author": "Freddy Danilo" },
-    { "word": "Disparatar", "means": ["Ofender"], "author": "Freddy Danilo" },
+    {
+      "word": "Pis Pis",
+      "syllables": "pis pis",
+      "means": ["Piscina"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Monglas",
+      "syllables": "mon-glas",
+      "means": ["Mongoloide"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Disparatar",
+      "syllables": "dis-pa-ra-tar",
+      "means": ["Ofender"],
+      "author": "Freddy Danilo"
+    },
     {
       "word": "Galheta",
+      "syllables": "ga-lhe-ta",
       "means": ["Chapada, mbaia"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Furuto",
+      "syllables": "furuto",
       "means": ["Buraco, orifício"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Népias",
+      "syllables": "né-pi-as",
       "means": ["Nenhuma"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Rabão",
+      "syllables": "ra-bão",
       "means": ["Burro, buluzento"],
       "author": "Albano Tomé"
     },
     {
       "word": "Tirar Rabão",
+      "syllables": "ti-rar ra-bão",
       "means": ["Roubar, assaltar, tramancar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pilota",
+      "syllables": "pi-lo-ta",
       "means": ["Pénis, orgão sexual masculino, piloló, pila, piça"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Guedelha",
+      "syllables": "gue-de-lha",
       "means": ["Cabelo"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Pentelho",
+      "syllables": "pen-te-lho",
       "means": ["Pelos íntimos"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Zaranza",
+      "syllables": "za-ran-za",
       "means": ["Maluco(a)", "Louco(a)", "Prostituta, puta"],
       "author": "Realdino Francisco"
     },
     {
-      "word": "Mirlar",
-      "means": ["Ficar maluco"],
-      "author": "Realdino Francisco"
-    },
-    {
       "word": "Drone",
+      "syllables": "dro-ne",
       "means": ["Maluco(a)", "Louco(a)", "Bêbado"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Campar",
+      "syllables": "cam-par",
       "means": ["Dormir"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Kima",
+      "syllables": "ki-ma",
       "means": ["Pasta, mochila"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Yuki",
+      "syllables": "yu-ki",
       "means": ["Calça"],
       "author": "Freddy Danilo"
     },
     {
       "word": "skinny",
+      "syllables": "skin-ny",
       "means": ["Calça apertada"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Apelido",
+      "syllables": "a-pe-li-do",
       "means": ["Alcunha, vulgo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pepsodente",
+      "syllables": "pe-pso-den-te",
       "means": ["Pasta de dente"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tambi",
+      "syllables": "tam-bi",
       "means": ["Óbito, funeral"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Quadrar",
+      "syllables": "qua-drar",
       "means": ["Morrer"],
       "author": "Realdino Francisco"
     },
 
     {
       "word": "Pambaleiro",
+      "syllables": "pam-ba-lei-ro",
       "means": ["Pessoa que vende algo", "Micro-empreendedor"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Bizar",
+      "syllables": "bi-zar",
       "means": ["Roubar, assaltar, tramancar", "Dar com força"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Fofar",
+      "syllables": "fo-far",
       "means": ["Faltar respeito"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tija",
+      "syllables": "ti-ja",
       "means": ["Botija, botijão de gás, coração de casa"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Coração de casa",
+      "syllables": "co-ra-ção de ca-sa",
       "means": ["Botija, botijão de gás, coração de casa"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Sapupu",
+      "syllables": "sa-pu-pu",
       "means": ["Caroço do milho"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Da fonte",
+      "syllables": "da fon-te",
       "means": ["Falso, não original, réplica"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Txobolar",
+      "syllables": "txo-bo-lar",
       "means": ["Aleijar, fatigar", "Cair"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Fatigar",
+      "syllables": "fa-ti-gar",
       "means": ["Aleijar, txobolar, talhar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Fatigado",
+      "syllables": "fa-ti-ga-do",
       "means": ["Talhado, fodido, alguém que lhe bateram", "Cansado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pipocar",
+      "syllables": "pi-po-car",
       "means": ["Fazer sucesso, ir muito bem"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bizante",
+      "syllables": "bi-zan-te",
       "means": ["Gatuno, ladrão, assaltante"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Palé",
+      "syllables": "pa-lé",
       "means": ["Quarto, tucha, pakistão"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Baba",
+      "syllables": "ba-ba",
       "means": ["Polícia", "Saliva"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Biva",
+      "syllables": "bi-va",
       "means": ["Casa, apartamento, kubico, tchubi"],
       "author": "Realdino Francisco"
     },
     {
       "word": "Sucupira",
+      "syllables": "su-cu-pi-ra",
       "means": ["Prostituta, puta, garota de programa, yabará"],
       "author": "Realdino Francisco",
       "isSensitive": true
     },
     {
       "word": "Cassule",
+      "syllables": "cas-su-le",
       "means": ["Último filho(a)", "Puto, criança"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Abater",
+      "syllables": "a-ba-ter",
       "means": [
         "Fazer sexo, foder, cunar, perar, tirar água do joelho",
         "Comer, kinar"
@@ -4054,6 +4876,7 @@
     },
     {
       "word": "Papar",
+      "syllables": "pa-par",
       "means": [
         "Fazer sexo, foder, cunar, perar, tirar água do joelho",
         "Comer, kinar, pitar"
@@ -4063,28 +4886,34 @@
     },
     {
       "word": "Cunar",
+      "syllables": "cu-nar",
       "means": ["Fazer sexo, foder, abater, perar, tirar água do joelho"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Bulangiu",
+      "syllables": "bu-lan-giu",
       "means": ["Idiota, estúpido, burro", "Chupador de pau", "Buluzento"],
       "author": "Freddy Danilo",
-      "isSensitive": true
+      "isSensitive": true,
+      "description": "De origem da palavra em romeno Bulangiu."
     },
     {
       "word": "Kule",
+      "syllables": "ku-le",
       "means": ["Cumprimentar com os punhos fechados"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Reto",
+      "syllables": "re-to",
       "means": ["Soco do peito"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Boicote",
+      "syllables": "boi-co-te",
       "means": [
         "Invesojo, odiador, que não presta, falso",
         "Falar mal de algo",
@@ -4094,11 +4923,13 @@
     },
     {
       "word": "Boicotar",
+      "syllables": "boi-co-tar",
       "means": ["Reirar, falar mal de algo, invejar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tapado",
+      "syllables": "ta-pa-do",
       "means": [
         "Burro, buluzento, cawisso, dibengo, rabão, rato",
         "Não atento"
@@ -4107,28 +4938,33 @@
     },
     {
       "word": "Lamparina",
+      "syllables": "lam-pa-ri-na",
       "means": ["Chapada, galheta, mbaia, bofatada"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bofatada",
+      "syllables": "bo-fa-ta-da",
       "means": ["Chapada, galheta, mbaia, lamparina"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bofa",
+      "syllables": "bo-fa",
       "means": ["Chapada, galheta, mbaia, lamparina"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Bofatada."
     },
     {
       "word": "Paneleiro",
+      "syllables": "pa-ne-lei-ro",
       "means": ["Panax, panina, gay, homosexual"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Mestre",
+      "syllables": "mes-tre",
       "means": [
         "Técnico",
         "Quem repara telefone",
@@ -4138,153 +4974,184 @@
     },
     {
       "word": "Sosó",
+      "syllables": "so-só",
       "means": ["Sogro, sogra"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Panke",
+      "syllables": "pan-ke",
       "means": ["Corte de cabelo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Rato",
+      "syllables": "ra-to",
       "means": ["Burro, buluzento, cawisso, dibengo, rabão, tapado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Panicar",
+      "syllables": "pa-ni-car",
       "means": ["Lutar, fazer confusão"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pânico",
+      "syllables": "pâ-ni-co",
       "means": ["Luta, confusão, problema"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Disflizar",
+      "syllables": "dis-fli-zar",
       "means": ["Desfrisar, fazer pemanente no cabelo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Facar",
+      "syllables": "fa-car",
       "means": ["Roubar, assaltar, tramancar, bizar", "Burlar, dar golpe"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Ferrar",
+      "syllables": "fer-rar",
       "means": ["Dormir, campar", "Servir pouca comida para alguém"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Vida de grupo",
+      "syllables": "vi-da de gru-po",
       "means": ["Vida de luta nas ruas, vida de assaltos, vida de gangues"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bibeira",
+      "syllables": "bi-bei-ra",
       "means": ["Camisola, camisa, t-shirt, bibi, mbila"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tezudo",
+      "syllables": "te-zu-do",
       "means": ["Viciado em sexo"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Embroksitudiu",
+      "syllables": "em-bro-ksi-tu-diu",
       "means": ["Coisa, mambo, skidilson, kit, kibi"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Texas",
+      "syllables": "te-xas",
       "means": ["Bairro Cassenda"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Murrão",
+      "syllables": "mur-rão",
       "means": ["Bairro Morro Bento"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Soltar",
+      "syllables": "sol-tar",
       "means": ["Sair da cadeia/prisão"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Soltura",
+      "syllables": "sol-tu-ra",
       "means": ["Liberdade após a cadeia/prisão"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Beksi",
+      "syllables": "be-ksi",
       "means": ["Cadeia, prisão, kuzú"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Nganzado",
+      "syllables": "ngan-za-do",
       "means": ["Drogado, dado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Dado",
+      "syllables": "da-do",
       "means": ["Drogado, embriagado, nganzado, fumado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Fumado",
+      "syllables": "fu-ma-do",
       "means": ["Estado após fumar liamba/djamba/maconha"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Lamento",
+      "syllables": "la-men-to",
       "means": ["Música em homenagem a quem faleceu"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Dúnia",
+      "syllables": "dú-nia",
       "means": ["Perfume dos mortos"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Djoba",
+      "syllables": "djo-ba",
       "means": ["Fome"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Djobado",
+      "syllables": "djo-ba-do",
       "means": ["Esfomeado, com fome, faminto"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Diogo",
+      "syllables": "di-o-go",
       "means": ["Vómito"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Diogar",
+      "syllables": "di-o-gar",
       "means": ["Vomitar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Roleta",
+      "syllables": "ro-le-ta",
       "means": ["Infeção no pénis/pila/pipito", "Movimento no matraquilho"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tala",
+      "syllables": "ta-la",
       "means": ["Mina tradicional", "Infeção grave na perna"],
       "author": "Freddy Danilo",
       "description": "Muitas das vezes apontada como feitiço"
     },
     {
       "word": "Giba",
+      "syllables": "gi-ba",
       "means": ["Peito de pombo, deformação nos ossos do tronco"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Chodó",
+      "syllables": "cho-dó",
       "means": [
         "Algo feito muito bem, incrível, bom, boa",
         "Meu querido/minha querida"
@@ -4293,143 +5160,171 @@
     },
     {
       "word": "Fotar",
+      "syllables": "fo-tar",
       "means": ["Tirar foto, fotografar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Nhempá",
+      "syllables": "nhem-pá",
       "means": ["Quinhentos, 500"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Matador",
+      "syllables": "ma-ta-dor",
       "means": ["Kamabal, ciente, gangsta"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Safoda",
+      "syllables": "sa-fo-da",
       "means": ["Manda lixar, estou nem aí"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Kamabatela",
+      "syllables": "ka-ma-ba-te-la",
       "means": ["Gangue, kamabal, grupo perigoso, grupo, staff"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Ingomblock",
+      "syllables": "in-gom-block",
       "means": ["Distrito das Ingombotas"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Zengá",
+      "syllables": "zen-gá",
       "means": ["Bairro Cazenga"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tarú",
+      "syllables": "ta-rú",
       "means": ["Tarado, viciado em sexo, tezudo"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Mirla",
+      "syllables": "mir-lar",
       "means": ["Maluco(a), louco(a)"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Banhar",
+      "syllables": "ba-nhar",
       "means": ["Tomar banho"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Garantia",
+      "syllables": "ga-ran-tia",
       "means": ["Jóias de ouro/prata falsas"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tentén",
+      "syllables": "ten-tén",
       "means": ["Movimento dos bebês ao tentarem ficar em pé"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Faite",
+      "syllables": "fai-te",
       "means": ["Lutar"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Fight"
     },
     {
       "word": "Leguado",
+      "syllables": "le-gua-do",
       "means": ["Drogado, dado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Légua",
+      "syllables": "lé-gua",
       "means": ["Diazepam"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Boa noite cinderela",
+      "syllables": "boa noi-te",
       "means": ["Remédio/comprimido para fazer mulheres dormirem"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Jolamiongo",
+      "syllables": "jo-la-mi-on-go",
       "means": ["Estimulante sexual para homens, pau de Cabinda"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Pau de Cabinda",
+      "syllables": "pau de ca-bin-da",
       "means": ["Estimulante sexual para homens, jolamiongo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mbeta",
+      "syllables": "mbe-ta",
       "means": ["Muito bom, bem, muito boa, levar ovo, pausado, numa, purial"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Levar ovo",
+      "syllables": "levar- ovo",
       "means": ["Muito bom, bem, muito boa, mbeta, pausado, numa, purial"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pausado",
+      "syllables": "pau-sa-do",
       "means": ["Muito bom, bem, muito boa, mbeta, levar ovo, numa, purial"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Xepa",
+      "syllables": "xe-pa",
       "means": ["Fofoqueira", "Irritante, biba"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Biznar",
+      "syllables": "biz-nar",
       "means": ["Roubar, assaltar, tramancar, bizar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tsitsa",
+      "syllables": "tsi-tsa",
       "means": ["Vagina, yaba, buceta, xobota, xuxuta, cona, matako, choco"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Yaba",
+      "syllables": "ya-ba",
       "means": ["Vagina, tsitsa, buceta, xobota, xuxuta, cona, matako, choco"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Funge",
+      "syllables": "fun-ge",
       "means": ["Comida feita com farinha/fuba de milho/madioca"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Xocotona",
+      "syllables": "xo-co-to-na",
       "means": [
         "Mulher que se sente superior",
         "Nome pejorativo para mulheres"
@@ -4438,63 +5333,75 @@
     },
     {
       "word": "Xocoteiro",
+      "syllables": "xo-co-tei-ro",
       "means": ["Homem que se sente superior", "Mentiroso, aldrabão, intrujão"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Achas achas",
+      "syllables": "a-chas a-chas",
       "means": ["Tens certeza?"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cossar",
+      "syllables": "cos-sar",
       "means": ["Fazer sucesso"],
       "author": "Bonifácio Tchivole"
     },
     {
       "word": "Cossado",
+      "syllables": "cos-sa-do",
       "means": ["Muito bom, levar ovo, pausado, numa, purial"],
       "author": "Bonifácio Tchivole"
     },
     {
       "word": "Milindroso",
+      "syllables": "mi-lin-dro-so",
       "means": ["Perigoso"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bade",
+      "syllables": "ba-de",
       "means": ["Kamabal, ciente, gangsta, sem medo, tropa, militar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "De botão",
+      "syllables": "de bo-tão",
       "means": ["Telefone sem tela digital/touchscreen"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Metucha",
+      "syllables": "me-tu-cha",
       "means": ["Metade"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bumbado",
+      "syllables": "bum-ba-do",
       "means": ["Que recebeu feitiço"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Maike",
+      "syllables": "mai-ke",
       "means": ["Microfone"],
       "author": "Freddy Danilo",
-      "description": "De origem da palavra Mic."
+      "description": "De origem da palavra em inglês Microphone(mic)."
     },
     {
       "word": "Cú",
+      "syllables": "cú",
       "means": ["Toba, ânus, rabo, nádegas, bunda, bumbum"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Caché",
+      "syllables": "ca-ché",
       "means": [
         "Dinheiro recebido após uma atuação",
         "Preço da atuação de um artista",
@@ -4504,44 +5411,52 @@
     },
     {
       "word": "Galo",
+      "syllables": "ga-lo",
       "means": ["Inflamação"],
       "author": "Freddy Danilo",
       "description": "Geralmente usada para se referir à inflamações na cabeça."
     },
     {
       "word": "Frunco",
+      "syllables": "frun-co",
       "means": ["Furúnculo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pregar",
+      "syllables": "pre-gar",
       "means": ["Evangelizar, falar da palavra de Deus"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Lonango",
+      "syllables": "lo-nan-go",
       "means": ["Resto de cocô que fica na cueca/boxer/bikini"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bikini",
+      "syllables": "bi-ki-ni",
       "means": ["Cueca, boxer, roupa interior"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Carololo",
+      "syllables": "ca-ro-lo-lo",
       "means": ["Parte queimada da comida que fica na panela"],
       "description": "Muitas das vezes chamada de Corololo",
       "author": "Freddy Danilo"
     },
     {
       "word": "Corololo",
+      "syllables": "co-ro-lo-lo",
       "means": ["Parte queimada da comida que fica na panela"],
       "description": "Muitas das vezes chamada de Carololo",
       "author": "Freddy Danilo"
     },
     {
       "word": "Mele",
+      "syllables": "me-le",
       "means": [
         "Melaço, mel",
         "Bom, bem, boa",
@@ -4553,87 +5468,104 @@
     },
     {
       "word": "Guita",
+      "syllables": "gui-ta",
       "means": ["Dinheiro, jabá, lombongo, kizé, guito"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Paksi",
+      "syllables": "pa-ksi",
       "means": ["Passageiro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Rapar",
+      "syllables": "ra-par",
       "means": ["Cortar cabelo/pelos", "Cantar", "Fazer freestyle"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Desenho",
+      "syllables": "de-se-nho",
       "means": ["Laminagem", "Alinhamento do cabelo após o cortar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tango",
+      "syllables": "tan-go",
       "means": ["Disparo, tiro, balazo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Balazo",
-      "means": ["Disparo, tiro, tango"],
+      "syllables": "ba-la-zo",
+      "means": ["Disparo, tiro, tango", "Ignorar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tanga",
+      "syllables": "tan-ga",
       "means": ["Cueca, boxer, roupa interior, bikini"],
       "author": "Freddy Danilo"
     },
     {
       "word": "D4",
+      "syllables": "d4",
       "means": ["Posição sexual DoggyStyle", "Moto de 4 rodas"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Brincar de papá e mamá",
+      "syllables": "brin-car de pa-pá e ma-má",
       "means": ["Fazer sexo, foder"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Rompimento",
+      "syllables": "rom-pi-men-to",
       "means": ["Batalha de freestyle"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Catar",
+      "syllables": "ca-tar",
       "means": ["Remover piolho"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Rotora",
+      "syllables": "ro-to-ra",
       "means": ["Moto mafiada que faz muito barulho"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Espumar",
+      "syllables": "es-pu-mar",
       "means": ["Terminar a relação"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mafiar",
+      "syllables": "ma-fi-ar",
       "means": ["Artilhar/decorar a moto", "Falsificar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Artilhar",
+      "syllables": "ar-ti-lhar",
       "means": ["Decorar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cartar água",
+      "syllables": "car-tar á-gua",
       "means": ["Acarretar água"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bagageiro",
+      "syllables": "ba-ga-gei-ro",
       "means": [
         "Quem faz pequenos serviços nas praças/bairros, roboteiro, kandja"
       ],
@@ -4641,72 +5573,86 @@
     },
     {
       "word": "Paka",
+      "syllables": "pa-ka",
       "means": ["Dinheiro, jabá, lombongo, kizé"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Muniki",
+      "syllables": "mu-ni-ki",
       "means": ["Casa de prostituição"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Kadiapata",
+      "syllables": "ka-dia-pa-ta",
       "means": ["Deficiente"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Descomprimir",
+      "syllables": "des-com-pri-mir",
       "means": ["Vestir bem"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Gota",
+      "syllables": "go-ta",
       "means": ["Epilepsia"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Taxinho",
+      "syllables": "ta-xi-nho",
       "means": ["Táxi"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pimpão",
+      "syllables": "pim-pão",
       "means": ["Palhaço", "Brincalhão"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Katubaku",
+      "syllables": "ka-tu-ba-ku",
       "means": ["Feia"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tabariu",
+      "syllables": "ta-ba-riu",
       "means": ["Está bem, ok, está fixe,  sem problemas"],
       "author": "Josué da Silva"
     },
     {
       "word": "Xaxautumba",
+      "syllables": "xa-xau-tum-ba",
       "means": ["Mentira, babete, bungle bang"],
       "author": "Josué da Silva"
     },
     {
       "word": "Barai",
+      "syllables": "ba-rai",
       "means": ["Queda", "Kota"],
       "author": "Josué da Silva"
     },
     {
       "word": "Tutano",
+      "syllables": "tu-ta-no",
       "means": ["Cabeça"],
       "author": "Josué da Silva"
     },
     {
       "word": "Aparecidor",
+      "syllables": "a-pa-re-ci-dor",
       "means": ["Quem quer ser sempre o centro das atenções"],
       "author": "Josué da Silva"
     },
     {
       "word": "Bodogan",
+      "syllables": "bo-do-gan",
       "means": [
         "Pénis, orgão sexual masculino, buja, kilonga, pila, piça, pipito, piloló"
       ],
@@ -4715,38 +5661,46 @@
     },
     {
       "word": "Ule",
+      "syllables": "u-le",
       "means": ["Luta de papelão"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tchuco",
+      "syllables": "tchu-co",
       "means": ["Sexo, tundimbo, pocopoco, pero, cuno"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Tantan",
+      "syllables": "tan-tan",
       "means": ["Maluco(a)"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Bolado",
+      "syllables": "bo-la-do",
       "means": ["Com muito dinheiro"],
       "author": "Josué da Silva"
     },
     {
       "word": "Lombucho",
+      "syllables": "lom-bu-cho",
       "means": ["Burro, buluzento, cawisso, dibengo, rabão, rato"],
       "author": "Josué da Silva"
     },
     {
-      "word": "Guira",
+      "word": "Guirra",
+      "syllables": "guir-ra",
       "means": ["Pouco, koxito"],
       "author": "Josué da Silva",
       "description": "De origem da palavra Nguirra."
     },
     {
       "word": "Congelar",
+      "syllables": "con-ge-lar",
       "means": [
         "Debandar",
         "Ficar debandado",
@@ -4757,26 +5711,31 @@
     },
     {
       "word": "Embarrar",
+      "syllables": "em-bar-rar",
       "means": ["Guardar só para si"],
       "author": "Josué da Silva"
     },
     {
       "word": "Tábua",
-      "means": ["Dinheiro, jabá, lombongo, kizé"],
+      "syllables": "tá-bua",
+      "means": ["Dinheiro, jabá, lombongo, kizé", "Madeira", "Mulher magra"],
       "author": "Josué da Silva"
     },
     {
       "word": "Tabuado",
+      "syllables": "ta-bua-do",
       "means": ["Rico, bolado"],
       "author": "Josué da Silva"
     },
     {
       "word": "Popolar",
+      "syllables": "po-po-lar",
       "means": ["Bater alguém"],
       "author": "Josué da Silva"
     },
     {
       "word": "Pagante",
+      "syllables": "pa-gan-te",
       "means": [
         "Aquele que paga para fazer sexo",
         "Quem namora com alguém e paga todas as contas"
@@ -4785,114 +5744,201 @@
     },
     {
       "word": "Xaramapetxe",
+      "syllables": "xa-ra-ma-pe-txe",
       "means": ["Cala a boca"],
       "author": "Nelson Campos",
       "isSensitive": true
     },
     {
       "word": "Diarrumba",
+      "syllables": "di-ar-rumba",
       "means": ["Diarreia, disenteria"],
       "author": "Nelson Campos"
     },
     {
       "word": "Bafo",
+      "syllables": "ba-fo",
       "means": ["Mau hálito, cheiro ruim da boca, kibuzo", "Ralhete"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kibuzo",
+      "syllables": "ki-bu-zo",
       "means": ["Mau hálito, cheiro ruim da boca, bafo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Brugo",
+      "syllables": "bru-go",
       "means": ["Dinheiro, jabá, lombongo, kizé, guito"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Fununar",
+      "syllables": "fu-nu-nar",
       "means": ["Brincar com o prepúcio"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Melaúla",
+      "syllables": "me-la-ú-la",
       "means": ["Molho"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Vavata",
+      "syllables": "va-va-ta",
       "means": ["Vagina, cona"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "Bumbar poster",
+      "syllables": "bum-bar pos-ter",
       "means": ["Assaltar", "Burlar, dar golpe"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Quadradinho",
+      "syllables": "qua-dra-di-nho",
       "means": ["Táxi grande", "Twerk, rebolar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bumbo",
+      "syllables": "bum-bo",
       "means": ["Escuro, negro"],
+      "isSensitive": true,
       "author": "Freddy Danilo"
     },
     {
       "word": "Miké Miké",
+      "syllables": "mi-ké mi-ké",
       "means": ["Notas de dinheiro pequenas"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cobra",
+      "syllables": "co-bra",
       "means": ["Perfume barato"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kimbelekieta",
+      "syllables": "kim-be-le-kie-ta",
       "means": ["Dinheiro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Ficar no show",
+      "syllables": "fi-car no show",
       "means": ["Ser apanhado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Promaika",
+      "syllables": "pro-mai-ka",
       "means": ["Grupo de senhoras da igreja"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Caboco",
+      "syllables": "ca-bo-co",
       "means": ["Fundação de casa/prédio"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Catronga",
+      "syllables": "ca-tron-ga",
       "means": ["Bicicleta ruím"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Massambissambi",
+      "syllables": "mas-sam-bis-sam-bi",
       "means": ["Kalundu, feitiço"],
       "author": "Alessandro de Almeida"
     },
     { "word": "Dar", "means": ["Bazar, ir"], "author": "Freddy Danilo" },
     {
       "word": "Mekako",
+      "syllables": "me-ka-ko",
       "means": ["Sabonete clareador da pele"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Floriado",
+      "syllables": "flo-ria-do",
       "means": [
         "Pessoa que gosta de embelezar as palavras para sair bem nos seus discursos"
       ],
       "author": "Teka Gonçalves"
+    },
+    {
+      "word": "fruta",
+      "syllables": "fru-ta",
+      "means": ["Gay, homesexual, panina, paneleiro"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "O bairro Cassenda agora está cheio de frutas.",
+          "withoutKey": "O bairro Cassenda agora está cheio de homesexuais."
+        }
+      ]
+    },
+    {
+      "word": "lapapa",
+      "syllables": "la-pa-pa",
+      "means": ["Mulher de pele clara, mulata, latona"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ontem conheci 3 lapapas de Benguela",
+          "withoutKey": "Ontem conheci 3 morenas/mulatas/latonas de Beguela"
+        }
+      ]
+    },
+    {
+      "word": "trungungueiro",
+      "syllables": "trun-gun-guei-ro",
+      "means": [
+        "Mentiroso",
+        "Alguém anda à toa",
+        "Alguém que fica muito na rua"
+      ],
+      "author": "Rubem Manuel",
+      "examples": [
+        {
+          "withKey": "Meu sobrinho ultimamente tem estado muito trungungueiro.",
+          "withoutKey": "Meu sobrinho ultimamente tem estado muito na rua."
+        },
+        {
+          "withKey": "Aquele kota é grande trungungueiro.",
+          "withoutKey": "Aquele senhor é muito mentiroso."
+        }
+      ]
+    },
+
+    {
+      "word": "lodo",
+      "syllables": "lo-do",
+      "means": ["Fezes, cocó"],
+      "author": "Rubem Manuel",
+      "examples": [
+        {
+          "withKey": "Preciso ir tirar um lodo.",
+          "withoutKey": "Preciso ir cagar"
+        }
+      ]
+    },
+    {
+      "word": "Mupeke",
+      "syllables": "mu-pe-ke",
+      "means": ["Óleo do cabelo"],
+      "author": "Freddy Danilo",
+      "description": "Este é um óleo Tipico de Angola,deriva do fruto do mupeque,que é um arbusto que cresce nas regiões montanhosas de Angola,especificamente no Namibe,Lubango e Benguela.Este óleo é usado pelos Mucubais para o tratamento do Cabelo e da pele."
     }
   ]
 }
