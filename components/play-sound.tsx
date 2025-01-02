@@ -31,7 +31,7 @@ export function PlaySound({ word }: Props) {
       <button
         onClick={handlePlaySoundClick}
         aria-label="Ouvir palavra"
-        className="grid h-9 w-9 cursor-pointer place-items-center rounded-full border border-gray-300 hover:bg-gray-300"
+        className="grid h-9 w-9 cursor-pointer place-items-center rounded-full border border-gray-300 hover:bg-gray-100"
       >
         <Volume2 size={22} color="rgb(20,20,20)" />
       </button>
