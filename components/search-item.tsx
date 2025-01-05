@@ -9,7 +9,8 @@ interface Props {
 }
 
 export function SearchItem({ isMobile, onSubmit }: Props) {
-  const { handleSearchFormSubmit } = useSearch({ onSubmit });
+  const { onSearchSubmit } = useSearch({ onSubmit });
+  const handleSearchFormSubmit = onSearchSubmit;
 
   return (
     <form

@@ -9,7 +9,7 @@ interface Props {
 export function useSearch({ onSubmit }: Props) {
   const route = useRouter();
 
-  const handleSearchFormSubmit = (event: FormEvent) => {
+  const onSearchSubmit = (event: FormEvent) => {
     event.preventDefault();
     const form = event.target as HTMLFormElement;
     const formData = new FormData(form);
@@ -22,5 +22,5 @@ export function useSearch({ onSubmit }: Props) {
     }
   };
 
-  return { handleSearchFormSubmit };
+  return { onSearchSubmit };
 }

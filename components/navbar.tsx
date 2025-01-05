@@ -1,9 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ROUTES, URL } from "@/constants/urls";
-import { CgMenuRightAlt } from "react-icons/cg";
+import { ROUTES } from "@/constants/urls";
 import { SearchItem } from "./search-item";
 import { SearchMobileItem } from "./search-mobile-item";
+import { MenuMobileItem } from "./menu-mobile-item";
 
 export function Navbar() {
   return (
@@ -54,56 +54,7 @@ export function Navbar() {
 
         <div className="flex items-center gap-2 lg:hidden">
           <SearchMobileItem />
-
-          <div className="group relative grid h-11 w-11 cursor-pointer place-items-center rounded-md bg-gray-100 hover:bg-gray-200">
-            <CgMenuRightAlt size={22} color="#202020" />
-
-            <div className="absolute right-0 top-[100%] hidden min-w-60 rounded-md border border-gray-300 bg-white text-left group-hover:grid">
-              <Link
-                href={"/"}
-                className="px-4 py-2 font-semibold hover:bg-gray-100"
-              >
-                Início
-              </Link>
-              <Link
-                href={ROUTES.about_us}
-                className="px-4 py-2 font-semibold hover:bg-gray-100"
-              >
-                Sobre
-              </Link>
-              <Link
-                href={URL.google_play}
-                target="_blank"
-                className="px-4 py-2 font-semibold hover:bg-gray-100"
-              >
-                Aplicativo na Google Play
-              </Link>
-              <Link
-                href={ROUTES.contact}
-                className="px-4 py-2 font-semibold hover:bg-gray-100"
-              >
-                Contato
-              </Link>
-              <Link
-                href={ROUTES.transparency}
-                className="px-4 py-2 font-semibold hover:bg-gray-100"
-              >
-                Transparência
-              </Link>
-              <Link
-                href={ROUTES.terms_of_use}
-                className="px-4 py-2 font-semibold hover:bg-gray-100"
-              >
-                Termos de Uso
-              </Link>
-              <Link
-                href={ROUTES.privacy_policy}
-                className="px-4 py-2 font-semibold hover:bg-gray-100"
-              >
-                Política de Privacidade
-              </Link>
-            </div>
-          </div>
+          <MenuMobileItem />
         </div>
       </div>
     </div>

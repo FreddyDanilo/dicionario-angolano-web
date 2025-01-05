@@ -6,23 +6,22 @@ import { Modal } from "./modal";
 import { SearchItem } from "./search-item";
 
 export function SearchMobileItem() {
-  const [searchIsOpen, setSearchIsOpen] = useState(false);
-
-  const handleOpenSearchToggle = () => setSearchIsOpen((prev) => !prev);
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const handleToogleSearch = () => setIsSearchOpen((prev) => !prev);
 
   return (
     <Fragment>
       <button
-        className="h-11 w-11 place-items-center rounded-md bg-gray-100 hover:bg-gray-200"
+        className="grid h-11 w-11 place-items-center rounded-md bg-gray-100 hover:bg-gray-200"
         aria-label="Search"
-        onClick={handleOpenSearchToggle}
+        onClick={handleToogleSearch}
       >
         <SearchIcon size={22} />
       </button>
 
-      {searchIsOpen && (
-        <Modal onClose={handleOpenSearchToggle}>
-          <SearchItem isMobile onSubmit={handleOpenSearchToggle} />
+      {isSearchOpen && (
+        <Modal onClose={handleToogleSearch}>
+          <SearchItem isMobile onSubmit={handleToogleSearch} />
         </Modal>
       )}
     </Fragment>
