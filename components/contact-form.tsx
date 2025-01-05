@@ -1,37 +1,14 @@
 "use client";
 
-import { ChangeEvent, useState } from "react";
+import { useContactForm } from "@/hooks/use-contact-form";
 
 export function ContactForm() {
-  const [data, setData] = useState({ name: "", email: "", message: "" });
-
-  const handleChange = (
-    e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
-  ) => {
-    const { name, value } = e.target;
-    setData((prevData) => ({ ...prevData, [name]: value }));
-  };
-
-  const handleSubmit = (event: React.FormEvent) => {
-    event.preventDefault();
-
-    const subject = "Contato do Usuário - Angolino";
-    const body = `
-      Nome: ${data.name}
-      E-mail: ${data.email}
-      Mensagem: ${data.message}
-    `;
-
-    const mailtoLink = `mailto:freddydanilo2001@gmail.com?subject=${encodeURIComponent(
-      subject,
-    )}&body=${encodeURIComponent(body)}`;
-
-    window.location.href = mailtoLink;
-  };
+  const { handleContactFormSubmit, handleInputChange, formData } =
+    useContactForm();
 
   return (
     <form
-      onSubmit={handleSubmit}
+      onSubmit={handleContactFormSubmit}
       className="grid gap-2 rounded border border-gray-300 p-4"
     >
       <div className="grid gap-2">
@@ -45,8 +22,8 @@ export function ContactForm() {
           required
           className="rounded border border-gray-300 p-2"
           placeholder="Digite seu nome"
-          value={data.name}
-          onChange={handleChange}
+          value={formData.name}
+          onChange={handleInputChange}
           autoComplete="off"
         />
       </div>
@@ -63,8 +40,8 @@ export function ContactForm() {
           required
           className="rounded border border-gray-300 p-2"
           placeholder="Digite seu e-mail"
-          value={data.email}
-          onChange={handleChange}
+          value={formData.email}
+          onChange={handleInputChange}
         />
       </div>
 
@@ -79,8 +56,8 @@ export function ContactForm() {
           required
           className="rounded border border-gray-300 p-2"
           placeholder="Digite sua mensagem"
-          value={data.message}
-          onChange={handleChange}
+          value={formData.message}
+          onChange={handleInputChange}
         ></textarea>
       </div>
 
