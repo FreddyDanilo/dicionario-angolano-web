@@ -5,12 +5,11 @@ import { useSearch } from "@/hooks/use-search";
 
 interface Props {
   isMobile?: boolean;
-  onSubmit?: () => void;
+  onSearchSubmit?: () => void;
 }
 
-export function SearchItem({ isMobile, onSubmit }: Props) {
-  const { onSearchSubmit } = useSearch({ onSubmit });
-  const handleSearchFormSubmit = onSearchSubmit;
+export function SearchItem({ isMobile, onSearchSubmit }: Props) {
+  const { handleSearchFormSubmit } = useSearch({ onSearchSubmit });
 
   return (
     <form

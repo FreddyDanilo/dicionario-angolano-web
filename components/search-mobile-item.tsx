@@ -20,8 +20,8 @@ export function SearchMobileItem() {
       </button>
 
       {isSearchOpen && (
-        <Modal onClose={handleToogleSearch}>
-          <SearchItem isMobile onSubmit={handleToogleSearch} />
+        <Modal onCloseModal={handleToogleSearch}>
+          <SearchItem isMobile onSearchSubmit={handleToogleSearch} />
         </Modal>
       )}
     </Fragment>

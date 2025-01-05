@@ -3,13 +3,13 @@ import { useRouter } from "next/navigation";
 import { FormEvent } from "react";
 
 interface Props {
-  onSubmit?: () => void;
+  onSearchSubmit?: () => void;
 }
 
-export function useSearch({ onSubmit }: Props) {
+export function useSearch({ onSearchSubmit }: Props) {
   const route = useRouter();
 
-  const onSearchSubmit = (event: FormEvent) => {
+  const handleSearchFormSubmit = (event: FormEvent) => {
     event.preventDefault();
     const form = event.target as HTMLFormElement;
     const formData = new FormData(form);
@@ -17,10 +17,10 @@ export function useSearch({ onSubmit }: Props) {
 
     if (query.length >= 2) {
       form.reset();
-      onSubmit?.();
+      onSearchSubmit?.();
       route.push(ROUTES.word + `?query=${query}`);
     }
   };
 
-  return { onSearchSubmit };
+  return { handleSearchFormSubmit };
 }
