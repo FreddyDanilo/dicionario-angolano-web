@@ -28,7 +28,7 @@ export function SearchItem({ isMobile, onSearchSubmit }: Props) {
         maxLength={32}
         required
         autoComplete="off"
-        className="w-[240px] rounded bg-gray-100 py-2 pl-12 pr-4 font-semibold text-black transition-all placeholder:font-semibold placeholder:text-gray-700 valid:w-[320px] valid:bg-gray-100 focus:outline-gray-300 group-hover:bg-gray-100 group-hover:md:w-[320px]"
+        className="w-[240px] rounded-md bg-gray-100 py-2 pl-12 pr-4 font-semibold text-black transition-all placeholder:font-semibold placeholder:text-gray-700 valid:w-[320px] valid:bg-gray-100 focus:outline-gray-300 group-hover:bg-gray-100 group-hover:md:w-[320px]"
       />
     </form>
   );

@@ -9,7 +9,7 @@ export function ContactForm() {
   return (
     <form
       onSubmit={handleContactFormSubmit}
-      className="grid gap-2 rounded border border-gray-300 p-4"
+      className="grid gap-2 rounded-md border border-gray-300 p-4"
     >
       <div className="grid gap-2">
         <label htmlFor="name" className="font-bold">
@@ -20,7 +20,7 @@ export function ContactForm() {
           id="name"
           name="name"
           required
-          className="rounded border border-gray-300 p-2"
+          className="rounded-md border border-gray-300 p-2"
           placeholder="Digite seu nome"
           value={formData.name}
           onChange={handleInputChange}
@@ -38,7 +38,7 @@ export function ContactForm() {
           id="email"
           name="email"
           required
-          className="rounded border border-gray-300 p-2"
+          className="rounded-md border border-gray-300 p-2"
           placeholder="Digite seu e-mail"
           value={formData.email}
           onChange={handleInputChange}
@@ -54,15 +54,18 @@ export function ContactForm() {
           autoComplete="off"
           name="message"
           required
-          className="rounded border border-gray-300 p-2"
+          className="rounded-md border border-gray-300 p-2"
           placeholder="Digite sua mensagem"
           value={formData.message}
           onChange={handleInputChange}
         ></textarea>
       </div>
 
-      <button type="submit" style={{ all: "unset", justifySelf: "flex-end" }}>
-        <span className="button">Enviar</span>
+      <button
+        type="submit"
+        className="justify-self-end rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold hover:bg-gray-300"
+      >
+        Enviar
       </button>
     </form>
   );

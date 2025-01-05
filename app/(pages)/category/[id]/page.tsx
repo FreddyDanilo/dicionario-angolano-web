@@ -56,7 +56,7 @@ export default async function CategoryPage(props: Props) {
       <div className="grid grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
         <div className="grid gap-4">
           {category && (
-            <h1 className="flex items-center justify-between gap-2 rounded border border-gray-300 p-4 font-bold text-gray-700">
+            <h1 className="flex items-center justify-between gap-2 rounded-md border border-gray-300 p-4 font-bold text-gray-700">
               Categoria {category.toLocaleUpperCase()}
             </h1>
           )}
