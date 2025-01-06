@@ -2,6 +2,7 @@ import "./globals.css";
 import { Navbar } from "@/components/navbar";
 import { GoogleAnalytics } from "@/components/google-analytics";
 import { Footer } from "@/components/footer";
+import { CookieConsent } from "@/components/cookie-conset";
 
 export default function RootLayout({
   children,
@@ -19,6 +20,7 @@ export default function RootLayout({
       <body>
         <Navbar />
         {children}
+        <CookieConsent />
         <Footer />
         <GoogleAnalytics />
       </body>
