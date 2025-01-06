@@ -21,7 +21,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     openGraph: {
       url: `https://angolino.freddydanilo.com/word/${word.word}`,
       type: "website",
-      title: word.word,
+      title: `${word.word} - Angolino, Dicionário de Português de Angola`,
       siteName: "Angolino",
       images: [`https://angolino.freddydanilo.com/words/${word.word}.png`],
     },
