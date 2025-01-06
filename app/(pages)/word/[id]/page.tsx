@@ -16,7 +16,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   if (!word) return { title: "Palavra não encontrada" };
 
   return {
-    title: word.word,
+    title: `${word.word} - Angolino, Dicionário de Português de Angola`,
     description: `A palavra ${word.word} significa - ${word.means[0]}`,
     openGraph: {
       url: `https://angolino.freddydanilo.com/word/${word.word}`,
