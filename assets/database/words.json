@@ -54,7 +54,7 @@
     },
     {
       "word": "Ngombelar",
-      "syllables": "ngom-be-lar",
+      "syllables": "ngo-mbe-lar",
       "means": ["Violar, estuprar"],
       "author": "Freddy Danilo",
       "examples": [
@@ -654,7 +654,7 @@
     },
     {
       "word": "Ngombidi",
-      "syllables": "ngom-bi-di",
+      "syllables": "ngo-mbi-di",
       "means": ["Mais velho que faz sexo com crianças"],
       "author": "Freddy Danilo",
       "isSensitive": true
@@ -5135,7 +5135,8 @@
       "word": "Roleta",
       "syllables": "ro-le-ta",
       "means": ["Infeção no pénis/pila/pipito", "Movimento no matraquilho"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Tala",
