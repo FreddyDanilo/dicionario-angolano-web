@@ -739,8 +739,8 @@
       "author": "Freddy Danilo"
     },
     {
-      "word": "Pi-a",
-      "syllables": "pia",
+      "word": "Pia",
+      "syllables": "pi-a",
       "means": ["Sanita, privada"],
       "author": "Freddy Danilo"
     },
@@ -5941,6 +5941,60 @@
       "means": ["Óleo do cabelo"],
       "author": "Freddy Danilo",
       "description": "Este é um óleo Tipico de Angola,deriva do fruto do mupeque,que é um arbusto que cresce nas regiões montanhosas de Angola,especificamente no Namibe,Lubango e Benguela.Este óleo é usado pelos Mucubais para o tratamento do Cabelo e da pele."
+    },
+    {
+      "word": "Bandecó",
+      "syllables": "ban-de-có",
+      "means": [
+        "Filho esperto, oportunista, vivo, gatuno limpo[gatuno que parece não ser]"
+      ],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "No Cassenda tem muitos bandecó.",
+          "withoutKey": "No Cassenda tem muitos gatunos que parecer não roubar."
+        }
+      ]
+    },
+    {
+      "word": "Guarla",
+      "syllables": "gu-ar-la",
+      "means": ["Ladrão, gatuno, bizante"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": false,
+      "examples": [
+        {
+          "withKey": "Comarca de Viana está cheia de guarlas.",
+          "withoutKey": "Comarca de Viana está cheia de assaltantes"
+        }
+      ]
+    },
+    {
+      "word": "Bobolar",
+      "syllables": "bo-bo-lar",
+      "means": ["Comer, kinar, pesar, pitar"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": false,
+      "examples": [
+        {
+          "withKey": "Minha namorada apenas gosta de bobolar no Belas Shopping.",
+          "withoutKey": "Minha namorada apenas gosta de comer no Belas Shopping."
+        }
+      ]
+    },
+    {
+      "word": "Gamar",
+      "syllables": "ga-mar",
+      "means": ["Assaltar, roubar, tramancar"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": false,
+      "examples": [
+        {
+          "withKey": "O Marcelo gosta muito de gamar lojas grandes.",
+          "withoutKey": "O Marcelo gosta muito de assaltar lojas grandes."
+        }
+      ]
     }
   ]
 }
