@@ -4626,7 +4626,13 @@
       "word": "Gamar",
       "syllables": "ga-mar",
       "means": ["Roubar, assaltar, tramancar"],
-      "author": "Realdino Francisco"
+      "author": "Realdino Francisco, Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "O Marcelo gosta muito de gamar lojas grandes.",
+          "withoutKey": "O Marcelo gosta muito de assaltar lojas grandes."
+        }
+      ]
     },
     {
       "word": "Pinar",
@@ -5949,7 +5955,6 @@
         "Filho esperto, oportunista, vivo, gatuno limpo[gatuno que parece não ser]"
       ],
       "author": "Alessandro de Almeida",
-      "isSensitive": false,
       "examples": [
         {
           "withKey": "No Cassenda tem muitos bandecó.",
@@ -5962,11 +5967,10 @@
       "syllables": "gu-ar-la",
       "means": ["Ladrão, gatuno, bizante"],
       "author": "Alessandro de Almeida",
-      "isSensitive": false,
       "examples": [
         {
           "withKey": "Comarca de Viana está cheia de guarlas.",
-          "withoutKey": "Comarca de Viana está cheia de assaltantes"
+          "withoutKey": "Comarca de Viana está cheia de assaltantes."
         }
       ]
     },
@@ -5975,24 +5979,10 @@
       "syllables": "bo-bo-lar",
       "means": ["Comer, kinar, pesar, pitar"],
       "author": "Alessandro de Almeida",
-      "isSensitive": false,
       "examples": [
         {
           "withKey": "Minha namorada apenas gosta de bobolar no Belas Shopping.",
           "withoutKey": "Minha namorada apenas gosta de comer no Belas Shopping."
-        }
-      ]
-    },
-    {
-      "word": "Gamar",
-      "syllables": "ga-mar",
-      "means": ["Assaltar, roubar, tramancar"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": false,
-      "examples": [
-        {
-          "withKey": "O Marcelo gosta muito de gamar lojas grandes.",
-          "withoutKey": "O Marcelo gosta muito de assaltar lojas grandes."
         }
       ]
     }
