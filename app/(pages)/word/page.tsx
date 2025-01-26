@@ -19,18 +19,18 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     title: query + " - resultados da busca",
     description: `Resultados da busca ${query}`,
     openGraph: {
-      url: `https://angolino.freddydanilo.com/word?query=${query}`,
+      url: `${process.env.NEXT_PUBLIC_URL!}word?query=${query}`,
       type: "website",
       title: query + " - resultados da busca",
       siteName: "Angolino",
-      images: [`https://angolino.freddydanilo.com/banner.png`],
+      images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
     },
     keywords: query,
-    metadataBase: new URL(
-      `https://angolino.freddydanilo.com/word?query=${query}`,
-    ),
+    metadataBase: new URL(`${process.env.NEXT_PUBLIC_URL!}word?query=${query}`),
     alternates: { canonical: "/" },
-    authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
+    authors: [
+      { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
+    ],
   };
 }
 

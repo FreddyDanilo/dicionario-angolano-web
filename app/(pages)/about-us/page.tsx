@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   description:
     "Angolino é um projeto dedicado à preservação do português angolano, proporcionando um dicionário único com palavras e expressões da rica cultura de Angola. Descubra mais sobre nosso trabalho e como preservamos a língua.",
   openGraph: {
-    url: "https://angolino.freddydanilo.com/sobre",
+    url: `${process.env.NEXT_PUBLIC_URL!}about-us`,
     type: "website",
     title: "Sobre o Angolino - Dicionário Angolano",
     description:
       "Angolino é um projeto dedicado à preservação do português angolano, proporcionando um dicionário único com palavras e expressões da rica cultura de Angola. Descubra mais sobre nosso trabalho e como preservamos a língua.",
-    images: ["https://angolino.freddydanilo.com/banner.png"],
+    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
   },
   keywords: [
     "angolino",
@@ -23,9 +23,10 @@ export const metadata: Metadata = {
     "cultura de angola",
     "língua portuguesa",
   ],
-  metadataBase: new URL("https://angolino.freddydanilo.com/"),
-  alternates: { canonical: "/sobre" },
-  authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
+  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}about-us/` },
+  authors: [
+    { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
+  ],
 };
 
 export default function AboutUsPage() {

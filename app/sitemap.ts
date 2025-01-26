@@ -3,8 +3,9 @@
 import { getCategories } from "@/data-access/get-categories";
 import { getWords } from "@/data-access/get-words";
 
-const URL = "https://angolino.freddydanilo.com/";
-const date = new Date(2024, 11, 31);
+const URL = process.env.NEXT_PUBLIC_URL;
+const URL_NAKED = process.env.NEXT_PUBLIC_URL_NAKED;
+const date = new Date(2025, 0, 27);
 
 export default async function sitemap() {
   const { words } = getWords();
@@ -13,7 +14,7 @@ export default async function sitemap() {
   try {
     const staticPages = [
       {
-        url: "https://angolino.freddydanilo.com",
+        url: URL_NAKED,
         lastModified: date,
         changeFrequency: "yearly",
         priority: 1,

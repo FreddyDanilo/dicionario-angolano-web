@@ -19,18 +19,19 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     title: `${word.word} - Angolino, Dicionário de Português de Angola`,
     description: `A palavra ${word.word} significa - ${word.means[0]}`,
     openGraph: {
-      url: `https://angolino.freddydanilo.com/word/${word.word}`,
+      url: `${process.env.NEXT_PUBLIC_URL!}word/${word.word}`,
       type: "website",
       title: `${word.word} - Angolino, Dicionário de Português de Angola`,
       siteName: "Angolino",
-      images: [`https://angolino.freddydanilo.com/words/${word.word}.png`],
+      images: [`${process.env.NEXT_PUBLIC_URL!}words/${word.word}.png`],
     },
     keywords: word.means.join(", "),
-    metadataBase: new URL(
-      "https://angolino.freddydanilo.com/word/" + word.word,
-    ),
-    alternates: { canonical: "/" },
-    authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
+    alternates: {
+      canonical: `${process.env.NEXT_PUBLIC_URL!}word/${word.word}/`,
+    },
+    authors: [
+      { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
+    ],
   };
 }
 

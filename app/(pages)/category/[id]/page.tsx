@@ -22,18 +22,19 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     title: `Categoria ${category}`,
     description: `Palavras que iniciam com a letra ${category.toLocaleUpperCase()}`,
     openGraph: {
-      url: `https://angolino.freddydanilo.com/category/${category}`,
+      url: `${process.env.NEXT_PUBLIC_URL!}category/${category}`,
       type: "website",
       title: `Categoria ${category}`,
       siteName: "Angolino",
-      images: [`https://angolino.freddydanilo.com/banner.png`],
+      images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
     },
     keywords: [category, "dicionário", "angolano"],
-    metadataBase: new URL(
-      `https://angolino.freddydanilo.com/category/${category}`,
-    ),
-    alternates: { canonical: "/" },
-    authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
+    alternates: {
+      canonical: `${process.env.NEXT_PUBLIC_URL!}category/${category}/`,
+    },
+    authors: [
+      { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
+    ],
   };
 }
 

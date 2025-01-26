@@ -7,11 +7,11 @@ export const metadata: Metadata = {
   description:
     "Saiba tudo sobre como o Angolino opera, desde os nossos objetivos até as práticas que mantêm a confiança dos nossos usuários. A transparência é uma prioridade para nós.",
   openGraph: {
-    url: "https://angolino.freddydanilo.com",
+    url: `${process.env.NEXT_PUBLIC_URL!}transparency`,
     type: "website",
     title: "Transparência - Angolino",
     siteName: "Angolino",
-    images: ["https://angolino.freddydanilo.com/banner.png"],
+    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
   },
   keywords: [
     "transparência",
@@ -21,9 +21,10 @@ export const metadata: Metadata = {
     "confiança",
     "angola",
   ],
-  metadataBase: new URL("https://angolino.freddydanilo.com/"),
-  alternates: { canonical: "/" },
-  authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
+  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}transparency/` },
+  authors: [
+    { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
+  ],
 };
 
 export default function TransparencyPage() {

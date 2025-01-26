@@ -10,16 +10,17 @@ export const metadata: Metadata = {
   description:
     "Mergulhe nas expressões vibrantes e únicas do português angolano com o nosso dicionário exclusivo. Surpreenda-se ao descobrir o verdadeiro significado por trás das palavras que dão vida à cultura de Angola. Seja você estudante, professor, pesquisador, jornalista ou tradutor, esta ferramenta essencial vai te conectar profundamente com a alma linguística e cultural do país. Não perca a chance de enriquecer seu vocabulário e entender Angola como nunca antes!",
   openGraph: {
-    url: "https://angolino.freddydanilo.com",
+    url: process.env.NEXT_PUBLIC_URL_NAKED,
     type: "website",
     title: "Dicionário de Português de Angola - Angolino",
     siteName: "Angolino",
-    images: ["https://angolino.freddydanilo.com/banner.png"],
+    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
   },
   keywords: ["angolino", "angolano", "dicionário", "angola", "mwangolé"],
-  metadataBase: new URL("https://angolino.freddydanilo.com/"),
-  alternates: { canonical: "/" },
-  authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
+  alternates: { canonical: process.env.NEXT_PUBLIC_URL! },
+  authors: [
+    { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
+  ],
 };
 
 export default function HomePage() {

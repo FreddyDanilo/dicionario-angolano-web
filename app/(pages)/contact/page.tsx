@@ -7,12 +7,12 @@ export const metadata: Metadata = {
   description:
     "Entre em contato com a equipe do Angolino para dúvidas, sugestões ou comentários. Estamos aqui para ajudar!",
   openGraph: {
-    url: "https://angolino.freddydanilo.com/contato",
+    url: `${process.env.NEXT_PUBLIC_URL!}contact`,
     type: "website",
     title: "Contato - Angolino",
     description:
       "Entre em contato com a equipe do Angolino para dúvidas, sugestões ou comentários. Estamos aqui para ajudar!",
-    images: ["https://angolino.freddydanilo.com/banner.png"],
+    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
   },
   keywords: [
     "contato",
@@ -22,9 +22,12 @@ export const metadata: Metadata = {
     "angolino",
     "dicionário angolano",
   ],
-  metadataBase: new URL("https://angolino.freddydanilo.com/"),
-  alternates: { canonical: "/contato" },
-  authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
+  alternates: {
+    canonical: `${process.env.NEXT_PUBLIC_URL!}contact/`,
+  },
+  authors: [
+    { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
+  ],
 };
 
 export default function ContactPage() {

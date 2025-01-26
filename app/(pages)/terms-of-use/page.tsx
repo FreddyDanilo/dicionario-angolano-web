@@ -7,16 +7,17 @@ export const metadata: Metadata = {
   description:
     "Conheça os Termos de Uso do Angolino, o dicionário exclusivo que conecta você ao português angolano. Entenda suas responsabilidades ao utilizar nossos serviços e saiba mais sobre nossas diretrizes de uso.",
   openGraph: {
-    url: "https://angolino.freddydanilo.com",
+    url: `${process.env.NEXT_PUBLIC_URL!}terms-of-use`,
     type: "website",
     title: "Termos de Uso - Angolino",
     siteName: "Angolino",
-    images: ["https://angolino.freddydanilo.com/banner.png"],
+    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
   },
   keywords: ["angolino", "termos de uso", "dicionário", "angolano", "angola"],
-  metadataBase: new URL("https://angolino.freddydanilo.com/"),
-  alternates: { canonical: "/" },
-  authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
+  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}terms-of-use/` },
+  authors: [
+    { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
+  ],
 };
 
 export default function TermsOfUsePage() {

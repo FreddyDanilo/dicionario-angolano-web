@@ -1,5 +1,5 @@
 export const URL = {
-  website: "https://angolino.freddydanilo.com/",
+  website: process.env.NEXT_PUBLIC_URL,
   google_play:
     "https://play.google.com/store/apps/details?id=com.freddudo.dicionariodeportuguesangola",
   google_play_dudopost:
