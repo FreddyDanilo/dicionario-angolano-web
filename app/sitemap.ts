@@ -3,8 +3,8 @@
 import { getCategories } from "@/data-access/get-categories";
 import { getWords } from "@/data-access/get-words";
 
-const URL = process.env.NEXT_PUBLIC_URL!;
-const URL_NAKED = process.env.NEXT_PUBLIC_URL_NAKED!;
+const URL = process.env.NEXT_PUBLIC_URL;
+const URL_NAKED = process.env.NEXT_PUBLIC_URL_NAKED;
 const date = new Date(2025, 0, 27);
 
 export default async function sitemap() {
@@ -25,7 +25,6 @@ export default async function sitemap() {
         changeFrequency: "yearly",
         priority: 0.8,
       },
-      ,
       {
         url: URL + "words",
         lastModified: date,
