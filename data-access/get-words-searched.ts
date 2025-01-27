@@ -9,6 +9,12 @@ interface Props {
 
 const replaceVariants = (query: string): string[] => {
   const replacements = [
+    { from: "kw", to: "cu" },
+    { from: "cu", to: "kw" },
+    { from: "cu", to: "qu" },
+    { from: "qu", to: "cu" },
+    { from: "qu", to: "kw" },
+    { from: "kw", to: "qu" },
     { from: "k", to: "c" },
     { from: "c", to: "k" },
     { from: "w", to: "u" },
@@ -36,6 +42,14 @@ const replaceVariants = (query: string): string[] => {
     { from: "wé", to: "ué" },
     { from: "we", to: "ué" },
     { from: "we", to: "ue" },
+    { from: "c", to: "ç" },
+    { from: "ç", to: "c" },
+    { from: "c", to: "ss" },
+    { from: "ss", to: "c" },
+    { from: "ç", to: "ss" },
+    { from: "ss", to: "ç" },
+    { from: "ss", to: "s" },
+    { from: "s", to: "ss" },
   ];
 
   return [

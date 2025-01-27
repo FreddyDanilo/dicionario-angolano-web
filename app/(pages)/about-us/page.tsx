@@ -59,6 +59,33 @@ export default function AboutUsPage() {
         </p>
       </div>
 
+      <h2 className="text-lg font-bold text-gray-700">
+        Como consultar no Angolino?
+      </h2>
+
+      <p className="font-bold">
+        Para obter os melhores resultados ao buscar palavras no Angolino,
+        prefira pesquisar por termos no masculino singular ou por verbos no
+        infinitivo.
+      </p>
+
+      <p className="font-bold">
+        Por se tratar de um dicionário em constante crescimento e que inclui
+        palavras com origens nas línguas nacionais ou regionais, algumas
+        palavras podem estar escritas de formas diferentes.
+      </p>
+
+      <p className="font-bold">
+        Para facilitar, o Angolino possui um algoritmo de busca inteligente que
+        permite encontrar palavras mesmo que sejam digitadas conforme sua
+        pronúncia.
+      </p>
+      <p className="font-bold">
+        Por exemplo, para encontrar a palavra &quot;kwanza&quot;, você pode
+        digitar &quot;cuanza ou quanza&quot;. Assim, enquanto a pronúncia for a
+        mesma, o sistema ajudará você a localizar a palavra desejada.
+      </p>
+
       <div className="grid gap-2">
         <h2 className="font-bold text-gray-700">Créditos</h2>
 
@@ -69,23 +96,27 @@ export default function AboutUsPage() {
           nossos colaboradores:
         </p>
 
-        {CREDITS.map((user, index) => (
-          <Link
-            className="text-decoration-none flex items-center justify-between gap-2 rounded-md border border-gray-300 p-4"
-            href={user.link}
-            key={index}
-            target="_blank"
-          >
-            <div className="flex flex-col">
-              <p className="font-bold">{user.name}</p>
-              <p className="text-sm font-semibold text-gray-700">{user.role}</p>
-            </div>
+        <div className="grid gap-4 md:grid-cols-3">
+          {CREDITS.map((user, index) => (
+            <Link
+              className="text-decoration-none flex items-center justify-between gap-2 rounded-md border border-gray-300 p-4"
+              href={user.link}
+              key={index}
+              target="_blank"
+            >
+              <div className="flex flex-col">
+                <p className="font-bold">{user.name}</p>
+                <p className="text-sm font-semibold text-gray-700">
+                  {user.role}
+                </p>
+              </div>
 
-            <p className="rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold hover:bg-gray-300">
-              Seguir
-            </p>
-          </Link>
-        ))}
+              <p className="rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold hover:bg-gray-300">
+                Seguir
+              </p>
+            </Link>
+          ))}
+        </div>
       </div>
     </div>
   );
