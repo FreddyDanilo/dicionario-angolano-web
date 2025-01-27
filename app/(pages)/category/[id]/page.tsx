@@ -6,6 +6,7 @@ import { getCategories } from "@/data-access/get-categories";
 import { getWords } from "@/data-access/get-words";
 import { Categories } from "@/components/categories";
 import { WordItem } from "@/components/word-item";
+import { getCategory } from "@/data-access/get-category";
 
 interface Props {
   params: Promise<{ id: string }>;
@@ -14,6 +15,7 @@ interface Props {
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const { id } = await props.params;
   const { categories } = getCategories();
+
   const category = categories.find((item) => item === id);
 
   if (!category) return { title: "Categoria não encontrada" };
@@ -41,14 +43,12 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 export default async function CategoryPage(props: Props) {
   const { id } = await props.params;
 
-  const { categories } = getCategories();
+  const { category } = getCategory({ id });
   const { words } = getWords();
 
   const filteredWords = words.filter(({ word }) =>
     word.toLocaleLowerCase().startsWith(id.toLocaleLowerCase()),
   );
-
-  const category = categories.find((item) => item === id);
 
   return (
     <div className="mx-auto grid w-full max-w-[1080px]">

@@ -25,6 +25,13 @@ export default async function sitemap() {
         changeFrequency: "yearly",
         priority: 0.8,
       },
+      ,
+      {
+        url: URL + "words",
+        lastModified: date,
+        changeFrequency: "yearly",
+        priority: 0.8,
+      },
       {
         url: URL + "terms-of-use",
         lastModified: date,

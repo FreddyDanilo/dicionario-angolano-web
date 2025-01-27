@@ -15,6 +15,7 @@ export const ROUTES = {
   home: "/",
   category: "/category",
   word: "/word",
+  words: "/words",
   about_us: "/about-us",
   contact: "/contact",
   terms_of_use: "/terms-of-use",
