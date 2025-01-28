@@ -24,8 +24,8 @@ export const metadata: Metadata = {
   ],
 };
 
-export default function HomePage() {
-  const { words } = getRandomWords({ size: 24 });
+export default async function HomePage() {
+  const { words } = await getRandomWords({ size: 24 });
   const { totalWords } = getTotalWords();
 
   return (
