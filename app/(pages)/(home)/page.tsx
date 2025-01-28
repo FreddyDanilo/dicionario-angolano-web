@@ -3,7 +3,6 @@ import { RandomWord } from "@/components/random-word";
 import { Dudopost } from "@/components/dudopost";
 import { WordItem } from "@/components/word-item";
 import { getRandomWords } from "@/data-access/get-random-words";
-// import { Posts } from "@/components/posts";
 import { getTotalWords } from "@/data-access/get-total-words";
 
 export const metadata: Metadata = {
