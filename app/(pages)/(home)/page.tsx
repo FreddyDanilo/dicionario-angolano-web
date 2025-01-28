@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import { RandomWord } from "@/components/random-word";
 import { Dudopost } from "@/components/dudopost";
 import { WordItem } from "@/components/word-item";
+import { getRandomWords } from "@/data-access/get-random-words";
+// import { Posts } from "@/components/posts";
 import { getTotalWords } from "@/data-access/get-total-words";
-import { getWords } from "@/data-access/get-words";
 
 export const metadata: Metadata = {
   title: "Dicionário de Português de Angola - Angolino",
@@ -24,10 +25,8 @@ export const metadata: Metadata = {
 };
 
 export default function HomePage() {
-  const { words: data } = getWords();
+  const { words } = getRandomWords({ size: 24 });
   const { totalWords } = getTotalWords();
-
-  const words = data.sort(() => Math.random() - 0.5).slice(0, 24);
 
   return (
     <div className="mx-auto grid w-full max-w-[1080px]">
