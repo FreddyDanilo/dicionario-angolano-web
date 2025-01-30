@@ -5,5 +5,11 @@ interface Props {
 }
 
 export function getRandomWords({ size }: Props) {
-  return { words: data.words.sort(() => Math.random() - 0.5).slice(0, size) };
+  const now = new Date();
+  const today = now.getDate();
+  return {
+    words: data.words
+      .sort(() => Math.random() - 0.5)
+      .slice(today, size + today),
+  };
 }

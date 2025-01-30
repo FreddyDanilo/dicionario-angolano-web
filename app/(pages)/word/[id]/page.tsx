@@ -4,6 +4,8 @@ import { Metadata } from "next";
 import { Dudopost } from "@/components/dudopost";
 import { getWord } from "@/data-access/get-word";
 import { WordDetails } from "../components/word-details";
+import { redirect } from "next/navigation";
+import { ROUTES } from "@/constants/urls";
 
 interface Props {
   params: Promise<{ id: string }>;
@@ -25,7 +27,17 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
       siteName: "Angolino",
       images: [`${process.env.NEXT_PUBLIC_URL!}words/${word.word}.png`],
     },
-    keywords: word.means.join(", "),
+    keywords:
+      word.means.join(", ") +
+      `, Significado da palavra ${word.word}` +
+      `, ${word.word} significado` +
+      `, Significado da palavra ${word.word} Angola` +
+      `, ${word.word} significado Angola` +
+      ", angolino" +
+      ", Dicionário de Português de Angola" +
+      ", Português de Angola" +
+      ", Português angolano" +
+      ", dicionário angolano",
     alternates: {
       canonical: `${process.env.NEXT_PUBLIC_URL!}word/${word.word}/`,
     },
@@ -39,7 +51,7 @@ export default async function WordPage(props: Props) {
   const { id } = await props.params;
   const { word } = getWord({ word: id });
 
-  if (!word) return <p>{decodeURIComponent(id)}</p>;
+  if (!word) return redirect(ROUTES.words);
 
   return (
     <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
