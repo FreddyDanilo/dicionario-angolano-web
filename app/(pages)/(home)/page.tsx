@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import { RandomWord } from "@/components/random-word";
 import { Dudopost } from "@/components/dudopost";
-import { WordItem } from "@/components/word-item";
-import { getRandomWords } from "@/data-access/get-random-words";
 import { getTotalWords } from "@/data-access/get-total-words";
+import { RandomWords } from "./components/random-words";
 
 export const metadata: Metadata = {
   title: "Dicionário de Português de Angola - Angolino",
@@ -24,18 +23,13 @@ export const metadata: Metadata = {
 };
 
 export default function HomePage() {
-  const { words } = getRandomWords({ size: 24 });
   const { totalWords } = getTotalWords();
 
   return (
     <div className="mx-auto grid w-full max-w-[1080px]">
       <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
         <div className="grid gap-4">
-          <div className="grid gap-4 md:grid-cols-2">
-            {words.map((item, index) => (
-              <WordItem item={item} key={index + item.word} />
-            ))}
-          </div>
+          <RandomWords />
         </div>
 
         <div className="grid gap-4 md:sticky md:top-[96px]">
