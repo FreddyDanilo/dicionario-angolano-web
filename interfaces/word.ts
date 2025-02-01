@@ -17,6 +17,7 @@ export interface Example {
 export interface Mean {
   word: string;
   mean: string;
+  audio?: string;
   examples?: Example[];
   isSensitive?: boolean;
 }

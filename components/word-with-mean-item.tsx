@@ -4,7 +4,6 @@ import {
   TriangleAlertIcon,
   Volume2Icon,
 } from "lucide-react";
-import { getAudio } from "@/data-access/get-audio";
 import { ROUTES } from "@/constants/urls";
 import { Mean } from "@/interfaces/word";
 
@@ -13,7 +12,7 @@ interface Props {
 }
 
 export function WordWithMeanItem({ item }: Props) {
-  const hasAudio = getAudio({ word: item.word });
+  const hasAudio = item.audio;
   const hasExample = item.examples;
 
   return (
@@ -44,7 +43,7 @@ export function WordWithMeanItem({ item }: Props) {
           </div>
         )}
 
-        {hasAudio?.audio && (
+        {hasAudio && (
           <div title="Áudio disponível" className="flex items-center gap-1">
             <Volume2Icon size={16} className="text-gray-700" />
           </div>

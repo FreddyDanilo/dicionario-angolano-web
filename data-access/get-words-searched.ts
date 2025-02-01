@@ -62,7 +62,7 @@ const normalizeString = (value: string) => value.toLowerCase().trim();
 
 const allMeans: Mean[] = [];
 
-data.words.map(({ means, word, examples, isSensitive }) => {
+data.words.map(({ means, word, examples, isSensitive, audio }) => {
   means.map((mean) => {
     const meanArray = mean.split(",");
     meanArray.map((value) =>
@@ -70,6 +70,7 @@ data.words.map(({ means, word, examples, isSensitive }) => {
         word,
         mean: value.toLocaleLowerCase().trim(),
         examples,
+        audio,
         isSensitive,
       }),
     );
