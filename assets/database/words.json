@@ -377,7 +377,7 @@
     {
       "word": "Bilingueiro",
       "syllables": "bi-lin-guei-ro",
-      "audio": "",
+      "audio": "bilingueiro.mp3",
       "means": ["Mentiroso, aldrabão, intrujão"],
       "author": "Freddy Danilo",
       "examples": [
@@ -390,7 +390,7 @@
     {
       "word": "Bajulador",
       "syllables": "ba-ju-la-dor",
-      "audio": "",
+      "audio": "bajulador.mp3",
       "means": ["Mentiroso, aldrabão, intrujão"],
       "author": "Freddy Danilo",
       "examples": [
@@ -403,7 +403,7 @@
     {
       "word": "Bajular",
       "syllables": "ba-ju-lar",
-      "audio": "",
+      "audio": "bajular.mp3",
       "means": ["Mentir, entrar na mente"],
       "author": "Freddy Danilo",
       "examples": [
@@ -416,7 +416,7 @@
     {
       "word": "Bajulação",
       "syllables": "ba-ju-la-ção",
-      "audio": "",
+      "audio": "balulação.mp3",
       "means": ["Mentira, bungle bang"],
       "author": "Freddy Danilo",
       "examples": [
@@ -429,7 +429,7 @@
     {
       "word": "Beka",
       "syllables": "be-ka",
-      "audio": "",
+      "audio": "beka.mp3",
       "means": ["Pouco, koxito"],
       "author": "Albano Tomé",
       "examples": [
@@ -442,7 +442,7 @@
     {
       "word": "Cobele",
       "syllables": "co-be-le",
-      "audio": "",
+      "audio": "cobele.mp3",
       "means": [
         "Cobrador do táxi",
         "Risla, papel usado para fumar liamba",
@@ -464,7 +464,7 @@
     {
       "word": "Trezó",
       "syllables": "tre-zó",
-      "audio": "",
+      "audio": "trezó.mp3",
       "means": ["Pessoa que corta cabelo", "Barbeiro", "Cabelereiro"],
       "author": "Alessandro de Almeida",
       "examples": [
@@ -477,7 +477,7 @@
     {
       "word": "Belera",
       "syllables": "be-le-ra",
-      "audio": "",
+      "audio": "belera.mp3",
       "means": ["Cabelo", "Pelo"],
       "author": "Freddy Danilo",
       "examples": [
@@ -490,7 +490,7 @@
     {
       "word": "Kubeli",
       "syllables": "ku-be-li",
-      "audio": "",
+      "audio": "kubeli.mp3",
       "means": [
         "Cobrador do táxi",
         "Risla, papel usado para fumar liamba",
@@ -508,7 +508,7 @@
     {
       "word": "Estar de Molho",
       "syllables": "es-tar de mo-lho",
-      "audio": "",
+      "audio": "estar-de-molho.mp3",
       "means": ["Menstruação, TPM, estar de período", "Estar com mal estar"],
       "author": "Freddy Danilo",
       "examples": [
@@ -521,7 +521,7 @@
     {
       "word": "Talhar",
       "syllables": "ta-lhar",
-      "audio": "",
+      "audio": "talhar.mp3",
       "means": ["Ferir/aleijar alguém"],
       "author": "Freddy Danilo",
       "examples": [
@@ -534,7 +534,7 @@
     {
       "word": "Talha",
       "syllables": "ta-lha",
-      "audio": "",
+      "audio": "talha.mp3",
       "means": ["Risla, papel usado para fumar liamba"],
       "author": "Freddy Danilo",
       "examples": [
@@ -547,7 +547,7 @@
     {
       "word": "Talho",
       "syllables": "ta-lho",
-      "audio": "",
+      "audio": "talho.mp3",
       "means": ["Machucado, ferida, cicatriz"],
       "author": "Freddy Danilo",
       "examples": [
@@ -560,7 +560,7 @@
     {
       "word": "Mbica",
       "syllables": "mbi-ca",
-      "audio": "",
+      "audio": "mbica.mp3",
       "means": ["Alguém com umbigo grande"],
       "author": "Freddy Danilo",
       "examples": [
@@ -573,7 +573,7 @@
     {
       "word": "Ficar no show",
       "syllables": "fi-car no show",
-      "audio": "",
+      "audio": "ficar-no-show.mp3",
       "means": ["Ficar num problema/confusão"],
       "author": "Freddy Danilo"
     },
@@ -581,7 +581,7 @@
     {
       "word": "Diministria",
       "syllables": "di-mi-nis-tria",
-      "audio": "",
+      "audio": "diministria.mp3",
       "means": ["cidade, vila, bandula, gueto, banda, bairro"],
       "author": "Freddy Danilo",
       "examples": [
@@ -594,28 +594,28 @@
     {
       "word": "Wowo",
       "syllables": "wo-wo",
-      "audio": "",
+      "audio": "wowo.mp3",
       "means": ["E aí, mekiê, comekiê"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bandula",
       "syllables": "ban-du-la",
-      "audio": "",
+      "audio": "bandula.mp3",
       "means": ["cidade, vila, gueto, diministria, banda, bairro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Gueto",
       "syllables": "gue-to",
-      "audio": "",
+      "audio": "gueto.mp3",
       "means": ["cidade, vila, bandula, banda, diministria, bairro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Guetão",
       "syllables": "gue-tão",
-      "audio": "",
+      "audio": "guetão.mp3",
       "means": ["cidade, vila, bandula, banda, diministria, bairro"],
       "author": "Freddy Danilo",
       "description": "Tem origem da palavra gueto"
@@ -623,28 +623,28 @@
     {
       "word": "kaluanda",
       "syllables": "ka-lu-an-da",
-      "audio": "",
+      "audio": "kaluanda.mp3",
       "means": ["natural de Luanda"],
       "author": "Freddy Danilo"
     },
     {
       "word": "kukinar",
       "syllables": "ku-ki-nar",
-      "audio": "",
+      "audio": "kukinar.mp3",
       "means": ["dançar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "kinar",
       "syllables": "ki-nar",
-      "audio": "",
+      "audio": "kinar.mp3",
       "means": ["Comer, pitar, papar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "kino",
       "syllables": "ki-no",
-      "audio": "",
+      "audio": "kino.mp3",
       "means": ["comida"],
       "author": "Freddy Danilo"
     },
@@ -6683,14 +6683,14 @@
     {
       "word": "Promaika",
       "syllables": "pro-mai-ka",
-      "audio": "",
+      "audio": "promaika.mp3",
       "means": ["Grupo de senhoras da igreja"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Caboco",
       "syllables": "ca-bo-co",
-      "audio": "",
+      "audio": "caboco.mp3",
       "means": ["Fundação de casa/prédio"],
       "author": "Freddy Danilo"
     },
