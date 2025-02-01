@@ -218,7 +218,7 @@
     {
       "word": "kota",
       "syllables": "ko-ta",
-      "audio": "",
+      "audio": "kota.mp3",
       "means": ["pessoa mais velha ou respeitável"],
       "author": "Freddy Danilo",
       "examples": [
@@ -235,7 +235,7 @@
     {
       "word": "Coroa",
       "syllables": "co-roa",
-      "audio": "",
+      "audio": "coroa.mp3",
       "means": ["Pessoa mais velha ou respeitável"],
       "author": "Albano Tomé",
       "examples": [
@@ -248,7 +248,7 @@
     {
       "word": "Arraso",
       "syllables": "ar-ra-so",
-      "audio": "",
+      "audio": "arraso.mp3",
       "means": ["Mulher/homem usada(o) para sexo", "Pagante"],
       "author": "Albano Tomé",
       "examples": [
@@ -266,7 +266,7 @@
     {
       "word": "kandongueiro",
       "syllables": "kan-don-guei-ro",
-      "audio": "",
+      "audio": "kandongueiro.mp3",
       "means": ["veículo de transporte coletivo, táxi"],
       "author": "Freddy Danilo",
       "examples": [
@@ -279,7 +279,7 @@
     {
       "word": "mucubal",
       "syllables": "mu-cu-bal",
-      "audio": "",
+      "audio": "mucubal.mp3",
       "means": [
         "membro de um grupo étnico de Angola localizados maioritariamente na província do Namibe"
       ],
@@ -288,14 +288,14 @@
     {
       "word": "kizomba",
       "syllables": "ki-zom-ba",
-      "audio": "",
+      "audio": "kizomba.mp3",
       "means": ["gênero musical e dança de Angola"],
       "author": "Freddy Danilo"
     },
     {
       "word": "mboa",
       "syllables": "mboa",
-      "audio": "",
+      "audio": "mboa.mp3",
       "means": ["mulher, namorada"],
       "author": "Freddy Danilo",
       "examples": [
@@ -308,7 +308,7 @@
     {
       "word": "kuia",
       "syllables": "kuia",
-      "audio": "",
+      "audio": "kuia.mp3",
       "means": ["que é bom"],
       "author": "Freddy Danilo",
       "examples": [
@@ -322,22 +322,22 @@
     {
       "word": "kuduro",
       "syllables": "ku-du-ro",
-      "audio": "",
+      "audio": "kuduro.mp3",
       "means": ["gênero musical e dança de Angola"],
       "author": "Freddy Danilo",
       "description": "Estilo musical criado por Tony Amado nos anos 80, atualmente também conta com subgêneros e um dos mais destacados é o 'Adoço'."
     },
     {
       "word": "Nzinga Mbandi",
-      "syllables": "nzin-ga mban-di",
-      "audio": "",
+      "syllables": "nzi-nga mba-ndi",
+      "audio": "nzinga-mbandi.mp3",
       "means": ["Nome de uma rainha histórica angolana"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Banda",
       "syllables": "ban-da",
-      "audio": "",
+      "audio": "banda.mp3",
       "means": ["cidade, vila, bandula, gueto, diministria, bairro"],
       "author": "Freddy Danilo",
       "examples": [
@@ -350,7 +350,7 @@
     {
       "word": "Baju",
       "syllables": "ba-ju",
-      "audio": "",
+      "audio": "baju.mp3",
       "means": ["Mentiroso, aldrabão, intrujão"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Bajulador.",
@@ -364,7 +364,7 @@
     {
       "word": "Bilingue",
       "syllables": "bi-lin-gue",
-      "audio": "",
+      "audio": "bilingue.mp3",
       "means": ["Mentira, babete, bungle bang"],
       "author": "Freddy Danilo",
       "examples": [
@@ -6782,8 +6782,8 @@
     {
       "word": "lodo",
       "syllables": "lo-do",
-      "audio": "",
-      "means": ["Fezes, cocó"],
+      "audio": "lodo.mp3",
+      "means": ["Fezes, cocó", "Barro"],
       "author": "Rubem Manuel",
       "examples": [
         {
@@ -6795,7 +6795,7 @@
     {
       "word": "Mupeke",
       "syllables": "mu-pe-ke",
-      "audio": "",
+      "audio": "mupeke.mp3",
       "means": ["Óleo do cabelo"],
       "author": "Freddy Danilo",
       "description": "Este é um óleo Tipico de Angola,deriva do fruto do mupeque,que é um arbusto que cresce nas regiões montanhosas de Angola,especificamente no Namibe,Lubango e Benguela.Este óleo é usado pelos Mucubais para o tratamento do Cabelo e da pele."
@@ -6803,22 +6803,22 @@
     {
       "word": "Bandecó",
       "syllables": "ban-de-có",
-      "audio": "",
+      "audio": "bandecó.mp3",
       "means": [
-        "Filho esperto, oportunista, vivo, gatuno limpo[gatuno que parece não ser]"
+        "Filho esperto, oportunista, vivo, gatuno limpo[gatuno que parece não ser]"
       ],
       "author": "Alessandro de Almeida",
       "examples": [
         {
           "withKey": "No Cassenda tem muitos bandecó.",
-          "withoutKey": "No Cassenda tem muitos gatunos que parecer não roubar."
+          "withoutKey": "No Cassenda tem muitos gatunos que parecem não roubar."
         }
       ]
     },
     {
       "word": "Guarla",
       "syllables": "gu-ar-la",
-      "audio": "",
+      "audio": "guarla.mp3",
       "means": ["Ladrão, gatuno, bizante"],
       "author": "Alessandro de Almeida",
       "examples": [
@@ -6831,7 +6831,7 @@
     {
       "word": "Bobolar",
       "syllables": "bo-bo-lar",
-      "audio": "",
+      "audio": "bobolar.mp3",
       "means": ["Comer, kinar, pesar, pitar"],
       "author": "Alessandro de Almeida",
       "examples": [
@@ -6844,10 +6844,25 @@
     {
       "word": "Kwanza",
       "syllables": "kwa-nza",
-      "audio": "",
+      "audio": "kwanza.mp3",
       "means": ["Unidade monetária de Angola [AOA, Kz]"],
       "author": "Freddy Danilo",
       "description": "O maior rio de Angola se chama Kwanza"
+    },
+    {
+      "word": "Bandeco",
+      "syllables": "ban-de-co",
+      "audio": "bandeco.mp3",
+      "means": [
+        "Comida vendida na rua, geralmente vem em tigelas descartáveis de alumínio"
+      ],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Quando vou à praia costumo a comer 2 bandecos.",
+          "withoutKey": "Quando vou à praia costumo a comer 2 tigelas de comida(comida vendida na rua)."
+        }
+      ]
     }
   ]
 }
