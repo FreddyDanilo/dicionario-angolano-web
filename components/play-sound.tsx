@@ -1,19 +1,16 @@
 "use client";
 
 import { useRef } from "react";
-import { getAudio } from "@/data-access/get-audio";
 import { Volume2 } from "lucide-react";
 
 interface Props {
-  word: string;
+  audio?: string;
 }
 
-export function PlaySound({ word }: Props) {
+export function PlaySound({ audio }: Props) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
-  const result = getAudio({ word });
-
-  if (!result?.audio) return null;
+  if (!audio) return null;
 
   const handlePlaySoundClick = () => {
     if (audioRef.current) {
@@ -24,7 +21,7 @@ export function PlaySound({ word }: Props) {
   return (
     <div>
       <audio ref={audioRef}>
-        <source src={result.audio} type="audio/mpeg" />O seu navegador não
+        <source src={`/audios/${audio}`} type="audio/mpeg" />O seu navegador não
         suporta o elemento de áudio.
       </audio>
 

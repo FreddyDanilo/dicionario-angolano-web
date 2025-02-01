@@ -5,7 +5,6 @@ import {
   TriangleAlertIcon,
   Volume2Icon,
 } from "lucide-react";
-import { getAudio } from "@/data-access/get-audio";
 import { ROUTES } from "@/constants/urls";
 
 interface Props {
@@ -13,7 +12,7 @@ interface Props {
 }
 
 export function WordItem({ item }: Props) {
-  const hasAudio = getAudio({ word: item.word });
+  const hasAudio = item.audio;
   const hasExample = item.examples;
 
   return (
@@ -41,7 +40,7 @@ export function WordItem({ item }: Props) {
           </div>
         )}
 
-        {hasAudio?.audio && (
+        {hasAudio && (
           <div title="Áudio disponível" className="flex items-center gap-1">
             <Volume2Icon size={16} className="text-gray-700" />
           </div>

@@ -2,6 +2,7 @@ export interface Word {
   word: string;
   means: string[];
   author: string;
+  audio?: string;
   examples?: Example[];
   description?: string;
   isSensitive?: boolean;

@@ -35,7 +35,7 @@ export function WordDetails({ word }: Props) {
               {word?.word}
             </Link>
           </h1>
-          <PlaySound word={word.word} />
+          <PlaySound audio={word.audio} />
         </div>
 
         <p
