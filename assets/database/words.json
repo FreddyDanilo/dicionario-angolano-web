@@ -1012,7 +1012,7 @@
     {
       "word": "Matako",
       "syllables": "ma-ta-ko",
-      "audio": "",
+      "audio": "matako.mp3",
       "means": ["Vagina, orgão sexual femenino, cona, xuxuta, xobota, choco"],
       "author": "Freddy Danilo",
       "isSensitive": true
@@ -1020,7 +1020,7 @@
     {
       "word": "Xuxuta",
       "syllables": "xu-xu-ta",
-      "audio": "",
+      "audio": "xuxuta.mp3",
       "means": ["Vagina, orgão sexual femenino, xobota, cona, matako, choco"],
       "author": "Freddy Danilo",
       "isSensitive": true
@@ -1028,7 +1028,7 @@
     {
       "word": "Baga",
       "syllables": "ba-ga",
-      "audio": "",
+      "audio": "baga.mp3",
       "means": [
         "Pénis, orgão sexual masculino, pipito, piloló, piça, pila, kilonga"
       ],
@@ -1038,42 +1038,42 @@
     {
       "word": "Bagar",
       "syllables": "ba-gar",
-      "audio": "",
+      "audio": "bagar.mp3",
       "means": ["Colocar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Coloca",
-      "syllables": "co-lo-car",
-      "audio": "",
+      "syllables": "co-lo-ca",
+      "audio": "coloca.mp3",
       "means": ["Posição sexual"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bangão",
       "syllables": "ban-gão",
-      "audio": "",
+      "audio": "bangão.mp3",
       "means": ["Vaidoso"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Boda",
       "syllables": "bo-da",
-      "audio": "",
+      "audio": "boda.mp3",
       "means": ["Festa"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Boyado",
       "syllables": "bo-ya-do",
-      "audio": "",
+      "audio": "boyado.mp3",
       "means": ["Bêbado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pacotes",
       "syllables": "pa-co-tes",
-      "audio": "",
+      "audio": "pacotes.mp3",
       "means": ["Matabela, rabo, bunda, bumbum, nádegas, peitos, seios, xuxa"],
       "author": "Freddy Danilo",
       "isSensitive": true
@@ -1081,7 +1081,7 @@
     {
       "word": "Sair do armário",
       "syllables": "sa-ir do ar-má-rio",
-      "audio": "",
+      "audio": "sair-do-armário.mp3",
       "means": ["Assumir ser gay pela primeira vez"],
       "author": "Freddy Danilo",
       "isSensitive": true
@@ -1089,14 +1089,14 @@
     {
       "word": "Amarelar",
       "syllables": "a-ma-le-rar",
-      "audio": "",
+      "audio": "amarelar.mp3",
       "means": ["Vacilar, mayar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Feijão",
       "syllables": "fei-jão",
-      "audio": "",
+      "audio": "feijão.mp3",
       "means": ["Clítores"],
       "author": "Freddy Danilo",
       "isSensitive": true
@@ -1104,14 +1104,14 @@
     {
       "word": "Rede",
       "syllables": "re-de",
-      "audio": "",
+      "audio": "rede.mp3",
       "means": ["Sinal do telefone"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Arrebentar",
       "syllables": "ar-re-ben-tar",
-      "audio": "",
+      "audio": "arrebentar.mp3",
       "means": [
         "Rebentar",
         "Estragar",
@@ -1123,49 +1123,49 @@
     {
       "word": "Descascar",
       "syllables": "des-cas-car",
-      "audio": "",
+      "audio": "descascar.mp3",
       "means": ["Cascar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Desgastar",
       "syllables": "des-gas-tar",
-      "audio": "",
+      "audio": "desgastar.mp3",
       "means": ["Gastar, lixar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Descair",
       "syllables": "des-ca-ir",
-      "audio": "",
+      "audio": "descair.mp3",
       "means": ["Descer"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pedido",
       "syllables": "pe-di-do",
-      "audio": "",
+      "audio": "pedido.mp3",
       "means": ["Casamento Tradicional"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Borno",
       "syllables": "bor-no",
-      "audio": "",
+      "audio": "borno.mp3",
       "means": ["Soco"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Lambreta",
       "syllables": "lam-bre-ta",
-      "audio": "",
+      "audio": "lambreta.mp3",
       "means": ["Chapada, galheta, mbaia"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Sapar",
       "syllables": "sa-par",
-      "audio": "",
+      "audio": "sapar.mp3",
       "means": ["Ir embora, ir"],
       "author": "Freddy Danilo"
     },
@@ -1173,14 +1173,14 @@
     {
       "word": "Nené",
       "syllables": "ne-né",
-      "audio": "",
+      "audio": "nené.mp3",
       "means": ["Bebé"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Matabela",
       "syllables": "ma-ta-be-la",
-      "audio": "",
+      "audio": "matabela.mp3",
       "means": [
         "Órgãos sexuais feminino, rabo, cona, bunda, xobota, xuxuta, xuxa"
       ],
@@ -1190,105 +1190,105 @@
     {
       "word": "Cabaz",
       "syllables": "ca-baz",
-      "audio": "",
+      "audio": "cabaz.mp3",
       "means": ["Cesta básica ou cesta de natal"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Calhar",
       "syllables": "ca-lhar",
-      "audio": "",
+      "audio": "calhar.mp3",
       "means": ["Ao acaso"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cabrité",
       "syllables": "ca-bri-té",
-      "audio": "",
+      "audio": "cabrité.mp3",
       "means": ["Grelhado de cabrito feito"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kalundu",
       "syllables": "ka-lun-du",
-      "audio": "",
+      "audio": "kalundu.mp3",
       "means": ["Espiríto"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Caxico",
       "syllables": "ca-xi-co",
-      "audio": "",
+      "audio": "caxico.mp3",
       "means": ["Criado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pong",
       "syllables": "pong",
-      "audio": "",
+      "audio": "pong.mp3",
       "means": ["Estilo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Compincha",
       "syllables": "com-pin-cha",
-      "audio": "",
+      "audio": "compincha.mp3",
       "means": ["Cúmplice"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Curibota",
       "syllables": "cu-ri-bo-ta",
-      "audio": "",
+      "audio": "curibota.mp3",
       "means": ["Fofoqueiro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Dar cabo",
       "syllables": "dar ca-bo",
-      "audio": "",
+      "audio": "dar-cabo.mp3",
       "means": ["Destruir, estragar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Dipanda",
       "syllables": "di-pan-da",
-      "audio": "",
+      "audio": "dipanda.mp3",
       "means": ["Independência"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Fardo",
       "syllables": "far-do",
-      "audio": "",
+      "audio": "fardo.mp3",
       "means": ["Roupas das feiras"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Esquadra",
       "syllables": "es-qua-dra",
-      "audio": "",
+      "audio": "esquadra.mp3",
       "means": ["Delegacia policial"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Fezada",
       "syllables": "fe-za-da",
-      "audio": "",
+      "audio": "fezada.mp3",
       "means": ["Sorte, cazola"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Fuba",
       "syllables": "fu-ba",
-      "audio": "",
+      "audio": "fuba.mp3",
       "means": ["Farinha de milho", "Farinha de mandioca"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Gigoló",
       "syllables": "gi-go-ló",
-      "audio": "",
+      "audio": "gigoló.mp3",
       "means": ["Garoto de programa"],
       "author": "Freddy Danilo",
       "isSensitive": true
@@ -1296,21 +1296,21 @@
     {
       "word": "Nelay",
       "syllables": "ne-lay",
-      "audio": "",
+      "audio": "nelay.mp3",
       "means": ["Chinelas"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Gelado",
       "syllables": "ge-la-do",
-      "audio": "",
-      "means": ["Sorvete"],
+      "audio": "gelado.mp3",
+      "means": ["Sorvete", "Dar com uma bola no rosto de alguém"],
       "author": "Freddy Danilo"
     },
     {
       "word": "gelo",
       "syllables": "ge-lo",
-      "audio": "",
+      "audio": "gelo.mp3",
       "means": [
         "Hit, benga, sucesso, pedrada",
         "bom, bem, boa",
@@ -1322,7 +1322,7 @@
     {
       "word": "Gelar",
       "syllables": "ge-lar",
-      "audio": "",
+      "audio": "gelar.mp3",
       "means": ["Beber álcool, nhanhar, torrar"],
       "author": "Freddy Danilo"
     },
@@ -2599,7 +2599,7 @@
       "word": "Biolo",
       "syllables": "bi-o-lo",
       "audio": "",
-      "means": ["Negócio, bizno"],
+      "means": ["Negócio, bizno, pambala"],
       "author": "Freddy Danilo"
     },
     {
@@ -3962,7 +3962,7 @@
       "word": "Bizno",
       "syllables": "biz-no",
       "audio": "",
-      "means": ["Pambala, negócio, pambala"],
+      "means": ["Pambala, negócio, biolo"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra em inglês Business."
     },
