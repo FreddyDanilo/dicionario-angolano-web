@@ -651,35 +651,35 @@
     {
       "word": "Baúca",
       "syllables": "ba-ú-ca",
-      "audio": "",
+      "audio": "baúca.mp3",
       "means": ["Pele esbranquiçada"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Origon",
       "syllables": "o-ri-gon",
-      "audio": "",
+      "audio": "origon.mp3",
       "means": ["Original", "De origem"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Gato",
       "syllables": "ga-to",
-      "audio": "",
+      "audio": "gato.mp3",
       "means": ["Falso", "Pessoa ruim"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Gingongo",
       "syllables": "gin-gon-go",
-      "audio": "",
+      "audio": "gingongo.mp3",
       "means": ["Gêmeos"],
       "author": "Rubem Manuel"
     },
     {
       "word": "tchilo",
       "syllables": "tchi-lo",
-      "audio": "",
+      "audio": "tchilo.mp3",
       "means": ["festa, apupu", "diversão"],
       "author": "Freddy Danilo"
     },
@@ -687,7 +687,7 @@
       "word": "apupu",
       "syllables": "a-pu-pu",
       "isSensitive": true,
-      "audio": "",
+      "audio": "apupu.mp3",
       "means": ["festa, tchilo", "diversão"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Aputaro."
@@ -695,7 +695,7 @@
     {
       "word": "Aputaro",
       "syllables": "a-pu-ta-ro",
-      "audio": "",
+      "audio": "aputaro.mp3",
       "means": ["festa, tchilo", "diversão"],
       "author": "Freddy Danilo",
       "isSensitive": true
@@ -703,7 +703,7 @@
     {
       "word": "Aputarado",
       "syllables": "a-pu-ta-ra-do",
-      "audio": "",
+      "audio": "aputarado.mp3",
       "means": ["Alguém que curte muito de festas", "Extrovertido", "Doidão"],
       "author": "Freddy Danilo",
       "isSensitive": true
@@ -711,58 +711,58 @@
     {
       "word": "Estala",
       "syllables": "es-ta-la",
-      "audio": "",
+      "audio": "estala.mp3",
       "means": ["Armadilha"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Ngombidi",
       "syllables": "ngo-mbi-di",
-      "audio": "",
-      "means": ["Mais velho que faz sexo com crianças"],
+      "audio": "ngombidi.mp3",
+      "means": ["Adulto que faz sexo com menores de idade"],
       "author": "Freddy Danilo",
       "isSensitive": true
     },
     {
       "word": "kamba",
       "syllables": "kam-ba",
-      "audio": "",
+      "audio": "kamba.mp3",
       "means": ["amigo, camarada"],
       "author": "Freddy Danilo"
     },
 
     {
       "word": "ngonguenha",
-      "syllables": "ngon-gue-nha",
-      "audio": "",
+      "syllables": "ngo-ngue-nha",
+      "audio": "ngonguenha.mp3",
       "means": ["leite com farinha e açucar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "musseque",
       "syllables": "mus-se-que",
-      "audio": "",
+      "audio": "musseque.mp3",
       "means": ["bairro da periferia, favela"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kilera",
       "syllables": "ki-le-ra",
-      "audio": "",
+      "audio": "kilera.mp3",
       "means": ["Pasta, mochila"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Contenção",
       "syllables": "con-ten-ção",
-      "audio": "",
+      "audio": "contenção.mp3",
       "means": ["Reserva", "Local estratégico"],
       "author": "Freddy Danilo"
     },
     {
       "word": "kilapi",
       "syllables": "ki-la-pi",
-      "audio": "",
+      "audio": "kilapi.mp3",
       "means": ["dívida, calote"],
       "author": "Freddy Danilo",
       "examples": [
@@ -775,7 +775,7 @@
     {
       "word": "matumbo",
       "syllables": "ma-tum-bo",
-      "audio": "",
+      "audio": "matumbo.mp3",
       "means": ["pessoa lenta, desajeitada", "sem modos", "não sabe estar"],
       "author": "Freddy Danilo",
       "examples": [
@@ -788,42 +788,42 @@
     {
       "word": "kinguila",
       "syllables": "kin-gui-la",
-      "audio": "",
+      "audio": "kinguila.mp3",
       "means": ["cambista"],
       "author": "Freddy Danilo"
     },
     {
       "word": "marimbondo",
       "syllables": "ma-rim-bon-do",
-      "audio": "",
+      "audio": "marimbondo.mp3",
       "means": ["membro corrupto do governo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mil",
       "syllables": "mil",
-      "audio": "",
+      "audio": "mil.mp3",
       "means": ["Muito"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Debanho",
       "syllables": "de-ba-nho",
-      "audio": "",
+      "audio": "debanho.mp3",
       "means": ["Quarto de banho, wc, casa de banho"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pia",
       "syllables": "pi-a",
-      "audio": "",
+      "audio": "pia.mp3",
       "means": ["Sanita, privada"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Raspagem",
       "syllables": "ras-pa-gem",
-      "audio": "",
+      "audio": "raspagem.mp3",
       "means": ["Remover gravidez"],
       "author": "Freddy Danilo",
       "isSensitive": true
@@ -831,7 +831,7 @@
     {
       "word": "Pungo",
       "syllables": "pun-go",
-      "audio": "",
+      "audio": "pungo.mp3",
       "means": ["Masturbação masculina, punheta"],
       "author": "Freddy Danilo",
       "isSensitive": true
@@ -839,77 +839,77 @@
     {
       "word": "Caso",
       "syllables": "ca-so",
-      "audio": "",
+      "audio": "caso.mp3",
       "means": ["Exercício"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kuzú",
       "syllables": "ku-zú",
-      "audio": "",
+      "audio": "kuzú.mp3",
       "means": ["Cadeia, prisão, beksi"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cabular",
       "syllables": "ca-bu-lar",
-      "audio": "",
+      "audio": "cabular.mp3",
       "means": ["Copiar, fazer cola na prova"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Lembido",
       "syllables": "lem-bi-do",
-      "audio": "",
+      "audio": "lembido.mp3",
       "means": ["Alguém mal falado", "Descoberto"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kassumuna",
       "syllables": "kas-su-mu-na",
-      "audio": "",
+      "audio": "kassumuna.mp3",
       "means": ["Formiga grande"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Xuxar",
       "syllables": "xu-xar",
-      "audio": "",
+      "audio": "xuxar.mp3",
       "means": ["Excluir alguém"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Muxima",
       "syllables": "mu-xi-ma",
-      "audio": "",
+      "audio": "muxima.mp3",
       "means": ["Coração"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tchuna",
       "syllables": "tchu-na",
-      "audio": "",
+      "audio": "tchuna.mp3",
       "means": ["Calção curto"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Nzambi",
-      "syllables": "nzam-bi",
-      "audio": "",
+      "syllables": "nza-mbi",
+      "audio": "nzambi.mp3",
       "means": ["Deus, Ngana"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Ngana",
       "syllables": "nga-na",
-      "audio": "",
+      "audio": "ngana.mp3",
       "means": ["Deus, Nzambi"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Rafeiro",
       "syllables": "ra-fei-ro",
-      "audio": "",
+      "audio": "rafeiro.mp3",
       "means": [
         "Cão de rua",
         "Pessoa arruaceira",
@@ -920,7 +920,7 @@
     {
       "word": "Fodido",
       "syllables": "fo-di-do",
-      "audio": "",
+      "audio": "fodido.mp3",
       "means": ["Pessoa admirável", "Alguém em maus lençóis", "Lixado"],
       "author": "Freddy Danilo",
       "examples": [
@@ -942,7 +942,7 @@
     {
       "word": "Lixado",
       "syllables": "li-xa-do",
-      "audio": "",
+      "audio": "lixado.mp3",
       "means": ["Alguém em maus lençóis", "Fodido"],
       "author": "Freddy Danilo",
       "examples": [
@@ -956,56 +956,56 @@
     {
       "word": "Chumbar",
       "syllables": "chum-bar",
-      "audio": "",
+      "audio": "chumbar.mp3",
       "means": ["Reprovar", "Soldar", "Tratar cáries"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Manguitar",
       "syllables": "man-gui-tar",
-      "audio": "",
+      "audio": "manguitar.mp3",
       "means": ["Malhar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Manguito",
       "syllables": "man-gui-to",
-      "audio": "",
+      "audio": "manguito.mp3",
       "means": ["Halteres"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Peso",
       "syllables": "pe-so",
-      "audio": "",
+      "audio": "peso.mp3",
       "means": ["Comida, kino, piteu"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Piteu",
       "syllables": "pi-teu",
-      "audio": "",
+      "audio": "piteu.mp3",
       "means": ["Comida, kino, peso"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pesar",
       "syllables": "pe-sar",
-      "audio": "",
+      "audio": "pesar.mp3",
       "means": ["Comer, kinar, pitar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Chumbo",
       "syllables": "chum-bo",
-      "audio": "",
+      "audio": "chumbo.mp3",
       "means": ["Disparo, tiro", "Pesado, duro, rijo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "matabicho",
       "syllables": "ma-ta-bi-cho",
-      "audio": "",
+      "audio": "matabicho.mp3",
       "means": ["café da manhã, pequeno almoço"],
       "author": "Freddy Danilo"
     },
