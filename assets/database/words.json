@@ -1329,14 +1329,14 @@
     {
       "word": "Divisão",
       "syllables": "di-vi-são",
-      "audio": "",
+      "audio": "divisão.mp3",
       "means": ["Músculo definido"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Chupangui",
       "syllables": "chu-pan-gui",
-      "audio": "",
+      "audio": "chupangui.mp3",
       "means": ["Menino de rua, mendigo"],
       "author": "Freddy Danilo",
       "isSensitive": true
@@ -1344,56 +1344,56 @@
     {
       "word": "Katujão",
       "syllables": "ka-tu-jão",
-      "audio": "",
+      "audio": "katujão.mp3",
       "means": ["Bebida fermentada em grande quantia"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bica",
       "syllables": "bi-ca",
-      "audio": "",
+      "audio": "bica.mp3",
       "means": ["Ponta do pé"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pilo",
       "syllables": "pi-lo",
-      "audio": "",
+      "audio": "pilo.mp3",
       "means": ["Um"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Duki",
       "syllables": "du-ki",
-      "audio": "",
+      "audio": "duki.mp3",
       "means": ["Dois"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Terno",
       "syllables": "ter-no",
-      "audio": "",
+      "audio": "terno.mp3",
       "means": ["Três"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kina",
       "syllables": "ki-na",
-      "audio": "",
+      "audio": "kina.mp3",
       "means": ["Cinco"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Skidilson",
       "syllables": "ski-dil-son",
-      "audio": "",
+      "audio": "skidilson.mp3",
       "means": ["Coisa, mambo, kit"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Penale",
       "syllables": "pe-na-le",
-      "audio": "",
+      "audio": "penale.mp3",
       "means": [
         "cidade, vila, bandula, banda, diministria, bairro, gueto, guetão"
       ],
@@ -1402,77 +1402,77 @@
     {
       "word": "Picolé",
       "syllables": "pi-co-lé",
-      "audio": "",
+      "audio": "picolé.mp3",
       "means": ["Sorvete com palito"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Gajo",
       "syllables": "ga-jo",
-      "audio": "",
+      "audio": "gajo.mp3",
       "means": ["Rapaz"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Jikulumessu",
       "syllables": "ji-ku-lu-mes-su",
-      "audio": "",
+      "audio": "jikulumessu.mp3",
       "means": ["Abrir os olhos", "Ficar atento"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Madié",
       "syllables": "ma-di-é",
-      "audio": "",
+      "audio": "madié.mp3",
       "means": ["Rapaz"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mangonheiro",
       "syllables": "man-go-nhei-ro",
-      "audio": "",
+      "audio": "mangonheiro.mp3",
       "means": ["Preguiçoso"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mangonhar",
       "syllables": "man-go-nhar",
-      "audio": "",
+      "audio": "mangonhar.mp3",
       "means": ["Preguiçoso"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Nabo",
       "syllables": "na-bo",
-      "audio": "",
+      "audio": "nabo.mp3",
       "means": ["Estúpido, desastrado, boelo, sem jeito, desajeitado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Panca",
       "syllables": "pan-ca",
-      "audio": "",
+      "audio": "panca.mp3",
       "means": ["Atração por alguém", "Uma puxada fumando liamba"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Partir o braço",
       "syllables": "par-tir o bra-ço",
-      "audio": "",
+      "audio": "partir-o-braço.mp3",
       "means": ["Extorquir, tirar vantagem, chular"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Chular",
       "syllables": "chu-lar",
-      "audio": "",
+      "audio": "chular.mp3",
       "means": ["Extorquir, tirar vantagem, partir o braço"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Chulo",
       "syllables": "chu-lo",
-      "audio": "",
+      "audio": "chulo.mp3",
       "means": ["Garoto de programa"],
       "author": "Freddy Danilo",
       "isSensitive": true
@@ -1480,14 +1480,14 @@
     {
       "word": "Pula",
       "syllables": "pu-la",
-      "audio": "",
+      "audio": "pula.mp3",
       "means": ["Branco"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kilombo",
       "syllables": "ki-lom-bo",
-      "audio": "",
+      "audio": "kilombo.mp3",
       "means": ["Albino"],
       "author": "Freddy Danilo",
       "isSensitive": true
@@ -1495,28 +1495,28 @@
     {
       "word": "Kitaba",
       "syllables": "ki-ta-ba",
-      "audio": "",
+      "audio": "kitaba.mp3",
       "means": ["Pasta de jinguba/amendoim"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Sumo",
       "syllables": "su-mo",
-      "audio": "",
+      "audio": "sumo.mp3",
       "means": ["Suco"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Salo",
       "syllables": "sa-lo",
-      "audio": "",
+      "audio": "salo.mp3",
       "means": ["Trabalho, emprego, worki"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Worki",
       "syllables": "wor-ki",
-      "audio": "",
+      "audio": "worki.mp3",
       "means": ["Trabalho, emprego, salo"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Work."
@@ -1524,21 +1524,21 @@
     {
       "word": "Tuga",
       "syllables": "tu-ga",
-      "audio": "",
+      "audio": "tuga.mp3",
       "means": ["Portugal", "Natural de Portugal"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Zuca",
       "syllables": "zu-ca",
-      "audio": "",
+      "audio": "zuca.mp3",
       "means": ["Natural do Brasil"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bibi",
       "syllables": "bi-bi",
-      "audio": "",
+      "audio": "bibi.mp3",
       "means": ["Camisola, camisa"],
       "author": "Freddy Danilo"
     },
@@ -1546,7 +1546,7 @@
       "word": "Langa",
       "syllables": "lan-ga",
       "isSensitive": true,
-      "audio": "",
+      "audio": "langa.mp3",
       "means": ["Natural do Congo"],
       "author": "Freddy Danilo"
     },
@@ -1554,56 +1554,56 @@
       "word": "Mamadu",
       "syllables": "ma-ma-du",
       "isSensitive": true,
-      "audio": "",
+      "audio": "mamadu.mp3",
       "means": ["Natural do Mali ou Senegal"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Catinga",
       "syllables": "ca-tin-ga",
-      "audio": "",
+      "audio": "catinga.mp3",
       "means": ["Cheiro ruim nas axilas/sovaco"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Sovaco",
       "syllables": "so-va-co",
-      "audio": "",
+      "audio": "sovaco.mp3",
       "means": ["Axilas"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Caçula",
       "syllables": "ca-çu-la",
-      "audio": "",
+      "audio": "caçula.mp3",
       "means": ["Filho mais novo"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cambuta",
       "syllables": "cam-bu-ta",
-      "audio": "",
+      "audio": "cambuta.mp3",
       "means": ["Pessoa baixa, baixinha, baixinho"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Djopilangá",
       "syllables": "djo-pi-lan-gá",
-      "audio": "",
+      "audio": "djopilangá.mp3",
       "means": ["Pessoa alta"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kimbanda",
       "syllables": "kim-ban-da",
-      "audio": "",
+      "audio": "kimbanda.mp3",
       "means": ["Feitiçeiro"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Muzumbo",
       "syllables": "mu-zum-bo",
-      "audio": "",
+      "audio": "muzumbo.mp3",
       "means": ["Boca"],
       "author": "Freddy Danilo",
       "description": "Muitas das vezes usada para se referenciar a pessoas com boca grande."
@@ -1611,35 +1611,36 @@
     {
       "word": "Fobado",
       "syllables": "fo-ba-do",
-      "audio": "",
+      "audio": "fobado.mp3",
       "means": ["Com fome"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Aiué",
       "syllables": "ai-u-é",
-      "audio": "",
+      "audio": "aiué.mp3",
       "means": ["Expressão de dor ou aflição", "Momento de tristeza"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Tezo",
       "syllables": "te-zo",
-      "audio": "",
+      "audio": "tezo.mp3",
       "means": ["Excitado"],
+      "isSensitive": true,
       "author": "Freddy Danilo"
     },
     {
       "word": "Aldrabar",
       "syllables": "al-dra-bar",
-      "audio": "",
+      "audio": "aldrabar.mp3",
       "means": ["Enganar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Cambaio",
       "syllables": "cam-bai-o",
-      "audio": "",
+      "audio": "cambaio.mp3",
       "means": ["Pessoa com pernas tortas"],
       "author": "Freddy Danilo",
       "isSensitive": true
@@ -1647,28 +1648,28 @@
     {
       "word": "Bombó molhou",
       "syllables": "bom-bó mo-lhou",
-      "audio": "",
+      "audio": "bombó-molhou.mp3",
       "means": ["Deu errado"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bafocar",
       "syllables": "ba-fo-car",
-      "audio": "",
+      "audio": "bofocar.mp3",
       "means": ["Esmagar"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Bluza",
       "syllables": "blu-za",
-      "audio": "",
+      "audio": "bluza.mp3",
       "means": ["Camisola feminina, camisa feminina"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Barriguinha",
       "syllables": "bar-ri-gui-nha",
-      "audio": "",
+      "audio": "barriguinha.mp3",
       "means": ["Camisola curta, camisa curta, t-shirt curta"],
       "author": "Freddy Danilo",
       "description": "Para homens é quado a t-shirt já não serve e a barriga fica à mostra."
@@ -1676,28 +1677,28 @@
     {
       "word": "Cutar",
       "syllables": "cu-tar",
-      "audio": "",
+      "audio": "cutar.mp3",
       "means": ["T-shirt que ficou justa"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Mbila",
       "syllables": "mbi-la",
-      "audio": "",
+      "audio": "mbila.mp3",
       "means": ["Camisola, camisa, t-shirt, bibi, bibeira"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Boléia",
       "syllables": "bo-léi-a",
-      "audio": "",
+      "audio": "boléia.mp3",
       "means": ["Carona"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Confartador",
       "syllables": "con-far-ta-dor",
-      "audio": "",
+      "audio": "confartador.mp3",
       "means": ["Alguém que falta respeito"],
       "author": "Freddy Danilo"
     },
@@ -1705,7 +1706,7 @@
       "word": "Yabará",
       "syllables": "ya-ba-rá",
       "isSensitive": true,
-      "audio": "",
+      "audio": "yabará.mp3",
       "means": ["Garota de programa, prostituta, puta"],
       "author": "Freddy Danilo"
     },
@@ -1713,7 +1714,7 @@
       "word": "Puta",
       "syllables": "pu-ta",
       "isSensitive": true,
-      "audio": "",
+      "audio": "puta.mp3",
       "means": [
         "Garota de programa, prostituta, yabará, zaranza, habilidosa, vampira, voadora"
       ],
@@ -1723,7 +1724,7 @@
       "word": "Habilidosa",
       "syllables": "ha-bi-li-do-sa",
       "isSensitive": true,
-      "audio": "",
+      "audio": "habilidosa.mp3",
       "means": [
         "Garota de programa, prostituta, yabará, zaranza, vampira, voadora, puta"
       ],
@@ -1733,21 +1734,21 @@
       "word": "Minete",
       "syllables": "mi-ne-te",
       "isSensitive": true,
-      "audio": "",
+      "audio": "minete.mp3",
       "means": ["Chupar vágina"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Pitiscar",
       "syllables": "pi-tis-car",
-      "audio": "",
+      "audio": "pitiscar.mp3",
       "means": ["Comer pouco", "Provar uma comida"],
       "author": "Freddy Danilo"
     },
     {
       "word": "Kanibal",
       "syllables": "ka-ni-bal",
-      "audio": "",
+      "audio": "kanibal.mp3",
       "means": ["Ciente", "Gatuno", "Gangsta", "Badjabu", "Pertubado"],
       "author": "Freddy Danilo"
     },
@@ -1755,7 +1756,7 @@
       "word": "Bobó",
       "syllables": "bo-bó",
       "isSensitive": true,
-      "audio": "",
+      "audio": "bobó.mp3",
       "means": ["Chupar pénis"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Broche."
@@ -1764,7 +1765,7 @@
       "word": "Broche",
       "syllables": "bro-che",
       "isSensitive": true,
-      "audio": "",
+      "audio": "broche.mp3",
       "means": ["Chupar pénis"],
       "author": "Freddy Danilo"
     },
@@ -1772,7 +1773,7 @@
       "word": "Cunete",
       "syllables": "cu-ne-te",
       "isSensitive": true,
-      "audio": "",
+      "audio": "cunete.mp3",
       "means": ["Chupar o ânus"],
       "author": "Freddy Danilo"
     },
@@ -1780,7 +1781,7 @@
       "word": "Jolar",
       "syllables": "jo-lar",
       "isSensitive": true,
-      "audio": "",
+      "audio": "jolar.mp3",
       "means": [
         "Atirar com elástico",
         "Fazer sexo, foder, abater, perar, tirar água do joelho",
@@ -1792,7 +1793,7 @@
       "word": "Gera",
       "syllables": "ge-ra",
       "isSensitive": true,
-      "audio": "",
+      "audio": "gera.mp3",
       "means": ["Muitos homens fazendo sexo com uma mulher, comboio, orgia"],
       "author": "Freddy Danilo"
     },
@@ -1800,7 +1801,7 @@
       "word": "Comboio",
       "syllables": "com-boi-o",
       "isSensitive": true,
-      "audio": "",
+      "audio": "comboio.mp3",
       "means": ["Muitos homens fazendo sexo com uma mulher, gera, orgia"],
       "author": "Freddy Danilo"
     },
@@ -1808,7 +1809,7 @@
       "word": "Geraldo",
       "syllables": "ge-ral-do",
       "isSensitive": true,
-      "audio": "",
+      "audio": "geraldo.mp3",
       "means": ["Muitos homens fazendo sexo com uma mulher, orgia"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Gera, muitas das vezes usado para se referir ao filho originado de uma orgia/gera"
@@ -6710,6 +6711,7 @@
     },
     {
       "word": "Dar",
+      "syllables": "dar",
       "audio": "dar.mp3",
       "means": ["Bazar, ir"],
       "author": "Freddy Danilo"
