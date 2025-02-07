@@ -1,22 +1,18 @@
 "use client";
 
-import { useRef } from "react";
-import { Volume2 } from "lucide-react";
+import { motion } from "framer-motion";
+import { usePlaySound } from "@/hooks/use-play-sound";
 
 interface Props {
   audio?: string;
 }
 
 export function PlaySound({ audio }: Props) {
-  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const { getIcon, handlePlaySoundClick, audioRef, isPlaying } = usePlaySound();
 
-  if (!audio) return null;
-
-  const handlePlaySoundClick = () => {
-    if (audioRef.current) {
-      audioRef.current.play();
-    }
-  };
+  if (!audio) {
+    return null;
+  }
 
   return (
     <div>
@@ -25,13 +21,15 @@ export function PlaySound({ audio }: Props) {
         suporta o elemento de áudio.
       </audio>
 
-      <button
+      <motion.button
         onClick={handlePlaySoundClick}
         aria-label="Ouvir palavra"
         className="grid h-9 w-9 cursor-pointer place-items-center rounded-full border border-gray-300 hover:bg-gray-100"
+        animate={{ rotate: isPlaying ? [0, -10, 10, -10, 10, 0] : 0 }}
+        transition={{ duration: 0.5, repeat: isPlaying ? Infinity : 0 }}
       >
-        <Volume2 size={22} color="rgb(20,20,20)" />
-      </button>
+        {getIcon()}
+      </motion.button>
     </div>
   );
 }
