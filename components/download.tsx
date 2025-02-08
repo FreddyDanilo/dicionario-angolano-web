@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { URL } from "@/constants/urls";
+import { DownloadAnimatedIcon } from "./download-animated-icon";
 
 export function Download() {
   return (
@@ -12,9 +13,10 @@ export function Download() {
         <p className="font-bold">Aplicativo no Google Play</p>
       </div>
 
-      <p className="rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold hover:bg-gray-300">
-        Baixar
-      </p>
+      <div className="relative flex items-center gap-2 rounded-md bg-gray-200 px-3 py-2 transition hover:bg-gray-300">
+        <p className="text-sm font-semibold">Baixar</p>
+        <DownloadAnimatedIcon />
+      </div>
     </Link>
   );
 }
