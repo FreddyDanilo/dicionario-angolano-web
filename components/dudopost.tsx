@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { URL } from "@/constants/urls";
+import { DownloadAnimatedIcon } from "./download-animated-icon";
 
 export function Dudopost() {
   return (
-    <div className="flex w-full flex-col justify-between gap-4 rounded-md bg-gradient-to-r from-[#202020] to-[#355c7d] p-8 text-center">
+    <div className="flex w-full animate-gradient flex-col justify-between gap-4 rounded-md bg-gradient-to-r from-[#202020] to-[#355c7d] bg-[length:150%_150%] p-8 text-center">
       <div>
         <span className="text-lg font-semibold text-white">
           Dificuldades para criar conteúdos nas redes sociais?
@@ -22,11 +23,12 @@ export function Dudopost() {
         </div>
 
         <Link
-          className="cursor-pointer rounded-md bg-white px-4 py-2 text-sm font-medium transition hover:bg-gray-100"
+          className="flex cursor-pointer items-center gap-2 rounded-md bg-gray-200 px-4 py-2 text-sm font-medium transition hover:bg-gray-300"
           href={URL.google_play_dudopost}
           target="_blank"
         >
           Baixar na Google Play
+          <DownloadAnimatedIcon />
         </Link>
       </div>
     </div>
