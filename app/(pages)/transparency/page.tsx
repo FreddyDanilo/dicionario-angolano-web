@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "confiança",
     "angola",
   ],
-  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}transparency/` },
+  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}transparency` },
   authors: [
     { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
   ],

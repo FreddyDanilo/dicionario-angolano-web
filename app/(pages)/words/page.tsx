@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
   },
   keywords: ["angolino", "angolano", "dicionário", "angola", "mwangolé"],
-  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL}word/` },
+  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL}words` },
   authors: [
     { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
   ],

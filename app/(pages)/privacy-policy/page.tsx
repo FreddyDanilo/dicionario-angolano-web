@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
   },
   keywords: ["angolino", "angolano", "dicionário", "angola", "mwangolé"],
-  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}privacy-policy/` },
+  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}privacy-policy` },
   authors: [
     { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
   ],

@@ -5,7 +5,7 @@ import { getWords } from "@/data-access/get-words";
 
 const URL = process.env.NEXT_PUBLIC_URL;
 const URL_NAKED = process.env.NEXT_PUBLIC_URL_NAKED;
-const date = new Date(2025, 0, 27);
+const date = new Date(2025, 1, 10);
 
 export default async function sitemap() {
   const { words } = getWords();

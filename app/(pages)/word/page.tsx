@@ -27,7 +27,9 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     },
     keywords: query,
     metadataBase: new URL(`${process.env.NEXT_PUBLIC_URL!}word?query=${query}`),
-    alternates: { canonical: "/" },
+    alternates: {
+      canonical: `${process.env.NEXT_PUBLIC_URL!}word?query=${query}`,
+    },
     authors: [
       { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
     ],

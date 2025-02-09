@@ -32,7 +32,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     },
     keywords: [category, "dicionário", "angolano"],
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_URL!}category/${category}/`,
+      canonical: `${process.env.NEXT_PUBLIC_URL!}category/${category}`,
     },
     authors: [
       { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },

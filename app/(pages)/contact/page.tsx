@@ -22,9 +22,7 @@ export const metadata: Metadata = {
     "angolino",
     "dicionário angolano",
   ],
-  alternates: {
-    canonical: `${process.env.NEXT_PUBLIC_URL!}contact/`,
-  },
+  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}contact` },
   authors: [
     { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
   ],
