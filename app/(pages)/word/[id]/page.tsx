@@ -26,7 +26,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
   return {
     title: `${word.word} - Angolino, Dicionário de Português de Angola`,
-    description: `A palavra ${word.word} significa: ${word.means.slice(0, 3).join("; ")}.`,
+    description: `A palavra ${word.word} significa: ${word.means.slice(0, 3).join(", ")}.`,
     openGraph: {
       url: `${process.env.NEXT_PUBLIC_URL!}word/${word.word}`,
       type: "website",
@@ -40,7 +40,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     twitter: {
       card: "summary_large_image",
       title: `${word.word} - Angolino, Dicionário de Português de Angola`,
-      description: `A palavra ${word.word} significa: ${word.means.slice(0, 3).join("; ")}.`,
+      description: `A palavra ${word.word} significa: ${word.means.slice(0, 3).join(", ")}.`,
       images: `${process.env.NEXT_PUBLIC_URL!}words/${word.word}.png`,
     },
     keywords: [
