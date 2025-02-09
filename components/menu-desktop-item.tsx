@@ -7,21 +7,21 @@ export function MenuDesktopItem() {
     <Fragment>
       <Link
         href={ROUTES.home}
-        className="rounded-md px-4 py-2 font-semibold hover:bg-gray-100"
+        className="rounded-md px-4 py-2 font-semibold transition hover:bg-gray-100"
       >
         Início
       </Link>
 
       <Link
         href={ROUTES.words}
-        className="rounded-md px-4 py-2 font-semibold hover:bg-gray-100"
+        className="rounded-md px-4 py-2 font-semibold transition hover:bg-gray-100"
       >
         Palavras
       </Link>
 
       <Link
         href={ROUTES.about_us}
-        className="rounded-md px-4 py-2 font-semibold hover:bg-gray-100"
+        className="rounded-md px-4 py-2 font-semibold transition hover:bg-gray-100"
       >
         Sobre
       </Link>
