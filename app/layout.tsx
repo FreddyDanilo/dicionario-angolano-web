@@ -16,6 +16,10 @@ export default function RootLayout({
           name="google-site-verification"
           content="n4QHlQDTt-rq85WoVIZ2pz2zW1PSHnbAHirCK_qJBss"
         />
+        <meta
+          name="google-adsense-account"
+          content="ca-pub-3841849696117214"
+        ></meta>
       </head>
       <body>
         <Navbar />
