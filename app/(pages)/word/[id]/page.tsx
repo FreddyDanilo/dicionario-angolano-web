@@ -15,31 +15,45 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   const { id } = await props.params;
   const { word } = getWord({ word: id });
 
-  if (!word) return { title: "Palavra não encontrada" };
+  if (!word) {
+    return {
+      title: "Palavra não encontrada - Angolino",
+      description:
+        "A palavra pesquisada não foi encontrada no Dicionário de Português de Angola.",
+      alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}word/${id}` },
+    };
+  }
 
   return {
     title: `${word.word} - Angolino, Dicionário de Português de Angola`,
-    description: `A palavra ${word.word} significa - ${word.means[0]}`,
+    description: `A palavra ${word.word} significa: ${word.means.slice(0, 3).join("; ")}.`,
     openGraph: {
       url: `${process.env.NEXT_PUBLIC_URL!}word/${word.word}`,
       type: "website",
       title: `${word.word} - Angolino, Dicionário de Português de Angola`,
       siteName: "Angolino",
-      images: [`${process.env.NEXT_PUBLIC_URL!}words/${word.word}.png`],
+      images: [
+        `${process.env.NEXT_PUBLIC_URL!}words/${word.word}.png`,
+        `${process.env.NEXT_PUBLIC_URL!}/default-image.png`,
+      ],
     },
-    keywords:
-      word.means.join(", ") +
-      `, Significado da palavra ${word.word}` +
-      `, ${word.word} significado` +
-      `, Significado da palavra ${word.word} Angola` +
-      `, ${word.word} significado Angola` +
-      ", angolino" +
-      ", Dicionário de Português de Angola" +
-      ", Português de Angola" +
-      ", Português angolano" +
-      ", dicionário angolano",
+    twitter: {
+      card: "summary_large_image",
+      title: `${word.word} - Angolino, Dicionário de Português de Angola`,
+      description: `A palavra ${word.word} significa: ${word.means.slice(0, 3).join("; ")}.`,
+      images: `${process.env.NEXT_PUBLIC_URL!}words/${word.word}.png`,
+    },
+    keywords: [
+      ...word.means.map((m) => m.toLowerCase()),
+      `significado da palavra ${word.word.toLowerCase()}`,
+      `${word.word.toLowerCase()} significado`,
+      "dicionário angolano",
+      "português de angola",
+      "português angolano",
+      "angolino",
+    ].join(", "),
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_URL!}word/${word.word}/`,
+      canonical: `${process.env.NEXT_PUBLIC_URL!}word/${word.word}`,
     },
     authors: [
       { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
