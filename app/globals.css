@@ -1,8 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap");
-
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
 * {
   font-family: "Space Grotesk";
@@ -11,4 +8,22 @@
 #scrollbar-hidden::-webkit-scrollbar {
   display: none;
   overflow-x: auto;
+}
+
+@layer utilities {
+  .animate-gradient {
+    animation: gradient 4s ease infinite;
+  }
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
 }
