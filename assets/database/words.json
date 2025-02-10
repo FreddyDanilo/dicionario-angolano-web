@@ -108,7 +108,13 @@
       "syllables": "di-zum-ba",
       "audio": "dizumba.mp3",
       "means": ["problema, conflito, maka, dikulo"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Meu primo ontem na festa nos meteu numa dizumba grande.",
+          "withoutKey": "Meu primo ontem na festa nos meteu num grande problema."
+        }
+      ]
     },
     {
       "word": "dikulo",
@@ -281,7 +287,7 @@
       "syllables": "mu-cu-bal",
       "audio": "mucubal.mp3",
       "means": [
-        "membro de um grupo étnico de Angola localizados maioritariamente na província do Namibe"
+        "Membro de um grupo étnico de Angola localizados maioritariamente na província do Namibe"
       ],
       "author": "Freddy Danilo"
     },
@@ -289,7 +295,7 @@
       "word": "kizomba",
       "syllables": "ki-zom-ba",
       "audio": "kizomba.mp3",
-      "means": ["gênero musical e dança de Angola"],
+      "means": ["Gênero musical e dança de Angola"],
       "author": "Freddy Danilo"
     },
     {
@@ -332,7 +338,8 @@
       "syllables": "nzi-nga mba-ndi",
       "audio": "nzinga-mbandi.mp3",
       "means": ["Nome de uma rainha histórica angolana"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "description": "Nzinga Mbandi foi a rainha reinante do Reino do Dongo entre 1624 e 1626 e fundadora e rainha do Reino da Matamba."
     },
     {
       "word": "Banda",
@@ -575,7 +582,13 @@
       "syllables": "fi-car no show",
       "audio": "ficar-no-show.mp3",
       "means": ["Ficar num problema/confusão"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ontem fui visitar a minha namorada na casa dela e quase fiquei no show.",
+          "withoutKey": "Ontem fui visitar a minha namorada na casa dela e quase fui apanhado."
+        }
+      ]
     },
 
     {
@@ -596,92 +609,170 @@
       "syllables": "wo-wo",
       "audio": "wowo.mp3",
       "means": ["E aí, mekiê, comekiê"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Wowo, hoje não tem nenhuma ideia?",
+          "withoutKey": "E aí, hoje não tem nenhuma ideia?."
+        }
+      ]
     },
     {
       "word": "Bandula",
       "syllables": "ban-du-la",
       "audio": "bandula.mp3",
       "means": ["cidade, vila, gueto, diministria, banda, bairro"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Na minha bandula estão a arrendar um apartamento.",
+          "withoutKey": "No meu bairro estão a arrendar um apartamento."
+        }
+      ]
     },
     {
       "word": "Gueto",
       "syllables": "gue-to",
       "audio": "gueto.mp3",
       "means": ["cidade, vila, bandula, banda, diministria, bairro"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Meu gueto está sem energia desde ontem.",
+          "withoutKey": "Meu bairro está sem energia desde ontem."
+        }
+      ]
     },
     {
       "word": "Guetão",
       "syllables": "gue-tão",
       "audio": "guetão.mp3",
-      "means": ["cidade, vila, bandula, banda, diministria, bairro"],
+      "means": ["cidade, vila, bandula, banda, diministria, bairro, periferia"],
       "author": "Freddy Danilo",
-      "description": "Tem origem da palavra gueto"
+      "description": "Tem origem da palavra gueto",
+      "examples": [
+        {
+          "withKey": "No guetão teve um show.",
+          "withoutKey": "No bairro teve um show."
+        }
+      ]
     },
     {
       "word": "kaluanda",
       "syllables": "ka-lu-an-da",
       "audio": "kaluanda.mp3",
       "means": ["natural de Luanda"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O povo kaluanda é muito acolhedor.",
+          "withoutKey": "O povo de Luanda é muito acolhedor."
+        }
+      ]
     },
     {
       "word": "kukinar",
       "syllables": "ku-ki-nar",
       "audio": "kukinar.mp3",
       "means": ["dançar"],
-      "author": "Freddy Danilo"
+      "author": "Realdino Francisco",
+      "examples": [
+        {
+          "withKey": "Desde os meus 11 anos de idade que kukino fixe.",
+          "withoutKey": "Desde os meus 11 anos de idade que danço muito bem."
+        }
+      ]
     },
     {
       "word": "kinar",
       "syllables": "ki-nar",
       "audio": "kinar.mp3",
       "means": ["Comer, pitar, papar"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Todas as manhãs eu kino chandula.",
+          "withoutKey": "Todas as manhãs eu como chandula."
+        }
+      ]
     },
     {
       "word": "kino",
       "syllables": "ki-no",
       "audio": "kino.mp3",
       "means": ["comida"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Todas as manhãs eu kino chandula.",
+          "withoutKey": "Todas as manhãs eu como chandula."
+        }
+      ]
     },
     {
       "word": "Baúca",
       "syllables": "ba-ú-ca",
       "audio": "baúca.mp3",
       "means": ["Pele esbranquiçada"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Em época de frio eu sempre uso creme para evitar ficar com baúca.",
+          "withoutKey": "Em época de frio eu sempre uso creme para evitar ficar com a pele esbranquiçada."
+        }
+      ]
     },
     {
       "word": "Origon",
       "syllables": "o-ri-gon",
       "audio": "origon.mp3",
       "means": ["Original", "De origem"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Irmão, comprei uma Nike origon para ti.",
+          "withoutKey": "Irmão, comprei uma Nike original para ti."
+        }
+      ]
     },
     {
       "word": "Gato",
       "syllables": "ga-to",
       "audio": "gato.mp3",
       "means": ["Falso", "Pessoa ruim"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "No Hoji-ya-Henda vendem muito sapatos gato.",
+          "withoutKey": "No Hoji-ya-Henda vendem muito sapatos falso."
+        }
+      ]
     },
     {
       "word": "Gingongo",
       "syllables": "gin-gon-go",
       "audio": "gingongo.mp3",
       "means": ["Gêmeos"],
-      "author": "Rubem Manuel"
+      "author": "Rubem Manuel",
+      "examples": [
+        {
+          "withKey": "Bro, serei pai de gingongo.",
+          "withoutKey": "Bro, serei pai de gêmeos."
+        }
+      ]
     },
     {
       "word": "tchilo",
       "syllables": "tchi-lo",
       "audio": "tchilo.mp3",
       "means": ["festa, apupu", "diversão"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Meu primo vai organizar um tchilo no Kilamba.",
+          "withoutKey": "Meu primo vai organizar uma festa no Kilamba."
+        }
+      ]
     },
     {
       "word": "apupu",
@@ -6124,7 +6215,13 @@
       "syllables": "cos-sa-do",
       "audio": "",
       "means": ["Muito bom, levar ovo, pausado, numa, purial"],
-      "author": "Bonifácio Tchivole"
+      "author": "Bonifácio Tchivole",
+      "examples": [
+        {
+          "withKey": "Comprei uma pasta da Puma bem cossada.",
+          "withoutKey": "Comprei uma pasta da puma muito boa/bonita."
+        }
+      ]
     },
     {
       "word": "Milindroso",
