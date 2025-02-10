@@ -48,7 +48,7 @@ async function generateThumbnail(text) {
     PADDING - 16,
     CANVAS_HEIGHT - ICON_SIZE - 32,
     ICON_SIZE,
-    ICON_SIZE
+    ICON_SIZE,
   );
 
   ctx.textAlign = "right";
@@ -56,7 +56,7 @@ async function generateThumbnail(text) {
   ctx.fillText(
     TITLE_TEXT,
     CANVAS_WIDTH - 64,
-    CANVAS_HEIGHT - 80 - TITLE_FONT_SIZE
+    CANVAS_HEIGHT - 80 - TITLE_FONT_SIZE,
   );
 
   return canvas.toBuffer("image/png");
@@ -79,4 +79,4 @@ async function saveThumbnails() {
   }
 }
 
-saveThumbnails().catch(console.error);
+saveThumbnails();
