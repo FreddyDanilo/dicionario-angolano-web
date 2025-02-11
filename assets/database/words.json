@@ -337,8 +337,8 @@
       "author": "Freddy Danilo",
       "examples": [
         {
-          "withKey": "Meu tio quando não quer me dar alguma coisa coisa ele me dá um bilingue.",
-          "withoutKey": "Meu tio quando não quer me dar alguma coisa ele me conta uma mentira."
+          "withKey": "Meu tio quando não quer me dar alguma coisa, ele me dá um bilingue.",
+          "withoutKey": "Meu tio quando não quer me dar alguma coisa, ele me conta uma mentira."
         }
       ]
     },
@@ -703,8 +703,8 @@
       "author": "Freddy Danilo",
       "examples": [
         {
-          "withKey": "No Hoji-ya-Henda vendem muito sapatos gato.",
-          "withoutKey": "No Hoji-ya-Henda vendem muito sapatos falso."
+          "withKey": "No Hoji-ya-Henda vendem muitos sapatos gato.",
+          "withoutKey": "No Hoji-ya-Henda vendem muitos sapatos falso."
         }
       ]
     },
