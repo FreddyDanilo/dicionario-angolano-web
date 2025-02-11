@@ -1264,45 +1264,6 @@
       ]
     },
     {
-      "word": "kimbundo",
-      "syllables": "kim-bun-do",
-      "audio": "kimbundo.mp3",
-      "means": ["Uma das línguas nacionais de Angola"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "mucubal",
-      "syllables": "mu-cu-bal",
-      "audio": "mucubal.mp3",
-      "means": [
-        "Membro de um grupo étnico de Angola localizados maioritariamente na província do Namibe"
-      ],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "kizomba",
-      "syllables": "ki-zom-ba",
-      "audio": "kizomba.mp3",
-      "means": ["Gênero musical e dança de Angola"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "kuduro",
-      "syllables": "ku-du-ro",
-      "audio": "kuduro.mp3",
-      "means": ["gênero musical e dança de Angola"],
-      "author": "Freddy Danilo",
-      "description": "Estilo musical criado por Tony Amado nos anos 80, atualmente também conta com subgêneros e um dos mais destacados é o 'Adoço'."
-    },
-    {
-      "word": "Nzinga Mbandi",
-      "syllables": "nzi-nga mba-ndi",
-      "audio": "nzinga-mbandi.mp3",
-      "means": ["Nome de uma rainha histórica angolana"],
-      "author": "Freddy Danilo",
-      "description": "Nzinga Mbandi foi a rainha reinante do Reino do Dongo entre 1624 e 1626 e fundadora e rainha do Reino da Matamba."
-    },
-    {
       "word": "apupu",
       "syllables": "a-pu-pu",
       "isSensitive": true,
@@ -1357,14 +1318,6 @@
           "withoutKey": "Nem tudo que brilha é ouro, às vezes é armadilha(falso)."
         }
       ]
-    },
-    {
-      "word": "Ngombidi",
-      "syllables": "ngo-mbi-di",
-      "audio": "ngombidi.mp3",
-      "means": ["Adulto que faz sexo com menores de idade"],
-      "author": "Freddy Danilo",
-      "isSensitive": true
     },
     {
       "word": "kamba",
@@ -2229,6 +2182,53 @@
           "withoutKey": "Ela é uma fofoqueira, vive espalhando fofocas."
         }
       ]
+    },
+    {
+      "word": "kimbundo",
+      "syllables": "kim-bun-do",
+      "audio": "kimbundo.mp3",
+      "means": ["Uma das línguas nacionais de Angola"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "mucubal",
+      "syllables": "mu-cu-bal",
+      "audio": "mucubal.mp3",
+      "means": [
+        "Membro de um grupo étnico de Angola localizados maioritariamente na província do Namibe"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kizomba",
+      "syllables": "ki-zom-ba",
+      "audio": "kizomba.mp3",
+      "means": ["Gênero musical e dança de Angola"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kuduro",
+      "syllables": "ku-du-ro",
+      "audio": "kuduro.mp3",
+      "means": ["gênero musical e dança de Angola"],
+      "author": "Freddy Danilo",
+      "description": "Estilo musical criado por Tony Amado nos anos 80, atualmente também conta com subgêneros e um dos mais destacados é o 'Adoço'."
+    },
+    {
+      "word": "Nzinga Mbandi",
+      "syllables": "nzi-nga mba-ndi",
+      "audio": "nzinga-mbandi.mp3",
+      "means": ["Nome de uma rainha histórica angolana"],
+      "author": "Freddy Danilo",
+      "description": "Nzinga Mbandi foi a rainha reinante do Reino do Dongo entre 1624 e 1626 e fundadora e rainha do Reino da Matamba."
+    },
+    {
+      "word": "Ngombidi",
+      "syllables": "ngo-mbi-di",
+      "audio": "ngombidi.mp3",
+      "means": ["Adulto que faz sexo com menores de idade"],
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Dar cabo",
