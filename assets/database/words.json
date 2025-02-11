@@ -1359,6 +1359,14 @@
       ]
     },
     {
+      "word": "Ngombidi",
+      "syllables": "ngo-mbi-di",
+      "audio": "ngombidi.mp3",
+      "means": ["Adulto que faz sexo com menores de idade"],
+      "author": "Freddy Danilo",
+      "isSensitive": true
+    },
+    {
       "word": "kamba",
       "syllables": "kam-ba",
       "audio": "kamba.mp3",
@@ -1764,7 +1772,7 @@
       ]
     },
     {
-      "word": "Matabicho",
+      "word": "matabicho",
       "syllables": "ma-ta-bi-cho",
       "audio": "matabicho.mp3",
       "means": ["Café da manhã, pequeno-almoço"],
@@ -1833,7 +1841,7 @@
       ]
     },
     {
-      "word": "Baga",
+      "word": "Bagar",
       "syllables": "ba-gar",
       "audio": "bagar.mp3",
       "means": ["Colocar"],
@@ -1972,6 +1980,29 @@
         {
           "withKey": "A rede está fraca hoje.",
           "withoutKey": "O sinal do telefone está fraco hoje."
+        }
+      ]
+    },
+    {
+      "word": "Arrebentar",
+      "syllables": "ar-re-ben-tar",
+      "audio": "arrebentar.mp3",
+      "means": [
+        "Rebentar",
+        "Estragar",
+        "Fazer sexo",
+        "Foder",
+        "Abater",
+        "Perar",
+        "Tirar água do joelho",
+        "Cunar"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele arrebentou o carro sem querer.",
+          "withoutKey": "Ele estragou o carro sem querer."
         }
       ]
     },
