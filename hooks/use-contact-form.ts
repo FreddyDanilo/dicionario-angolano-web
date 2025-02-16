@@ -1,28 +1,9 @@
-import { ChangeEvent, FormEvent, useState } from "react";
+import { ContactFormData } from "@/schemas/contact-schema";
 
 export function useContactForm() {
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    message: "",
-  });
-
-  const handleInputChange = (
-    event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
-  ) => {
-    const { name, value } = event.target;
-    setFormData((prev) => ({ ...prev, [name]: value }));
-  };
-
-  const handleContactFormSubmit = (event: FormEvent) => {
-    event.preventDefault();
-
+  const handleContactFormSubmit = (formData: ContactFormData) => {
     const subject = "Contato do Usuário - Angolino";
-    const body = `
-      Nome: ${formData.name}
-      E-mail: ${formData.email}
-      Mensagem: ${formData.message}
-    `;
+    const body = `Nome: ${formData.name}\nE-mail: ${formData.email}\nMensagem: ${formData.message}`;
 
     const mailtoLink = `mailto:freddydanilo2001@gmail.com?subject=${encodeURIComponent(
       subject,
@@ -31,9 +12,5 @@ export function useContactForm() {
     window.location.href = mailtoLink;
   };
 
-  return {
-    formData,
-    handleInputChange,
-    handleContactFormSubmit,
-  };
+  return { handleContactFormSubmit };
 }

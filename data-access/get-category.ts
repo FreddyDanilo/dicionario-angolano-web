@@ -1,7 +1,7 @@
 import { CATEGORIES } from "./get-categories";
 
 interface Props {
-  id: string;
+  id: string | null;
 }
 
 export function getCategory({ id }: Props) {

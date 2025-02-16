@@ -1,64 +1,77 @@
 "use client";
 
 import { useContactForm } from "@/hooks/use-contact-form";
+import { useForm } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
+import { contactSchema, ContactFormData } from "@/schemas/contact-schema";
 
 export function ContactForm() {
-  const { handleContactFormSubmit, handleInputChange, formData } =
-    useContactForm();
+  const { handleContactFormSubmit } = useContactForm();
+
+  const {
+    register,
+    handleSubmit,
+    formState: { errors },
+  } = useForm<ContactFormData>({ resolver: zodResolver(contactSchema) });
+
+  const onSubmit = (data: ContactFormData) => {
+    handleContactFormSubmit(data);
+  };
 
   return (
     <form
-      onSubmit={handleContactFormSubmit}
+      onSubmit={handleSubmit(onSubmit)}
       className="grid gap-2 rounded-md border border-gray-300 p-4"
     >
       <div className="grid gap-2">
         <label htmlFor="name" className="font-bold">
           Nome:
         </label>
+
         <input
-          type="font-bold"
+          {...register("name")}
           id="name"
-          name="name"
-          required
           className="rounded-md border border-gray-300 p-2"
           placeholder="Digite seu nome"
-          value={formData.name}
-          onChange={handleInputChange}
-          autoComplete="off"
         />
+
+        {errors.name && (
+          <span className="text-sm text-red-500">{errors.name.message}</span>
+        )}
       </div>
 
       <div className="grid gap-2">
         <label htmlFor="email" className="font-bold">
           E-mail:
         </label>
+
         <input
-          type="email"
-          autoComplete="off"
+          {...register("email")}
           id="email"
-          name="email"
-          required
           className="rounded-md border border-gray-300 p-2"
           placeholder="Digite seu e-mail"
-          value={formData.email}
-          onChange={handleInputChange}
         />
+
+        {errors.email && (
+          <span className="text-sm text-red-500">{errors.email.message}</span>
+        )}
       </div>
 
       <div className="grid gap-2">
         <label htmlFor="message" className="font-bold">
           Mensagem:
         </label>
+
         <textarea
+          {...register("message")}
           id="message"
-          autoComplete="off"
-          name="message"
-          required
           className="rounded-md border border-gray-300 p-2"
           placeholder="Digite sua mensagem"
-          value={formData.message}
-          onChange={handleInputChange}
-        ></textarea>
+        />
+
+        {errors.message && (
+          <span className="text-sm text-red-500">{errors.message.message}</span>
+        )}
       </div>
 
       <button
