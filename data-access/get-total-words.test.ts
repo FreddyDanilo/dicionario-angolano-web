@@ -1,6 +1,6 @@
 import { getTotalWords } from "./get-total-words";
 
-jest.mock("../assets/database/words.json", () => ({
+jest.mock("@/assets/database/words.json", () => ({
   words: ["word1", "word2", "word3"],
 }));
 

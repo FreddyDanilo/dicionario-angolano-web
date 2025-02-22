@@ -1,4 +1,7 @@
 {
-  "*.ts": ["eslint --fix --max-warnings 0", "prettier --write", "test"],
-  "*.tsx": ["eslint --fix --max-warnings 0", "prettier --write", "test"]
+  "*.{ts,tsx}": ["eslint --fix --max-warnings 0", "prettier --write"],
+  "!(*.test|*.spec).{ts,tsx}": [
+    "eslint --fix --max-warnings 0",
+    "prettier --write"
+  ]
 }
