@@ -32,10 +32,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
       type: "website",
       title: `${word.word} - Angolino, Dicionário de Português de Angola`,
       siteName: "Angolino",
-      images: [
-        `${process.env.NEXT_PUBLIC_URL!}words/${word.word}.png`,
-        `${process.env.NEXT_PUBLIC_URL!}/default-image.png`,
-      ],
+      images: [`${process.env.NEXT_PUBLIC_URL!}words/${word.word}.png`],
     },
     twitter: {
       card: "summary_large_image",
