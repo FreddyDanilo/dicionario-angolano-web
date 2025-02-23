@@ -19,7 +19,7 @@ export function MenuMobileItem() {
       {isMenuOpen && <XIcon size={22} color="#202020" />}
 
       {isMenuOpen && (
-        <div className="absolute right-0 top-[100%] grid min-w-60 rounded-md border border-gray-300 bg-white text-left">
+        <div className="absolute top-[100%] right-0 grid min-w-60 rounded-md border border-gray-300 bg-white text-left">
           <Link
             href={"/"}
             className="px-4 py-2 font-semibold hover:bg-gray-100"

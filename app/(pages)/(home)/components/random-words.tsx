@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import data from "@/assets/database/words.json";
-import { WordItem } from "@/components/word-item";
+import { WordItem } from "@/app/components/word-item";
 import { Word } from "@/interfaces/word";
 
 interface Props {

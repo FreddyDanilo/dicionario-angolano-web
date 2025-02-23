@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { RandomWord } from "@/components/random-word";
-import { Categories } from "@/components/categories";
-import { Dudopost } from "@/components/dudopost";
-import { WordItem } from "@/components/word-item";
+import { RandomWord } from "@/app/components/random-word";
+import { Categories } from "@/app/components/categories";
+import { Dudopost } from "@/app/components/dudopost";
+import { WordItem } from "@/app/components/word-item";
 import { getWords } from "@/data-access/get-words";
 
 export const metadata: Metadata = {

@@ -1,8 +1,8 @@
-import { Download } from "@/components/download";
-import { Dudopost } from "@/components/dudopost";
-import { RandomWord } from "@/components/random-word";
-import { WordItem } from "@/components/word-item";
-import { WordWithMeanItem } from "@/components/word-with-mean-item";
+import { Download } from "@/app/components/download";
+import { Dudopost } from "@/app/components/dudopost";
+import { RandomWord } from "@/app/components/random-word";
+import { WordItem } from "@/app/components/word-item";
+import { WordWithMeanItem } from "@/app/components/word-with-mean-item";
 import { getWordsSearched } from "@/data-access/get-words-searched";
 import { SearchIcon } from "lucide-react";
 import { Metadata } from "next";

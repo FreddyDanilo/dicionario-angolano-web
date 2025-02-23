@@ -1,8 +1,8 @@
 import "./globals.css";
-import { Navbar } from "@/components/navbar";
-import { GoogleAnalytics } from "@/components/google-analytics";
-import { Footer } from "@/components/footer";
-import { CookieConsent } from "@/components/cookie-conset";
+import { Navbar } from "@/app/components/navbar";
+import { GoogleAnalytics } from "@/app/components/google-analytics";
+import { Footer } from "@/app/components/footer";
+import { CookieConsent } from "@/app/components/cookie-conset";
 
 export default function RootLayout({
   children,

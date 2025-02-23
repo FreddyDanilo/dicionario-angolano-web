@@ -1,11 +1,11 @@
-import { RandomWord } from "@/components/random-word";
-import { Download } from "@/components/download";
+import { RandomWord } from "@/app/components/random-word";
+import { Download } from "@/app/components/download";
 import { Metadata } from "next";
-import { Dudopost } from "@/components/dudopost";
+import { Dudopost } from "@/app/components/dudopost";
 import { getCategories } from "@/data-access/get-categories";
 import { getWords } from "@/data-access/get-words";
-import { Categories } from "@/components/categories";
-import { WordItem } from "@/components/word-item";
+import { Categories } from "@/app/components/categories";
+import { WordItem } from "@/app/components/word-item";
 import { getCategory } from "@/data-access/get-category";
 
 interface Props {

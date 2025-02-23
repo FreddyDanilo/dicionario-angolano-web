@@ -1,7 +1,7 @@
-import { RandomWord } from "@/components/random-word";
-import { Download } from "@/components/download";
+import { RandomWord } from "@/app/components/random-word";
+import { Download } from "@/app/components/download";
 import { Metadata } from "next";
-import { Dudopost } from "@/components/dudopost";
+import { Dudopost } from "@/app/components/dudopost";
 import { getWord } from "@/data-access/get-word";
 import { WordDetails } from "../components/word-details";
 import { redirect } from "next/navigation";

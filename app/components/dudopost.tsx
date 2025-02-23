@@ -4,7 +4,7 @@ import { DownloadAnimatedIcon } from "./download-animated-icon";
 
 export function Dudopost() {
   return (
-    <div className="flex w-full animate-gradient flex-col justify-between gap-4 rounded-md bg-gradient-to-r from-[#202020] to-[#355c7d] bg-[length:150%_150%] p-8 text-center">
+    <div className="animate-gradient flex w-full flex-col justify-between gap-4 rounded-md bg-gradient-to-r from-[#202020] to-[#355c7d] bg-[length:150%_150%] p-8 text-center">
       <div>
         <span className="text-lg font-semibold text-white">
           Dificuldades para criar conteúdos nas redes sociais?

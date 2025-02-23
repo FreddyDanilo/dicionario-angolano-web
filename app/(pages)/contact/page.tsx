@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ContactForm } from "@/components/contact-form";
+import { ContactForm } from "@/app/components/contact-form";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {

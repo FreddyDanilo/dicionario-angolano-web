@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { PlaySound } from "@/components/play-sound";
+import { PlaySound } from "@/app/components/play-sound";
 import { ROUTES } from "@/constants/urls";
 import { getWord } from "@/data-access/get-word";
 import { Example, Word } from "@/interfaces/word";

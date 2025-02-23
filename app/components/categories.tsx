@@ -15,7 +15,7 @@ export function Categories({ current }: Props) {
         <Link
           href={ROUTES.category + `/${category}`}
           key={category + index}
-          className={`flex aspect-square min-w-[44px] flex-1 items-center justify-center rounded-full border border-gray-300 text-sm font-semibold uppercase text-gray-700 transition hover:border-gray-500 md:min-w-fit ${
+          className={`flex aspect-square min-w-[44px] flex-1 items-center justify-center rounded-full border border-gray-300 text-sm font-semibold text-gray-700 uppercase transition hover:border-gray-500 md:min-w-fit ${
             category === current ? "bg-gray-100" : ""
           }`}
           title={`Ver palavras que iniciam com ${category.toUpperCase()}`}

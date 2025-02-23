@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { RandomWord } from "@/components/random-word";
-import { Dudopost } from "@/components/dudopost";
+import { RandomWord } from "@/app/components/random-word";
+import { Dudopost } from "@/app/components/dudopost";
 import { getTotalWords } from "@/data-access/get-total-words";
 import { RandomWords } from "./components/random-words";
 

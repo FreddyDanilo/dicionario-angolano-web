@@ -29,14 +29,14 @@ export function Footer() {
               </div>
             </Link>
 
-            <p className="mb-2 mt-2 text-xs font-semibold text-gray-700">
+            <p className="mt-2 mb-2 text-xs font-semibold text-gray-700">
               Surpreenda-se ao descobrir o verdadeiro significado por trás das
               palavras que dão vida à cultura de Angola.
             </p>
 
             <Profile />
 
-            <p className="mb-2 mt-2 text-xs font-semibold text-gray-700">
+            <p className="mt-2 mb-2 text-xs font-semibold text-gray-700">
               &copy; Angolino 2024 - {currentYear}. Todos direitos reservados
             </p>
           </div>
