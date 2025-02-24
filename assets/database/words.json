@@ -3379,77 +3379,6 @@
       ]
     },
     {
-      "word": "kimbundo",
-      "syllables": "kim-bun-do",
-      "audio": "kimbundo.mp3",
-      "means": ["Uma das línguas nacionais de Angola"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "mucubal",
-      "syllables": "mu-cu-bal",
-      "audio": "mucubal.mp3",
-      "means": [
-        "Membro de um grupo étnico de Angola localizados maioritariamente na província do Namibe"
-      ],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "kizomba",
-      "syllables": "ki-zom-ba",
-      "audio": "kizomba.mp3",
-      "means": ["Gênero musical e dança de Angola"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "kuduro",
-      "syllables": "ku-du-ro",
-      "audio": "kuduro.mp3",
-      "means": ["gênero musical e dança de Angola"],
-      "author": "Freddy Danilo",
-      "description": "Estilo musical criado por Tony Amado nos anos 80, atualmente também conta com subgêneros e um dos mais destacados é o 'Adoço'."
-    },
-    {
-      "word": "Nzinga Mbandi",
-      "syllables": "nzi-nga mba-ndi",
-      "audio": "nzinga-mbandi.mp3",
-      "means": ["Nome de uma rainha histórica angolana"],
-      "author": "Freddy Danilo",
-      "description": "Nzinga Mbandi foi a rainha reinante do Reino do Dongo entre 1624 e 1626 e fundadora e rainha do Reino da Matamba."
-    },
-    {
-      "word": "Pilo",
-      "syllables": "pi-lo",
-      "audio": "pilo.mp3",
-      "means": ["Um"],
-      "author": "Freddy Danilo",
-      "description": "Termo muito usado no jogo [Não te irrites]"
-    },
-    {
-      "word": "Duki",
-      "syllables": "du-ki",
-      "audio": "duki.mp3",
-      "means": ["Dois"],
-      "author": "Freddy Danilo",
-      "description": "Termo muito usado no jogo [Não te irrites]"
-    },
-    {
-      "word": "Terno",
-      "syllables": "ter-no",
-      "audio": "terno.mp3",
-      "means": ["Três"],
-      "author": "Freddy Danilo",
-      "description": "Termo muito usado no jogo [Não te irrites]"
-    },
-    {
-      "word": "Kina",
-      "syllables": "ki-na",
-      "audio": "kina.mp3",
-      "means": ["Cinco"],
-      "author": "Freddy Danilo",
-      "description": "Termo muito usado no jogo [Não te irrites]"
-    },
-    {
       "word": "De ketchup",
       "syllables": "de ketch-up",
       "audio": "de-ketchup.mp3",
@@ -3463,88 +3392,921 @@
       ]
     },
     {
+      "word": "Rompimento",
+      "syllables": "rom-pi-men-to",
+      "audio": "",
+      "means": ["Batalha de freestyle"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O rompimento entre os dois Gladiadores foi épico!",
+          "withoutKey": "A batalha de freestyle entre os dois Gladiadores foi épica!"
+        }
+      ]
+    },
+    {
+      "word": "Catar",
+      "syllables": "ca-tar",
+      "audio": "",
+      "means": ["Remover piolho"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ela passou a tarde a catar piolho da irmã.",
+          "withoutKey": "Ela passou a tarde a remover piolho da irmã."
+        }
+      ]
+    },
+    {
+      "word": "Rotora",
+      "syllables": "ro-to-ra",
+      "audio": "",
+      "means": ["Moto mafiada que faz muito barulho"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Aquela rotora acordou todo o bairro de manhã cedo.",
+          "withoutKey": "Aquela moto barulhenta acordou todo o bairro de manhã cedo."
+        }
+      ]
+    },
+    {
+      "word": "Espumar",
+      "syllables": "es-pu-mar",
+      "audio": "",
+      "means": ["Terminar a relação"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele decidiu espumar com a namorada depois da discussão.",
+          "withoutKey": "Ele decidiu terminar a relação com a namorada depois da discussão."
+        }
+      ]
+    },
+    {
+      "word": "Mafiar",
+      "syllables": "ma-fi-ar",
+      "audio": "",
+      "means": ["Artilhar/decorar a moto", "Falsificar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele passou o dia a mafiar a moto para o evento.",
+          "withoutKey": "Ele passou o dia a decorar a moto para o evento."
+        }
+      ]
+    },
+    {
+      "word": "Artilhar",
+      "syllables": "ar-ti-lhar",
+      "audio": "",
+      "means": ["Decorar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ela adora artilhar a casa para as festas de família.",
+          "withoutKey": "Ela adora decorar a casa para as festas de família."
+        }
+      ]
+    },
+    {
+      "word": "Cartar água",
+      "syllables": "car-tar á-gua",
+      "audio": "",
+      "means": ["Acarretar água"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi cartar água para a casa.",
+          "withoutKey": "Ele foi acarretar água para a casa."
+        }
+      ]
+    },
+    {
+      "word": "Bagageiro",
+      "syllables": "ba-ga-gei-ro",
+      "audio": "",
+      "means": [
+        "Quem faz pequenos serviços nas praças/bairros, roboteiro, kandja"
+      ],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O bagageiro ajudou a carregar as compras.",
+          "withoutKey": "O rapaz ajudou a carregar as compras."
+        }
+      ]
+    },
+    {
+      "word": "Paka",
+      "syllables": "pa-ka",
+      "audio": "",
+      "means": ["Dinheiro, jabá, lombongo, kizé"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele fez muita paka no show da virada.",
+          "withoutKey": "Ele fez muita dinheiro no show da virada."
+        }
+      ]
+    },
+    {
+      "word": "Muniki",
+      "syllables": "mu-ni-ki",
+      "audio": "",
+      "means": ["Casa de prostituição"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "A muniki foi fechado pela polícia.",
+          "withoutKey": "A casa de prostituição foi fechada pela polícia."
+        }
+      ]
+    },
+    {
+      "word": "Kadiapata",
+      "syllables": "ka-dia-pa-ta",
+      "audio": "",
+      "means": ["Deficiente"],
+      "isSensitive": true,
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é kadiapata.",
+          "withoutKey": "Ele é deficiente."
+        }
+      ]
+    },
+    {
+      "word": "Descomprimir",
+      "syllables": "des-com-pri-mir",
+      "audio": "",
+      "means": ["Vestir bem"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi descomprimir para a festa.",
+          "withoutKey": "Ele foi vestir bem para a festa."
+        }
+      ]
+    },
+    {
+      "word": "Gota",
+      "syllables": "go-ta",
+      "audio": "",
+      "means": ["Epilepsia"],
+      "isSensitive": true,
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele sofre de gota desde criança.",
+          "withoutKey": "Ele sofre de epilepsia desde criança."
+        }
+      ]
+    },
+    {
+      "word": "Taxinho",
+      "syllables": "ta-xi-nho",
+      "audio": "",
+      "means": ["Táxi"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Vamos apanhar um taxinho para chegar mais rápido.",
+          "withoutKey": "Vamos apanhar um táxi para chegar mais rápido."
+        }
+      ]
+    },
+    {
+      "word": "Pimpão",
+      "syllables": "pim-pão",
+      "audio": "",
+      "means": ["Palhaço", "Brincalhão"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é um pimpão, sempre a fazer piadas.",
+          "withoutKey": "Ele é um brincalhão, sempre a fazer piadas."
+        }
+      ]
+    },
+    {
+      "word": "Katubaku",
+      "syllables": "ka-tu-ba-ku",
+      "audio": "",
+      "means": ["Feia"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ela se sente katubaku, mas é muito simpática.",
+          "withoutKey": "Ela se sente feia, mas é muito simpática."
+        }
+      ]
+    },
+    {
+      "word": "Tabariu",
+      "syllables": "ta-ba-riu",
+      "audio": "",
+      "means": ["Está bem, ok, está fixe, sem problemas"],
+      "author": "Josué da Silva",
+      "examples": [
+        {
+          "withKey": "Tabariu, podemos começar o trabalho.",
+          "withoutKey": "Está bem, podemos começar o trabalho."
+        }
+      ]
+    },
+    {
+      "word": "Xaxautumba",
+      "syllables": "xa-xau-tum-ba",
+      "audio": "xaxautumba.mp3",
+      "means": ["Mentira, babete, bungle bang"],
+      "author": "Josué da Silva",
+      "examples": [
+        {
+          "withKey": "Isso é xaxautumba, não acredito!",
+          "withoutKey": "Isso é mentira, não acredito!"
+        }
+      ]
+    },
+    {
+      "word": "Barai",
+      "syllables": "ba-rai",
+      "audio": "barai.mp3",
+      "means": ["Queda", "Kota"],
+      "author": "Josué da Silva",
+      "examples": [
+        {
+          "withKey": "Ele levou um barai durante a competição de judo.",
+          "withoutKey": "Ele levou uma queda durante a competição de judo."
+        }
+      ]
+    },
+    {
+      "word": "Tutano",
+      "syllables": "tu-ta-no",
+      "audio": "tutano.mp3",
+      "means": ["Cabeça"],
+      "author": "Josué da Silva",
+      "examples": [
+        {
+          "withKey": "Ele bateu o tutano na parede.",
+          "withoutKey": "Ele bateu a cabeça na parede."
+        }
+      ]
+    },
+    {
+      "word": "Aparecidor",
+      "syllables": "a-pa-re-ci-dor",
+      "audio": "aparecidor.mp3",
+      "means": ["Quem quer ser sempre o centro das atenções"],
+      "author": "Josué da Silva",
+      "examples": [
+        {
+          "withKey": "Ele é um aparecidor, sempre no meio das fotos.",
+          "withoutKey": "Ele é alguém que quer ser sempre o centro das atenções, sempre no meio das fotos."
+        }
+      ]
+    },
+    {
+      "word": "Bodogan",
+      "syllables": "bo-do-gan",
+      "audio": "bodogan.mp3",
+      "means": [
+        "Pénis, orgão sexual masculino, buja, kilonga, pila, piça, pipito, piloló"
+      ],
+      "author": "Josué da Silva",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele machucou o bodogan despois de se masturbar o dia todo.",
+          "withoutKey": "Ele machucou o pénis despois de se masturbar o dia todo."
+        }
+      ]
+    },
+    {
+      "word": "Ule",
+      "syllables": "u-le",
+      "audio": "ule.mp3",
+      "means": ["Luta de papelão"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Quando era criança brincava muito de ule.",
+          "withoutKey": "Quando era criança brincava de luta de papelão."
+        }
+      ]
+    },
+    {
+      "word": "Tchuco",
+      "syllables": "tchu-co",
+      "audio": "tchuco.mp3",
+      "means": ["Sexo, tundimbo, pocopoco, pero, cuno"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Eles foram apanhados a fazer tchuco no carro.",
+          "withoutKey": "Eles foram apanhados a fazer sexo no carro."
+        }
+      ]
+    },
+    {
+      "word": "Tantan",
+      "syllables": "tan-tan",
+      "audio": "tantan.mp3",
+      "means": ["Maluco(a)"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele é tantan, sempre a fazer coisas estranhas.",
+          "withoutKey": "Ele é maluco, sempre a fazer coisas estranhas."
+        }
+      ]
+    },
+    {
+      "word": "Bolado",
+      "syllables": "bo-la-do",
+      "audio": "bolado.mp3",
+      "means": ["Com muito dinheiro"],
+      "author": "Josué da Silva",
+      "examples": [
+        {
+          "withKey": "Ele está bolado depois de ganhar na loteria.",
+          "withoutKey": "Ele está com muito dinheiro depois de ganhar na loteria."
+        }
+      ]
+    },
+    {
+      "word": "Lombucho",
+      "syllables": "lom-bu-cho",
+      "audio": "lombucho.mp3",
+      "means": ["Burro, buluzento, cawisso, dibengo, rabão, rato"],
+      "author": "Josué da Silva",
+      "examples": [
+        {
+          "withKey": "Ele é um lombucho, nunca acerta nada.",
+          "withoutKey": "Ele é um burro, nunca acerta nada."
+        }
+      ]
+    },
+    {
+      "word": "Guirra",
+      "syllables": "guir-ra",
+      "audio": "guirra.mp3",
+      "means": ["Pouco, koxito"],
+      "author": "Josué da Silva",
+      "description": "De origem da palavra Nguirra.",
+      "examples": [
+        {
+          "withKey": "Só tenho guirra de feijão para o almoço.",
+          "withoutKey": "Só tenho pouco de feijão para o almoço."
+        }
+      ]
+    },
+    {
+      "word": "Congelar",
+      "syllables": "con-ge-lar",
+      "audio": "congelar.mp3",
+      "means": [
+        "Debandar",
+        "Ficar debandado",
+        "Ficar sem fazer nada",
+        "Ficar com medo"
+      ],
+      "author": "Josué da Silva",
+      "examples": [
+        {
+          "withKey": "Ele congelou quando viu a polícia.",
+          "withoutKey": "Ele ficou com medo quando viu a polícia."
+        }
+      ]
+    },
+    {
+      "word": "Embarrar",
+      "syllables": "em-bar-rar",
+      "audio": "embarrar.mp3",
+      "means": ["Guardar só para si"],
+      "author": "Josué da Silva",
+      "examples": [
+        {
+          "withKey": "Ele embarrou todo o dinheiro e não dividiu com ninguém.",
+          "withoutKey": "Ele guardou todo o dinheiro só para si e não dividiu com ninguém."
+        }
+      ]
+    },
+    {
+      "word": "Tábua",
+      "syllables": "tá-bua",
+      "audio": "tábua.mp3",
+      "means": [
+        "Dinheiro, jabá, lombongo, kizé",
+        "Madeira",
+        "Mulher com bunda pequena"
+      ],
+      "author": "Josué da Silva",
+      "examples": [
+        {
+          "withKey": "Ele fez muita tábua quando intermediou a venda do carro.",
+          "withoutKey": "Ele fez muita dinheiro quando intermediou a venda do carro."
+        }
+      ]
+    },
+    {
+      "word": "Tabuado",
+      "syllables": "ta-bua-do",
+      "audio": "tabuado.mp3",
+      "means": ["Rico, bolado"],
+      "author": "Josué da Silva",
+      "examples": [
+        {
+          "withKey": "Ele está tabuado depois de herdar a fortuna.",
+          "withoutKey": "Ele está rico depois de herdar a fortuna."
+        }
+      ]
+    },
+    {
+      "word": "Popolar",
+      "syllables": "po-po-lar",
+      "audio": "popolar.mp3",
+      "means": ["Bater alguém"],
+      "author": "Josué da Silva",
+      "examples": [
+        {
+          "withKey": "Ele popolou o amigo depois da discussão.",
+          "withoutKey": "Ele bateu no amigo depois da discussão."
+        }
+      ]
+    },
+    {
+      "word": "Pagante",
+      "syllables": "pa-gan-te",
+      "audio": "pagante.mp3",
+      "means": [
+        "Aquele que paga para fazer sexo",
+        "Quem namora com alguém e paga todas as contas"
+      ],
+      "author": "Josué da Silva",
+      "examples": [
+        {
+          "withKey": "Ele é o pagante do relacionamento.",
+          "withoutKey": "Ele é quem paga todas as contas no relacionamento."
+        }
+      ]
+    },
+    {
+      "word": "Xaramapetxe",
+      "syllables": "xa-ra-ma-pe-txe",
+      "audio": "xaramapetxe.mp3",
+      "means": ["Cala a boca"],
+      "author": "Nelson Campos",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Xaramapetxe, estou a tentar me concentrar!",
+          "withoutKey": "Cala a boca, estou a tentar me concentrar!"
+        }
+      ]
+    },
+    {
+      "word": "Diarrumba",
+      "syllables": "di-ar-rumba",
+      "audio": "diarrumba.mp3",
+      "means": ["Diarreia, disenteria"],
+      "author": "Nelson Campos",
+      "examples": [
+        {
+          "withKey": "Ele ficou com diarrumba depois de comer a comida estragada.",
+          "withoutKey": "Ele ficou com diarreia depois de comer a comida estragada."
+        }
+      ]
+    },
+    {
+      "word": "Bafo",
+      "syllables": "ba-fo",
+      "audio": "bafo.mp3",
+      "means": ["Mau hálito, cheiro ruim da boca, kibuzo", "Ralhete"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele tem bafo de manhã.",
+          "withoutKey": "Ele tem mau hálito de manhã."
+        }
+      ]
+    },
+    {
+      "word": "Kibuzo",
+      "syllables": "ki-bu-zo",
+      "audio": "kibuzo.mp3",
+      "means": ["Mau hálito, cheiro ruim da boca, bafo"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele acordou com kibuzo.",
+          "withoutKey": "Ele acordou com mau hálito."
+        }
+      ]
+    },
+    {
+      "word": "Brugo",
+      "syllables": "bru-go",
+      "audio": "brugo.mp3",
+      "means": ["Dinheiro, jabá, lombongo, kizé, guito"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele está cheio de brugo.",
+          "withoutKey": "Ele está cheio de dinheiro."
+        }
+      ]
+    },
+    {
+      "word": "Fununar",
+      "syllables": "fu-nu-nar",
+      "audio": "fununar.mp3",
+      "means": ["Brincar com o prepúcio"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele ficou a fununar enquanto esperava a dama entrar.",
+          "withoutKey": "Ele ficou a brincar com o prepúcio enquanto esperava a dama entrar."
+        }
+      ]
+    },
+    {
+      "word": "Melaúla",
+      "syllables": "me-la-ú-la",
+      "audio": "melaúla.mp3",
+      "means": ["Molho"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ela adicionou melaúla ao prato.",
+          "withoutKey": "Ela adicionou molho ao prato."
+        }
+      ]
+    },
+    {
+      "word": "Vavata",
+      "syllables": "va-va-ta",
+      "audio": "vavata.mp3",
+      "means": ["Vagina, cona"],
+      "author": "Realdino Francisco",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela foi ao ginecologista porque estava com dor na vavata.",
+          "withoutKey": "Ela foi ao ginecologista porque estava com dor na vagina."
+        }
+      ]
+    },
+    {
+      "word": "Bumbar poster",
+      "syllables": "bum-bar pos-ter",
+      "audio": "bumbar-poster.mp3",
+      "means": ["Assaltar", "Burlar, dar golpe"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Eles foram bumbar poster no centro da cidade.",
+          "withoutKey": "Eles foram assaltar no centro da cidade."
+        }
+      ]
+    },
+    {
+      "word": "Quadradinho",
+      "syllables": "qua-dra-di-nho",
+      "audio": "quadradinho.mp3",
+      "means": ["Táxi grande", "Twerk, rebolar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ela chamou um quadradinho para apoiar no óbito.",
+          "withoutKey": "Ela chamou um táxi grande para apoiar no óbito."
+        },
+        {
+          "withKey": "Minha namorada me enviou um vídeo a dançar quadradinho.",
+          "withoutKey": "Minha namorada me enviou um vídeo a fazer twerk."
+        }
+      ]
+    },
+    {
+      "word": "Bumbo",
+      "syllables": "bum-bo",
+      "audio": "bumbo.mp3",
+      "means": ["Escuro, negro"],
+      "isSensitive": true,
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Não é correto chamar as pessoas de bumbo.",
+          "withoutKey": "Não é correto chamar as pessoas de escuras."
+        }
+      ]
+    },
+    {
+      "word": "Miké Miké",
+      "syllables": "mi-ké mi-ké",
+      "audio": "miké-miké.mp3",
+      "means": ["Notas de dinheiro pequenas"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele só tinha miké miké no bolso.",
+          "withoutKey": "Ele só tinha notas de dinheiro pequenas no bolso."
+        }
+      ]
+    },
+    {
+      "word": "Cobra",
+      "syllables": "co-bra",
+      "audio": "cobra.mp3",
+      "means": ["Perfume barato"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele usou cobra para o encontro.",
+          "withoutKey": "Ele usou perfume barato para o encontro."
+        }
+      ]
+    },
+    {
+      "word": "Kimbelekieta",
+      "syllables": "kim-be-le-kie-ta",
+      "audio": "kimbelekieta.mp3",
+      "means": ["Dinheiro"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele está cheio de kimbelekieta depois do trabalho.",
+          "withoutKey": "Ele está cheio de dinheiro depois do trabalho."
+        }
+      ]
+    },
+    {
+      "word": "Ficar no show",
+      "syllables": "fi-car no show",
+      "audio": "ficar-no-show.mp3",
+      "means": ["Ser apanhado"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele ficou no show ao tentar fugir.",
+          "withoutKey": "Ele foi apanhado ao tentar fugir."
+        }
+      ]
+    },
+    {
+      "word": "Promaika",
+      "syllables": "pro-mai-ka",
+      "audio": "promaika.mp3",
+      "means": ["Grupo de senhoras da igreja"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "A promaika organizou um evento solidário.",
+          "withoutKey": "O grupo de senhoras da igreja organizou um evento solidário."
+        }
+      ]
+    },
+    {
+      "word": "Caboco",
+      "syllables": "ca-bo-co",
+      "audio": "caboco.mp3",
+      "means": ["Fundação de casa/prédio"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O caboco da casa foi reforçado.",
+          "withoutKey": "A fundação da casa foi reforçada."
+        }
+      ]
+    },
+    {
+      "word": "Catronga",
+      "syllables": "ca-tron-ga",
+      "audio": "catronga.mp3",
+      "means": ["Bicicleta ruím"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele anda de catronga para o trabalho.",
+          "withoutKey": "Ele anda de bicicleta ruim para o trabalho."
+        }
+      ]
+    },
+    {
+      "word": "Massambissambi",
+      "syllables": "mas-sam-bis-sam-bi",
+      "audio": "massambissambi.mp3",
+      "means": ["Kalundu, feitiço"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Eles acreditam que ele usou massambissambi para ganhar.",
+          "withoutKey": "Eles acreditam que ele usou feitiço para ganhar."
+        }
+      ]
+    },
+    {
+      "word": "Dar",
+      "syllables": "dar",
+      "audio": "dar.mp3",
+      "means": ["Bazar, ir"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele deu antes da festa acabar.",
+          "withoutKey": "Ele foi embora antes da festa acabar."
+        }
+      ]
+    },
+    {
+      "word": "Mekako",
+      "syllables": "me-ka-ko",
+      "audio": "mekako.mp3",
+      "means": ["Sabonete clareador da pele"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ela usa mekako para clarear a pele.",
+          "withoutKey": "Ela usa sabonete para clarear a pele."
+        }
+      ]
+    },
+    {
+      "word": "Floriado",
+      "syllables": "flo-ria-do",
+      "audio": "floriado.mp3",
+      "means": [
+        "Pessoa que gosta de embelezar as palavras para sair bem nos seus discursos"
+      ],
+      "author": "Teka Gonçalves",
+      "examples": [
+        {
+          "withKey": "Ele é muito floriado.",
+          "withoutKey": "Ele gosta de embelezar as palavras."
+        }
+      ]
+    },
+    {
       "word": "Vender vinho",
       "syllables": "ven-der vi-nho",
       "audio": "vender-vinho.mp3",
       "means": ["Mulher de período, mulher de TPM"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ela está a vender vinho hoje, melhor não contrariar.",
+          "withoutKey": "Ela está de TPM hoje, melhor não contrariar."
+        }
+      ]
     },
     {
       "word": "Pikete",
       "syllables": "pi-ke-te",
       "audio": "pikete.mp3",
       "means": ["Controlar", "Ficar atento", "Ficar em pé"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele ficou de pikete enquanto os outros dormiam.",
+          "withoutKey": "Ele ficou de controlar enquanto os outros dormiam."
+        }
+      ]
     },
     {
       "word": "Plantão",
       "syllables": "plan-tão",
       "audio": "plantão.mp3",
       "means": ["Ficar a controlar", "Ficar atento", "Pikete"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele está de plantão hoje à noite.",
+          "withoutKey": "Ele está de controlar hoje à noite."
+        }
+      ]
     },
     {
       "word": "Teketar",
       "syllables": "te-ke-tar",
       "audio": "teketar.mp3",
       "means": ["Tremer"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele começou a teketar de frio.",
+          "withoutKey": "Ele começou a tremer de frio."
+        }
+      ]
     },
     {
       "word": "Medinho",
       "syllables": "me-di-nho",
       "audio": "medinho.mp3",
-      "means": ["Meno"],
-      "author": "Freddy Danilo"
+      "means": ["Medo"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele tem medinho de altura.",
+          "withoutKey": "Ele tem medo de altura."
+        }
+      ]
     },
     {
       "word": "Tejo",
       "syllables": "te-jo",
       "audio": "tejo.mp3",
       "means": ["Burro"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é um tejo, não entende nada.",
+          "withoutKey": "Ele é um burro, não entende nada."
+        }
+      ]
     },
     {
       "word": "Sussa",
       "syllables": "sus-sa",
       "audio": "sussa.mp3",
       "means": ["Mijar, urinar"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi tirar uma sussa antes de sair.",
+          "withoutKey": "Ele foi urinar antes de sair."
+        }
+      ]
     },
     {
       "word": "Rochar",
       "syllables": "ro-char",
       "audio": "rochar.mp3",
-      "means": ["Falhar, decepcionar, não atingir os objetivo"],
-      "author": "Freddy Danilo"
+      "means": ["Falhar, decepcionar, não atingir os objetivos"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele rochou no último show dele.",
+          "withoutKey": "Ele falhou no último show dele."
+        }
+      ]
     },
     {
       "word": "Raço",
       "syllables": "ra-ço",
       "audio": "raço.mp3",
       "means": ["Negócio"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele fechou um raço muito bom.",
+          "withoutKey": "Ele fechou um negócio muito bom."
+        }
+      ]
     },
     {
       "word": "Raias",
       "syllables": "rai-as",
       "audio": "raias.mp3",
       "means": ["Óculos de sol"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele comprou umas raias novas.",
+          "withoutKey": "Ele comprou uns óculos de sol novos."
+        }
+      ]
     },
     {
       "word": "Pitar",
       "syllables": "pi-tar",
       "audio": "pitar.mp3",
       "means": ["Comer, kinar, papar"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi pitar no restaurante da Mamá Bená.",
+          "withoutKey": "Ele foi comer no restaurante da Mamá Bená."
+        }
+      ]
     },
     {
       "word": "Fion",
       "syllables": "fi-on",
       "audio": "fion.mp3",
       "means": ["Nho, conversa fiada"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele só fala fion.",
+          "withoutKey": "Ele só fala conversa fiada."
+        }
+      ]
     },
     {
       "word": "Patar",
@@ -3552,112 +4314,208 @@
       "audio": "patar.mp3",
       "means": ["Entrar num evento sem autorização"],
       "author": "Freddy Danilo",
-      "description": "Em geral acontece em festas."
+      "description": "Em geral acontece em festas.",
+      "examples": [
+        {
+          "withKey": "Ele tentou patar na festa, mas foi barrado.",
+          "withoutKey": "Ele tentou entrar na festa sem autorização, mas foi barrado."
+        }
+      ]
     },
     {
       "word": "Paiar",
       "syllables": "pai-ar",
       "audio": "paiar.mp3",
       "means": ["Vender"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi paiar os produtos na praça.",
+          "withoutKey": "Ele foi vender os produtos na praça."
+        }
+      ]
     },
     {
       "word": "Nguirra",
       "syllables": "nguir-ra",
       "audio": "nhuirra.mp3",
       "means": ["Pouco"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Meu pão só ficou uma nguirra.",
+          "withoutKey": "Meu pão só ficou um pouco."
+        }
+      ]
     },
     {
       "word": "Nhanhar",
       "syllables": "nha-nhar",
       "audio": "nhanhar.mp3",
       "means": ["Beber álcool, gelar, torrar"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi nhanhar com os amigos.",
+          "withoutKey": "Ele foi beber álcool com os amigos."
+        }
+      ]
     },
     {
       "word": "Nhanhado",
       "syllables": "nha-nha-do",
       "audio": "nhanhado.mp3",
       "means": ["Bêbado, embriagado, dado"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Minha prima chegou em casa nhanhada.",
+          "withoutKey": "Minha prima chegou em casa bêbada."
+        }
+      ]
     },
     {
       "word": "Ngimbola",
       "syllables": "nguim-bo-la",
       "audio": "nguimbola.mp3",
       "means": ["Pessoa com nuca grande"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é um ngimbola.",
+          "withoutKey": "Ele é uma pessoa com nuca grande."
+        }
+      ]
     },
     {
       "word": "Ngimbo",
       "syllables": "nguim-bo",
       "audio": "nguimbo.mp3",
       "means": ["Nuca"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele bateu o ngimbo na porta.",
+          "withoutKey": "Ele bateu a nuca na porta."
+        }
+      ]
     },
     {
       "word": "Nganza",
       "syllables": "ngan-za",
       "audio": "nganza.mp3",
       "means": ["Droga"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi apanhado com nganza.",
+          "withoutKey": "Ele foi apanhado com droga."
+        }
+      ]
     },
     {
       "word": "Nduta",
       "syllables": "ndu-ta",
       "audio": "",
       "means": ["Motorista"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O nduta chegou atrasado.",
+          "withoutKey": "O motorista chegou atrasado."
+        }
+      ]
     },
     {
       "word": "Naite",
       "syllables": "nai-te",
       "audio": "",
       "means": ["Cigarro"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Fui comprar um naite.",
+          "withoutKey": "Fui comprar um cigarro."
+        }
+      ]
     },
     {
       "word": "Mirmã",
       "syllables": "mir-mã",
       "audio": "",
       "means": ["Minha irmã"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Mirmã chegou de viagem.",
+          "withoutKey": "Minha irmã chegou de viagem."
+        }
+      ]
     },
     {
       "word": "Broto",
       "syllables": "bro-to",
       "audio": "",
       "means": ["Bonito", "Gostoso"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é um broto, todas querem ficar com ele.",
+          "withoutKey": "Ele é bonito, todas querem ficar com ele."
+        }
+      ]
     },
     {
       "word": "Broca",
       "syllables": "bro-ca",
       "audio": "",
       "means": ["Bonita", "Gostosa"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ela é uma broca, todos a querem.",
+          "withoutKey": "Ela é bonita, todos a querem."
+        }
+      ]
     },
     {
       "word": "Mimo",
       "syllables": "mi-mo",
       "audio": "",
-      "means": ["Carinho", "Gostosa"],
-      "author": "Freddy Danilo"
+      "means": ["Carinho", "Gostosa", "Presentes"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Comprei alguns mimos para a minha namorada.",
+          "withoutKey": "Comprei alguns presentes para a minha namorada."
+        }
+      ]
     },
     {
       "word": "Micheiro",
       "syllables": "mi-chei-ro",
       "audio": "",
       "means": ["Intermediário", "Homem que vive de pequenos trabalhos"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é um micheiro, sempre arranja um jeito de achar o que tu queres.",
+          "withoutKey": "Ele é um intermediário, sempre arranja um jeito de achar o que tu queres."
+        }
+      ]
     },
     {
       "word": "Biscateiro",
       "syllables": "bis-ca-tei-ro",
       "audio": "",
       "means": ["Homem que vive de pequenos trabalhos"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é biscateiro, sempre está a fazer algo.",
+          "withoutKey": "Ele é alguém que faz pequenos serviços, sempre está a fazer algo."
+        }
+      ]
     },
     {
       "word": "Roboteiro",
@@ -3666,63 +4524,122 @@
       "means": [
         "Quem faz pequenos serviços nas praças/bairros, bagageiro, kandja"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é roboteiro, sempre está a trabalhar.",
+          "withoutKey": "Ele é alguém que faz pequenos serviços, sempre está a trabalhar."
+        }
+      ]
     },
     {
       "word": "Mbaco",
       "syllables": "mba-co",
       "audio": "",
       "means": ["Que não faz filho, estéril"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é mbaco, não pode ter filhos.",
+          "withoutKey": "Ele é estéril, não pode ter filhos."
+        }
+      ]
     },
     {
       "word": "Mormão",
       "syllables": "mor-mão",
       "audio": "",
       "means": ["Meu irmão"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Mormão foi para Portugal.",
+          "withoutKey": "Meu irmão foi para Portugal."
+        }
+      ]
     },
     {
       "word": "Mulumba",
       "syllables": "mu-lum-ba",
       "audio": "",
       "means": ["Inflamação", "Relevo"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele está com mulumba no joelho.",
+          "withoutKey": "Ele está com inflamação no joelho."
+        }
+      ]
     },
     {
       "word": "Nuceque",
       "syllables": "nu-ce-que",
       "audio": "",
       "means": ["Desculpa desfarrapada"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Sem com nuceque para justificar o atraso.",
+          "withoutKey": "Sempre com desculpas desfarrapadas para justificar o atraso."
+        }
+      ]
     },
     {
       "word": "Rabar",
       "syllables": "ra-bar",
       "audio": "",
       "means": ["Ralhar", "Reclamar"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Minha começou a rabar o emu irmão porque ele não alvou a louça.",
+          "withoutKey": "Minha começou a ralhar o emu irmão porque ele não alvou a louça."
+        }
+      ]
     },
     {
       "word": "Remar",
       "syllables": "re-mar",
       "audio": "",
       "means": ["Movimento feito no sexo"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ontem remei muito a minha dama.",
+          "withoutKey": "Ontem fiz muito sexo com a minha dama."
+        }
+      ]
     },
     {
       "word": "Mbaia",
       "syllables": "mba-i-a",
       "audio": "",
       "means": ["Chapada, galheta", "Ultrapassagem na rodovia"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele deu uma mbaia no carro da frente.",
+          "withoutKey": "Ele fez uma ultrapassagem no carro da frente."
+        },
+        {
+          "withKey": "Minha vizinha levou uma mbaia.",
+          "withoutKey": "Minha vizinha levou uma chapada."
+        }
+      ]
     },
     {
       "word": "Mayar",
       "syllables": "ma-yar",
       "audio": "",
       "means": ["Vacilar"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele mayou na hora de falar com ela.",
+          "withoutKey": "Ele vacilou na hora de falar com ela."
+        }
+      ]
     },
     {
       "word": "Tuji",
@@ -3730,35 +4647,65 @@
       "audio": "",
       "means": ["Merda"],
       "author": "Freddy Danilo",
-      "isSensitive": true
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Vai a tuji.",
+          "withoutKey": "Vai à merda."
+        }
+      ]
     },
     {
       "word": "Manguitar",
       "syllables": "man-gui-tar",
       "audio": "",
       "means": ["Treinar musculação"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi manguitar na academia.",
+          "withoutKey": "Ele foi treinar na academia."
+        }
+      ]
     },
     {
       "word": "Dê braço",
       "syllables": "dê bra-ço",
       "audio": "",
       "means": ["Flexão"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele fez 20 dê braço hoje.",
+          "withoutKey": "Ele fez 20 flexões hoje."
+        }
+      ]
     },
     {
       "word": "Guda",
       "syllables": "gu-da",
       "audio": "",
       "means": ["Grande"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele comprou uma televisão guda.",
+          "withoutKey": "Ele comprou uma televisão grande."
+        }
+      ]
     },
     {
       "word": "Sardão",
       "syllables": "sar-dão",
       "audio": "",
       "means": ["Burro, buluzento"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é um sardão, nunca alinha em nada.",
+          "withoutKey": "Ele é um burro, nunca alinha em nada."
+        }
+      ]
     },
     {
       "word": "Fogosa",
@@ -3766,42 +4713,78 @@
       "audio": "",
       "means": ["Viciada em sexo", "Mulher gostosa, vitaminada, rabuda"],
       "author": "Freddy Danilo",
-      "isSensitive": true
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela é uma fogosa, todos a querem.",
+          "withoutKey": "Ela é uma mulher gostosa, todos a querem."
+        }
+      ]
     },
     {
       "word": "Malembe",
       "syllables": "ma-lem-be",
       "audio": "",
       "means": ["Devagar", "Vai com calma"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Malembe Malembe, não precisas correr.",
+          "withoutKey": "Devagar, não precisas correr."
+        }
+      ]
     },
     {
       "word": "Wafu",
       "syllables": "wa-fu",
       "audio": "",
       "means": ["Morreu"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O gato wafu ontem à noite.",
+          "withoutKey": "O gato morreu ontem à noite."
+        }
+      ]
     },
     {
       "word": "Dibinguilé",
       "syllables": "di-bin-gui-lé",
       "audio": "",
       "means": ["Óbito, funeral"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O dibinguilé foi muito triste.",
+          "withoutKey": "O funeral foi muito triste."
+        }
+      ]
     },
     {
       "word": "Wassa",
       "syllables": "was-sa",
       "audio": "",
       "means": ["Não me tocou", "Não me afeta"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Wassa, isso não é problema meu.",
+          "withoutKey": "Não me dói, isso não é problema meu."
+        }
+      ]
     },
     {
       "word": "Da bonita",
       "syllables": "da bo-ni-ta",
       "audio": "",
       "means": ["Bem, bom, cuia"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele está da bonita depois da promoção no trabalho.",
+          "withoutKey": "Ele está bem depois da promoção no trabalho."
+        }
+      ]
     },
     {
       "word": "Pula pula",
@@ -3811,7 +4794,13 @@
         "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça, pipito"
       ],
       "author": "Freddy Danilo",
-      "isSensitive": true
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Essa dama senta bem no pula pula.",
+          "withoutKey": "Essa dama senta bem no pénis."
+        }
+      ]
     },
     {
       "word": "Tutu",
@@ -3822,7 +4811,13 @@
         "Feio"
       ],
       "author": "Freddy Danilo",
-      "isSensitive": true
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele é tutu, mas tem um bom coração.",
+          "withoutKey": "Ele é feio, mas tem um bom coração."
+        }
+      ]
     },
     {
       "word": "Mikate",
@@ -3832,28 +4827,52 @@
         "Bolinho, bolo pequeno que parece bola de berlim",
         "Kafriki, mata leão"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele comprou um mikate na padaria.",
+          "withoutKey": "Ele comprou um bolinho na padaria."
+        }
+      ]
     },
     {
       "word": "Coisinho",
       "syllables": "coi-si-nho",
       "audio": "",
       "means": ["Alguém que não sabes o nome, fulano, cicrano, zé"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O coisinho já foi embora sem avisar.",
+          "withoutKey": "O fulano já foi embora sem avisar."
+        }
+      ]
     },
     {
       "word": "Bulukutu",
       "syllables": "bu-lu-ku-tu",
       "audio": "",
       "means": ["Chá"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele tomou um bulukutu antes de dormir.",
+          "withoutKey": "Ele tomou um chá antes de dormir."
+        }
+      ]
     },
     {
       "word": "Biba",
       "syllables": "bi-ba",
       "audio": "",
       "means": ["Irritante"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ele é muito biba, sempre a reclamar.",
+          "withoutKey": "Ele é muito irritante, sempre a reclamar."
+        }
+      ]
     },
     {
       "word": "Babi",
@@ -3861,7 +4880,13 @@
       "audio": "",
       "means": ["Dinheiro"],
       "author": "Freddy Danilo",
-      "description": "Em geral se refere a casa dos 1000, 7babi - 7 mil kwanzas."
+      "description": "Em geral se refere a casa dos 1000, 7babi - 7 mil kwanzas.",
+      "examples": [
+        {
+          "withKey": "Ele ganhou 5 babi no trabalho.",
+          "withoutKey": "Ele ganhou 5 mil kwanzas no trabalho."
+        }
+      ]
     },
     {
       "word": "Pipito",
@@ -3871,35 +4896,21 @@
         "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça"
       ],
       "author": "Freddy Danilo",
-      "isSensitive": true
-    },
-    {
-      "word": "Latona",
-      "syllables": "la-to-na",
-      "audio": "",
-      "means": ["Mulher de pele clara, mulata"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Laton",
-      "syllables": "la-ton",
-      "audio": "",
-      "means": ["Homem de pele clara"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Mulata",
-      "syllables": "mu-la-ta",
-      "audio": "",
-      "means": ["Mulher de pele clara, lapapa"],
-      "author": "Freddy Danilo"
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Me cortaram o pipito.",
+          "withoutKey": "Me fizeram circuncisão."
+        }
+      ]
     },
     {
       "word": "Sereia",
       "syllables": "se-rei-a",
       "audio": "",
       "means": ["Pessoa com cabeça grande"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "isSensitive": true
     },
     {
       "word": "Kamabwin",
@@ -7501,423 +8512,12 @@
       "author": "Freddy Danilo"
     },
     {
-      "word": "Rompimento",
-      "syllables": "rom-pi-men-to",
-      "audio": "",
-      "means": ["Batalha de freestyle"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Catar",
-      "syllables": "ca-tar",
-      "audio": "",
-      "means": ["Remover piolho"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Rotora",
-      "syllables": "ro-to-ra",
-      "audio": "",
-      "means": ["Moto mafiada que faz muito barulho"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Espumar",
-      "syllables": "es-pu-mar",
-      "audio": "",
-      "means": ["Terminar a relação"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Mafiar",
-      "syllables": "ma-fi-ar",
-      "audio": "",
-      "means": ["Artilhar/decorar a moto", "Falsificar"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Artilhar",
-      "syllables": "ar-ti-lhar",
-      "audio": "",
-      "means": ["Decorar"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Cartar água",
-      "syllables": "car-tar á-gua",
-      "audio": "",
-      "means": ["Acarretar água"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Bagageiro",
-      "syllables": "ba-ga-gei-ro",
-      "audio": "",
-      "means": [
-        "Quem faz pequenos serviços nas praças/bairros, roboteiro, kandja"
-      ],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Paka",
-      "syllables": "pa-ka",
-      "audio": "",
-      "means": ["Dinheiro, jabá, lombongo, kizé"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Muniki",
-      "syllables": "mu-ni-ki",
-      "audio": "",
-      "means": ["Casa de prostituição"],
+      "word": "Kwanza",
+      "syllables": "kwa-nza",
+      "audio": "kwanza.mp3",
+      "means": ["Unidade monetária de Angola [AOA, Kz]"],
       "author": "Freddy Danilo",
-      "isSensitive": true
-    },
-    {
-      "word": "Kadiapata",
-      "syllables": "ka-dia-pa-ta",
-      "audio": "",
-      "means": ["Deficiente"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Descomprimir",
-      "syllables": "des-com-pri-mir",
-      "audio": "",
-      "means": ["Vestir bem"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Gota",
-      "syllables": "go-ta",
-      "audio": "",
-      "means": ["Epilepsia"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Taxinho",
-      "syllables": "ta-xi-nho",
-      "audio": "",
-      "means": ["Táxi"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Pimpão",
-      "syllables": "pim-pão",
-      "audio": "",
-      "means": ["Palhaço", "Brincalhão"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Katubaku",
-      "syllables": "ka-tu-ba-ku",
-      "audio": "",
-      "means": ["Feia"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Tabariu",
-      "syllables": "ta-ba-riu",
-      "audio": "",
-      "means": ["Está bem, ok, está fixe,  sem problemas"],
-      "author": "Josué da Silva"
-    },
-    {
-      "word": "Xaxautumba",
-      "syllables": "xa-xau-tum-ba",
-      "audio": "xaxautumba.mp3",
-      "means": ["Mentira, babete, bungle bang"],
-      "author": "Josué da Silva"
-    },
-    {
-      "word": "Barai",
-      "syllables": "ba-rai",
-      "audio": "barai.mp3",
-      "means": ["Queda", "Kota"],
-      "author": "Josué da Silva"
-    },
-    {
-      "word": "Tutano",
-      "syllables": "tu-ta-no",
-      "audio": "tutano.mp3",
-      "means": ["Cabeça"],
-      "author": "Josué da Silva"
-    },
-    {
-      "word": "Aparecidor",
-      "syllables": "a-pa-re-ci-dor",
-      "audio": "aparecidor.mp3",
-      "means": ["Quem quer ser sempre o centro das atenções"],
-      "author": "Josué da Silva"
-    },
-    {
-      "word": "Bodogan",
-      "syllables": "bo-do-gan",
-      "audio": "bodogan.mp3",
-      "means": [
-        "Pénis, orgão sexual masculino, buja, kilonga, pila, piça, pipito, piloló"
-      ],
-      "author": "Josué da Silva",
-      "isSensitive": true
-    },
-    {
-      "word": "Ule",
-      "syllables": "u-le",
-      "audio": "ule.mp3",
-      "means": ["Luta de papelão"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Tchuco",
-      "syllables": "tchu-co",
-      "audio": "tchuco.mp3",
-      "means": ["Sexo, tundimbo, pocopoco, pero, cuno"],
-      "author": "Freddy Danilo",
-      "isSensitive": true
-    },
-    {
-      "word": "Tantan",
-      "syllables": "tan-tan",
-      "audio": "tantan.mp3",
-      "means": ["Maluco(a)"],
-      "author": "Freddy Danilo",
-      "isSensitive": true
-    },
-    {
-      "word": "Bolado",
-      "syllables": "bo-la-do",
-      "audio": "bolado.mp3",
-      "means": ["Com muito dinheiro"],
-      "author": "Josué da Silva"
-    },
-    {
-      "word": "Lombucho",
-      "syllables": "lom-bu-cho",
-      "audio": "lombucho.mp3",
-      "means": ["Burro, buluzento, cawisso, dibengo, rabão, rato"],
-      "author": "Josué da Silva"
-    },
-    {
-      "word": "Guirra",
-      "syllables": "guir-ra",
-      "audio": "guirra.mp3",
-      "means": ["Pouco, koxito"],
-      "author": "Josué da Silva",
-      "description": "De origem da palavra Nguirra."
-    },
-    {
-      "word": "Congelar",
-      "syllables": "con-ge-lar",
-      "audio": "congelar.mp3",
-      "means": [
-        "Debandar",
-        "Ficar debandado",
-        "Ficar sem fazer nada",
-        "Ficar com medo"
-      ],
-      "author": "Josué da Silva"
-    },
-    {
-      "word": "Embarrar",
-      "syllables": "em-bar-rar",
-      "audio": "embarrar.mp3",
-      "means": ["Guardar só para si"],
-      "author": "Josué da Silva"
-    },
-    {
-      "word": "Tábua",
-      "syllables": "tá-bua",
-      "audio": "tábua.mp3",
-      "means": [
-        "Dinheiro, jabá, lombongo, kizé",
-        "Madeira",
-        "Mulher com bunda pequena"
-      ],
-      "author": "Josué da Silva"
-    },
-    {
-      "word": "Tabuado",
-      "syllables": "ta-bua-do",
-      "audio": "tabuado.mp3",
-      "means": ["Rico, bolado"],
-      "author": "Josué da Silva"
-    },
-    {
-      "word": "Popolar",
-      "syllables": "po-po-lar",
-      "audio": "popolar.mp3",
-      "means": ["Bater alguém"],
-      "author": "Josué da Silva"
-    },
-    {
-      "word": "Pagante",
-      "syllables": "pa-gan-te",
-      "audio": "pagante.mp3",
-      "means": [
-        "Aquele que paga para fazer sexo",
-        "Quem namora com alguém e paga todas as contas"
-      ],
-      "author": "Josué da Silva"
-    },
-    {
-      "word": "Xaramapetxe",
-      "syllables": "xa-ra-ma-pe-txe",
-      "audio": "xaramapetxe.mp3",
-      "means": ["Cala a boca"],
-      "author": "Nelson Campos",
-      "isSensitive": true
-    },
-    {
-      "word": "Diarrumba",
-      "syllables": "di-ar-rumba",
-      "audio": "diarrumba.mp3",
-      "means": ["Diarreia, disenteria"],
-      "author": "Nelson Campos"
-    },
-    {
-      "word": "Bafo",
-      "syllables": "ba-fo",
-      "audio": "bafo.mp3",
-      "means": ["Mau hálito, cheiro ruim da boca, kibuzo", "Ralhete"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Kibuzo",
-      "syllables": "ki-bu-zo",
-      "audio": "kibuzo.mp3",
-      "means": ["Mau hálito, cheiro ruim da boca, bafo"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Brugo",
-      "syllables": "bru-go",
-      "audio": "brugo.mp3",
-      "means": ["Dinheiro, jabá, lombongo, kizé, guito"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Fununar",
-      "syllables": "fu-nu-nar",
-      "audio": "fununar.mp3",
-      "means": ["Brincar com o prepúcio"],
-      "author": "Freddy Danilo",
-      "isSensitive": true
-    },
-    {
-      "word": "Melaúla",
-      "syllables": "me-la-ú-la",
-      "audio": "melaúla.mp3",
-      "means": ["Molho"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Vavata",
-      "syllables": "va-va-ta",
-      "audio": "vavata.mp3",
-      "means": ["Vagina, cona"],
-      "author": "Realdino Francisco",
-      "isSensitive": true
-    },
-    {
-      "word": "Bumbar poster",
-      "syllables": "bum-bar pos-ter",
-      "audio": "bumbar-poster.mp3",
-      "means": ["Assaltar", "Burlar, dar golpe"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Quadradinho",
-      "syllables": "qua-dra-di-nho",
-      "audio": "quadradinho.mp3",
-      "means": ["Táxi grande", "Twerk, rebolar"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Bumbo",
-      "syllables": "bum-bo",
-      "audio": "bumbo.mp3",
-      "means": ["Escuro, negro"],
-      "isSensitive": true,
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Miké Miké",
-      "syllables": "mi-ké mi-ké",
-      "audio": "miké-miké.mp3",
-      "means": ["Notas de dinheiro pequenas"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Cobra",
-      "syllables": "co-bra",
-      "audio": "cobra.mp3",
-      "means": ["Perfume barato"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Kimbelekieta",
-      "syllables": "kim-be-le-kie-ta",
-      "audio": "kimbelekieta.mp3",
-      "means": ["Dinheiro"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Ficar no show",
-      "syllables": "fi-car no show",
-      "audio": "ficar-no-show.mp3",
-      "means": ["Ser apanhado"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Promaika",
-      "syllables": "pro-mai-ka",
-      "audio": "promaika.mp3",
-      "means": ["Grupo de senhoras da igreja"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Caboco",
-      "syllables": "ca-bo-co",
-      "audio": "caboco.mp3",
-      "means": ["Fundação de casa/prédio"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Catronga",
-      "syllables": "ca-tron-ga",
-      "audio": "catronga.mp3",
-      "means": ["Bicicleta ruím"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Massambissambi",
-      "syllables": "mas-sam-bis-sam-bi",
-      "audio": "massambissambi.mp3",
-      "means": ["Kalundu, feitiço"],
-      "author": "Alessandro de Almeida"
-    },
-    {
-      "word": "Dar",
-      "syllables": "dar",
-      "audio": "dar.mp3",
-      "means": ["Bazar, ir"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Mekako",
-      "syllables": "me-ka-ko",
-      "audio": "mekako.mp3",
-      "means": ["Sabonete clareador da pele"],
-      "author": "Freddy Danilo"
-    },
-    {
-      "word": "Floriado",
-      "syllables": "flo-ria-do",
-      "audio": "floriado.mp3",
-      "means": [
-        "Pessoa que gosta de embelezar as palavras para sair bem nos seus discursos"
-      ],
-      "author": "Teka Gonçalves"
+      "description": "O maior rio de Angola se chama Kwanza"
     },
     {
       "word": "Mupeke",
@@ -7925,15 +8525,105 @@
       "audio": "mupeke.mp3",
       "means": ["Óleo do cabelo"],
       "author": "Freddy Danilo",
-      "description": "Este é um óleo Tipico de Angola, deriva do fruto do mupeque, que é um arbusto que cresce nas regiões montanhosas de Angola, especificamente no Namibe,Lubango e Benguela. Este óleo é usado pelos Mucubais para o tratamento do Cabelo e da pele."
+      "description": "Este é um óleo Tipico de Angola, deriva do fruto do mupeque, que é um arbusto que cresce nas regiões montanhosas de Angola, especificamente no Namibe,Lubango e Benguela. Este óleo é usado pelos Mucubais para o tratamento do Cabelo e da pele.",
+      "examples": [
+        {
+          "withKey": "Ela usa mupeke para hidratar o cabelo.",
+          "withoutKey": "Ela usa óleo do cabelo tradicional para hidratar o cabelo."
+        }
+      ]
     },
     {
-      "word": "Kwanza",
-      "syllables": "kwa-nza",
-      "audio": "kwanza.mp3",
-      "means": ["Unidade monetária de Angola [AOA, Kz]"],
+      "word": "kimbundo",
+      "syllables": "kim-bun-do",
+      "audio": "kimbundo.mp3",
+      "means": ["Uma das línguas nacionais de Angola"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "mucubal",
+      "syllables": "mu-cu-bal",
+      "audio": "mucubal.mp3",
+      "means": [
+        "Membro de um grupo étnico de Angola localizados maioritariamente na província do Namibe"
+      ],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kizomba",
+      "syllables": "ki-zom-ba",
+      "audio": "kizomba.mp3",
+      "means": ["Gênero musical e dança de Angola"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "kuduro",
+      "syllables": "ku-du-ro",
+      "audio": "kuduro.mp3",
+      "means": ["gênero musical e dança de Angola"],
       "author": "Freddy Danilo",
-      "description": "O maior rio de Angola se chama Kwanza"
+      "description": "Estilo musical criado por Tony Amado nos anos 80, atualmente também conta com subgêneros e um dos mais destacados é o 'Adoço'."
+    },
+    {
+      "word": "Nzinga Mbandi",
+      "syllables": "nzi-nga mba-ndi",
+      "audio": "nzinga-mbandi.mp3",
+      "means": ["Nome de uma rainha histórica angolana"],
+      "author": "Freddy Danilo",
+      "description": "Nzinga Mbandi foi a rainha reinante do Reino do Dongo entre 1624 e 1626 e fundadora e rainha do Reino da Matamba."
+    },
+    {
+      "word": "Pilo",
+      "syllables": "pi-lo",
+      "audio": "pilo.mp3",
+      "means": ["Um"],
+      "author": "Freddy Danilo",
+      "description": "Termo muito usado no jogo [Não te irrites]"
+    },
+    {
+      "word": "Duki",
+      "syllables": "du-ki",
+      "audio": "duki.mp3",
+      "means": ["Dois"],
+      "author": "Freddy Danilo",
+      "description": "Termo muito usado no jogo [Não te irrites]"
+    },
+    {
+      "word": "Terno",
+      "syllables": "ter-no",
+      "audio": "terno.mp3",
+      "means": ["Três"],
+      "author": "Freddy Danilo",
+      "description": "Termo muito usado no jogo [Não te irrites]"
+    },
+    {
+      "word": "Kina",
+      "syllables": "ki-na",
+      "audio": "kina.mp3",
+      "means": ["Cinco"],
+      "author": "Freddy Danilo",
+      "description": "Termo muito usado no jogo [Não te irrites]"
+    },
+    {
+      "word": "Latona",
+      "syllables": "la-to-na",
+      "audio": "",
+      "means": ["Mulher de pele clara, mulata"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Laton",
+      "syllables": "la-ton",
+      "audio": "",
+      "means": ["Homem de pele clara"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mulata",
+      "syllables": "mu-la-ta",
+      "audio": "",
+      "means": ["Mulher de pele clara, lapapa"],
+      "author": "Freddy Danilo"
     }
   ]
 }
