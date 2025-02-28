@@ -3,6 +3,11 @@ import { Navbar } from "@/app/components/navbar";
 import { GoogleAnalytics } from "@/app/components/google-analytics";
 import { Footer } from "@/app/components/footer";
 import { CookieConsent } from "@/app/components/cookie-conset";
+import { Space_Grotesk } from "next/font/google";
+
+const space_grotesk = Space_Grotesk({
+  variable: "--font-space-grotesk",
+});
 
 export default function RootLayout({
   children,
@@ -21,12 +26,14 @@ export default function RootLayout({
           content="ca-pub-3841849696117214"
         ></meta>
       </head>
-      <body className="font-sans">
-        <Navbar />
-        {children}
-        <CookieConsent />
-        <Footer />
-        <GoogleAnalytics />
+      <body className={space_grotesk.className}>
+        <div>
+          <Navbar />
+          {children}
+          <CookieConsent />
+          <Footer />
+          <GoogleAnalytics />
+        </div>
       </body>
     </html>
   );
