@@ -2,7 +2,12 @@
 @import "tailwindcss";
 
 * {
-  font-family: "Space Grotesk";
+  font-family: "Space Grotesk" !important;
+}
+
+body,
+html {
+  font-family: "Space Grotesk" !important;
 }
 
 #scrollbar-hidden::-webkit-scrollbar {
