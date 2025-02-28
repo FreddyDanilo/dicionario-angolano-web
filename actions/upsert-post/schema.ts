@@ -7,8 +7,8 @@ export const UpsertPostSchema = z.object({
   id: z.number().optional(),
   title: z.string().min(5, "O título precisa ter no mínimo 5 caracteres"),
   coverUrl: z.string(),
-  content: z.string().refine((val) => countWords(val) >= 300, {
-    message: "O conteúdo deve ter pelo menos 300 palavras",
+  content: z.string().refine((val) => countWords(val) >= 200, {
+    message: "O conteúdo deve ter pelo menos 200 palavras",
   }),
   slug: z.string(),
   author: z.string().min(3, "O nome do autor deve ter pelo menos 3 caracteres"),

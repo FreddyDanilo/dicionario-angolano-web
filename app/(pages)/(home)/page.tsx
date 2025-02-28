@@ -3,6 +3,7 @@ import { RandomWord } from "@/app/components/random-word";
 import { Dudopost } from "@/app/components/dudopost";
 import { getTotalWords } from "@/data-access/get-total-words";
 import { RandomWords } from "./components/random-words";
+import { HighlightsBlog } from "@/app/components/highlights-blog";
 
 export const metadata: Metadata = {
   title: "Dicionário de Português de Angola - Angolino",
@@ -29,6 +30,7 @@ export default function HomePage() {
     <div className="mx-auto grid w-full max-w-[1080px]">
       <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
         <div className="grid gap-4">
+          <HighlightsBlog isShowingTitle={false} />
           <RandomWords />
         </div>
 

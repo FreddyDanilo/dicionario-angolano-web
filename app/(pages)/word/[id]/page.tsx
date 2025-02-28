@@ -6,6 +6,8 @@ import { getWord } from "@/data-access/get-word";
 import { WordDetails } from "../components/word-details";
 import { redirect } from "next/navigation";
 import { ROUTES } from "@/constants/urls";
+import { HighlightsBlog } from "@/app/components/highlights-blog";
+import { ErrorFound } from "@/app/components/error-found";
 
 interface Props {
   params: Promise<{ id: string }>;
@@ -68,7 +70,12 @@ export default async function WordPage(props: Props) {
     <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
       <div className="flex flex-col gap-4 md:min-h-[70vh]">
         <WordDetails word={word} />
+
+        <ErrorFound />
+
         <Download />
+
+        <HighlightsBlog />
       </div>
 
       <div className="grid gap-4 md:sticky md:top-[96px]">

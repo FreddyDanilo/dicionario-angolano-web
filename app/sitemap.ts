@@ -2,10 +2,11 @@
 
 import { getCategories } from "@/data-access/get-categories";
 import { getWords } from "@/data-access/get-words";
+import prisma from "@/prisma/db";
 
 const URL = process.env.NEXT_PUBLIC_URL;
 const URL_NAKED = process.env.NEXT_PUBLIC_URL_NAKED;
-const date = new Date(2025, 1, 10);
+const date = new Date(2025, 1, 28);
 
 export default async function sitemap() {
   const { words } = getWords();
@@ -64,6 +65,22 @@ export default async function sitemap() {
       priority: 0.8,
     }));
 
+    const allPosts = (await prisma.post.findMany()).map((post) => ({
+      url: URL + "blog/" + post.slug,
+      lastModified: date,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    }));
+
+    // const allPostsCategories = (await prisma.category.findMany()).map(
+    //   (category) => ({
+    //     url: URL + "blog/category/" + category.slug,
+    //     lastModified: date,
+    //     changeFrequency: "weekly",
+    //     priority: 0.8,
+    //   }),
+    // );
+
     const allCategories = categories.map((category) => ({
       url: URL + "category/" + category,
       lastModified: date,
@@ -71,7 +88,13 @@ export default async function sitemap() {
       priority: 0.8,
     }));
 
-    const allpages = [...staticPages, ...allWords, ...allCategories];
+    const allpages = [
+      ...staticPages,
+      ...allWords,
+      ...allCategories,
+      ...allPosts,
+      // ...allPostsCategories,
+    ];
 
     return allpages;
   } catch (error) {

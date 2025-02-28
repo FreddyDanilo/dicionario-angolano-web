@@ -21,4 +21,5 @@ export const ROUTES = {
   terms_of_use: "/terms-of-use",
   transparency: "/transparency",
   privacy_policy: "/privacy-policy",
+  blog: "/blog",
 };
