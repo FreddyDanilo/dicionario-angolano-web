@@ -22,4 +22,5 @@ export const ROUTES = {
   transparency: "/transparency",
   privacy_policy: "/privacy-policy",
   blog: "/blog",
+  blog_categories: "/blog/categories",
 };

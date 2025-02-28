@@ -4,6 +4,8 @@ import { Dudopost } from "@/app/components/dudopost";
 import { getTotalWords } from "@/data-access/get-total-words";
 import { RandomWords } from "./components/random-words";
 import { HighlightsBlog } from "@/app/components/highlights-blog";
+import { BlogCategories } from "@/app/components/blog-categories";
+import { Suspense } from "react";
 
 export const metadata: Metadata = {
   title: "Dicionário de Português de Angola - Angolino",
@@ -38,7 +40,12 @@ export default function HomePage() {
 
         <div className="grid gap-4 md:sticky md:top-[96px]">
           <RandomWord />
+
           <Dudopost />
+
+          <Suspense>
+            <BlogCategories />
+          </Suspense>
         </div>
       </div>
 

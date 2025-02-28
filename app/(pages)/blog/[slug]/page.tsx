@@ -10,6 +10,7 @@ import { Color, COLORS } from "@/constants/colors";
 import { ErrorFound } from "@/app/components/error-found";
 import { dateFormatter } from "@/helpers/date-formatter";
 import { ClockIcon, UserCircleIcon } from "lucide-react";
+import { SharePage } from "@/app/components/share-page";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -91,15 +92,6 @@ export default async function PostPage(props: Props) {
           ))}
         </div>
 
-        <Image
-          src={post.coverUrl}
-          alt={post.title}
-          className="aspect-video w-full rounded-md object-cover"
-          width={0}
-          sizes="100vw"
-          height={0}
-        />
-
         <div className="flex items-center gap-2">
           <p className="flex items-center gap-1 text-sm font-semibold">
             <UserCircleIcon size={16} /> {post.author}
@@ -110,6 +102,17 @@ export default async function PostPage(props: Props) {
             {dateFormatter(post.createdAt)}
           </p>
         </div>
+
+        <Image
+          src={post.coverUrl}
+          alt={post.title}
+          className="aspect-video w-full rounded-md object-cover"
+          width={0}
+          sizes="100vw"
+          height={0}
+        />
+
+        <SharePage title={post.title} />
 
         <div
           className="grid gap-4"

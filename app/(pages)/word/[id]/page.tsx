@@ -8,6 +8,7 @@ import { redirect } from "next/navigation";
 import { ROUTES } from "@/constants/urls";
 import { HighlightsBlog } from "@/app/components/highlights-blog";
 import { ErrorFound } from "@/app/components/error-found";
+import { SharePage } from "@/app/components/share-page";
 
 interface Props {
   params: Promise<{ id: string }>;
@@ -72,6 +73,8 @@ export default async function WordPage(props: Props) {
         <WordDetails word={word} />
 
         <ErrorFound />
+
+        <SharePage title={word.word} />
 
         <Download />
 
