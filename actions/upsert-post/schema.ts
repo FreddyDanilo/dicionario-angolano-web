@@ -1,0 +1,20 @@
+import { z } from "zod";
+
+const countWords = (str: string): number =>
+  str.split(/\s+/).filter(Boolean).length;
+
+export const UpsertPostSchema = z.object({
+  id: z.number().optional(),
+  title: z.string().min(5, "O título precisa ter no mínimo 5 caracteres"),
+  coverUrl: z.string().url("A URL da imagem de capa deve ser válida"),
+  content: z.string().refine((val) => countWords(val) >= 300, {
+    message: "O conteúdo deve ter pelo menos 300 palavras",
+  }),
+  slug: z.string(),
+  author: z.string().min(3, "O nome do autor deve ter pelo menos 3 caracteres"),
+  categories: z
+    .array(z.number())
+    .min(1, "Pelo menos uma categoria é obrigatória"),
+});
+
+export type UpsertPost = z.infer<typeof UpsertPostSchema>;
