@@ -6,7 +6,7 @@ const countWords = (str: string): number =>
 export const UpsertPostSchema = z.object({
   id: z.number().optional(),
   title: z.string().min(5, "O título precisa ter no mínimo 5 caracteres"),
-  coverUrl: z.string().url("A URL da imagem de capa deve ser válida"),
+  coverUrl: z.string(),
   content: z.string().refine((val) => countWords(val) >= 300, {
     message: "O conteúdo deve ter pelo menos 300 palavras",
   }),
