@@ -2,6 +2,7 @@
 
 import fs from "fs/promises";
 import path from "path";
+import { createCanvas, loadImage } from "canvas";
 
 export async function uploadFile(formData: FormData) {
   const file = formData.get("file") as File;
@@ -11,15 +12,44 @@ export async function uploadFile(formData: FormData) {
   }
 
   const uploadDir = path.join(process.cwd(), "public/uploads");
-  const filePath = path.join(uploadDir, file.name);
+  await fs.mkdir(uploadDir, { recursive: true });
+
+  const fileBuffer = Buffer.from(await file.arrayBuffer());
+  const fileExtension = path.extname(file.name).toLowerCase();
+  const fileName = path.basename(file.name, fileExtension) + ".png";
+  const filePath = path.join(uploadDir, fileName);
 
   try {
-    await fs.mkdir(uploadDir, { recursive: true });
+    if ([".jpg", ".jpeg", ".png", ".webp"].includes(fileExtension)) {
+      const image = await loadImage(fileBuffer);
 
-    const buffer = await file.arrayBuffer();
-    await fs.writeFile(filePath, Buffer.from(buffer));
+      let { width, height } = image;
+      const maxWidth = 1920;
+      const maxHeight = 1280;
 
-    return `/uploads/${file.name}`;
+      if (width > maxWidth || height > maxHeight) {
+        const aspectRatio = width / height;
+        if (width > maxWidth) {
+          width = maxWidth;
+          height = Math.round(width / aspectRatio);
+        }
+        if (height > maxHeight) {
+          height = maxHeight;
+          width = Math.round(height * aspectRatio);
+        }
+      }
+
+      const canvas = createCanvas(width, height);
+      const ctx = canvas.getContext("2d");
+      ctx.drawImage(image, 0, 0, width, height);
+
+      const buffer = canvas.toBuffer("image/png");
+      await fs.writeFile(filePath, buffer);
+    } else {
+      await fs.writeFile(filePath, fileBuffer);
+    }
+
+    return `/uploads/${fileName}`;
   } catch (error) {
     console.log({ error });
     throw new Error("Erro ao salvar o arquivo.");
