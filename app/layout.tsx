@@ -21,7 +21,7 @@ export default function RootLayout({
           content="ca-pub-3841849696117214"
         ></meta>
       </head>
-      <body>
+      <body className="font-sans">
         <Navbar />
         {children}
         <CookieConsent />
