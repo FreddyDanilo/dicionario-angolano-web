@@ -1,0 +1,28 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./database.db"
+}
+
+model Category {
+  id    Int    @id @default(autoincrement())
+  name  String @unique
+  slug  String
+  color String
+  posts Post[]
+}
+
+model Post {
+  id         Int        @id @default(autoincrement())
+  title      String
+  coverUrl   String
+  content    String
+  createdAt  DateTime   @default(now())
+  updatedAt  DateTime   @updatedAt
+  slug       String
+  author     String
+  categories Category[]
+}
