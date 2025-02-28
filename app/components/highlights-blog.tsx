@@ -1,0 +1,45 @@
+import { ROUTES } from "@/constants/urls";
+import { getPostsForHighLights } from "@/data-access/get-post-for-hightlights";
+import Image from "next/image";
+import Link from "next/link";
+
+interface Props {
+  isShowingTitle?: boolean;
+}
+
+export async function HighlightsBlog({ isShowingTitle = true }: Props) {
+  const { posts } = await getPostsForHighLights();
+
+  return (
+    <div className="grid gap-4">
+      {isShowingTitle && (
+        <h2 className="text-lg font-bold text-gray-700">
+          Conteúdo que possa te interessar
+        </h2>
+      )}
+
+      <div className="grid grid-cols-2 gap-4">
+        {posts.map((post) => (
+          <Link
+            href={`${ROUTES.blog}/${post.slug}`}
+            key={post.id}
+            className="group relative aspect-video overflow-hidden rounded-md"
+          >
+            <Image
+              src={post.coverUrl}
+              alt={post.title}
+              className="aspect-video w-full object-cover transition-all group-hover:scale-110 group-hover:blur-xs"
+              width={0}
+              sizes="100vw"
+              height={0}
+            />
+
+            <div className="group-hover: absolute bottom-0 left-0 flex h-[75%] w-full items-end bg-gradient-to-t from-black to-transparent p-4 font-bold text-white transition-all group-hover:p-6">
+              <h2>{post.title}</h2>
+            </div>
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
+}
