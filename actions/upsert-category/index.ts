@@ -8,15 +8,7 @@ export async function upsertCategory(data: UpsertCategory) {
 
   await prisma.category.upsert({
     where: { id: data.id ?? 0 },
-    update: {
-      name: data.name,
-      slug: data.slug,
-      color: data.color,
-    },
-    create: {
-      name: data.name,
-      slug: data.slug,
-      color: data.color,
-    },
+    update: { name: data.name, slug: data.slug },
+    create: { name: data.name, slug: data.slug },
   });
 }
