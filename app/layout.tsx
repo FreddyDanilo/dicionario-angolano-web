@@ -7,6 +7,9 @@ import { Space_Grotesk } from "next/font/google";
 
 const space_grotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+  preload: true,
 });
 
 export default function RootLayout({
