@@ -3,6 +3,7 @@
 import fs from "fs/promises";
 import path from "path";
 import { createCanvas, loadImage } from "canvas";
+import { v4 as uuidv4 } from "uuid";
 
 export async function uploadFile(formData: FormData) {
   const file = formData.get("file") as File;
@@ -16,8 +17,9 @@ export async function uploadFile(formData: FormData) {
 
   const fileBuffer = Buffer.from(await file.arrayBuffer());
   const fileExtension = path.extname(file.name).toLowerCase();
-  const fileName = path.basename(file.name, fileExtension) + ".png";
-  const filePath = path.join(uploadDir, fileName);
+
+  const uniqueName = `${uuidv4()}${fileExtension}`;
+  const filePath = path.join(uploadDir, uniqueName);
 
   try {
     if ([".jpg", ".jpeg", ".png", ".webp"].includes(fileExtension)) {
@@ -49,7 +51,7 @@ export async function uploadFile(formData: FormData) {
       await fs.writeFile(filePath, fileBuffer);
     }
 
-    return `/uploads/${fileName}`;
+    return `/uploads/${uniqueName}`;
   } catch (error) {
     console.log({ error });
     throw new Error("Erro ao salvar o arquivo.");
