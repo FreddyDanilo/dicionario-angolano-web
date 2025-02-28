@@ -5,7 +5,7 @@ export async function getPostsForHighLights() {
   let posts: Post[] = [];
   try {
     posts = await prisma.post.findMany({
-      orderBy: { createdAt: "asc" },
+      orderBy: { createdAt: "desc" },
       take: 4,
     });
   } catch (error) {

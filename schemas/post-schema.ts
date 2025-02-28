@@ -4,6 +4,8 @@ const countWords = (str: string): number =>
   str.split(/\s+/).filter(Boolean).length;
 
 export const postSchema = z.object({
+  id: z.number().optional(),
+  coverUrl: z.string().optional(),
   title: z.string().min(5, "O título precisa ter no mínimo 5 caracteres"),
   content: z.string().refine((val) => countWords(val) >= 200, {
     message: "O conteúdo deve ter pelo menos 200 palavras",

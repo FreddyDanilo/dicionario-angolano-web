@@ -5,7 +5,7 @@ interface Props {
   slug: string;
 }
 
-type PostWithCategories = Post & {
+export type PostWithCategories = Post & {
   categories: Category[];
 };
 

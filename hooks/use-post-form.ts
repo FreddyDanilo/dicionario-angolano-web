@@ -1,14 +1,7 @@
 import { uploadFile } from "@/actions/upload-file";
 import { upsertPost } from "@/actions/upsert-post";
+import { PostFormData } from "@/schemas/post-schema";
 import { ChangeEvent, useState } from "react";
-
-interface PostFormData {
-  title: string;
-  content: string;
-  slug: string;
-  author: string;
-  categories: number[];
-}
 
 export function usePostForm() {
   const [file, setFile] = useState<File | null>(null);
@@ -29,7 +22,7 @@ export function usePostForm() {
     setErrorMessage(null);
 
     try {
-      let coverUrl = "";
+      let coverUrl = String(data.coverUrl);
 
       if (file) {
         const formData = new FormData();
