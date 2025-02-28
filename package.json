@@ -9,7 +9,8 @@
     "postbuild": "node scripts/generate-thumbs.js",
     "start": "next start",
     "lint": "next lint",
-    "prepare": "husky && prisma generate",
+    "prepare": "husky",
+    "postinstall": "prisma generate",
     "test": "jest",
     "test:watch": "jest --watch"
   },
