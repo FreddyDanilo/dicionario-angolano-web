@@ -10,6 +10,8 @@ interface Props {
 export async function HighlightsBlog({ isShowingTitle = true }: Props) {
   const { posts } = await getPostsForHighLights();
 
+  if (posts.length <= 0) return null;
+
   return (
     <div className="grid gap-4">
       {isShowingTitle && (

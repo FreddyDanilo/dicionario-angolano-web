@@ -1,9 +1,15 @@
 import prisma from "@/prisma/db";
+import { Post } from "@prisma/client";
 
 export async function getPostsForHighLights() {
-  const posts = await prisma.post.findMany({
-    orderBy: { createdAt: "asc" },
-    take: 4,
-  });
+  let posts: Post[] = [];
+  try {
+    posts = await prisma.post.findMany({
+      orderBy: { createdAt: "asc" },
+      take: 4,
+    });
+  } catch (error) {
+    console.log({ error });
+  }
   return { posts };
 }
