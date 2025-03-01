@@ -2,7 +2,7 @@ import Image from "next/image";
 import { Download } from "@/app/components/download";
 import { Metadata } from "next";
 import { Dudopost } from "@/app/components/dudopost";
-import { getPost } from "@/data-access/get-post";
+import { getBlogPost } from "@/data-access/get-blog-post";
 import { redirect } from "next/navigation";
 import { ROUTES } from "@/constants/urls";
 import { RandomWord } from "@/app/components/random-word";
@@ -17,7 +17,7 @@ interface Props {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const { post } = await getPost({ slug });
+  const { post } = await getBlogPost({ slug });
 
   if (!post) {
     return {
@@ -36,13 +36,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: "website",
       title: post.title,
       siteName: "Angolino",
-      images: [`${process.env.NEXT_PUBLIC_URL_NAKED!}${post.coverUrl}`],
+      images: [`${process.env.NEXT_PUBLIC_URL_NAKED!}${post.smallCoverUrl}`],
     },
     twitter: {
       card: "summary_large_image",
       title: post.title,
       description: post.resume,
-      images: `${process.env.NEXT_PUBLIC_URL_NAKED!}${post.coverUrl}`,
+      images: `${process.env.NEXT_PUBLIC_URL_NAKED!}${post.smallCoverUrl}`,
     },
     keywords: post.resume,
     alternates: {
@@ -56,7 +56,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function PostPage({ params }: Props) {
   const { slug } = await params;
-  const { post } = await getPost({ slug });
+  const { post } = await getBlogPost({ slug });
 
   if (!post) return redirect(ROUTES.home);
 

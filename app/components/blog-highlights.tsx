@@ -1,14 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ROUTES } from "@/constants/urls";
-import { getPostsForHighLights } from "@/data-access/get-post-for-hightlights";
+import { getBlogHighlightsPosts } from "@/data-access/get-blog-highlights-posts";
 
 interface Props {
   isShowingTitle?: boolean;
 }
 
-export async function HighlightsBlog({ isShowingTitle = true }: Props) {
-  const { posts } = await getPostsForHighLights();
+export async function BlogHighlights({ isShowingTitle = true }: Props) {
+  const { posts } = await getBlogHighlightsPosts();
 
   if (posts.length <= 0) return null;
 

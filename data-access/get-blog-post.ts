@@ -5,14 +5,14 @@ interface Props {
   slug: string;
 }
 
-export type PostWithCategories = Omit<Post, "id"> & {
-  resume: string;
+type PostBlog = Omit<Post, "id"> & {
   keywords: string;
+  smallCoverUrl: string;
   categories: Omit<Category, "id">[];
 };
 
-export async function getPost({ slug }: Props) {
-  let post: PostWithCategories | null = null;
+export async function getBlogPost({ slug }: Props) {
+  let post: PostBlog | null = null;
 
   try {
     const data = await prisma.post.findFirst({
@@ -30,7 +30,10 @@ export async function getPost({ slug }: Props) {
       ].join(", ");
 
       const content = `<p>${data.content.replace(/\n\n/g, `</p><p>`).replace(/\n/g, "<br>")}</p>`;
-      const resume = `${data.content.slice(0, 150)}...`;
+      const smallCoverUrl = data.coverUrl.replace(
+        "/uploads/",
+        "/uploads/small.",
+      );
 
       post = {
         slug: data.slug,
@@ -40,9 +43,10 @@ export async function getPost({ slug }: Props) {
         updatedAt: data.updatedAt,
         coverUrl: data.coverUrl,
         categories: data.categories,
-        resume,
+        resume: data.resume,
         content,
         keywords,
+        smallCoverUrl,
       };
     }
   } catch (error) {

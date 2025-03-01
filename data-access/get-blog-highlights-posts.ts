@@ -1,10 +1,10 @@
 import { prisma } from "@/prisma/db";
 import { Post } from "@prisma/client";
 
-type PostForHighlights = Pick<Post, "slug" | "coverUrl" | "title">;
+type PostHighlight = Pick<Post, "slug" | "coverUrl" | "title">;
 
-export async function getPostsForHighLights() {
-  let posts: PostForHighlights[] = [];
+export async function getBlogHighlightsPosts() {
+  let posts: PostHighlight[] = [];
 
   try {
     const data = await prisma.post.findMany({
@@ -14,7 +14,7 @@ export async function getPostsForHighLights() {
 
     posts = data.map(({ slug, coverUrl, title }) => ({
       slug,
-      coverUrl,
+      coverUrl: coverUrl.replace("/uploads/", "/uploads/small."),
       title,
     }));
   } catch (error) {

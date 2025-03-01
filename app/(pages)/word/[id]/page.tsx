@@ -6,7 +6,7 @@ import { getWord } from "@/data-access/get-word";
 import { WordDetails } from "../components/word-details";
 import { redirect } from "next/navigation";
 import { ROUTES } from "@/constants/urls";
-import { HighlightsBlog } from "@/app/components/highlights-blog";
+import { BlogHighlights } from "@/app/components/blog-highlights";
 import { MistakeFound } from "@/app/components/mistake-found";
 import { SharePage } from "@/app/components/share-page";
 
@@ -78,7 +78,7 @@ export default async function WordPage(props: Props) {
 
         <Download />
 
-        <HighlightsBlog />
+        <BlogHighlights />
       </div>
 
       <div className="grid gap-4 md:sticky md:top-[96px]">
