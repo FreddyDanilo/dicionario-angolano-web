@@ -37,13 +37,13 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
       type: "website",
       title: `${post.title}`,
       siteName: "Angolino",
-      images: [`${process.env.NEXT_PUBLIC_URL!}${post.coverUrl}`],
+      images: [`${process.env.NEXT_PUBLIC_URL_NAKED!}${post.coverUrl}`],
     },
     twitter: {
       card: "summary_large_image",
       title: `${post.title}`,
       description: `${post.title} - ${post.content.slice(0, 150)}...`,
-      images: `${process.env.NEXT_PUBLIC_URL!}${post.coverUrl}`,
+      images: `${process.env.NEXT_PUBLIC_URL_NAKED!}${post.coverUrl}`,
     },
     keywords: [
       ...post.title.split(" ").map((word) => word.toLowerCase()),
