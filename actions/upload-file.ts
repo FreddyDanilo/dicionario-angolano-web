@@ -18,19 +18,23 @@ export async function uploadFile(formData: FormData) {
   const fileBuffer = Buffer.from(await file.arrayBuffer());
   const fileExtension = path.extname(file.name).toLowerCase();
 
-  const uniqueName = `${uuidv4()}${fileExtension}`;
-  const filePath = path.join(uploadDir, uniqueName);
+  const baseName = uuidv4();
+  const fullHdName = `${baseName}${fileExtension}`;
+  const smallName = `small.${baseName}${fileExtension}`;
+
+  const fullHdPath = path.join(uploadDir, fullHdName);
+  const smallPath = path.join(uploadDir, smallName);
 
   try {
     if ([".jpg", ".jpeg", ".png", ".webp"].includes(fileExtension)) {
       const image = await loadImage(fileBuffer);
 
       let { width, height } = image;
-      const maxWidth = 1920;
-      const maxHeight = 1280;
+      const aspectRatio = width / height;
 
+      const maxWidth = 1920;
+      const maxHeight = 1080;
       if (width > maxWidth || height > maxHeight) {
-        const aspectRatio = width / height;
         if (width > maxWidth) {
           width = maxWidth;
           height = Math.round(width / aspectRatio);
@@ -41,17 +45,24 @@ export async function uploadFile(formData: FormData) {
         }
       }
 
-      const canvas = createCanvas(width, height);
-      const ctx = canvas.getContext("2d");
-      ctx.drawImage(image, 0, 0, width, height);
+      const fullHdCanvas = createCanvas(width, height);
+      const fullHdCtx = fullHdCanvas.getContext("2d");
+      fullHdCtx.drawImage(image, 0, 0, width, height);
+      const fullHdBuffer = fullHdCanvas.toBuffer("image/png");
+      await fs.writeFile(fullHdPath, fullHdBuffer);
 
-      const buffer = canvas.toBuffer("image/png");
-      await fs.writeFile(filePath, buffer);
+      const smallWidth = 854;
+      const smallHeight = Math.round(smallWidth / aspectRatio);
+      const smallCanvas = createCanvas(smallWidth, smallHeight);
+      const smallCtx = smallCanvas.getContext("2d");
+      smallCtx.drawImage(image, 0, 0, smallWidth, smallHeight);
+      const smallBuffer = smallCanvas.toBuffer("image/png");
+      await fs.writeFile(smallPath, smallBuffer);
     } else {
-      await fs.writeFile(filePath, fileBuffer);
+      await fs.writeFile(fullHdPath, fileBuffer);
     }
 
-    return `/uploads/${uniqueName}`;
+    return `/uploads/${fullHdName}`;
   } catch (error) {
     console.log({ error });
     throw new Error("Erro ao salvar o arquivo.");
