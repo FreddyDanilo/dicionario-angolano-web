@@ -1,6 +1,6 @@
 "use server";
 
-import prisma from "@/prisma/db";
+import { prisma } from "@/prisma/db";
 import { UpsertCategory, UpsertCategorySchema } from "./schema";
 
 export async function upsertCategory(data: UpsertCategory) {

@@ -1,11 +1,12 @@
-import prisma from "@/prisma/db";
+import { prisma } from "@/prisma/db";
 import { Category } from "@prisma/client";
 
 export async function getBlogCategories() {
-  let categories: Category[] = [];
+  let categories: Omit<Category, "id">[] = [];
 
   try {
-    categories = await prisma.category.findMany();
+    const data = await prisma.category.findMany();
+    categories = data.map(({ slug, name }) => ({ slug, name }));
   } catch (error) {
     console.log({ error });
   }
