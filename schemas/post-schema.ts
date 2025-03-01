@@ -10,6 +10,10 @@ export const postSchema = z.object({
   content: z.string().refine((val) => countWords(val) >= 200, {
     message: "O conteúdo deve ter pelo menos 200 palavras",
   }),
+  resume: z
+    .string()
+    .min(5, "O resumo precisa ter no mínimo 50 caracteres")
+    .max(250, "O resumo deve ter no mínimo 250 caracteres"),
   author: z.string().min(3, "O nome do autor deve ter pelo menos 3 caracteres"),
   categories: z
     .array(z.number())

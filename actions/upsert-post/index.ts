@@ -17,11 +17,13 @@ export async function upsertPost(data: UpsertPost) {
       slug: data.slug,
       author: data.author,
       categories: { set: categoryIds },
+      resume: data.resume,
     },
     create: {
       title: data.title,
       coverUrl: data.coverUrl,
       content: data.content,
+      resume: data.resume,
       slug: data.slug,
       author: data.author,
       categories: { connect: categoryIds },
