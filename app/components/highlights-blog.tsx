@@ -1,7 +1,7 @@
-import { ROUTES } from "@/constants/urls";
-import { getPostsForHighLights } from "@/data-access/get-post-for-hightlights";
 import Image from "next/image";
 import Link from "next/link";
+import { ROUTES } from "@/constants/urls";
+import { getPostsForHighLights } from "@/data-access/get-post-for-hightlights";
 
 interface Props {
   isShowingTitle?: boolean;
@@ -21,15 +21,15 @@ export async function HighlightsBlog({ isShowingTitle = true }: Props) {
       )}
 
       <div className="grid gap-4 md:grid-cols-2">
-        {posts.map((post) => (
+        {posts.map(({ slug, title, coverUrl }) => (
           <Link
-            href={`${ROUTES.blog}/${post.slug}`}
-            key={post.id}
+            href={`${ROUTES.blog}/${slug}`}
+            key={slug}
             className="group relative aspect-video overflow-hidden rounded-md"
           >
             <Image
-              src={post.coverUrl}
-              alt={post.title}
+              src={coverUrl}
+              alt={title}
               className="aspect-video w-full object-cover transition-all group-hover:scale-110 group-hover:blur-xs"
               width={0}
               sizes="100vw"
@@ -37,7 +37,7 @@ export async function HighlightsBlog({ isShowingTitle = true }: Props) {
             />
 
             <div className="group-hover: absolute bottom-0 left-0 flex h-[75%] w-full items-end bg-gradient-to-t from-black to-transparent p-4 font-bold text-white transition-all group-hover:p-6">
-              <h2>{post.title}</h2>
+              <h2>{title}</h2>
             </div>
           </Link>
         ))}
