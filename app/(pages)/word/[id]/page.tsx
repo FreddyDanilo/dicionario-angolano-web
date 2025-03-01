@@ -7,7 +7,7 @@ import { WordDetails } from "../components/word-details";
 import { redirect } from "next/navigation";
 import { ROUTES } from "@/constants/urls";
 import { HighlightsBlog } from "@/app/components/highlights-blog";
-import { ErrorFound } from "@/app/components/error-found";
+import { MistakeFound } from "@/app/components/mistake-found";
 import { SharePage } from "@/app/components/share-page";
 
 interface Props {
@@ -72,7 +72,7 @@ export default async function WordPage(props: Props) {
       <div className="flex flex-col gap-4 md:min-h-[70vh]">
         <WordDetails word={word} />
 
-        <ErrorFound />
+        <MistakeFound />
 
         <SharePage title={word.word} />
 

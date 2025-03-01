@@ -13,7 +13,7 @@ export function SearchItem({ isMobile, onSearchSubmit }: Props) {
 
   return (
     <form
-      className={`group relative md:inline ${isMobile ? "" : "hidden"}`}
+      className={`group relative md:flex ${isMobile ? "" : "hidden"}`}
       onSubmit={handleSearchFormSubmit}
     >
       <button type="submit">

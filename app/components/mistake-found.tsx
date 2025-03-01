@@ -1,8 +1,7 @@
-import { ROUTES } from "@/constants/urls";
 import Link from "next/link";
-import React from "react";
+import { ROUTES } from "@/constants/urls";
 
-export function ErrorFound() {
+export function MistakeFound() {
   return (
     <div className="flex items-center gap-2">
       <div className="flex h-4 w-4 items-center justify-center rounded-full bg-yellow-100">

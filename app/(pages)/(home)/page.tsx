@@ -33,9 +33,12 @@ export default function HomePage() {
       <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
         <div className="grid gap-4">
           <RandomWords />
-          <div className="md:row-start-1">
-            <HighlightsBlog isShowingTitle={false} />
-          </div>
+
+          <Suspense>
+            <div className="md:row-start-1">
+              <HighlightsBlog isShowingTitle={false} />
+            </div>
+          </Suspense>
         </div>
 
         <div className="grid gap-4 md:sticky md:top-[96px]">

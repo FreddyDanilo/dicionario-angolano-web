@@ -1,7 +1,7 @@
+import Link from "next/link";
 import { Color, COLORS } from "@/constants/colors";
 import { ROUTES } from "@/constants/urls";
 import { getBlogCategories } from "@/data-access/get-blog-categories";
-import Link from "next/link";
 
 export async function BlogCategories() {
   const { categories } = await getBlogCategories();
@@ -16,7 +16,7 @@ export async function BlogCategories() {
         {categories.map((category) => (
           <Link
             href={`${ROUTES.blog_categories}/${category.slug}`}
-            key={category.id}
+            key={category.slug}
             className={`flex cursor-pointer items-center gap-2 rounded-md border p-2 transition-all hover:px-3 ${COLORS[category.slug as Color].border} ${COLORS[category.slug as Color].bg} `}
           >
             <span

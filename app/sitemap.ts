@@ -2,7 +2,7 @@
 
 import { getCategories } from "@/data-access/get-categories";
 import { getWords } from "@/data-access/get-words";
-import prisma from "@/prisma/db";
+import { prisma } from "@/prisma/db";
 
 const URL = process.env.NEXT_PUBLIC_URL;
 const URL_NAKED = process.env.NEXT_PUBLIC_URL_NAKED;

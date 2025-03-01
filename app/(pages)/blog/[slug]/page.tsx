@@ -1,23 +1,22 @@
+import Image from "next/image";
 import { Download } from "@/app/components/download";
 import { Metadata } from "next";
 import { Dudopost } from "@/app/components/dudopost";
 import { getPost } from "@/data-access/get-post";
 import { redirect } from "next/navigation";
 import { ROUTES } from "@/constants/urls";
-import Image from "next/image";
 import { RandomWord } from "@/app/components/random-word";
-import { Color, COLORS } from "@/constants/colors";
-import { ErrorFound } from "@/app/components/error-found";
-import { dateFormatter } from "@/helpers/date-formatter";
-import { ClockIcon, UserCircleIcon } from "lucide-react";
+import { MistakeFound } from "@/app/components/mistake-found";
 import { SharePage } from "@/app/components/share-page";
+import { PostCategories } from "@/app/(pages)/blog/components/post-categories";
+import { PostAuthor } from "../components/post-author";
 
 interface Props {
   params: Promise<{ slug: string }>;
 }
 
-export async function generateMetadata(props: Props): Promise<Metadata> {
-  const { slug } = await props.params;
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
   const { post } = await getPost({ slug });
 
   if (!post) {
@@ -30,28 +29,22 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   }
 
   return {
-    title: `${post.title}`,
-    description: `${post.title} - ${post.content.slice(0, 150)}...`,
+    title: post.title,
+    description: post.resume,
     openGraph: {
       url: `${process.env.NEXT_PUBLIC_URL!}blog/${slug}`,
       type: "website",
-      title: `${post.title}`,
+      title: post.title,
       siteName: "Angolino",
       images: [`${process.env.NEXT_PUBLIC_URL_NAKED!}${post.coverUrl}`],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${post.title}`,
-      description: `${post.title} - ${post.content.slice(0, 150)}...`,
+      title: post.title,
+      description: post.resume,
       images: `${process.env.NEXT_PUBLIC_URL_NAKED!}${post.coverUrl}`,
     },
-    keywords: [
-      ...post.title.split(" ").map((word) => word.toLowerCase()),
-      `${post.title.toLowerCase()} blog`,
-      "dicionário angolano",
-      "português de angola",
-      "angolino",
-    ].join(", "),
+    keywords: post.resume,
     alternates: {
       canonical: `${process.env.NEXT_PUBLIC_URL!}blog/${post.slug}`,
     },
@@ -61,47 +54,20 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   };
 }
 
-export default async function PostPage(props: Props) {
-  const { slug } = await props.params;
+export default async function PostPage({ params }: Props) {
+  const { slug } = await params;
   const { post } = await getPost({ slug });
 
   if (!post) return redirect(ROUTES.home);
-
-  const htmlOutput =
-    "<p>" +
-    post.content.replace(/\n\n/g, `</p><p>`).replace(/\n/g, "<br>") +
-    "</p>";
 
   return (
     <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
       <div className="flex flex-col gap-4 md:min-h-[70vh]">
         <h1 className="text-xl font-bold text-gray-700">{post.title}</h1>
 
-        <div className="flex flex-wrap gap-2">
-          {post.categories.map((category) => (
-            <div
-              key={category.id}
-              className={`flex items-center gap-2 rounded-md border px-3 py-2 ${COLORS[category.slug as Color].border} ${COLORS[category.slug as Color].bg} }`}
-            >
-              <span
-                className={`transition ${COLORS[category.slug as Color].text} flex items-center gap-1 text-sm`}
-              >
-                {COLORS[category.slug as Color].icon} {category.name}
-              </span>
-            </div>
-          ))}
-        </div>
+        <PostCategories categories={post.categories} />
 
-        <div className="flex items-center gap-2">
-          <p className="flex items-center gap-1 text-sm font-semibold">
-            <UserCircleIcon size={16} /> {post.author}
-          </p>
-
-          <p className="flex items-center gap-1 text-sm font-semibold">
-            <ClockIcon size={16} />
-            {dateFormatter(post.createdAt)}
-          </p>
-        </div>
+        <PostAuthor author={post.author} createdAt={post.createdAt} />
 
         <Image
           src={post.coverUrl}
@@ -116,15 +82,17 @@ export default async function PostPage(props: Props) {
 
         <div
           className="grid gap-4"
-          dangerouslySetInnerHTML={{ __html: htmlOutput }}
+          dangerouslySetInnerHTML={{ __html: post.content }}
         />
 
-        <ErrorFound />
+        <MistakeFound />
+
         <Download />
       </div>
 
       <div className="grid gap-4 md:sticky md:top-[96px]">
         <RandomWord />
+
         <Dudopost />
       </div>
     </div>
