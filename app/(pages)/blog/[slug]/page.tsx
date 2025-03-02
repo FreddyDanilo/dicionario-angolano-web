@@ -12,6 +12,7 @@ import { PostCategories } from "@/app/(pages)/blog/components/post-categories";
 import { PostAuthor } from "../components/post-author";
 import { Suspense } from "react";
 import { BlogRelatedPosts } from "@/app/components/blog-related-posts";
+import { Donate } from "@/app/components/donate";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -90,6 +91,8 @@ export default async function PostPage({ params }: Props) {
         <MistakeFound />
 
         <Download />
+
+        <Donate />
 
         <Suspense>
           <BlogRelatedPosts

@@ -10,6 +10,7 @@ import { BlogHighlightsPosts } from "@/app/components/blog-highlights-posts";
 import { MistakeFound } from "@/app/components/mistake-found";
 import { SharePage } from "@/app/components/share-page";
 import { Suspense } from "react";
+import { Donate } from "@/app/components/donate";
 
 interface Props {
   params: Promise<{ id: string }>;
@@ -78,6 +79,8 @@ export default async function WordPage(props: Props) {
         <SharePage title={word.word} />
 
         <Download />
+
+        <Donate />
 
         <Suspense>
           <BlogHighlightsPosts />
