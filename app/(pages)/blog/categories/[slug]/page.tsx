@@ -110,10 +110,10 @@ export default async function PostPage({ params, searchParams }: Props) {
         </div>
 
         <div className="flex flex-col gap-4">
-          {posts.map((post) => (
+          {posts.map((post, index, array) => (
             <div
               key={post.slug}
-              className="flex flex-col items-start gap-4 xl:flex-row"
+              className={`flex flex-col items-start gap-4 xl:flex-row ${index + 1 !== array.length ? "border-b border-b-gray-300 pb-4 xl:border-b-0 xl:pb-0" : ""}`}
             >
               <div className="w-full xl:w-sm">
                 <Image
