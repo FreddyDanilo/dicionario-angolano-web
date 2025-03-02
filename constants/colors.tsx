@@ -2,6 +2,7 @@ import {
   BadgeDollarSignIcon,
   BookOpenTextIcon,
   BrainIcon,
+  Clapperboard,
   EarthIcon,
   LaptopIcon,
 } from "lucide-react";
@@ -36,6 +37,12 @@ export const COLORS = {
     border: "border-lime-300",
     bg: "bg-lime-50",
     icon: <BadgeDollarSignIcon size={12} />,
+  },
+  entertainment: {
+    text: "text-sky-700",
+    border: "border-sky-300",
+    bg: "bg-sky-50",
+    icon: <Clapperboard size={12} />,
   },
 };
 
