@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "next/image";
 import { Download } from "@/app/components/download";
 import { Metadata } from "next";
@@ -5,7 +6,6 @@ import { redirect } from "next/navigation";
 import { ROUTES } from "@/constants/urls";
 import { RandomWord } from "@/app/components/random-word";
 import { getBlogPostsByCategory } from "@/data-access/get-blog-posts-by-category";
-import Link from "next/link";
 import { PostCategories } from "../../components/post-categories";
 import { ArrowUpRightIcon } from "lucide-react";
 import { PostAuthor } from "../../components/post-author";
@@ -100,7 +100,10 @@ export default async function PostPage({ params, searchParams }: Props) {
 
           <span>&gt;</span>
 
-          <Link href={`${ROUTES.category}/${slug}`} className="hover:underline">
+          <Link
+            href={`${ROUTES.blog_categories}/${slug}`}
+            className="hover:underline"
+          >
             {category}
           </Link>
 
