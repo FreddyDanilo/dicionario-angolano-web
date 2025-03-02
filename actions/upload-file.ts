@@ -5,7 +5,10 @@ import path from "path";
 import { createCanvas, loadImage } from "canvas";
 import { v4 as uuidv4 } from "uuid";
 
-export async function uploadFile(formData: FormData) {
+export async function uploadFile(
+  formData: FormData,
+  hasSmall: boolean | null = true,
+) {
   const file = formData.get("file") as File;
 
   if (!file) {
@@ -34,6 +37,7 @@ export async function uploadFile(formData: FormData) {
 
       const maxWidth = 1920;
       const maxHeight = 1080;
+
       if (width > maxWidth || height > maxHeight) {
         if (width > maxWidth) {
           width = maxWidth;
@@ -51,15 +55,15 @@ export async function uploadFile(formData: FormData) {
       const fullHdBuffer = fullHdCanvas.toBuffer("image/png");
       await fs.writeFile(fullHdPath, fullHdBuffer);
 
-      const smallWidth = 854;
-      const smallHeight = Math.round(smallWidth / aspectRatio);
-      const smallCanvas = createCanvas(smallWidth, smallHeight);
-      const smallCtx = smallCanvas.getContext("2d");
-      smallCtx.drawImage(image, 0, 0, smallWidth, smallHeight);
-      const smallBuffer = smallCanvas.toBuffer("image/png");
-      await fs.writeFile(smallPath, smallBuffer);
-    } else {
-      await fs.writeFile(fullHdPath, fileBuffer);
+      if (hasSmall) {
+        const smallWidth = 854;
+        const smallHeight = Math.round(smallWidth / aspectRatio);
+        const smallCanvas = createCanvas(smallWidth, smallHeight);
+        const smallCtx = smallCanvas.getContext("2d");
+        smallCtx.drawImage(image, 0, 0, smallWidth, smallHeight);
+        const smallBuffer = smallCanvas.toBuffer("image/png");
+        await fs.writeFile(smallPath, smallBuffer);
+      }
     }
 
     return `/uploads/${fullHdName}`;
