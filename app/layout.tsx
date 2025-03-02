@@ -28,6 +28,10 @@ export default function RootLayout({
           name="google-adsense-account"
           content="ca-pub-3841849696117214"
         ></meta>
+        <meta
+          name="facebook-domain-verification"
+          content="419iyw08o9il0mqkz3wrm2wz93m6wg"
+        />
       </head>
       <body className={space_grotesk.className}>
         <div>
