@@ -30,7 +30,7 @@ export async function generateMetadata({
     page = Number(searchedParams.page);
   }
 
-  const { posts } = await getBlogPostsByCategory({ slug, page });
+  const { posts, category } = await getBlogPostsByCategory({ slug, page });
 
   if (!posts || posts.length === 0) {
     return {
@@ -43,19 +43,19 @@ export async function generateMetadata({
   }
 
   return {
-    title: `Postagens na categoria: ${slug}`,
-    description: `Explore postagens na categoria ${slug}.`,
+    title: `Postagens na categoria: ${category}`,
+    description: `Explore postagens na categoria ${category}.`,
     openGraph: {
       url: `${process.env.NEXT_PUBLIC_URL!}blog/categories/${slug}`,
       type: "website",
-      title: `Postagens na categoria: ${slug}`,
+      title: `Postagens na categoria: ${category}`,
       siteName: "Angolino",
       images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
     },
     twitter: {
       card: "summary_large_image",
-      title: `Postagens na categoria: ${slug}`,
-      description: `Explore postagens na categoria ${slug}.`,
+      title: `Postagens na categoria: ${category}`,
+      description: `Explore postagens na categoria ${category}.`,
       images: `${process.env.NEXT_PUBLIC_URL!}banner.png`,
     },
     keywords: slug,
