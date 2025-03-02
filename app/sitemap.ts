@@ -72,14 +72,14 @@ export default async function sitemap() {
       priority: 0.8,
     }));
 
-    // const allPostsCategories = (await prisma.category.findMany()).map(
-    //   (category) => ({
-    //     url: URL + "blog/category/" + category.slug,
-    //     lastModified: date,
-    //     changeFrequency: "weekly",
-    //     priority: 0.8,
-    //   }),
-    // );
+    const allPostsCategories = (await prisma.category.findMany()).map(
+      (category) => ({
+        url: URL + "blog/categories/" + category.slug,
+        lastModified: date,
+        changeFrequency: "weekly",
+        priority: 0.8,
+      }),
+    );
 
     const allCategories = categories.map((category) => ({
       url: URL + "category/" + category,
@@ -93,7 +93,7 @@ export default async function sitemap() {
       ...allWords,
       ...allCategories,
       ...allPosts,
-      // ...allPostsCategories,
+      ...allPostsCategories,
     ];
 
     return allpages;

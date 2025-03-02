@@ -14,8 +14,9 @@ export function PostCategories({ categories }: Props) {
         <Link
           href={`${ROUTES.category}/${category.slug}`}
           aria-label={`Categoria ${category.name}`}
+          title={`Ver postagens da categoria ${category.name}`}
           key={category.slug}
-          className={`flex items-center gap-2 rounded-md border px-3 py-2 ${COLORS[category.slug as Color].border} ${COLORS[category.slug as Color].bg} }`}
+          className={`flex items-center gap-2 rounded-md border p-2 transition-all hover:px-3 ${COLORS[category.slug as Color].border} ${COLORS[category.slug as Color].bg} }`}
         >
           <span
             className={`transition ${COLORS[category.slug as Color].text} flex items-center gap-1 text-sm`}

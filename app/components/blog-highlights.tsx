@@ -21,15 +21,15 @@ export async function BlogHighlights({ isShowingTitle = true }: Props) {
       )}
 
       <div className="grid gap-4 md:grid-cols-2">
-        {posts.map(({ slug, title, coverUrl }) => (
+        {posts.map((post) => (
           <Link
-            href={`${ROUTES.blog}/${slug}`}
-            key={slug}
+            href={`${ROUTES.blog}/${post.slug}`}
+            key={post.slug}
             className="group relative aspect-video overflow-hidden rounded-md"
           >
             <Image
-              src={coverUrl}
-              alt={title}
+              src={post.coverUrl}
+              alt={post.title}
               className="aspect-video w-full object-cover transition-all group-hover:scale-110 group-hover:blur-xs"
               width={0}
               sizes="100vw"
@@ -37,7 +37,7 @@ export async function BlogHighlights({ isShowingTitle = true }: Props) {
             />
 
             <div className="group-hover: absolute bottom-0 left-0 flex h-[75%] w-full items-end bg-gradient-to-t from-black to-transparent p-4 font-bold text-white transition-all group-hover:p-6">
-              <h2>{title}</h2>
+              <p>{post.title}</p>
             </div>
           </Link>
         ))}
