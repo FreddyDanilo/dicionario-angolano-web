@@ -9,6 +9,32 @@ export async function upsertPost(data: UpsertPost) {
   const categoryIds = data.categories.map((categoryId) => ({ id: categoryId }));
 
   await prisma.$transaction(async (prisma) => {
+    let existingCategoryIds: number[] = [];
+
+    if (data.id) {
+      const existingPost = await prisma.post.findUnique({
+        where: { id: data.id },
+        select: { categories: { select: { id: true } } },
+      });
+
+      if (existingPost) {
+        existingCategoryIds = existingPost.categories.map(
+          (category) => category.id,
+        );
+      }
+    }
+
+    const removedCategoryIds = existingCategoryIds.filter(
+      (id) => !data.categories.includes(id),
+    );
+
+    if (removedCategoryIds.length > 0) {
+      await prisma.category.updateMany({
+        where: { id: { in: removedCategoryIds } },
+        data: { postCount: { decrement: 1 } },
+      });
+    }
+
     await prisma.post.upsert({
       where: { id: data.id ?? 0 },
       update: {
@@ -32,10 +58,12 @@ export async function upsertPost(data: UpsertPost) {
     });
 
     for (const categoryId of data.categories) {
-      await prisma.category.update({
-        where: { id: categoryId },
-        data: { postCount: { increment: 1 } },
-      });
+      if (!existingCategoryIds.includes(categoryId)) {
+        await prisma.category.update({
+          where: { id: categoryId },
+          data: { postCount: { increment: 1 } },
+        });
+      }
     }
   });
 }
