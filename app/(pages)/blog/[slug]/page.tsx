@@ -10,6 +10,8 @@ import { MistakeFound } from "@/app/components/mistake-found";
 import { SharePage } from "@/app/components/share-page";
 import { PostCategories } from "@/app/(pages)/blog/components/post-categories";
 import { PostAuthor } from "../components/post-author";
+import { Suspense } from "react";
+import { BlogRelatedPosts } from "@/app/components/blog-related-posts";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -88,6 +90,13 @@ export default async function PostPage({ params }: Props) {
         <MistakeFound />
 
         <Download />
+
+        <Suspense>
+          <BlogRelatedPosts
+            categories={post.categories.map(({ id }) => id)}
+            slug={post.slug}
+          />
+        </Suspense>
       </div>
 
       <div className="grid gap-4 md:sticky md:top-[96px]">

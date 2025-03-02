@@ -1,7 +1,7 @@
 import { prisma } from "@/prisma/db";
 import { Post } from "@prisma/client";
 
-type PostHighlight = Pick<Post, "slug" | "coverUrl" | "title">;
+export type PostHighlight = Pick<Post, "slug" | "coverUrl" | "title">;
 
 export async function getBlogHighlightsPosts() {
   let posts: PostHighlight[] = [];

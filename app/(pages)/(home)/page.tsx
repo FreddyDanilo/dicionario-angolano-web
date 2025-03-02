@@ -3,7 +3,7 @@ import { RandomWord } from "@/app/components/random-word";
 import { Dudopost } from "@/app/components/dudopost";
 import { getTotalWords } from "@/data-access/get-total-words";
 import { RandomWords } from "./components/random-words";
-import { BlogHighlights } from "@/app/components/blog-highlights";
+import { BlogHighlightsPosts } from "@/app/components/blog-highlights-posts";
 import { BlogCategories } from "@/app/components/blog-categories";
 import { Suspense } from "react";
 
@@ -36,7 +36,7 @@ export default function HomePage() {
 
           <Suspense>
             <div className="md:row-start-1">
-              <BlogHighlights isShowingTitle={false} />
+              <BlogHighlightsPosts isShowingTitle={false} />
             </div>
           </Suspense>
         </div>

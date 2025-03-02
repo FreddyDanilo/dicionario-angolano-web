@@ -8,7 +8,7 @@ interface Props {
 type PostBlog = Omit<Post, "id"> & {
   keywords: string;
   smallCoverUrl: string;
-  categories: Omit<Category, "id">[];
+  categories: Category[];
 };
 
 export async function getBlogPost({ slug }: Props) {

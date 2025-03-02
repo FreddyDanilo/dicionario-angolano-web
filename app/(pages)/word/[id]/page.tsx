@@ -6,9 +6,10 @@ import { getWord } from "@/data-access/get-word";
 import { WordDetails } from "../components/word-details";
 import { redirect } from "next/navigation";
 import { ROUTES } from "@/constants/urls";
-import { BlogHighlights } from "@/app/components/blog-highlights";
+import { BlogHighlightsPosts } from "@/app/components/blog-highlights-posts";
 import { MistakeFound } from "@/app/components/mistake-found";
 import { SharePage } from "@/app/components/share-page";
+import { Suspense } from "react";
 
 interface Props {
   params: Promise<{ id: string }>;
@@ -78,7 +79,9 @@ export default async function WordPage(props: Props) {
 
         <Download />
 
-        <BlogHighlights />
+        <Suspense>
+          <BlogHighlightsPosts />
+        </Suspense>
       </div>
 
       <div className="grid gap-4 md:sticky md:top-[96px]">
