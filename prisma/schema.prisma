@@ -8,10 +8,11 @@ datasource db {
 }
 
 model Category {
-  id    Int    @id @default(autoincrement())
-  name  String @unique
-  slug  String @unique
-  posts Post[]
+  id        Int    @id @default(autoincrement())
+  name      String @unique
+  slug      String @unique
+  postCount Int    @default(0)
+  posts     Post[]
 }
 
 model Post {
