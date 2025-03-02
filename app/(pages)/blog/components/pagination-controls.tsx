@@ -7,6 +7,8 @@ interface Props {
 }
 
 export function PaginationControls({ page, totalPages }: Props) {
+  if (totalPages === 1) return null;
+
   return (
     <div className="flex justify-between">
       {page > 1 && (

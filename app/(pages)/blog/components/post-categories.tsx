@@ -12,7 +12,7 @@ export function PostCategories({ categories }: Props) {
     <div className="flex flex-wrap gap-2">
       {categories.map((category) => (
         <Link
-          href={`${ROUTES.category}/${category.slug}`}
+          href={`${ROUTES.blog_categories}/${category.slug}`}
           aria-label={`Categoria ${category.name}`}
           title={`Ver postagens da categoria ${category.name}`}
           key={category.slug}

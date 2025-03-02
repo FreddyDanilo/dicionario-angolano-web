@@ -53,10 +53,7 @@ export async function getBlogPostsByCategory({ slug, page }: Props) {
       createdAt: post.createdAt,
     }));
 
-    totalPosts = await prisma.post.count({
-      where: { categories: { some: { slug: slug } } },
-    });
-
+    totalPosts = dataCategory.postCount;
     totalPages = Math.ceil(totalPosts / postsPerPage);
   } catch (error) {
     console.log({ error });
