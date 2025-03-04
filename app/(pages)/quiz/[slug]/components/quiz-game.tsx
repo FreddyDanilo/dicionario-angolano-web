@@ -105,10 +105,12 @@ export function QuizGame({ quiz }: Props) {
             Próxima
           </button>
 
-          <div
-            className="rounded-md bg-green-500 transition-all"
-            style={{ width: `${progress}%`, height: progress > 0 ? 8 : 0 }}
-          />
+          {progress > 0 && (
+            <div
+              className="rounded-md bg-green-500 transition-all"
+              style={{ width: `${progress}%` }}
+            />
+          )}
         </div>
       )}
 
