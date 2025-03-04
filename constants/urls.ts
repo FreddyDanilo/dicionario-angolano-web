@@ -23,4 +23,5 @@ export const ROUTES = {
   privacy_policy: "/privacy-policy",
   blog: "/blog",
   blog_categories: "/blog/categories",
+  quiz: "/quiz",
 };

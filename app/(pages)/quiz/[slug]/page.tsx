@@ -1,0 +1,84 @@
+import { Download } from "@/app/components/download";
+import { Metadata } from "next";
+import { Dudopost } from "@/app/components/dudopost";
+import { getBlogPost } from "@/data-access/get-blog-post";
+import { RandomWord } from "@/app/components/random-word";
+import { MistakeFound } from "@/app/components/mistake-found";
+import { Donate } from "@/app/components/donate";
+import { QuizGame } from "./components/quiz-game";
+import { ROUTES } from "@/constants/urls";
+import { redirect } from "next/navigation";
+import { SharePage } from "@/app/components/share-page";
+import { getQuiz } from "@/data-access/get-quiz";
+
+interface Props {
+  params: Promise<{ slug: string }>;
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const { post } = await getBlogPost({ slug });
+
+  if (!post) {
+    return {
+      title: "Postagem não encontrada - Angolino",
+      description:
+        "A postagem que você está procurando não foi encontrada no nosso site.",
+      alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}blog/${slug}` },
+    };
+  }
+
+  return {
+    title: post.title,
+    description: post.resume,
+    openGraph: {
+      url: `${process.env.NEXT_PUBLIC_URL!}blog/${slug}`,
+      type: "website",
+      title: post.title,
+      siteName: "Angolino",
+      images: [`${process.env.NEXT_PUBLIC_URL_NAKED!}${post.smallCoverUrl}`],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.title,
+      description: post.resume,
+      images: `${process.env.NEXT_PUBLIC_URL_NAKED!}${post.smallCoverUrl}`,
+    },
+    keywords: post.resume,
+    alternates: {
+      canonical: `${process.env.NEXT_PUBLIC_URL!}blog/${post.slug}`,
+    },
+    authors: [
+      { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
+    ],
+  };
+}
+
+export default async function QuizPage({ params }: Props) {
+  const { slug } = await params;
+  const { quiz } = getQuiz({ slug });
+
+  if (!quiz) return redirect(ROUTES.quiz);
+
+  return (
+    <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
+      <div className="flex flex-col gap-4 md:min-h-[70vh]">
+        <QuizGame quiz={quiz} />
+
+        <SharePage title={quiz.title} />
+
+        <MistakeFound />
+
+        <Download />
+
+        <Donate />
+      </div>
+
+      <div className="grid gap-4 md:sticky md:top-[96px]">
+        <RandomWord />
+
+        <Dudopost />
+      </div>
+    </div>
+  );
+}

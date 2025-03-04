@@ -17,7 +17,7 @@ export async function BlogCategories() {
           <Link
             href={`${ROUTES.blog_categories}/${category.slug}`}
             key={category.slug}
-            className={`flex cursor-pointer items-center gap-2 rounded-md border p-2 transition-all hover:px-3 ${COLORS[category.slug as Color].border} ${COLORS[category.slug as Color].bg} `}
+            className={`cursor-pointer rounded-md border p-2 transition-all hover:px-3 ${COLORS[category.slug as Color].border} ${COLORS[category.slug as Color].bg} `}
           >
             <span
               className={`transition ${COLORS[category.slug as Color].text} flex items-center gap-1 text-sm`}

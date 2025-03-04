@@ -1,0 +1,127 @@
+"use client";
+
+import Link from "next/link";
+import Image from "next/image";
+import { useQuizGame } from "../hooks/use-quiz-game";
+import { Gamepad2Icon } from "lucide-react";
+import { ROUTES } from "@/constants/urls";
+import { PostAuthor } from "@/app/(pages)/blog/components/post-author";
+import { Quiz } from "@/data-access/get-quiz";
+
+interface Props {
+  quiz: Quiz;
+}
+
+export function QuizGame({ quiz }: Props) {
+  const {
+    quizEnded,
+    shuffledQuestions,
+    currentQuestion,
+    selectedOptions,
+    feedback,
+    handleOptionClick,
+    handleNextQuestionClick,
+    getPercentage,
+    getResultMessage,
+    progress,
+  } = useQuizGame({
+    questions: quiz.questions,
+  });
+
+  return (
+    <div className="grid gap-4">
+      <h1 className="text-xl font-bold text-gray-700">{quiz.title}</h1>
+
+      <Link
+        href={ROUTES.quiz}
+        className="flex w-fit cursor-pointer items-center gap-2 rounded-md border border-amber-300 bg-amber-100 p-2 transition-all hover:px-3"
+      >
+        <span className="flex items-center gap-1 text-sm text-amber-700 transition">
+          <Gamepad2Icon size={12} /> Quiz
+        </span>
+      </Link>
+
+      <PostAuthor author={quiz.author} createdAt={quiz.createdAt} />
+
+      <Image
+        src={quiz.coverUrl}
+        alt={quiz.title}
+        className="aspect-video w-full rounded-md object-cover"
+        width={0}
+        sizes="100vw"
+        height={0}
+      />
+
+      {!quizEnded && (
+        <div className="grid gap-4">
+          <p className="font-bold text-gray-700">
+            {shuffledQuestions[currentQuestion]?.question}
+          </p>
+
+          {shuffledQuestions[currentQuestion]?.image && (
+            <Image
+              src={"/uploads/0a9c8d2c-0705-43d3-848a-3d3cea8ab3ff.png"}
+              alt="Image for the question"
+              className="mb-4 h-auto w-full rounded-md"
+              width={0}
+              height={0}
+              sizes="100vw"
+            />
+          )}
+
+          <div className="grid gap-4 md:grid-cols-2">
+            {shuffledQuestions[currentQuestion]?.options.map(
+              (option, index) => (
+                <button
+                  key={index}
+                  type="button"
+                  className={`w-full cursor-pointer rounded-md border border-gray-300 p-4 ${
+                    selectedOptions.includes(option)
+                      ? "border-blue-300 bg-blue-50"
+                      : "hover:bg-gray-50"
+                  } ${
+                    feedback[index] === "correct"
+                      ? "border-green-300 bg-green-50"
+                      : feedback[index] === "incorrect"
+                        ? "border-red-300 bg-red-50"
+                        : ""
+                  }`}
+                  onClick={() => handleOptionClick(option)}
+                >
+                  {option}
+                </button>
+              ),
+            )}
+          </div>
+
+          <button
+            onClick={handleNextQuestionClick}
+            className="cursor-pointer rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold transition hover:bg-gray-300"
+          >
+            Próxima
+          </button>
+
+          {progress && (
+            <div
+              className="h-2 rounded-md bg-green-500 transition-all"
+              style={{ width: `${progress}%` }}
+            />
+          )}
+        </div>
+      )}
+
+      {quizEnded && (
+        <div className="grid gap-4 rounded-md border border-gray-300 p-4">
+          <p className="font-bold text-gray-700">
+            Você acertou {getPercentage().toFixed(2)}% das perguntas!
+          </p>
+
+          <div className="flex items-center gap-2">
+            {getResultMessage().icon}
+            <p>{getResultMessage().message}</p>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}

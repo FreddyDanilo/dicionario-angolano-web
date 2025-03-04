@@ -1,0 +1,109 @@
+{
+  "quizzes": [
+    {
+      "slug": "raizes-de-angola-desafie-seus-conhecimentos",
+      "title": "Raízes de Angola: Desafie seus Conhecimentos",
+      "coverUrl": "/uploads/0a9c8d2c-d765-43d3-848a-3d3cea8ab3ff.png",
+      "author": "Freddy Danilo",
+      "createdAt": "2025-03-24T16:48:01.244Z",
+      "questions": [
+        {
+          "question": "Qual é a capital de Angola?",
+          "options": ["Luanda", "Benguela", "Huambo", "Malanje"],
+          "answer": ["Luanda"]
+        },
+        {
+          "question": "Selecione as cores da bandeira de Angola",
+          "options": ["Vermelho", "Amarelo", "Azul", "Branco"],
+          "answer": ["Vermelho", "Amarelo"],
+          "multipleChoice": true
+        },
+        {
+          "question": "Quem foi o primeiro presidente de Angola?",
+          "options": [
+            "Agostinho Neto",
+            "José Eduardo dos Santos",
+            "Jonas Savimbi",
+            "Lúcio Lara"
+          ],
+          "answer": ["Agostinho Neto"]
+        },
+        {
+          "question": "Qual é a moeda oficial de Angola?",
+          "options": ["Kwanza", "Escudo", "Franco", "Dólar"],
+          "answer": ["Kwanza"]
+        },
+        {
+          "question": "Em que ano Angola conquistou a sua independência?",
+          "options": ["1975", "1965", "1980", "1991"],
+          "answer": ["1975"]
+        },
+        {
+          "question": "Qual é a principal língua falada em Angola?",
+          "options": ["Português", "Inglês", "Kimbundo", "Francês"],
+          "answer": ["Português"]
+        },
+        {
+          "question": "Qual é o maior rio de Angola?",
+          "options": ["Rio Zambeze", "Rio Cubango", "Rio Kwanza", "Rio Congo"],
+          "answer": ["Rio Kwanza"]
+        },
+        {
+          "question": "Qual é o deserto que cobre parte do território de Angola?",
+          "options": [
+            "Deserto de Kalahari",
+            "Deserto de Atacama",
+            "Deserto do Namibe",
+            "Deserto da Líbia"
+          ],
+          "answer": ["Deserto do Namibe"]
+        },
+        {
+          "question": "Quem foi o líder da UNITA durante a guerra civil de Angola?",
+          "options": [
+            "Jonas Savimbi",
+            "José Eduardo dos Santos",
+            "Agostinho Neto",
+            "Lúcio Lara"
+          ],
+          "answer": ["Jonas Savimbi"]
+        },
+        {
+          "question": "Em que região de Angola se encontra a cidade de Lubango?",
+          "options": ["Sul", "Norte", "Centro", "Leste"],
+          "answer": ["Sul"]
+        },
+        {
+          "question": "Qual é o prato típico de Angola feito com peixe e óleo de palma?",
+          "options": [
+            "Muamba de galinha",
+            "Calulu",
+            "Feijão de óleo de palma",
+            "Funge"
+          ],
+          "answer": ["Calulu"]
+        },
+        {
+          "question": "Qual é a religião predominante em Angola?",
+          "options": ["Cristianismo", "Islamismo", "Budismo", "Hinduísmo"],
+          "answer": ["Cristianismo"]
+        },
+        {
+          "question": "Qual é o nome da principal competição de futebol de Angola?",
+          "options": [
+            "Girabola",
+            "Primeira Liga",
+            "Superliga",
+            "Campeonato Angolano"
+          ],
+          "answer": ["Girabola"]
+        },
+        {
+          "question": "Qual é a principal exportação de Angola?",
+          "options": ["Café", "Petróleo", "Diamantes", "Algodão"],
+          "answer": ["Petróleo"]
+        }
+      ]
+    }
+  ]
+}
