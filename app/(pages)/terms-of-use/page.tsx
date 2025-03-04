@@ -35,9 +35,12 @@ export default function TermsOfUsePage() {
 
       <div className="grid gap-2">
         <h2 className="font-bold text-gray-700">1. Uso do Serviço</h2>
-        <p className="font-bold">
+        <p>
           O Angolino oferece um dicionário exclusivo para explorar o português
-          angolano. O uso do serviço deve seguir estas diretrizes:
+          angolano.
+        </p>
+        <p className="font-bold">
+          O uso do serviço deve seguir estas diretrizes:
         </p>
         <ul className="list-inside list-disc pl-4">
           <li>Não utilize o serviço para fins ilegais.</li>
@@ -52,9 +55,11 @@ export default function TermsOfUsePage() {
         <h2 className="font-bold text-gray-700">2. Propriedade Intelectual</h2>
         <p>
           A maior parte do conteúdo disponível no Angolino, incluindo textos,
-          gráficos, logotipos e imagens, é de nossa propriedade. Você tem a
-          permissão para copiar, distribuir, modificar ou criar trabalhos
-          derivados sem a necessidade de autorização.
+          gráficos, logotipos e imagens, é de nossa propriedade.
+        </p>
+        <p>
+          Você tem a permissão para copiar, distribuir, modificar ou criar
+          trabalhos derivados sem a necessidade de autorização.
         </p>
       </div>
 

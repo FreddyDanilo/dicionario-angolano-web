@@ -29,8 +29,13 @@ export default function PrivacyPolicyPage() {
         <p>
           O Angolino valoriza a privacidade de seus usuários e se compromete a
           proteger as informações pessoais coletadas através de nosso site e
-          aplicativo de dicionário. Esta política de privacidade descreve como
-          coletamos, utilizamos, armazenamos e protegemos os dados dos usuários.
+          aplicativo de dicionário.
+        </p>
+        <p>
+          Esta política de privacidade descreve como coletamos, utilizamos,
+          armazenamos e protegemos os dados dos usuários.
+        </p>
+        <p>
           Ao utilizar o Angolino, você concorda com os termos descritos nesta
           política.
         </p>
