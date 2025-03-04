@@ -25,7 +25,7 @@ export default function TermsOfUsePage() {
     <div className="mx-auto grid w-full max-w-[1080px] gap-4 p-4">
       <div className="grid gap-2">
         <h1 className="text-xl font-bold text-gray-700">Termos de Uso</h1>
-        <p className="font-bold">
+        <p>
           Bem-vindo ao Angolino! Ao utilizar nosso site e aplicativo, você
           concorda com os Termos de Uso descritos abaixo. Caso não concorde com
           qualquer parte destes termos, recomendamos que não utilize nossos
@@ -40,14 +40,8 @@ export default function TermsOfUsePage() {
           angolano. O uso do serviço deve seguir estas diretrizes:
         </p>
         <ul className="list-inside list-disc pl-4">
-          <li className="font-bold">
-            Não utilize o serviço para fins ilegais ou não autorizados.
-          </li>
-          <li className="font-bold">
-            Não viole os direitos de propriedade intelectual do Angolino ou de
-            terceiros.
-          </li>
-          <li className="font-bold">
+          <li>Não utilize o serviço para fins ilegais.</li>
+          <li>
             Não tente acessar sistemas ou informações não autorizadas
             relacionadas ao serviço.
           </li>
@@ -56,12 +50,11 @@ export default function TermsOfUsePage() {
 
       <div className="grid gap-2">
         <h2 className="font-bold text-gray-700">2. Propriedade Intelectual</h2>
-        <p className="font-bold">
-          Todo o conteúdo disponível no Angolino, incluindo textos, gráficos,
-          logotipos e imagens, é de propriedade exclusiva do Angolino ou de seus
-          licenciadores e está protegido pelas leis de direitos autorais. Você
-          não tem permissão para copiar, distribuir, modificar ou criar
-          trabalhos derivados sem autorização expressa.
+        <p>
+          A maior parte do conteúdo disponível no Angolino, incluindo textos,
+          gráficos, logotipos e imagens, é de nossa propriedade. Você tem a
+          permissão para copiar, distribuir, modificar ou criar trabalhos
+          derivados sem a necessidade de autorização.
         </p>
       </div>
 
@@ -69,7 +62,7 @@ export default function TermsOfUsePage() {
         <h2 className="font-bold text-gray-700">
           3. Limitação de Responsabilidade
         </h2>
-        <p className="font-bold">
+        <p>
           O Angolino não se responsabiliza por danos diretos, indiretos,
           incidentais ou consequenciais decorrentes do uso ou incapacidade de
           uso do serviço. Utilizar o Angolino é por sua conta e risco.
@@ -78,11 +71,14 @@ export default function TermsOfUsePage() {
 
       <div className="grid gap-2">
         <h2 className="font-bold text-gray-700">4. Modificações no Serviço</h2>
-        <p className="font-bold">
+        <p>
           Reservamo-nos o direito de modificar, suspender ou descontinuar o
           serviço, total ou parcialmente, a qualquer momento, sem aviso prévio.
           Também podemos atualizar estes{" "}
-          <Link href={ROUTES.terms_of_use} className="underline">
+          <Link
+            href={ROUTES.terms_of_use}
+            className="font-bold hover:underline"
+          >
             Termos de Uso
           </Link>{" "}
           periodicamente.
@@ -91,9 +87,12 @@ export default function TermsOfUsePage() {
 
       <div className="grid gap-2">
         <h2 className="font-bold text-gray-700">5. Política de Privacidade</h2>
-        <p className="font-bold">
+        <p>
           O uso do Angolino está sujeito à nossa &nbsp;
-          <Link href={ROUTES.privacy_policy} className="underline">
+          <Link
+            href={ROUTES.privacy_policy}
+            className="font-bold hover:underline"
+          >
             Política de Privacidade
           </Link>
           , que explica como coletamos, utilizamos e protegemos suas informações
@@ -103,10 +102,16 @@ export default function TermsOfUsePage() {
 
       <div className="grid gap-2">
         <h2 className="font-bold text-gray-700">6. Rescisão</h2>
-        <p className="font-bold">
+        <p>
           Podemos suspender ou encerrar seu acesso ao serviço a qualquer
-          momento, caso você viole estes Termos de Uso ou qualquer lei
-          aplicável.
+          momento, caso você viole estes{" "}
+          <Link
+            href={ROUTES.terms_of_use}
+            className="font-bold hover:underline"
+          >
+            Termos de Uso
+          </Link>{" "}
+          ou qualquer lei aplicável.
         </p>
       </div>
 
@@ -116,9 +121,20 @@ export default function TermsOfUsePage() {
           Em caso de dúvidas ou preocupações sobre estes Termos de Uso, entre em
           contato conosco:
         </p>
-        <p className="font-bold">E-mail: freddydanilo2001@gmail.com</p>
+        <p>
+          <span className="font-bold">E-mail:</span>{" "}
+          <Link
+            href="mailto:freddydanilo2001@gmail.com"
+            className="hover:underline"
+          >
+            freddydanilo2001@gmail.com
+          </Link>
+        </p>
 
-        <p className="font-bold">Última atualização: 21 de dezembro de 2024</p>
+        <p>
+          <span className="font-bold">Última atualização: </span>
+          21 de dezembro de 2024
+        </p>
       </div>
     </div>
   );

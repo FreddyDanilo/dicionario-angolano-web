@@ -1366,8 +1366,8 @@
       "author": "Freddy Danilo",
       "examples": [
         {
-          "withKey": "Não me esqueço da minha kilera quando vou para a escola.",
-          "withoutKey": "Não me esqueço da minha mochila quando vou para a escola."
+          "withKey": "Não me esqueço da minha kilera quando vou para à escola.",
+          "withoutKey": "Não me esqueço da minha mochila quando vou para à escola."
         }
       ]
     },

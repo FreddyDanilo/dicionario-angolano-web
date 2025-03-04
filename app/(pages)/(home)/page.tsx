@@ -52,20 +52,20 @@ export default function HomePage() {
         </div>
       </div>
 
-      <div className="p-4 pt-0">
+      <div className="grid gap-4 p-4 pt-0">
         <div className="grid gap-2">
           <h2 className="text-xl font-bold text-gray-700">
             O que é o Angolino?
           </h2>
 
-          <p className="font-bold">
+          <p>
             O Angolino é um projeto dedicado à preservação e promoção do
             português angolano. Nosso objetivo é fornecer uma plataforma para
             que todos possam aprender e entender melhor as palavras e expressões
             que fazem parte da rica cultura linguística de Angola.
           </p>
 
-          <p className="font-bold">
+          <p>
             Não se trata de gírias, mas de palavras autênticas do nosso
             português, muitas das quais têm origem nas línguas nacionais de
             Angola. É importante ressaltar que estas palavras fazem parte da
@@ -73,39 +73,43 @@ export default function HomePage() {
             gírias.
           </p>
 
-          <p className="font-bold">
+          <p>
             Atualmente, contamos com aproximadamente {totalWords} palavras
             registradas em nossa plataforma, e estamos constantemente
             trabalhando para expandir nosso conteúdo e trazer mais riqueza para
             a nossa língua.
           </p>
+        </div>
 
+        <div className="grid gap-2">
           <h2 className="text-lg font-bold text-gray-700">
             Como consultar no Angolino?
           </h2>
 
-          <p className="font-bold">
+          <p>
             Para obter os melhores resultados ao buscar palavras no Angolino,
             prefira pesquisar por termos no masculino singular ou por verbos no
             infinitivo.
           </p>
 
-          <p className="font-bold">
+          <p>
             Por se tratar de um dicionário em constante crescimento e que inclui
             palavras com origens nas línguas nacionais ou regionais, algumas
             palavras podem estar escritas de formas diferentes.
           </p>
 
-          <p className="font-bold">
+          <p>
             Para facilitar, o Angolino possui um algoritmo de busca inteligente
             que permite encontrar palavras mesmo que sejam digitadas conforme
             sua pronúncia.
           </p>
-
-          <p className="font-bold">
-            Por exemplo, para encontrar a palavra &quot;kwanza&quot;, você pode
-            digitar &quot;cuanza ou quanza&quot;. Assim, enquanto a pronúncia
-            for a mesma, o sistema ajudará você a localizar a palavra desejada.
+          <p>
+            Por exemplo, para encontrar a palavra{" "}
+            <span className="font-bold">&quot;kwanza&quot;</span>, você pode
+            digitar{" "}
+            <span className="font-bold">&quot;cuanza ou quanza&quot;</span>.
+            Assim, enquanto a pronúncia for a mesma, o sistema ajudará você a
+            localizar a palavra desejada.
           </p>
         </div>
       </div>

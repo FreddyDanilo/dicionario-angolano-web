@@ -76,7 +76,7 @@ export function ContactForm() {
 
       <button
         type="submit"
-        className="justify-self-end rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold hover:bg-gray-300"
+        className="cursor-pointer justify-self-end rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold transition hover:bg-gray-300"
       >
         Enviar
       </button>

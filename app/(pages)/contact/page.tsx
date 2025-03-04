@@ -33,10 +33,11 @@ export default function ContactPage() {
     <div className="mx-auto grid w-full max-w-[1080px] gap-4 p-4">
       <div className="grid gap-2">
         <h1 className="text-xl font-bold text-gray-700">Entre em Contato</h1>
-        <p className="font-bold">
+        <p>
           Se você tiver dúvidas, sugestões ou comentários sobre o Angolino,
-          ficaremos felizes em ouvir você. Preencha o formulário abaixo para
-          entrar em contato conosco.
+          ficaremos felizes em ouvir você. Por favor, seja gentil, pois, às
+          vezes, nossas mães leem nossos e-mails. Preencha o formulário abaixo
+          para entrar em contato conosco.
         </p>
       </div>
 
@@ -45,31 +46,34 @@ export default function ContactPage() {
       <div className="grid gap-2">
         <h2 className="font-bold text-gray-700">Outras Formas de Contato</h2>
 
-        <p className="font-bold">
+        <p>
           Você também pode entrar em contato conosco por e-mail ou redes
           sociais:
         </p>
 
-        <p className="font-bold">
-          <span>E-mail:</span>{" "}
-          <Link href="mailto:freddydanilo2001@gmail.com" className="underline">
+        <p>
+          <span className="font-bold">E-mail:</span>{" "}
+          <Link
+            href="mailto:freddydanilo2001@gmail.com"
+            className="hover:underline"
+          >
             freddydanilo2001@gmail.com
           </Link>
         </p>
-        <p className="font-bold">
-          <span>Facebook:</span>{" "}
+        <p>
+          <span className="font-bold">Facebook:</span>{" "}
           <Link
             href="https://www.facebook.com/freddudo.danilo/"
-            className="underline"
+            className="hover:underline"
           >
             facebook.com/freddudo.danilo
           </Link>
         </p>
-        <p className="font-bold">
-          <span>Instagram:</span>{" "}
+        <p>
+          <span className="font-bold">Instagram:</span>{" "}
           <Link
             href="https://instagram.com/freddy.danilo"
-            className="underline"
+            className="hover:underline"
           >
             instagram.com/freddy_danilo
           </Link>
