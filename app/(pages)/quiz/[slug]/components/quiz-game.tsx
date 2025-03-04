@@ -107,7 +107,7 @@ export function QuizGame({ quiz }: Props) {
 
           {progress > 0 && (
             <div
-              className="rounded-md bg-green-500 transition-all"
+              className="h-2 rounded-md bg-green-500 transition-all"
               style={{ width: `${progress}%` }}
             />
           )}
