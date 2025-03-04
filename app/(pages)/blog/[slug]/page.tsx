@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {
       title: "Postagem não encontrada - Angolino",
       description:
-        "A postagem que você está procurando não foi encontrada no nosso site.",
+        "A postagem que você está a procurar não foi encontrada no nosso site.",
       alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}blog/${slug}` },
     };
   }

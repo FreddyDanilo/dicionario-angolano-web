@@ -1,7 +1,6 @@
 import { Download } from "@/app/components/download";
 import { Metadata } from "next";
 import { Dudopost } from "@/app/components/dudopost";
-import { getBlogPost } from "@/data-access/get-blog-post";
 import { RandomWord } from "@/app/components/random-word";
 import { MistakeFound } from "@/app/components/mistake-found";
 import { Donate } from "@/app/components/donate";
@@ -17,36 +16,38 @@ interface Props {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const { post } = await getBlogPost({ slug });
+  const { quiz } = getQuiz({ slug });
 
-  if (!post) {
+  if (!quiz) {
     return {
-      title: "Postagem não encontrada - Angolino",
+      title: "Quiz não encontrado - Angolino",
       description:
-        "A postagem que você está procurando não foi encontrada no nosso site.",
-      alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}blog/${slug}` },
+        "O quiz que você está a procurar não foi encontrado no nosso site.",
+      alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}quiz/${slug}` },
     };
   }
 
+  const smallCoverUrl = quiz.coverUrl.replace("/uploads/", "/uploads/small.");
+
   return {
-    title: post.title,
-    description: post.resume,
+    title: `${quiz.title} - Quiz`,
+    description: quiz.description,
     openGraph: {
-      url: `${process.env.NEXT_PUBLIC_URL!}blog/${slug}`,
+      url: `${process.env.NEXT_PUBLIC_URL!}quiz/${slug}`,
       type: "website",
-      title: post.title,
+      title: `${quiz.title} - Quiz`,
       siteName: "Angolino",
-      images: [`${process.env.NEXT_PUBLIC_URL_NAKED!}${post.smallCoverUrl}`],
+      images: [`${process.env.NEXT_PUBLIC_URL_NAKED!}${smallCoverUrl}`],
     },
     twitter: {
       card: "summary_large_image",
-      title: post.title,
-      description: post.resume,
-      images: `${process.env.NEXT_PUBLIC_URL_NAKED!}${post.smallCoverUrl}`,
+      title: `${quiz.title} - Quiz`,
+      description: quiz.description,
+      images: `${process.env.NEXT_PUBLIC_URL_NAKED!}${smallCoverUrl}`,
     },
-    keywords: post.resume,
+    keywords: quiz.description,
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_URL!}blog/${post.slug}`,
+      canonical: `${process.env.NEXT_PUBLIC_URL!}quiz/${quiz.slug}`,
     },
     authors: [
       { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },

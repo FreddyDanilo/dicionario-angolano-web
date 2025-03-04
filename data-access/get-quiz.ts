@@ -15,6 +15,7 @@ export interface Quiz {
   author: string;
   createdAt: Date;
   questions: Question[];
+  description: string;
 }
 
 interface Props {
