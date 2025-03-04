@@ -7,6 +7,7 @@ import { Gamepad2Icon } from "lucide-react";
 import { ROUTES } from "@/constants/urls";
 import { PostAuthor } from "@/app/(pages)/blog/components/post-author";
 import { Quiz } from "@/data-access/get-quiz";
+import { SharePage } from "@/app/components/share-page";
 
 interface Props {
   quiz: Quiz;
@@ -27,6 +28,9 @@ export function QuizGame({ quiz }: Props) {
   } = useQuizGame({
     questions: quiz.questions,
   });
+
+  const percentage = getPercentage() > 99 ? 100 : getPercentage().toFixed(2);
+  const titleToShare = `${quizEnded ? `Eu acertei ${percentage}% no Quiz - ` : ""} ${quiz.title}`;
 
   return (
     <div className="grid gap-4">
@@ -101,19 +105,17 @@ export function QuizGame({ quiz }: Props) {
             Próxima
           </button>
 
-          {progress && (
-            <div
-              className="h-2 rounded-md bg-green-500 transition-all"
-              style={{ width: `${progress}%` }}
-            />
-          )}
+          <div
+            className="rounded-md bg-green-500 transition-all"
+            style={{ width: `${progress}%`, height: progress > 0 ? 8 : 0 }}
+          />
         </div>
       )}
 
       {quizEnded && (
         <div className="grid gap-4 rounded-md border border-gray-300 p-4">
           <p className="font-bold text-gray-700">
-            Você acertou {getPercentage().toFixed(2)}% das perguntas!
+            Você acertou {percentage}% das perguntas!
           </p>
 
           <div className="flex items-center gap-2">
@@ -122,6 +124,8 @@ export function QuizGame({ quiz }: Props) {
           </div>
         </div>
       )}
+
+      <SharePage title={titleToShare} />
     </div>
   );
 }

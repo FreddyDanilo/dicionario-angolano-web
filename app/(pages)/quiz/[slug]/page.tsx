@@ -7,7 +7,6 @@ import { Donate } from "@/app/components/donate";
 import { QuizGame } from "./components/quiz-game";
 import { ROUTES } from "@/constants/urls";
 import { redirect } from "next/navigation";
-import { SharePage } from "@/app/components/share-page";
 import { getQuiz } from "@/data-access/get-quiz";
 
 interface Props {
@@ -65,8 +64,6 @@ export default async function QuizPage({ params }: Props) {
     <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
       <div className="flex flex-col gap-4 md:min-h-[70vh]">
         <QuizGame quiz={quiz} />
-
-        <SharePage title={quiz.title} />
 
         <MistakeFound />
 
