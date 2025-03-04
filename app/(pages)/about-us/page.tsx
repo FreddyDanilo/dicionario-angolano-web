@@ -96,10 +96,15 @@ export default function AboutUsPage() {
 
         <p>
           O Angolino não seria possível sem a colaboração de várias pessoas que
-          contribuíram com seu tempo e conhecimento. Agradecemos imensamente a
-          todos os envolvidos na construção deste projeto. Aqui estão alguns dos
-          nossos colaboradores:
+          contribuíram com seu tempo e conhecimento.
         </p>
+
+        <p>
+          Agradecemos imensamente a todos os envolvidos na construção deste
+          projeto.
+        </p>
+
+        <p className="font-bold">Aqui estão alguns dos nossos colaboradores:</p>
 
         <div className="grid gap-4 md:grid-cols-3">
           {CREDITS.map((user, index) => (
