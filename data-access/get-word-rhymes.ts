@@ -15,6 +15,7 @@ export function getWordRhymes({ word }: Props) {
     (item) =>
       item.word.endsWith(lastThreeChars) &&
       item.word !== word &&
+      item.word.length < 18 &&
       !item.isSensitive,
   );
 
@@ -25,6 +26,7 @@ export function getWordRhymes({ word }: Props) {
       (item) =>
         item.word.endsWith(lastTwoChars) &&
         item.word !== word &&
+        item.word.length < 18 &&
         !item.isSensitive &&
         !rhymingWordsThree.some((w) => w.word === item.word),
     );
