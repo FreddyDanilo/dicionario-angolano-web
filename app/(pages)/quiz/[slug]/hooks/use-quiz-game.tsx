@@ -1,4 +1,5 @@
 import { Question } from "@/data-access/get-quiz";
+import { shuffleArray } from "@/helpers/shuffle-array";
 import {
   CheckCircleIcon,
   FrownIcon,
@@ -11,10 +12,6 @@ import { useEffect, useState } from "react";
 interface Props {
   questions: Question[];
 }
-
-const shuffleArray = (array: string[]) => {
-  return array.sort(() => Math.random() - 0.5);
-};
 
 export function useQuizGame({ questions }: Props) {
   const [currentQuestion, setCurrentQuestion] = useState(0);

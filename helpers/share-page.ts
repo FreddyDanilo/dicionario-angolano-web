@@ -5,7 +5,7 @@ const SHARE = {
   TO_TELEGRAM: "https://telegram.me/share/url?",
 };
 
-export const sharePage = (name: string, title: string) => {
+export function sharePage(name: string, title: string) {
   const CURRENT_URL = window.location.href;
   const formattedTitle = title.trimStart().trimEnd();
 
@@ -34,4 +34,4 @@ ${CURRENT_URL}`;
   }
 
   window.open(encodeURI(String(query)), "_blank");
-};
+}

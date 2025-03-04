@@ -5,6 +5,7 @@ import { getWord } from "@/data-access/get-word";
 import { Example, Word } from "@/interfaces/word";
 import { TriangleAlertIcon } from "lucide-react";
 import { Fragment } from "react";
+import { WordRhymes } from "./word-rhymes";
 
 interface Props {
   word: Word;
@@ -20,7 +21,7 @@ export function WordDetails({ word }: Props) {
     const selected = item.split(",")[0].trim();
     const result = getWord({ word: selected });
     if (result.word) return `/word/${result.word.word}`;
-    return `/word/${word.word}`;
+    return null;
   };
 
   return (
@@ -69,15 +70,22 @@ export function WordDetails({ word }: Props) {
           {word.means.map((mean, index) => (
             <p key={index + mean} className="font-bold">
               {index + 1}.{" "}
-              {mean.split(",").map((item, i, array) => (
-                <Link
-                  href={checkLink(item)}
-                  key={i + item}
-                  className="cursor-pointer hover:underline"
-                >
-                  {item + (i + 1 !== array.length ? ", " : "")}
-                </Link>
-              ))}
+              {mean.split(",").map((item, i, array) => {
+                const link = checkLink(item);
+                return link ? (
+                  <Link
+                    href={link}
+                    key={i + item}
+                    className="cursor-pointer hover:underline"
+                  >
+                    {item + (i + 1 !== array.length ? ", " : "")}
+                  </Link>
+                ) : (
+                  <span key={item}>
+                    {item + (i + 1 !== array.length ? ", " : "")}
+                  </span>
+                );
+              })}
             </p>
           ))}
         </div>
@@ -106,6 +114,8 @@ export function WordDetails({ word }: Props) {
           <p className="font-bold">{word.description}</p>
         </div>
       )}
+
+      <WordRhymes word={word.word} />
 
       <div className="grid gap-2">
         <h2 className="text-lg font-bold text-gray-700">Créditos</h2>

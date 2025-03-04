@@ -74,6 +74,7 @@ export default async function WordPage({ searchParams }: Props) {
             <p className="flex items-center gap-2 font-bold">
               Busca baseada nos significados
             </p>
+
             <div
               className={`grid gap-4 ${means.length === 1 ? "" : "md:grid-cols-2"}`}
             >
