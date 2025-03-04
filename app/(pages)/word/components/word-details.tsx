@@ -73,13 +73,16 @@ export function WordDetails({ word }: Props) {
               {mean.split(",").map((item, i, array) => {
                 const link = checkLink(item);
                 return link ? (
-                  <Link
-                    href={link}
-                    key={i + item}
-                    className="cursor-pointer hover:underline"
-                  >
-                    {item + (i + 1 !== array.length ? ", " : "")}
-                  </Link>
+                  <span>
+                    <Link
+                      href={link}
+                      key={i + item}
+                      className="cursor-pointer hover:underline"
+                    >
+                      {item}
+                    </Link>
+                    {i + 1 !== array.length ? ", " : ""}
+                  </span>
                 ) : (
                   <span key={item}>
                     {item + (i + 1 !== array.length ? ", " : "")}
