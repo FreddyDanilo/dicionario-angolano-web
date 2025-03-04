@@ -1,29 +1,19 @@
 import Link from "next/link";
 import { PlaySound } from "@/app/components/play-sound";
 import { ROUTES } from "@/constants/urls";
-import { getWord } from "@/data-access/get-word";
-import { Example, Word } from "@/interfaces/word";
+import { Word } from "@/interfaces/word";
 import { TriangleAlertIcon } from "lucide-react";
 import { Fragment } from "react";
 import { WordRhymes } from "./word-rhymes";
+import { WordExamples } from "./word-examples";
+import { pluralize } from "@/helpers/pluralize";
+import { WordMeans } from "./word-means";
 
 interface Props {
   word: Word;
 }
 
 export function WordDetails({ word }: Props) {
-  const normalizeString = (value: string, size: Example[] | string[]) => {
-    const plural = size.length > 1 ? "s" : "";
-    return value + plural;
-  };
-
-  const checkLink = (item: string) => {
-    const selected = item.split(",")[0].trim();
-    const result = getWord({ word: selected });
-    if (result.word) return `/word/${result.word.word}`;
-    return null;
-  };
-
   return (
     <Fragment>
       <div>
@@ -63,53 +53,13 @@ export function WordDetails({ word }: Props) {
 
       <div className="grid gap-2">
         <h2 className="text-lg font-bold text-gray-700">
-          {normalizeString("Significado", word.means)}
+          {pluralize({ value: "Significado", size: word.means.length })}
         </h2>
 
-        <div className="grid gap-2 pl-4">
-          {word.means.map((mean, index) => (
-            <p key={index + mean} className="font-bold">
-              {index + 1}.{" "}
-              {mean.split(",").map((item, i, array) => {
-                const link = checkLink(item);
-                return link ? (
-                  <span>
-                    <Link
-                      href={link}
-                      key={i + item}
-                      className="cursor-pointer hover:underline"
-                    >
-                      {item}
-                    </Link>
-                    {i + 1 !== array.length ? ", " : ""}
-                  </span>
-                ) : (
-                  <span key={item}>
-                    {item + (i + 1 !== array.length ? ", " : "")}
-                  </span>
-                );
-              })}
-            </p>
-          ))}
-        </div>
+        <WordMeans means={word.means} />
       </div>
 
-      {word.examples && (
-        <div className="grid gap-2">
-          <h2 className="text-lg font-bold text-gray-700">
-            {normalizeString("Exemplo", word.examples)}
-          </h2>
-
-          <div className="grid gap-2 pl-2">
-            {word.examples.map((example, index) => (
-              <div className="border-l-2 border-black pl-2" key={index}>
-                <p className="font-bold">{example.withKey}</p>
-                <p className="font-bold">{example.withoutKey}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      )}
+      <WordExamples examples={word.examples} />
 
       {word.description && (
         <div className="grid gap-2">
