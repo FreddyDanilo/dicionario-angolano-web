@@ -39,6 +39,18 @@ export function MenuMobileItem() {
             Palavras
           </Link>
           <Link
+            href={ROUTES.blog}
+            className="px-4 py-2 font-semibold hover:bg-gray-100"
+          >
+            Blog
+          </Link>
+          <Link
+            href={ROUTES.quiz}
+            className="px-4 py-2 font-semibold hover:bg-gray-100"
+          >
+            Quizzes
+          </Link>
+          <Link
             href={URL.google_play}
             target="_blank"
             className="px-4 py-2 font-semibold hover:bg-gray-100"
