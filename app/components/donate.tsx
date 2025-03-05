@@ -26,7 +26,7 @@ export function Donate() {
         </p>
 
         <div className="grid gap-4">
-          <div className="border-l-2 border-gray-700 pl-2">
+          <div className="border-l-2 border-gray-300 pl-2">
             <p className="text-sm font-bold">AO06 {iban}</p>
             <p className="text-sm font-bold text-gray-700">{accountName}</p>
           </div>

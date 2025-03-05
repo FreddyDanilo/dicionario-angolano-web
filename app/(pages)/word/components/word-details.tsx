@@ -8,6 +8,7 @@ import { WordRhymes } from "./word-rhymes";
 import { WordExamples } from "./word-examples";
 import { pluralize } from "@/helpers/pluralize";
 import { WordMeans } from "./word-means";
+import { WordAuthors } from "./word-authors";
 
 interface Props {
   word: Word;
@@ -39,8 +40,8 @@ export function WordDetails({ word }: Props) {
 
       {word.isSensitive && (
         <div className="grid gap-2">
-          <h2 className="flex items-center gap-1 text-lg font-bold text-gray-700">
-            <TriangleAlertIcon size={22} className="text-yellow-500" />
+          <h2 className="flex items-center gap-2 text-lg font-bold text-gray-700">
+            <TriangleAlertIcon size={18} className="text-yellow-500" />
             Alerta
           </h2>
           <p className="font-bold">
@@ -68,19 +69,16 @@ export function WordDetails({ word }: Props) {
         </div>
       )}
 
+      {word["part-of-speech"] && (
+        <div className="grid gap-2">
+          <h2 className="text-lg font-bold text-gray-700">Classe gramatical</h2>
+          <p className="font-bold capitalize">{word["part-of-speech"]}</p>
+        </div>
+      )}
+
       <WordRhymes word={word.word} />
 
-      <div className="grid gap-2">
-        <h2 className="text-lg font-bold text-gray-700">Créditos</h2>
-
-        <div className="grid gap-2 pl-4">
-          {word.author.split(",").map((author, index) => (
-            <p className="font-bold" key={index + author}>
-              {author.trim()}
-            </p>
-          ))}
-        </div>
-      </div>
+      <WordAuthors authors={word.author.split(",")} />
     </Fragment>
   );
 }

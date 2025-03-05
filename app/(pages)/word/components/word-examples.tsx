@@ -16,13 +16,9 @@ export function WordExamples({ examples }: Props) {
 
       <div className="grid gap-2 pl-2">
         {examples.map((example, index) => (
-          <div key={index} className="flex">
-            <div className="mr-2 h-full w-[2px] rounded-full bg-gray-300" />
-
-            <div>
-              <p className="font-bold">{example.withKey}</p>
-              <p className="font-bold">{example.withoutKey}</p>
-            </div>
+          <div key={index} className="border-l-2 border-l-gray-300 pl-2">
+            <p className="font-bold">{example.withKey}</p>
+            <p className="font-bold">{example.withoutKey}</p>
           </div>
         ))}
       </div>

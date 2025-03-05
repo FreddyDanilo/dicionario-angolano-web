@@ -7,6 +7,7 @@ export interface Word {
   description?: string;
   isSensitive?: boolean;
   syllables?: string;
+  "part-of-speech"?: string;
 }
 
 export interface Example {
