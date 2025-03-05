@@ -2,23 +2,23 @@ import Image from "next/image";
 import Link from "next/link";
 import { ROUTES } from "@/constants/urls";
 import { getBlogHighlightsPosts } from "@/data-access/get-blog-highlights-posts";
+import { NewspaperIcon } from "lucide-react";
 
-interface Props {
-  isShowingTitle?: boolean;
-}
-
-export async function BlogHighlightsPosts({ isShowingTitle = true }: Props) {
+export async function BlogHighlightsPosts() {
   const { posts } = await getBlogHighlightsPosts();
 
   if (posts.length <= 0) return null;
 
   return (
     <div className="grid gap-4">
-      {isShowingTitle && (
-        <h2 className="text-lg font-bold text-gray-700">
+      <Link href={ROUTES.blog} className="cursor-pointer">
+        <h2
+          className={`flex items-center gap-2 text-lg font-bold text-gray-700 transition-all hover:gap-3`}
+        >
+          <NewspaperIcon size={18} />
           Conteúdo que possa te interessar
         </h2>
-      )}
+      </Link>
 
       <div className="grid gap-4 md:grid-cols-2">
         {posts.map((post) => (

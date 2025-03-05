@@ -11,6 +11,7 @@ import { MistakeFound } from "@/app/components/mistake-found";
 import { SharePage } from "@/app/components/share-page";
 import { Suspense } from "react";
 import { Donate } from "@/app/components/donate";
+import { QuizHighlights } from "@/app/components/quiz-highlights";
 
 interface Props {
   params: Promise<{ id: string }>;
@@ -84,6 +85,10 @@ export default async function WordPage(props: Props) {
 
         <Suspense>
           <BlogHighlightsPosts />
+        </Suspense>
+
+        <Suspense>
+          <QuizHighlights />
         </Suspense>
       </div>
 

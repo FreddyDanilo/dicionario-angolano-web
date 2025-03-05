@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ROUTES } from "@/constants/urls";
 import { getBlogRelatedPosts } from "@/data-access/get-blog-related-posts";
+import { NewspaperIcon } from "lucide-react";
 
 interface Props {
   slug: string;
@@ -15,7 +16,10 @@ export async function BlogRelatedPosts({ slug, categories }: Props) {
 
   return (
     <div className="grid gap-4">
-      <h2 className="text-lg font-bold text-gray-700">Relacionados</h2>
+      <h2 className="flex items-center gap-2 text-lg font-bold text-gray-700">
+        <NewspaperIcon size={18} />
+        Relacionados
+      </h2>
 
       <div className="grid gap-4 md:grid-cols-2">
         {relatedPosts.map((post) => (

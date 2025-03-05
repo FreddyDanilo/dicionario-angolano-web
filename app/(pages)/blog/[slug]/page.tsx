@@ -13,6 +13,7 @@ import { PostAuthor } from "../components/post-author";
 import { Suspense } from "react";
 import { BlogRelatedPosts } from "@/app/components/blog-related-posts";
 import { Donate } from "@/app/components/donate";
+import { QuizHighlights } from "@/app/components/quiz-highlights";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -99,6 +100,10 @@ export default async function PostPage({ params }: Props) {
             categories={post.categories.map(({ id }) => id)}
             slug={post.slug}
           />
+        </Suspense>
+
+        <Suspense>
+          <QuizHighlights />
         </Suspense>
       </div>
 

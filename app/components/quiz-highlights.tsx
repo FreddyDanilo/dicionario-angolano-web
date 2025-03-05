@@ -26,10 +26,12 @@ export function QuizHighlights() {
 
   return (
     <div className="grid gap-4">
-      <h2 className="flex items-center gap-2 text-lg font-bold text-gray-700">
-        <Gamepad2Icon size={18} />
-        Quizzes
-      </h2>
+      <Link href={ROUTES.quiz}>
+        <h2 className="flex items-center gap-2 text-lg font-bold text-gray-700 transition-all hover:gap-3">
+          <Gamepad2Icon size={18} />
+          Quizzes
+        </h2>
+      </Link>
 
       <div className="grid gap-4 md:grid-cols-2">
         {quizzes.map((quiz) => (

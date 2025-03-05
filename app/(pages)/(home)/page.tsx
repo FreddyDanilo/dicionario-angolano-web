@@ -6,6 +6,7 @@ import { RandomWords } from "./components/random-words";
 import { BlogHighlightsPosts } from "@/app/components/blog-highlights-posts";
 import { BlogCategories } from "@/app/components/blog-categories";
 import { Suspense } from "react";
+import { QuizHighlights } from "@/app/components/quiz-highlights";
 
 export const metadata: Metadata = {
   title: "Dicionário de Português de Angola - Angolino",
@@ -18,7 +19,15 @@ export const metadata: Metadata = {
     siteName: "Angolino",
     images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
   },
-  keywords: ["angolino", "angolano", "dicionário", "angola", "mwangolé"],
+  keywords: [
+    "angolino",
+    "angolano",
+    "dicionário",
+    "angola",
+    "mwangolé",
+    "dicionário angolano",
+    "dicionário de português de angola",
+  ],
   alternates: { canonical: process.env.NEXT_PUBLIC_URL_NAKED! },
   authors: [
     { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
@@ -36,8 +45,12 @@ export default function HomePage() {
 
           <Suspense>
             <div className="md:row-start-1">
-              <BlogHighlightsPosts isShowingTitle={false} />
+              <BlogHighlightsPosts />
             </div>
+          </Suspense>
+
+          <Suspense>
+            <QuizHighlights />
           </Suspense>
         </div>
 

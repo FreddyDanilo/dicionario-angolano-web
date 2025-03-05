@@ -1,7 +1,5 @@
 import data from "@/assets/database/words.json";
-import { ROUTES } from "@/constants/urls";
 import { Mean } from "@/interfaces/word";
-import { redirect } from "next/navigation";
 
 interface Props {
   query: string;
@@ -87,7 +85,7 @@ data.words.map(({ means, word, examples, isSensitive, audio }) => {
 });
 
 export function getWordsSearched({ query }: Props) {
-  if (!query) return redirect(ROUTES.words);
+  if (!query) return { words: [], means: [] };
 
   const normalizedQuery = normalizeString(query);
   const queryVariants = replaceVariants(normalizedQuery).map(normalizeString);
