@@ -8,7 +8,7 @@ export async function getBlogCategories() {
     const data = await prisma.category.findMany({ orderBy: { id: "asc" } });
     categories = data.map(({ slug, name }) => ({ slug, name }));
   } catch (error) {
-    console.log({ error });
+    console.log("get-blog-categories", { error });
   }
 
   return { categories };

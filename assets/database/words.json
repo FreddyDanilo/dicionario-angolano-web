@@ -5780,35 +5780,65 @@
       "syllables": "su-su",
       "audio": "",
       "means": ["Escola"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Hoje não vou ao susu, estou cansado.",
+          "withoutKey": "Hoje não vou à escola, estou cansado."
+        }
+      ]
     },
     {
       "word": "Ngulo",
       "syllables": "ngu-lo",
       "audio": "",
       "means": ["Porco"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O ngulo do vizinho está a fazer barulho.",
+          "withoutKey": "O porco do vizinho está a fazer barulho."
+        }
+      ]
     },
     {
       "word": "Nguto",
       "syllables": "ngu-to",
       "audio": "",
       "means": ["Cheiro"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Minha dama veio a cheirar nguto",
+          "withoutKey": "Minha namorada veio a cheirar suor"
+        }
+      ]
     },
     {
       "word": "Ngutar",
       "syllables": "ngu-tar",
       "audio": "",
       "means": ["Cheirar mal"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Isto está a ngutar, abre a janela!",
+          "withoutKey": "Isto está a cheirar mal, abre a janela!"
+        }
+      ]
     },
     {
       "word": "Balo",
       "syllables": "ba-lo",
       "audio": "",
       "means": ["Luta, conflito"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ontem o Josué balou com o Holy.",
+          "withoutKey": "Ontem o Josué lutou com o Holy."
+        }
+      ]
     },
     {
       "word": "Toloba",
@@ -5816,21 +5846,27 @@
       "audio": "",
       "means": ["Prostituta, puta, garota de programa, yabará, sucupira"],
       "author": "Alessandro de Almeida",
-      "isSensitive": true
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela é a toloba mais famosa do bairro.",
+          "withoutKey": "Ela é a mina do job mais famosa do bairro."
+        }
+      ]
     },
-    {
-      "word": "Diboba",
-      "syllables": "di-bo-ba",
-      "audio": "",
-      "means": ["Homem mascarado"],
-      "author": "Alessandro de Almeida"
-    },
+
     {
       "word": "Buni",
       "syllables": "bu-ni",
       "audio": "",
       "means": ["Telefone, smartphone, buba"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O meu buni está sem carga.",
+          "withoutKey": "O meu telefone está sem bateria."
+        }
+      ]
     },
     {
       "word": "Skwata",
@@ -5838,28 +5874,40 @@
       "audio": "",
       "means": ["Mandar um cão morder alguém"],
       "author": "Freddy Danilo",
-      "description": "A palavra skwata é orianda da língua Umbundu e significa agarrar/dar corrida/atacar."
+      "description": "A palavra skwata é orianda da língua Umbundu e significa agarrar/dar corrida/atacar.",
+      "examples": [
+        {
+          "withKey": "Ele mandou o cão skwatar o gatuno.",
+          "withoutKey": "Ele mandou o cão atacar o ladrão."
+        }
+      ]
     },
-    {
-      "word": "Mwá",
-      "syllables": "mwá",
-      "audio": "",
-      "means": ["Beijo"],
-      "author": "Freddy Danilo"
-    },
+
     {
       "word": "Cimeira",
       "syllables": "ci-mei-ra",
       "audio": "",
       "means": ["Bairro bom", "Cidade"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ele foi morar na cimeira.",
+          "withoutKey": "Ele foi morar na cidade."
+        }
+      ]
     },
     {
       "word": "Baxeira",
       "syllables": "ba-xei-ra",
       "audio": "",
       "means": ["Bairro ruim", "periferia"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ele vive na baxeira, mas está a planear em se mudar.",
+          "withoutKey": "Ele vive na periferia, mas está a planear em se mudar."
+        }
+      ]
     },
     {
       "word": "Catorze Quinze",
@@ -5867,21 +5915,39 @@
       "audio": "",
       "means": ["Aleijada", "Deficiente"],
       "author": "Alessandro de Almeida",
-      "isSensitive": true
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Nunca chame catorze quinze a ninguém.",
+          "withoutKey": "Nunca chame deficiente a ninguém"
+        }
+      ]
     },
     {
       "word": "Ciente",
       "syllables": "ci-en-te",
       "audio": "",
       "means": ["Gatuno", "Gangsta", "Badjabu", "Pertubado"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Aquele ciente roubou o telefone do meu amigo.",
+          "withoutKey": "Aquele gatuno roubou o celular do meu amigo."
+        }
+      ]
     },
     {
       "word": "Badjabu",
       "syllables": "ba-dja-bu",
       "audio": "",
       "means": ["Gatuno", "Gangsta", "Ciente", "Pertubado"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Cuidado com aquele badjabu, ele é perigoso.",
+          "withoutKey": "Cuidado com aquele gatuno, ele é perigoso."
+        }
+      ]
     },
     {
       "word": "Pertubado",
@@ -5895,14 +5961,26 @@
         "Delinquente",
         "Surumbado"
       ],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Aquele pertubado está sempre a causar problemas.",
+          "withoutKey": "Aquele delinquente está sempre a causar problemas."
+        }
+      ]
     },
     {
       "word": "Aprumar",
       "syllables": "a-pru-mar",
       "audio": "",
       "means": ["Vestir bem"],
-      "author": "Alessandro de Almeida"
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ele aprumou-se para a festa.",
+          "withoutKey": "Ele vestiu-se bem para a festa."
+        }
+      ]
     },
     {
       "word": "Aleijada",
@@ -5910,7 +5988,13 @@
       "audio": "",
       "means": ["Catorze Quinze", "Deficiente"],
       "author": "Alessandro de Almeida",
-      "isSensitive": true
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele lhe chamou aleijada e ela ficou magoada.",
+          "withoutKey": "Ele khe chamou deficiente e ela ficou magoada."
+        }
+      ]
     },
     {
       "word": "Jacaré",
@@ -5918,63 +6002,117 @@
       "audio": "",
       "means": ["Mulherengo", "Que namora muito", "Faz muito sexo"],
       "author": "Alessandro de Almeida",
-      "isSensitive": true
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele é um jacaré, sempre com uma mulher diferente.",
+          "withoutKey": "Ele é um mulherengo, sempre com uma mulher diferente."
+        }
+      ]
     },
     {
       "word": "Quedzé",
       "syllables": "que-dzé",
       "audio": "",
       "means": ["Isto é"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Quedzé, o que eu quero você não me dá, mas o que queres devo te dar!",
+          "withoutKey": "Isto é, o que eu quero você não me dá, mas o que queres devo te dar!"
+        }
+      ]
     },
     {
       "word": "Borla",
       "syllables": "bor-la",
       "audio": "",
       "means": ["Grátis", "Livre"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "A entrada é de borla hoje.",
+          "withoutKey": "A entrada é grátis hoje."
+        }
+      ]
     },
     {
       "word": "Cuyuyu",
       "syllables": "cu-yu-yu",
       "audio": "",
       "means": ["Muito bom"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Este prato está no cuyuyu!",
+          "withoutKey": "Este prato está no ponto!"
+        }
+      ]
     },
     {
       "word": "Mindaje",
       "syllables": "min-da-je",
       "audio": "",
       "means": ["Paturrilha"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Meu sobrinho anda muito, por isso tem mindaje.",
+          "withoutKey": "Meu sobrinho anda muito, por isso tem a panturrilha definida."
+        }
+      ]
     },
     {
       "word": "jardada",
       "syllables": "jar-da-da",
       "audio": "",
       "means": ["Mulher de bunda grande, obtida com procedimentos estéticos"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Aquela jardada chama a atenção de todos.",
+          "withoutKey": "Aquela mulher de bunda grande chama a atenção de todos."
+        }
+      ]
     },
     {
       "word": "Kambwá",
       "syllables": "kam-bwá",
       "audio": "",
       "means": ["Cão, cachorro"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O kambwá do vizinho ladra muito.",
+          "withoutKey": "O cão do vizinho late muito."
+        }
+      ]
     },
     {
       "word": "kibuto",
       "syllables": "ki-bu-to",
       "audio": "",
       "means": ["Muito"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele comeu um kibuto hoje.",
+          "withoutKey": "Ele comeu muito hoje."
+        }
+      ]
     },
     {
       "word": "Catanar",
       "syllables": "ca-ta-nar",
       "audio": "",
       "means": ["Diminuir a idade", "Falhar um chute na bola"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele tentou catanar a idade para entrar na academia de futebol.",
+          "withoutKey": "Ele tentou diminuir a idade para entrar na academia de futebol."
+        }
+      ]
     },
     {
       "word": "Kit",
@@ -5987,16 +6125,28 @@
         "Coisa, mambo, skidilson"
       ],
       "author": "Freddy Danilo",
-      "isSensitive": true
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Eu tenho 3 kit no meu bairro.",
+          "withoutKey": "Eu tenho 3 minas do job no meu bairro."
+        }
+      ]
     },
     {
       "word": "Kixikila",
       "syllables": "ki-xi-ki-la",
       "audio": "",
       "means": [
-        "Espécie de crediário feito em grupo, onde mensalmente um membro do grupo é beneficiado, crédito em grupo"
+        "Espécie de crédito feito em grupo, onde mensalmente um membro do grupo é beneficiado"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Eles fizeram kixikila para comprar uma televisão.",
+          "withoutKey": "Eles fizeram um crédito em grupo para comprar uma televisão."
+        }
+      ]
     },
     {
       "word": "Kupapata",
@@ -6007,35 +6157,66 @@
         "Moto de duas rodas que faz serviço de táxi"
       ],
       "author": "Freddy Danilo, Rubem Manuel",
-      "description": "A palavra kupapata é orianda da língua Umbundu e significa apalpar/empaputar, quando você desce da moto de táxi a primeira coisa que você faz é tirar o dinheiro do bolso."
+      "description": "A palavra kupapata é orianda da língua Umbundu e significa apalpar/empaputar, quando você desce da moto de táxi a primeira coisa que você faz é tirar o dinheiro do bolso.",
+      "examples": [
+        {
+          "withKey": "Ele apanhou uma kupapata para ir ao mercado.",
+          "withoutKey": "Ele apanhou uma mototáxi para ir ao mercado."
+        }
+      ]
     },
     {
       "word": "Lábia",
       "syllables": "lá-bia",
       "audio": "",
       "means": ["Conversa fiada"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele tem muita lábia, mas não cumpre o que promete.",
+          "withoutKey": "Ele tem muita conversa fiada, mas não cumpre o que promete."
+        }
+      ]
     },
-    {
-      "word": "Mulato",
-      "syllables": "mu-la-to",
-      "audio": "",
-      "means": ["Homem de pele clara"],
-      "author": "Freddy Danilo"
-    },
+
     {
       "word": "Mayuya",
       "syllables": "ma-yu-ya",
       "audio": "",
       "means": ["Coisa não de origem, falso", "Coisa que não presta"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Este telefone é mayuya.",
+          "withoutKey": "Este celular é falso."
+        }
+      ]
+    },
+    {
+      "word": "Sulão",
+      "syllables": "su-lão",
+      "audio": "",
+      "means": ["Escola", "Praia do Mussulo"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Amanhã terei exame no sulão.",
+          "withoutKey": "Amanhã terei exame na escola."
+        }
+      ]
     },
     {
       "word": "Xuxu",
       "syllables": "xu-xu",
       "audio": "",
       "means": ["Mulher próxima"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele anda sempre com a xuxu dele.",
+          "withoutKey": "Ele anda sempre com a mulher dele."
+        }
+      ]
     },
     {
       "word": "Agarrado",
@@ -6046,14 +6227,26 @@
         "Mão de vaca",
         "Alguém que não dá dinheiro na namorada"
       ],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é muito agarrado, nunca paga nada.",
+          "withoutKey": "Ele é muito mão de vaca, nunca paga nada."
+        }
+      ]
     },
     {
       "word": "Lisa",
       "syllables": "li-sa",
       "audio": "",
       "means": ["Lisboa"],
-      "author": "Freddy Danilo"
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi estudar na Lisa.",
+          "withoutKey": "Ele foi estudar em Lisboa."
+        }
+      ]
     },
     {
       "word": "Magala",
@@ -9004,11 +9197,26 @@
       "author": "Freddy Danilo"
     },
     {
-      "word": "Sulão",
-      "syllables": "su-lão",
+      "word": "Mulato",
+      "syllables": "mu-la-to",
       "audio": "",
-      "means": ["Escola", "Praia do Mussulo"],
+      "means": ["Homem de pele clara"],
       "author": "Freddy Danilo"
+    },
+    {
+      "word": "Mwá",
+      "syllables": "mwá",
+      "audio": "",
+      "means": ["Beijo"],
+      "author": "Freddy Danilo"
+    },
+    {
+      "word": "Diboba",
+      "syllables": "di-bo-ba",
+      "audio": "",
+      "means": ["Homem mascarado"],
+      "author": "Alessandro de Almeida",
+      "description": "De origem do nome do cantor angolano Didoba, que sempre aparece mascarado em seus eventos"
     }
   ]
 }
