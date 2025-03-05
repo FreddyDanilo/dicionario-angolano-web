@@ -6,7 +6,7 @@ import { prisma } from "@/prisma/db";
 
 const URL = process.env.NEXT_PUBLIC_URL;
 const URL_NAKED = process.env.NEXT_PUBLIC_URL_NAKED;
-const date = new Date(2025, 1, 28);
+const date = new Date(2025, 2, 5);
 
 export default async function sitemap() {
   const { words } = getWords();
@@ -17,43 +17,61 @@ export default async function sitemap() {
       {
         url: URL_NAKED,
         lastModified: date,
-        changeFrequency: "yearly",
+        changeFrequency: "weekly",
         priority: 1,
       },
       {
         url: URL + "privacy-policy",
         lastModified: date,
-        changeFrequency: "yearly",
+        changeFrequency: "weekly",
         priority: 0.8,
       },
       {
         url: URL + "words",
         lastModified: date,
-        changeFrequency: "yearly",
+        changeFrequency: "weekly",
         priority: 0.8,
       },
       {
         url: URL + "terms-of-use",
         lastModified: date,
-        changeFrequency: "yearly",
+        changeFrequency: "weekly",
         priority: 0.8,
       },
       {
         url: URL + "contact",
         lastModified: date,
-        changeFrequency: "yearly",
+        changeFrequency: "weekly",
         priority: 0.8,
       },
       {
         url: URL + "transparency",
         lastModified: date,
-        changeFrequency: "yearly",
+        changeFrequency: "weekly",
         priority: 0.8,
       },
       {
         url: URL + "about-us",
         lastModified: date,
-        changeFrequency: "yearly",
+        changeFrequency: "weekly",
+        priority: 0.8,
+      },
+      {
+        url: URL + "blog",
+        lastModified: date,
+        changeFrequency: "weekly",
+        priority: 0.8,
+      },
+      {
+        url: URL + "quiz",
+        lastModified: date,
+        changeFrequency: "weekly",
+        priority: 0.8,
+      },
+      {
+        url: URL + "word",
+        lastModified: date,
+        changeFrequency: "weekly",
         priority: 0.8,
       },
     ];
