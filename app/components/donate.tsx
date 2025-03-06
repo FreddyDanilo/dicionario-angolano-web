@@ -8,7 +8,7 @@ export function Donate() {
   const [copied, setCopied] = useState(false);
 
   const iban = "0040 0000 8399 0237 1013 3";
-  const accountName = "Freddy Danilo Campos João";
+  const accountName = "Freddy Danilo";
 
   const copyToClipboard = () => {
     navigator.clipboard.writeText(iban).then(() => {
