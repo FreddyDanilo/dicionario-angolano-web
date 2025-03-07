@@ -7,11 +7,14 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <div className="w-full border-t border-gray-300">
+    <footer className="w-full border-t border-gray-300">
       <div className="mx-auto grid w-full max-w-[1080px]">
         <div className="flex flex-col gap-4 px-4 py-4 md:flex-row md:py-8">
           <div className="flex-1">
-            <Link href="/" className="flex items-center gap-2 no-underline">
+            <Link
+              href={ROUTES.home}
+              className="flex items-center gap-2 no-underline"
+            >
               <Image
                 src="/logo.png"
                 width={28}
@@ -41,13 +44,28 @@ export function Footer() {
             </p>
           </div>
 
-          <div className="flex-1 md:text-right">
+          <div className="flex flex-1 flex-col items-end gap-2 md:text-right">
             <p className="text-sm font-semibold text-gray-900">Recomendações</p>
             <Link
               href={URL.google_play_dudopost}
-              className="no-underline hover:underline"
+              className="text-xs font-semibold text-gray-700 no-underline hover:underline"
+              target="_blank"
             >
-              <p className="text-xs font-semibold text-gray-700">Dudopost</p>
+              Dudopost
+            </Link>
+
+            <Link
+              href={ROUTES.blog}
+              className="text-xs font-semibold text-gray-700 no-underline hover:underline"
+            >
+              Blog
+            </Link>
+
+            <Link
+              href={ROUTES.quiz}
+              className="text-xs font-semibold text-gray-700 no-underline hover:underline"
+            >
+              Quizzes
             </Link>
           </div>
         </div>
@@ -89,6 +107,6 @@ export function Footer() {
           </Link>
         </div>
       </div>
-    </div>
+    </footer>
   );
 }
