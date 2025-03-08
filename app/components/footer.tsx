@@ -10,7 +10,7 @@ export function Footer() {
     <footer className="w-full border-t border-gray-300">
       <div className="mx-auto grid w-full max-w-[1080px]">
         <div className="flex flex-col gap-4 px-4 py-4 md:flex-row md:py-8">
-          <div className="flex-1">
+          <div className="grid flex-1 gap-2">
             <Link
               href={ROUTES.home}
               className="flex items-center gap-2 no-underline"
@@ -32,19 +32,19 @@ export function Footer() {
               </div>
             </Link>
 
-            <p className="mt-2 mb-2 text-xs font-semibold text-gray-700">
+            <p className="text-xs font-semibold text-gray-700">
               Surpreenda-se ao descobrir o verdadeiro significado por trás das
               palavras que dão vida à cultura de Angola.
             </p>
 
             <Profile />
 
-            <p className="mt-2 mb-2 text-xs font-semibold text-gray-700">
+            <p className="text-xs font-semibold text-gray-700">
               &copy; Angolino 2024 - {currentYear}. Todos direitos reservados
             </p>
           </div>
 
-          <div className="flex flex-1 flex-col items-end gap-2 md:text-right">
+          <div className="flex flex-1 flex-col gap-2 md:items-end md:text-right">
             <p className="text-sm font-semibold text-gray-900">Recomendações</p>
             <Link
               href={URL.google_play_dudopost}
