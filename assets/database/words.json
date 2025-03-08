@@ -587,6 +587,10 @@
         {
           "withKey": "Ontem fui visitar a minha namorada na casa dela e quase fiquei no show.",
           "withoutKey": "Ontem fui visitar a minha namorada na casa dela e quase fui apanhado."
+        },
+        {
+          "withKey": "Ele ficou no show ao tentar fugir.",
+          "withoutKey": "Ele foi apanhado ao tentar fugir."
         }
       ],
       "part-of-speech": ""
@@ -4339,20 +4343,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Ficar no show",
-      "syllables": "fi-car no show",
-      "audio": "ficar-no-show.mp3",
-      "means": ["Ser apanhado"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele ficou no show ao tentar fugir.",
-          "withoutKey": "Ele foi apanhado ao tentar fugir."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Promaika",
       "syllables": "pro-mai-ka",
       "audio": "promaika.mp3",
@@ -6912,14 +6902,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Tapado",
-      "syllables": "ta-pa-do",
-      "audio": "",
-      "means": ["Alguém não atento", "Bobo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
       "word": "Tabú",
       "syllables": "ta-bú",
       "audio": "",
@@ -8102,15 +8084,6 @@
       "syllables": "ra-ta",
       "audio": "",
       "means": ["Vagina, buceta, xobota, xuxuta, cona, matako, choco"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Bumbo",
-      "syllables": "bum-bo",
-      "audio": "",
-      "means": ["Negro, scurimbwin", "Forte"],
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": ""
