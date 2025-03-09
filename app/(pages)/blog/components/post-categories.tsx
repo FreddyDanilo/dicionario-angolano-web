@@ -5,9 +5,10 @@ import { ROUTES } from "@/constants/urls";
 
 interface Props {
   categories: Omit<Category, "id">[];
+  isAlternative?: boolean;
 }
 
-export function PostCategories({ categories }: Props) {
+export function PostCategories({ categories, isAlternative = false }: Props) {
   return (
     <div className="flex flex-wrap gap-2">
       {categories.map((category) => (
@@ -16,10 +17,10 @@ export function PostCategories({ categories }: Props) {
           aria-label={`Categoria ${category.name}`}
           title={`Ver postagens da categoria ${category.name}`}
           key={category.slug}
-          className={`flex items-center gap-2 rounded-md border p-2 transition-all hover:px-3 ${COLORS[category.slug as Color].border} ${COLORS[category.slug as Color].bg} }`}
+          className={`flex items-center gap-2 rounded-md border p-2 transition-all hover:px-3 ${COLORS[category.slug as Color].border} ${isAlternative ? "backdrop-blur-md" : COLORS[category.slug as Color].bg}`}
         >
           <span
-            className={`transition ${COLORS[category.slug as Color].text} flex items-center gap-1 text-sm`}
+            className={`transition ${isAlternative ? COLORS[category.slug as Color].text_alternative : COLORS[category.slug as Color].text} flex items-center gap-1 text-sm`}
           >
             {COLORS[category.slug as Color].icon} {category.name}
           </span>

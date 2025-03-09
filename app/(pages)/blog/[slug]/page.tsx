@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: post.resume,
       images: `${process.env.NEXT_PUBLIC_URL_NAKED!}${post.smallCoverUrl}`,
     },
-    keywords: post.resume,
+    keywords: post.keywords,
     alternates: {
       canonical: `${process.env.NEXT_PUBLIC_URL!}blog/${post.slug}`,
     },

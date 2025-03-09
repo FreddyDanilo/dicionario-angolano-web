@@ -6,9 +6,9 @@ interface Props {
   page: number;
 }
 
-type PostWithCategories = Post & { categories: Category[] };
+export type PostWithCategories = Post & { categories: Category[] };
 
-type PostCategory = Pick<
+export type PostCategory = Pick<
   PostWithCategories,
   | "slug"
   | "coverUrl"
