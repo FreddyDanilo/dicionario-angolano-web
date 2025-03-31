@@ -6,7 +6,7 @@ import { prisma } from "@/prisma/db";
 
 const URL = process.env.NEXT_PUBLIC_URL;
 const URL_NAKED = process.env.NEXT_PUBLIC_URL_NAKED;
-const date = new Date(2025, 2, 26);
+const date = new Date(2025, 2, 31);
 
 export default async function sitemap() {
   const { words } = getWords();
