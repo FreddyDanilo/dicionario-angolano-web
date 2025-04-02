@@ -12,6 +12,9 @@ async function sortWords() {
     const withExamples = jsonData.words.filter((word) => word.examples);
     const withoutExamples = jsonData.words.filter((word) => !word.examples);
 
+    // const withExamples = jsonData.words.filter((word) => !word.audio);
+    // const withoutExamples = jsonData.words.filter((word) => word.audio);
+
     const sortedData = {
       words: [...withExamples, ...withoutExamples],
     };

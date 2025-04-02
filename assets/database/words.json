@@ -1,488 +1,6 @@
 {
   "words": [
     {
-      "word": "Babi",
-      "syllables": "ba-bi",
-      "audio": "",
-      "means": ["Dinheiro"],
-      "author": "Freddy Danilo",
-      "description": "Em geral se refere a casa dos 1000, 7babi - 7 mil kwanzas.",
-      "examples": [
-        {
-          "withKey": "Ele ganhou 5 babi no trabalho.",
-          "withoutKey": "Ele ganhou 5 mil kwanzas no trabalho."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Sereia",
-      "syllables": "se-rei-a",
-      "audio": "",
-      "means": ["Pessoa com cabeça grande"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele é sereia.",
-          "withoutKey": "Ele tem cabeça grande."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Kamabwin",
-      "syllables": "ka-ma-bwin",
-      "audio": "",
-      "means": ["Pessoa sem dente"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Meu filho ficou kamabwin.",
-          "withoutKey": "Meu filho ficou sem dentes."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Kubar",
-      "syllables": "ku-bar",
-      "audio": "",
-      "means": ["Morrer, dar o caldo, entregar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O meu tio kubou ontem.",
-          "withoutKey": "O meu tio faleceu ontem."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Entregar",
-      "syllables": "en-tre-gar",
-      "audio": "",
-      "means": ["Morrer, dar o caldo, kubar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele entregou depois de uma longa doença.",
-          "withoutKey": "Ele faleceu depois de uma longa doença."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Dar o caldo",
-      "syllables": "dar o cal-do",
-      "audio": "",
-      "means": ["Morrer, kubar"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Ele deu o caldo depois do acidente.",
-          "withoutKey": "Ele faleceu depois do acidente."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "kunga",
-      "syllables": "kun-ga",
-      "audio": "",
-      "means": ["Castigo"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Levei uma kunga por chegar atrasado.",
-          "withoutKey": "Tive um castigo por chegar atrasado."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "kunanga",
-      "syllables": "ku-nan-ga",
-      "audio": "",
-      "means": ["Desempregado"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele está kunanga há meses.",
-          "withoutKey": "Ele está desempregado há meses."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "kwarra",
-      "syllables": "kwar-ra",
-      "audio": "",
-      "means": ["Prostituta, puta, garota de programa"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Aquela kwarra trabalha naquela esquina.",
-          "withoutKey": "Aquela mulher trabalha naquela esquina."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Koxito",
-      "syllables": "ko-xi-to",
-      "audio": "",
-      "means": ["Muito pouco, beka"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Só me deram um koxito de comida.",
-          "withoutKey": "Só me deram um pouco de comida."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Kilí",
-      "syllables": "ki-lí",
-      "audio": "",
-      "means": ["Cliente"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O kilí está a reclamar do preço.",
-          "withoutKey": "O cliente está a reclamar do preço."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Kimbo",
-      "syllables": "kim-bo",
-      "audio": "",
-      "means": ["Zona Rural"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele foi passar o fim de semana no kimbo.",
-          "withoutKey": "Ele foi passar o fim de semana na roça."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "kenga",
-      "syllables": "ken-ga",
-      "audio": "",
-      "means": ["Prostituta, puta, garota de programa"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Aquela kenga está sempre na rua.",
-          "withoutKey": "Aquela mulher está sempre na rua."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Jibar",
-      "syllables": "ji-bar",
-      "audio": "",
-      "means": ["Dar com força"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele jibou a porta e quebrou.",
-          "withoutKey": "Ele bateu com força na porta e quebrou."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Neré",
-      "syllables": "ne-ré",
-      "audio": "",
-      "means": ["Energia"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Neré foi de manhã.",
-          "withoutKey": "A energia foi de manhã."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Inuvé",
-      "syllables": "i-nu-vé",
-      "audio": "",
-      "means": ["Está bem"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Tudo inuvé por aqui.",
-          "withoutKey": "Tudo está bem por aqui."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Intrujão",
-      "syllables": "in-tru-jão",
-      "audio": "",
-      "means": ["Mentiroso, aldrabão"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele é um intrujão, nunca lhe acredita.",
-          "withoutKey": "Ele é um mentiroso, nunca lhe acredita."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Batata",
-      "syllables": "ba-ta-ta",
-      "audio": "",
-      "means": ["Bícepes"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Quando vou no ginásio apenas treino muita batata.",
-          "withoutKey": "Qaundo vou no ginásio apena treino o bícepes."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Grife",
-      "syllables": "gri-fe",
-      "audio": "",
-      "means": ["Roupa"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele só usa grife caro.",
-          "withoutKey": "Ele só usa roupas caras."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Chipala",
-      "syllables": "chi-pa-la",
-      "audio": "",
-      "means": ["Cabeça"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele bateu a chipala na parede e cresceu uma butata.",
-          "withoutKey": "Ele bateu a cabeça na parede e cresceu uma butata."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Djigubili",
-      "syllables": "dji-gu-bi-li",
-      "audio": "",
-      "means": ["Mendigo", "Pessoa que pede muito"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "O djigubili está sempre a pedir dinheiro na rua, não quer trabalhar.",
-          "withoutKey": "O mendigo está sempre a pedir dinheiro na rua, não quer trabalhar."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Xobota",
-      "syllables": "xo-bo-ta",
-      "audio": "",
-      "means": ["Vagina, xuxuta, cona, choco, orgão sexual femenino"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ela está com dor na xobota.",
-          "withoutKey": "Ela está com dor na região íntima."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Bucha",
-      "syllables": "bu-cha",
-      "audio": "",
-      "means": [
-        "Pão, breda",
-        "Perna, coxa grossa",
-        "Agachamentos",
-        "Bunda, bumbum, nádegas"
-      ],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Comprei 7 buchas bem quente.",
-          "withoutKey": "Comprei 7 pães quente."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Rei lobo",
-      "syllables": "rei lo-bo",
-      "audio": "",
-      "means": ["Homem que faz muito agachamento, lobaksi"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Ele é o rei lobo da academia.",
-          "withoutKey": "Ele faz muitos agachamentos na academia."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Lobaksi",
-      "syllables": "lo-ba-ksi",
-      "audio": "",
-      "means": ["Homem que faz muito agachamento, rei lobo"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Ele é um lobaksi.",
-          "withoutKey": "Ele só faz agachamentos."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Choco",
-      "syllables": "cho-co",
-      "audio": "",
-      "means": [
-        "Vagina, xuxuta, cona, orgão sexual femenino, xobota",
-        "Mulher com bunda grande, gostosa, vitaminada",
-        "Mulher"
-      ],
-      "isSensitive": true,
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Aquele choco é muito gostosa.",
-          "withoutKey": "Aquela mulher é muito bonita."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Xobotice",
-      "syllables": "xo-bo-ti-ce",
-      "audio": "",
-      "means": ["Falta de respeito", "Ousadia"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Aquela dama ficou a me falar um monte de xobotice.",
-          "withoutKey": "Aquela dama ficou a me falar um monte de respeito."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Kadia",
-      "syllables": "ka-dia",
-      "audio": "",
-      "means": ["Pessoa à toa"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele é um kadia, não faz nada o dia todo.",
-          "withoutKey": "Ele é uma pessoa à toa, não faz nada o dia todo."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Kandja",
-      "syllables": "kan-dja",
-      "audio": "",
-      "means": [
-        "Lavador de carros",
-        "Quem faz o serviço de acarretar/cartar água"
-      ],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O kandja lavou o carro muito bem.",
-          "withoutKey": "O lavador de carros fez um bom trabalho."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "kapanga",
-      "syllables": "ka-pan-ga",
-      "audio": "",
-      "means": ["Guarda costas"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele contratou um kapanga para protegê-lo.",
-          "withoutKey": "Ele contratou um guarda-costas para protegê-lo."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "cagar",
-      "syllables": "ca-gar",
-      "audio": "",
-      "means": ["Defecar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele foi cagar e demorou muito.",
-          "withoutKey": "Ele foi ao banheiro e demorou muito."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Bumbar",
-      "syllables": "bum-bar",
-      "audio": "",
-      "means": ["Trabalhar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele bumbou o dia todo.",
-          "withoutKey": "Ele trabalhou o dia todo."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Xuxuado",
-      "syllables": "xu-xu-a-do",
-      "audio": "",
-      "means": ["Colã que marca a cona/rabo/vagina"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ela estava xuxuada naquela calça.",
-          "withoutKey": "Ela estava com a roupa marcando o corpo."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Biolo",
       "syllables": "bi-o-lo",
       "audio": "",
@@ -4713,6 +4231,505 @@
       "part-of-speech": ""
     },
     {
+      "word": "Pipito",
+      "syllables": "pi-pi-to",
+      "audio": "",
+      "means": [
+        "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Me cortaram o pipito.",
+          "withoutKey": "Me fizeram circuncisão."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Babi",
+      "syllables": "ba-bi",
+      "audio": "babi.mp3",
+      "means": ["Dinheiro"],
+      "author": "Freddy Danilo",
+      "description": "Em geral se refere a casa dos 1000, 7babi - 7 mil kwanzas.",
+      "examples": [
+        {
+          "withKey": "Ele ganhou 5 babi no trabalho.",
+          "withoutKey": "Ele ganhou 5 mil kwanzas no trabalho."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Sereia",
+      "syllables": "se-rei-a",
+      "audio": "sereia.mp3",
+      "means": ["Pessoa com cabeça grande"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele é sereia.",
+          "withoutKey": "Ele tem cabeça grande."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Kamabwin",
+      "syllables": "ka-ma-bwin",
+      "audio": "kamabwin.mp3",
+      "means": ["Pessoa sem dente"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Meu filho ficou kamabwin.",
+          "withoutKey": "Meu filho ficou sem dentes."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Kubar",
+      "syllables": "ku-bar",
+      "audio": "kubar.mp3",
+      "means": ["Morrer, dar o caldo, entregar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O meu tio kubou ontem.",
+          "withoutKey": "O meu tio faleceu ontem."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Entregar",
+      "syllables": "en-tre-gar",
+      "audio": "entregar.mp3",
+      "means": ["Morrer, dar o caldo, kubar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele entregou depois de uma longa doença.",
+          "withoutKey": "Ele faleceu depois de uma longa doença."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Dar o caldo",
+      "syllables": "dar o cal-do",
+      "audio": "dar-o-caldo.mp3",
+      "means": ["Morrer, kubar"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ele deu o caldo depois do acidente.",
+          "withoutKey": "Ele faleceu depois do acidente."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "kunga",
+      "syllables": "kun-ga",
+      "audio": "kunga.mp3",
+      "means": ["Castigo"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Levei uma kunga por chegar atrasado.",
+          "withoutKey": "Tive um castigo por chegar atrasado."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "kunanga",
+      "syllables": "ku-nan-ga",
+      "audio": "kunanga.mp3",
+      "means": ["Desempregado"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele está kunanga há meses.",
+          "withoutKey": "Ele está desempregado há meses."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "kwarra",
+      "syllables": "kwar-ra",
+      "audio": "kwarra.mp3",
+      "means": ["Prostituta, puta, garota de programa"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Aquela kwarra trabalha naquela esquina.",
+          "withoutKey": "Aquela mulher trabalha naquela esquina."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Koxito",
+      "syllables": "ko-xi-to",
+      "audio": "koxito.mp3",
+      "means": ["Muito pouco, beka"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Só me deram um koxito de comida.",
+          "withoutKey": "Só me deram um pouco de comida."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Kilí",
+      "syllables": "ki-lí",
+      "audio": "kilí.mp3",
+      "means": ["Cliente"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O kilí está a reclamar do preço.",
+          "withoutKey": "O cliente está a reclamar do preço."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Kimbo",
+      "syllables": "kim-bo",
+      "audio": "kimbo.mp3",
+      "means": ["Zona Rural"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi passar o fim de semana no kimbo.",
+          "withoutKey": "Ele foi passar o fim de semana na roça."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "kenga",
+      "syllables": "ken-ga",
+      "audio": "kenga.mp3",
+      "means": ["Prostituta, puta, garota de programa"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Aquela kenga está sempre na rua.",
+          "withoutKey": "Aquela mulher está sempre na rua."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Jibar",
+      "syllables": "ji-bar",
+      "audio": "jibar.mp3",
+      "means": ["Dar com força"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele jibou a porta e quebrou.",
+          "withoutKey": "Ele bateu com força na porta e quebrou."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Neré",
+      "syllables": "ne-ré",
+      "audio": "neré.mp3",
+      "means": ["Energia"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Neré foi de manhã.",
+          "withoutKey": "A energia foi de manhã."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Inuvé",
+      "syllables": "i-nu-vé",
+      "audio": "inuvé.mp3",
+      "means": ["Está bem"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Tudo inuvé por aqui.",
+          "withoutKey": "Tudo está bem por aqui."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Intrujão",
+      "syllables": "in-tru-jão",
+      "audio": "intrujão.mp3",
+      "means": ["Mentiroso, aldrabão"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é um intrujão, nunca lhe acredita.",
+          "withoutKey": "Ele é um mentiroso, nunca lhe acredita."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Batata",
+      "syllables": "ba-ta-ta",
+      "audio": "batata.mp3",
+      "means": ["Bícepes"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Quando vou no ginásio apenas treino muita batata.",
+          "withoutKey": "Qaundo vou no ginásio apena treino o bícepes."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Grife",
+      "syllables": "gri-fe",
+      "audio": "grife.mp3",
+      "means": ["Roupa"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele só usa grife caro.",
+          "withoutKey": "Ele só usa roupas caras."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Chipala",
+      "syllables": "chi-pa-la",
+      "audio": "chipala.mp3",
+      "means": ["Cabeça"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele bateu a chipala na parede e cresceu uma butata.",
+          "withoutKey": "Ele bateu a cabeça na parede e cresceu uma butata."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Djigubili",
+      "syllables": "dji-gu-bi-li",
+      "audio": "djigubili.mp3",
+      "means": ["Mendigo", "Pessoa que pede muito"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "O djigubili está sempre a pedir dinheiro na rua, não quer trabalhar.",
+          "withoutKey": "O mendigo está sempre a pedir dinheiro na rua, não quer trabalhar."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Xobota",
+      "syllables": "xo-bo-ta",
+      "audio": "xobota.mp3",
+      "means": ["Vagina, xuxuta, cona, choco, orgão sexual femenino"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela está com dor na xobota.",
+          "withoutKey": "Ela está com dor na região íntima."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Bucha",
+      "syllables": "bu-cha",
+      "audio": "bucha.mp3",
+      "means": [
+        "Pão, breda",
+        "Perna, coxa grossa",
+        "Agachamentos",
+        "Bunda, bumbum, nádegas"
+      ],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Comprei 7 buchas bem quente.",
+          "withoutKey": "Comprei 7 pães quente."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Rei lobo",
+      "syllables": "rei lo-bo",
+      "audio": "rei-lobo.mp3",
+      "means": ["Homem que faz muito agachamento, lobaksi"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ele é o rei lobo da academia.",
+          "withoutKey": "Ele faz muitos agachamentos na academia."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Lobaksi",
+      "syllables": "lo-ba-ksi",
+      "audio": "lobaksi.mp3",
+      "means": ["Homem que faz muito agachamento, rei lobo"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ele é um lobaksi.",
+          "withoutKey": "Ele só faz agachamentos."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Choco",
+      "syllables": "cho-co",
+      "audio": "choco.mp3",
+      "means": [
+        "Vagina, xuxuta, cona, orgão sexual femenino, xobota",
+        "Mulher com bunda grande, gostosa, vitaminada",
+        "Mulher"
+      ],
+      "isSensitive": true,
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Aquele choco é muito gostosa.",
+          "withoutKey": "Aquela mulher é muito bonita."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Xobotice",
+      "syllables": "xo-bo-ti-ce",
+      "audio": "xobotice.mp3",
+      "means": ["Falta de respeito", "Ousadia"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Aquela dama ficou a me falar um monte de xobotice.",
+          "withoutKey": "Aquela dama ficou a me falar um monte de respeito."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Kadia",
+      "syllables": "ka-dia",
+      "audio": "kadia.mp3",
+      "means": ["Pessoa à toa"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é um kadia, não faz nada o dia todo.",
+          "withoutKey": "Ele é uma pessoa à toa, não faz nada o dia todo."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Kandja",
+      "syllables": "kan-dja",
+      "audio": "kandja.mp3",
+      "means": [
+        "Lavador de carros",
+        "Quem faz o serviço de acarretar/cartar água"
+      ],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O kandja lavou o carro muito bem.",
+          "withoutKey": "O lavador de carros fez um bom trabalho."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "kapanga",
+      "syllables": "ka-pan-ga",
+      "audio": "kapanga.mp3",
+      "means": ["Guarda costas"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele contratou um kapanga para protegê-lo.",
+          "withoutKey": "Ele contratou um guarda-costas para protegê-lo."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "cagar",
+      "syllables": "ca-gar",
+      "audio": "cagar.mp3",
+      "means": ["Defecar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi cagar e demorou muito.",
+          "withoutKey": "Ele foi ao banheiro e demorou muito."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Bumbar",
+      "syllables": "bum-bar",
+      "audio": "bumbar.mp3",
+      "means": ["Trabalhar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele bumbou o dia todo.",
+          "withoutKey": "Ele trabalhou o dia todo."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Xuxuado",
+      "syllables": "xu-xu-a-do",
+      "audio": "xuxuado.mp3",
+      "means": ["Colã que marca a cona/rabo/vagina"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela estava xuxuada naquela calça.",
+          "withoutKey": "Ela estava com a roupa marcando o corpo."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
       "word": "Dibinguilé",
       "syllables": "di-bin-gui-lé",
       "audio": "dibinguilé.mp3",
@@ -4844,23 +4861,6 @@
         {
           "withKey": "Ele é muito biba, sempre a reclamar.",
           "withoutKey": "Ele é muito irritante, sempre a reclamar."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Pipito",
-      "syllables": "pi-pi-to",
-      "audio": "",
-      "means": [
-        "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Me cortaram o pipito.",
-          "withoutKey": "Me fizeram circuncisão."
         }
       ],
       "part-of-speech": ""
