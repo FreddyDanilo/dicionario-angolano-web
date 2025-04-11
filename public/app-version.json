@@ -1,9 +1,11 @@
 {
-  "version": "3.0.4",
+  "version": "3.0.6",
   "news": [
-    "+200 áudios adicionados",
+    "+300 áudios adicionados",
     "+20 significados adicionados",
     "+500 exemplos adicionados",
-    "+30 exemplos corrigidos"
+    "+30 exemplos corrigidos",
+    "Rimas adicionadas",
+    "Classe Gramatical"
   ]
 }
