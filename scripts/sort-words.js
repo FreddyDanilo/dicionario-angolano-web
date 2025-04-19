@@ -9,11 +9,11 @@ async function sortWords() {
     const data = await fs.readFile(JSON_PATH, "utf8");
     const jsonData = JSON.parse(data);
 
-    const withExamples = jsonData.words.filter((word) => word.examples);
-    const withoutExamples = jsonData.words.filter((word) => !word.examples);
+    // const withExamples = jsonData.words.filter((word) => word.examples);
+    // const withoutExamples = jsonData.words.filter((word) => !word.examples);
 
-    // const withExamples = jsonData.words.filter((word) => !word.audio);
-    // const withoutExamples = jsonData.words.filter((word) => word.audio);
+    const withExamples = jsonData.words.filter((word) => !word.audio);
+    const withoutExamples = jsonData.words.filter((word) => word.audio);
 
     const sortedData = {
       words: [...withExamples, ...withoutExamples],
