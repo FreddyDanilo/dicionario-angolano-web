@@ -57,6 +57,12 @@ export default async function sitemap() {
         priority: 0.8,
       },
       {
+        url: URL + "disclaimer",
+        lastModified: date,
+        changeFrequency: "weekly",
+        priority: 0.8,
+      },
+      {
         url: URL + "blog",
         lastModified: date,
         changeFrequency: "weekly",

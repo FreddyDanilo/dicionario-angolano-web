@@ -105,6 +105,13 @@ export function Footer() {
           >
             Contato
           </Link>
+          <span className="text-xs text-gray-700">•</span>
+          <Link
+            href={ROUTES.disclaimer}
+            className="text-xs font-semibold text-gray-700 hover:underline"
+          >
+            Disclaimer
+          </Link>
         </div>
       </div>
     </footer>

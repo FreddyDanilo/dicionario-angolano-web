@@ -64,6 +64,12 @@ export function MenuMobileItem() {
             Contato
           </Link>
           <Link
+            href={ROUTES.disclaimer}
+            className="px-4 py-2 font-semibold hover:bg-gray-100"
+          >
+            Disclaimer
+          </Link>
+          <Link
             href={ROUTES.transparency}
             className="px-4 py-2 font-semibold hover:bg-gray-100"
           >

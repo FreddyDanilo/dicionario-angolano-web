@@ -24,4 +24,5 @@ export const ROUTES = {
   blog: "/blog",
   blog_categories: "/blog/categories",
   quiz: "/quiz",
+  disclaimer: "/disclaimer",
 };
