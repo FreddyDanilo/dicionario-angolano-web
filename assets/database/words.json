@@ -1,22 +1,13 @@
 {
   "words": [
     {
-      "word": "Samerda",
-      "syllables": "sa-mer-da",
-      "audio": "",
-      "means": ["Porcaria", "Merda", "Lixo"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "substantivo feminino"
-    },
-    {
       "word": "Scurimbwin",
       "syllables": "scu-ri-mbwin",
       "audio": "",
       "means": ["Pessoa de tom de pele muito escura, kizaka preta, negro"],
       "author": "Alessandro de Almeida",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Kizaka Preta",
@@ -25,7 +16,7 @@
       "means": ["Pessoa de tom de pele muito escura, scurimbwin, negro"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Fodelhão",
@@ -34,25 +25,7 @@
       "means": ["Homem que fode muito/faz muito sexo, mulherengo"],
       "author": "Alessandro de Almeida",
       "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Smirrar",
-      "syllables": "smir-rar",
-      "audio": "",
-      "means": ["Ejacular"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Gozeta",
-      "syllables": "go-ze-ta",
-      "audio": "",
-      "means": ["Secreção vaginal após o orgasmo"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "substantivo feminino"
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Vem às 14h",
@@ -61,7 +34,7 @@
       "means": ["Vamos fazer sexo, foder", "Bom clima para fazer sexo, foder"],
       "author": "Alessandro de Almeida",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Expressão idiomática"
     },
     {
       "word": "Do game",
@@ -70,7 +43,7 @@
       "means": ["Prostituta, puta, garota de programa, yabará"],
       "author": "Alessandro de Almeida",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Expressão idiomática"
     },
     {
       "word": "Game",
@@ -79,7 +52,7 @@
       "means": ["Prostituição", "Esquema de assalto"],
       "author": "Alessandro de Almeida",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Trigo limpo",
@@ -88,7 +61,7 @@
       "means": ["Sexo sem preservativo"],
       "author": "Alessandro de Almeida",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Expressão idiomática"
     },
     {
       "word": "Trigueira",
@@ -97,16 +70,7 @@
       "means": ["Sexo sem preservativo"],
       "author": "Alessandro de Almeida",
       "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Rata",
-      "syllables": "ra-ta",
-      "audio": "",
-      "means": ["Vagina, buceta, xobota, xuxuta, cona, matako, choco"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "substantivo feminino"
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Kilonga",
@@ -115,7 +79,7 @@
       "means": ["Pénis grande"],
       "author": "Alessandro de Almeida",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Piçudo",
@@ -124,25 +88,7 @@
       "means": ["Pénis grande"],
       "author": "Alessandro de Almeida",
       "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "kinhunga",
-      "syllables": "ki-nhun-ga",
-      "audio": "",
-      "means": ["Pénis com prepúcio"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "substantivo feminino"
-    },
-    {
-      "word": "vampira",
-      "syllables": "vam-pi-ra",
-      "audio": "",
-      "means": ["Prostituta, puta"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "substantivo feminino"
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Voadora",
@@ -151,7 +97,7 @@
       "means": ["Prostituta, puta"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Da via",
@@ -160,7 +106,7 @@
       "means": ["Prostituta, puta", "Ladrão"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Expressão idiomática"
     },
     {
       "word": "Pila doce",
@@ -169,7 +115,7 @@
       "means": ["Calção curto"],
       "author": "Alessandro de Almeida",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Naina",
@@ -178,7 +124,7 @@
       "means": ["Homosexual, gay, panina"],
       "author": "Alessandro de Almeida",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Tchabu",
@@ -187,7 +133,7 @@
       "means": ["Prostituta, puta"],
       "author": "Realdino Francisco",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Crecretché",
@@ -196,7 +142,7 @@
       "means": ["Prostituta, puta"],
       "author": "Realdino Francisco",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Pilota",
@@ -205,7 +151,7 @@
       "means": ["Pénis, orgão sexual masculino, piloló, pila, piça"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Sucupira",
@@ -214,40 +160,7 @@
       "means": ["Prostituta, puta, garota de programa, yabará"],
       "author": "Realdino Francisco",
       "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Abater",
-      "syllables": "a-ba-ter",
-      "audio": "",
-      "means": [
-        "Fazer sexo, foder, cunar, perar, tirar água do joelho",
-        "Comer, kinar"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Papar",
-      "syllables": "pa-par",
-      "audio": "",
-      "means": [
-        "Fazer sexo, foder, cunar, perar, tirar água do joelho",
-        "Comer, kinar, pitar"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Cunar",
-      "syllables": "cu-nar",
-      "audio": "",
-      "means": ["Fazer sexo, foder, abater, perar, tirar água do joelho"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "verbo"
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Bulangiu",
@@ -257,7 +170,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "description": "De origem da palavra em romeno Bulangiu.",
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Paneleiro",
@@ -266,7 +179,7 @@
       "means": ["Panax, panina, gay, homosexual"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Tezudo",
@@ -275,7 +188,7 @@
       "means": ["Viciado em sexo"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Dúnia",
@@ -284,7 +197,7 @@
       "means": ["Perfume dos mortos"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Roleta",
@@ -293,7 +206,7 @@
       "means": ["Infeção no pénis/pila/pipito", "Movimento no matraquilho"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Matador",
@@ -302,7 +215,7 @@
       "means": ["Kamabal, ciente, gangsta"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Safoda",
@@ -311,7 +224,7 @@
       "means": ["Manda lixar, estou nem aí"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Tarú",
@@ -320,16 +233,16 @@
       "means": ["Tarado, viciado em sexo, tezudo"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
-      "word": "Mirla",
+      "word": "Mirlar",
       "syllables": "mir-lar",
       "audio": "",
       "means": ["Maluco(a), louco(a)"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "verbo"
     },
     {
       "word": "Jolamiongo",
@@ -338,7 +251,7 @@
       "means": ["Estimulante sexual para homens, pau de Cabinda"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Tsitsa",
@@ -347,7 +260,7 @@
       "means": ["Vagina, yaba, buceta, xobota, xuxuta, cona, matako, choco"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Yaba",
@@ -356,16 +269,16 @@
       "means": ["Vagina, tsitsa, buceta, xobota, xuxuta, cona, matako, choco"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Cú",
       "syllables": "cú",
       "audio": "",
-      "means": ["Toba, ânus, rabo, nádegas, bunda, bumbum"],
+      "means": ["Anus, chana, buraco do cu"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Mele",
@@ -379,7 +292,7 @@
       ],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "D4",
@@ -388,7 +301,7 @@
       "means": ["Posição sexual DoggyStyle", "Moto de 4 rodas"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Pipito",
@@ -405,7 +318,7 @@
           "withoutKey": "Me fizeram circuncisão."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Kibiona",
@@ -414,7 +327,7 @@
       "means": ["Picar dedo na vagina"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "verbo"
     },
     {
       "word": "Cona",
@@ -423,7 +336,7 @@
       "means": ["Vagina, buceta, xobota, xuxuta"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Pila",
@@ -432,7 +345,7 @@
       "means": ["Pénis, buja, kilonga, bodogan, pipito, piça"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Piça",
@@ -441,7 +354,7 @@
       "means": ["Pénis, buja, kilonga, bodogan, pipito, pila"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Piloló",
@@ -452,7 +365,7 @@
       ],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Xtrubulho",
@@ -461,7 +374,7 @@
       "audio": "xtrubulho.mp3",
       "means": ["Testículos"],
       "author": "Freddy Danilo",
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Xbolas",
@@ -470,7 +383,7 @@
       "audio": "xbolas.mp3",
       "means": ["Testículos"],
       "author": "Freddy Danilo",
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Tirar água do joelho",
@@ -480,7 +393,7 @@
       "isSensitive": true,
       "author": "Freddy Danilo",
       "description": "Em alguns casos é usada para se referenciar ao acto de fazer xixi.",
-      "part-of-speech": ""
+      "part-of-speech": "Expressão idiomática"
     },
     {
       "word": "Gestora",
@@ -492,7 +405,7 @@
       ],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Panina",
@@ -501,7 +414,7 @@
       "means": ["Homosexual"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Maria rapaz",
@@ -510,7 +423,7 @@
       "means": ["Lésbica"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Toloba",
@@ -525,7 +438,7 @@
           "withoutKey": "Ela é a mina do job mais famosa do bairro."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Catorze Quinze",
@@ -540,7 +453,7 @@
           "withoutKey": "Nunca chame deficiente a ninguém"
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Aleijada",
@@ -555,7 +468,7 @@
           "withoutKey": "Ele khe chamou deficiente e ela ficou magoada."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Jacaré",
@@ -570,7 +483,7 @@
           "withoutKey": "Ele é um mulherengo, sempre com uma mulher diferente."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Kit",
@@ -590,7 +503,7 @@
           "withoutKey": "Eu tenho 3 minas do job no meu bairro."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Cair de mota",
@@ -605,7 +518,7 @@
           "withoutKey": "Ele contraiu VIH e agora está bem doente."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "Expressão idiomática"
     },
     {
       "word": "Panó",
@@ -620,7 +533,7 @@
           "withoutKey": "Ele estava assistindo pornografia no computador."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Makuku",
@@ -635,7 +548,7 @@
           "withoutKey": "Ele estava vendo pornografia no telefone e a mãe dele lhe apanhou em flagrante."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Pocoyo",
@@ -650,7 +563,7 @@
           "withoutKey": "Ele estava assistindo pornografia no quarto."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Sereia",
@@ -665,10 +578,10 @@
           "withoutKey": "Ele tem cabeça grande."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
-      "word": "kwarra",
+      "word": "Kwarra",
       "syllables": "kwar-ra",
       "audio": "kwarra.mp3",
       "means": ["Prostituta, puta, garota de programa"],
@@ -680,10 +593,10 @@
           "withoutKey": "Aquela mulher trabalha naquela esquina."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
-      "word": "kenga",
+      "word": "Kenga",
       "syllables": "ken-ga",
       "audio": "kenga.mp3",
       "means": ["Prostituta, puta, garota de programa"],
@@ -695,13 +608,13 @@
           "withoutKey": "Aquela mulher está sempre na rua."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Xobota",
       "syllables": "xo-bo-ta",
       "audio": "xobota.mp3",
-      "means": ["Vagina, xuxuta, cona, choco, orgão sexual femenino"],
+      "means": ["Vagina, xuxuta, cona, choco, órgão sexual feminino"],
       "author": "Freddy Danilo",
       "isSensitive": true,
       "examples": [
@@ -710,14 +623,14 @@
           "withoutKey": "Ela está com dor na região íntima."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Choco",
       "syllables": "cho-co",
       "audio": "choco.mp3",
       "means": [
-        "Vagina, xuxuta, cona, orgão sexual femenino, xobota",
+        "Vagina, xuxuta, cona, órgão sexual feminino, xobota",
         "Mulher com bunda grande, gostosa, vitaminada",
         "Mulher"
       ],
@@ -729,7 +642,7 @@
           "withoutKey": "Aquela mulher é muito bonita."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Xobotice",
@@ -744,7 +657,7 @@
           "withoutKey": "Aquela dama ficou a me falar um monte de respeito."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Xuxuado",
@@ -759,14 +672,14 @@
           "withoutKey": "Ela estava com a roupa marcando o corpo."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "Adjetivo"
     },
     {
       "word": "Pula pula",
       "syllables": "pu-la pu-la",
       "audio": "pula-pula.mp3",
       "means": [
-        "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça, pipito"
+        "Pénis, órgão sexual masculino, buja, kilonga, piloló, pila, piça, pipito"
       ],
       "author": "Freddy Danilo",
       "isSensitive": true,
@@ -776,14 +689,14 @@
           "withoutKey": "Essa dama senta bem no pénis."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Tutu",
       "syllables": "tu-tu",
       "audio": "tutu.mp3",
       "means": [
-        "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça, pipito",
+        "Pénis, órgão sexual masculino, buja, kilonga, piloló, pila, piça, pipito",
         "Feio"
       ],
       "author": "Freddy Danilo",
@@ -794,22 +707,7 @@
           "withoutKey": "Ele é feio, mas tem um bom coração."
         }
       ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Remar",
-      "syllables": "re-mar",
-      "audio": "remar.mp3",
-      "means": ["Movimento feito no sexo"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ontem remei muito a minha dama.",
-          "withoutKey": "Ontem fiz muito sexo com a minha dama."
-        }
-      ],
-      "part-of-speech": "verbo"
+      "part-of-speech": "Adjetivo"
     },
     {
       "word": "Tuji",
@@ -824,7 +722,7 @@
           "withoutKey": "Vai à merda."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Fogosa",
@@ -839,7 +737,7 @@
           "withoutKey": "Ela é uma mulher gostosa, todos a querem."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "Adjetivo"
     },
     {
       "word": "Muniki",
@@ -854,7 +752,7 @@
           "withoutKey": "A casa de prostituição foi fechada pela polícia."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Kadiapata",
@@ -869,7 +767,7 @@
           "withoutKey": "Ele é deficiente."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "Substantivo comum"
     },
     {
       "word": "Gota",
@@ -884,23 +782,7 @@
           "withoutKey": "Ele sofre de epilepsia desde criança."
         }
       ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "aputarar",
-      "syllables": "a-pu-ta-rar",
-      "audio": "aputarar.mp3",
-      "means": ["Se divertir", "Festejar"],
-      "isSensitive": true,
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ontem me aputarei muito na festa do Bonifácio.",
-          "withoutKey": "Ontem me diverti muito na festa do Bonifácio."
-        }
-      ],
-      "description": "Verbo usado geralmente pela população mais jovem.",
-      "part-of-speech": "verbo"
+      "part-of-speech": "substantivo abstrato"
     },
     {
       "word": "Tundimbo",
@@ -915,7 +797,7 @@
           "withoutKey": "Fiz sexo de manhã."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Cuno",
@@ -930,22 +812,7 @@
         }
       ],
       "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Perar",
-      "syllables": "pe-rar",
-      "audio": "perar.mp3",
-      "means": ["Fazer sexo, foder, cunar"],
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "A Halona Vog pera muito bem.",
-          "withoutKey": "A Halona Vog faz sexo muito bem."
-        }
-      ],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Cú doce",
@@ -964,7 +831,7 @@
         }
       ],
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "Expressão idiomática"
     },
     {
       "word": "Pocopoco",
@@ -979,22 +846,7 @@
       ],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Ngombelar",
-      "syllables": "ngo-mbe-lar",
-      "audio": "ngombelar.mp3",
-      "means": ["Violar, estuprar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Não ande de madrugada para não correr o risco de ser ngombelada.",
-          "withoutKey": "Não ande de madrugada para não correr o risco de ser estuprada."
-        }
-      ],
-      "isSensitive": true,
-      "part-of-speech": "verbo"
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Arraso",
@@ -1013,7 +865,7 @@
         }
       ],
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Fodido",
@@ -1036,7 +888,7 @@
         }
       ],
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "adjetivo"
     },
     {
       "word": "Lixado",
@@ -1051,7 +903,7 @@
         }
       ],
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "adjetivo"
     },
     {
       "word": "fruta",
@@ -1066,7 +918,7 @@
           "withoutKey": "O bairro Cassenda agora está cheio de homesexuais."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "apupu",
@@ -1082,7 +934,7 @@
           "withoutKey": "A maior festa do ano será no dia 31 de dezembro."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Aputaro",
@@ -1097,7 +949,7 @@
           "withoutKey": "Bro, tem uma festa no Cazenga amanhã às 22h."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Aputarado",
@@ -1112,7 +964,7 @@
           "withoutKey": "O Alessandão ultimamente está muito extrovertido."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "adjetivo"
     },
     {
       "word": "Raspagem",
@@ -1127,7 +979,7 @@
           "withoutKey": "Ela teve que remover a gravidez por motivos de saúde."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "substantivo abstrato"
     },
     {
       "word": "Pungo",
@@ -1142,7 +994,7 @@
           "withoutKey": "O pessoal da turma pegou ele se masturbando."
         }
       ],
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Rafeiro",
@@ -1165,7 +1017,7 @@
         }
       ],
       "isSensitive": true,
-      "part-of-speech": ""
+      "part-of-speech": "substantivo comum"
     },
     {
       "word": "Matako",
@@ -1294,30 +1146,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Arrebentar",
-      "syllables": "ar-re-ben-tar",
-      "audio": "arrebentar.mp3",
-      "means": [
-        "Rebentar",
-        "Estragar",
-        "Fazer sexo",
-        "Foder",
-        "Abater",
-        "Perar",
-        "Tirar água do joelho",
-        "Cunar"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele arrebentou o carro sem querer.",
-          "withoutKey": "Ele estragou o carro sem querer."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Matabela",
@@ -1597,25 +1425,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Jolar",
-      "syllables": "jo-lar",
-      "isSensitive": true,
-      "audio": "jolar.mp3",
-      "means": [
-        "Atirar com elástico",
-        "Fazer sexo, foder, abater, perar, tirar água do joelho",
-        "Bater"
-      ],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Jolei com elástico nas costas do meu primo.",
-          "withoutKey": "Atirei com elástico nas costas do meu primo."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Gera",
       "syllables": "ge-ra",
       "isSensitive": true,
@@ -1754,21 +1563,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Fununar",
-      "syllables": "fu-nu-nar",
-      "audio": "fununar.mp3",
-      "means": ["Brincar com o prepúcio"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele ficou a fununar enquanto esperava a dama entrar.",
-          "withoutKey": "Ele ficou a brincar com o prepúcio enquanto esperava a dama entrar."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Vavata",
       "syllables": "va-va-ta",
       "audio": "vavata.mp3",
@@ -1799,36 +1593,12 @@
       "part-of-speech": ""
     },
     {
-      "word": "Matotinar",
-      "syllables": "ma-to-ti-nar",
-      "audio": "",
-      "means": ["Andar a pé, abutar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Bubutar",
-      "syllables": "bu-bu-tar",
-      "audio": "",
-      "means": ["Bater alguém", "Inflamar alguém"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Bubuta",
       "syllables": "bu-bu-ta",
       "audio": "",
       "means": ["Inflamação", "Caroço no corpo"],
       "author": "Freddy Danilo",
       "part-of-speech": ""
-    },
-    {
-      "word": "Pacular",
-      "syllables": "pa-cu-lar",
-      "audio": "",
-      "means": ["Clarear a pele"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Gasosa",
@@ -1845,22 +1615,6 @@
       "means": ["Dar arranque na moto", "Dar o tranco na moto"],
       "author": "Freddy Danilo",
       "part-of-speech": ""
-    },
-    {
-      "word": "Desenrascar",
-      "syllables": "de-sen-ras-car",
-      "audio": "",
-      "means": ["Resolver uma situação difícil"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Desmontar",
-      "syllables": "des-mon-tar",
-      "audio": "",
-      "means": ["Roubar, assaltar, tramancar, bizar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Criminal",
@@ -1887,14 +1641,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Tapar",
-      "syllables": "ta-par",
-      "audio": "",
-      "means": ["Esconder", "Disfarçar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Lombongo",
       "syllables": "lom-bon-go",
       "audio": "",
@@ -1919,14 +1665,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Faz-me rir",
-      "syllables": "faz-me rir",
-      "audio": "",
-      "means": ["Dinheiro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Bedame",
       "syllables": "be-da-me",
       "audio": "",
@@ -1943,29 +1681,12 @@
       "part-of-speech": ""
     },
     {
-      "word": "Vambazar",
-      "syllables": "vam-ba-zar",
-      "audio": "",
-      "means": ["Ir embora, ir"],
-      "author": "Realdino Francisco",
-      "description": "De origem da palavra Bazar",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Do babulo",
       "syllables": "do ba-bu-lo",
       "audio": "",
       "means": ["Amigo próximo"],
       "author": "Realdino Francisco",
       "part-of-speech": ""
-    },
-    {
-      "word": "Babular",
-      "syllables": "ba-bu-lar",
-      "audio": "",
-      "means": ["Fugir", "Escapar"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Babulo",
@@ -2014,22 +1735,6 @@
       "means": ["Cena, coisa, mambo, kit, skidilson, kizé"],
       "author": "Freddy Danilo",
       "part-of-speech": ""
-    },
-    {
-      "word": "Xcalar",
-      "syllables": "xca-lar",
-      "audio": "",
-      "means": ["Escamar peixe"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Boyar",
-      "syllables": "bo-yar",
-      "audio": "",
-      "means": ["Flutuar na água", "Não servir"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Fliki",
@@ -2096,14 +1801,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Ralar",
-      "syllables": "ra-lar",
-      "audio": "",
-      "means": ["Ir embora, ir", "Fugir, espacar, sabalar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Peke",
       "syllables": "pe-ke",
       "audio": "",
@@ -2134,14 +1831,6 @@
       "means": ["Peido, gases", "Fofoqueiro, xibu"],
       "author": "Freddy Danilo",
       "part-of-speech": ""
-    },
-    {
-      "word": "Bufar",
-      "syllables": "bu-far",
-      "audio": "",
-      "means": ["Lançar gases, peidar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Angolino",
@@ -2517,14 +2206,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Bazar",
-      "syllables": "ba-zar",
-      "audio": "",
-      "means": ["Ir embora, ir"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Kubico",
       "syllables": "ku-bi-co",
       "audio": "",
@@ -2712,28 +2393,12 @@
       "part-of-speech": ""
     },
     {
-      "word": "Sabalar",
-      "syllables": "sa-ba-lar",
-      "audio": "",
-      "means": ["Ir", "Ir embora", "Dançar", "Roubar, pinar, bizar"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Conscici",
       "syllables": "cons-ci-ci",
       "audio": "",
       "means": ["Estar ciente de algo."],
       "author": "Realdino Francisco",
       "part-of-speech": ""
-    },
-    {
-      "word": "Pausar",
-      "syllables": "pau-sar",
-      "audio": "",
-      "means": ["Mamelar", "Ficar calmo", "Relaxar", "Banzelar"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Turanha",
@@ -2750,30 +2415,6 @@
       "means": ["Comportamento", "Forma de agir em determinado momento"],
       "author": "Realdino Francisco",
       "part-of-speech": ""
-    },
-    {
-      "word": "Scarrar",
-      "syllables": "scar-rar",
-      "audio": "",
-      "means": ["Fumar, mafar"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Mafar",
-      "syllables": "ma-far",
-      "audio": "",
-      "means": ["Fumar, scarrar"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Tchimpar",
-      "syllables": "tchim-par",
-      "audio": "",
-      "means": ["Fumar, scarrar, mafar"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Numaia",
@@ -2798,14 +2439,6 @@
       "means": ["Outras coisas, etc"],
       "author": "Realdino Francisco",
       "part-of-speech": ""
-    },
-    {
-      "word": "Pilhar",
-      "syllables": "pi-lhar",
-      "audio": "",
-      "means": ["Ajudar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Nguesso",
@@ -2904,14 +2537,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Pinar",
-      "syllables": "pi-nar",
-      "audio": "",
-      "means": ["Roubar, assaltar, tramancar", "Saltar na piscina"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Pis Pis",
       "syllables": "pis pis",
       "audio": "",
@@ -2926,14 +2551,6 @@
       "means": ["Mongoloide"],
       "author": "Freddy Danilo",
       "part-of-speech": ""
-    },
-    {
-      "word": "Disparatar",
-      "syllables": "dis-pa-ra-tar",
-      "audio": "",
-      "means": ["Ofender"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Galheta",
@@ -3008,14 +2625,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Campar",
-      "syllables": "cam-par",
-      "audio": "",
-      "means": ["Dormir"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Kima",
       "syllables": "ki-ma",
       "audio": "",
@@ -3064,36 +2673,12 @@
       "part-of-speech": ""
     },
     {
-      "word": "Quadrar",
-      "syllables": "qua-drar",
-      "audio": "",
-      "means": ["Morrer"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Pambaleiro",
       "syllables": "pam-ba-lei-ro",
       "audio": "",
       "means": ["Pessoa que vende algo", "Micro-empreendedor"],
       "author": "Realdino Francisco",
       "part-of-speech": ""
-    },
-    {
-      "word": "Bizar",
-      "syllables": "bi-zar",
-      "audio": "",
-      "means": ["Roubar, assaltar, tramancar", "Dar com força"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Fofar",
-      "syllables": "fo-far",
-      "audio": "",
-      "means": ["Faltar respeito"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Tija",
@@ -3128,36 +2713,12 @@
       "part-of-speech": ""
     },
     {
-      "word": "Txobolar",
-      "syllables": "txo-bo-lar",
-      "audio": "",
-      "means": ["Aleijar, fatigar", "Cair"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Fatigar",
-      "syllables": "fa-ti-gar",
-      "audio": "",
-      "means": ["Aleijar, txobolar, talhar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Fatigado",
       "syllables": "fa-ti-ga-do",
       "audio": "",
       "means": ["Talhado, fodido, alguém que lhe bateram", "Cansado"],
       "author": "Freddy Danilo",
       "part-of-speech": ""
-    },
-    {
-      "word": "Pipocar",
-      "syllables": "pi-po-car",
-      "audio": "",
-      "means": ["Fazer sucesso, ir muito bem"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Bizante",
@@ -3226,14 +2787,6 @@
       ],
       "author": "Freddy Danilo",
       "part-of-speech": ""
-    },
-    {
-      "word": "Boicotar",
-      "syllables": "boi-co-tar",
-      "audio": "",
-      "means": ["Reirar, falar mal de algo, invejar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Tapado",
@@ -3308,44 +2861,12 @@
       "part-of-speech": ""
     },
     {
-      "word": "Panicar",
-      "syllables": "pa-ni-car",
-      "audio": "",
-      "means": ["Lutar, fazer confusão"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Pânico",
       "syllables": "pâ-ni-co",
       "audio": "",
       "means": ["Luta, confusão, problema"],
       "author": "Freddy Danilo",
       "part-of-speech": ""
-    },
-    {
-      "word": "Disflizar",
-      "syllables": "dis-fli-zar",
-      "audio": "",
-      "means": ["Desfrisar, fazer pemanente no cabelo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Facar",
-      "syllables": "fa-car",
-      "audio": "",
-      "means": ["Roubar, assaltar, tramancar, bizar", "Burlar, dar golpe"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Ferrar",
-      "syllables": "fer-rar",
-      "audio": "",
-      "means": ["Dormir, campar", "Servir pouca comida para alguém"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Vida de grupo",
@@ -3386,14 +2907,6 @@
       "means": ["Bairro Morro Bento"],
       "author": "Freddy Danilo",
       "part-of-speech": ""
-    },
-    {
-      "word": "Soltar",
-      "syllables": "sol-tar",
-      "audio": "",
-      "means": ["Sair da cadeia/prisão"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Soltura",
@@ -3468,14 +2981,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Diogar",
-      "syllables": "di-o-gar",
-      "audio": "",
-      "means": ["Vomitar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Tala",
       "syllables": "ta-la",
       "audio": "",
@@ -3515,14 +3020,6 @@
       "means": ["Bairro Cazenga"],
       "author": "Freddy Danilo",
       "part-of-speech": ""
-    },
-    {
-      "word": "Banhar",
-      "syllables": "ba-nhar",
-      "audio": "",
-      "means": ["Tomar banho"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Garantia",
@@ -3614,14 +3111,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Biznar",
-      "syllables": "biz-nar",
-      "audio": "",
-      "means": ["Roubar, assaltar, tramancar, bizar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Funge",
       "syllables": "fun-ge",
       "audio": "",
@@ -3655,14 +3144,6 @@
       "means": ["Tens certeza?"],
       "author": "Freddy Danilo",
       "part-of-speech": ""
-    },
-    {
-      "word": "Cossar",
-      "syllables": "cos-sar",
-      "audio": "",
-      "means": ["Fazer sucesso"],
-      "author": "Bonifácio Tchivole",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Milindroso",
@@ -3743,14 +3224,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Pregar",
-      "syllables": "pre-gar",
-      "audio": "",
-      "means": ["Evangelizar, falar da palavra de Deus"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Lonango",
       "syllables": "lo-nan-go",
       "audio": "",
@@ -3799,14 +3272,6 @@
       "means": ["Passageiro"],
       "author": "Freddy Danilo",
       "part-of-speech": ""
-    },
-    {
-      "word": "Rapar",
-      "syllables": "ra-par",
-      "audio": "",
-      "means": ["Cortar cabelo/pelos", "Cantar", "Fazer freestyle"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Desenho",
@@ -3945,14 +3410,6 @@
       "means": ["Quarto, tucha, palé"],
       "author": "Freddy Danilo",
       "part-of-speech": ""
-    },
-    {
-      "word": "Abutar",
-      "syllables": "a-bu-tar",
-      "audio": "abutar.mp3",
-      "means": ["Andar a pé, matotinar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Makumba",
@@ -4191,14 +3648,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Torrar",
-      "syllables": "tor-rar",
-      "audio": "torrar.mp3",
-      "means": ["Beber álcool, gelar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Comekiê",
       "syllables": "co-me-kiê",
       "audio": "comekiê.mp3",
@@ -4232,14 +3681,6 @@
       "means": ["Espacate"],
       "author": "Freddy Danilo",
       "part-of-speech": ""
-    },
-    {
-      "word": "Bakobar",
-      "syllables": "ba-ko-bar",
-      "audio": "bakobar.mp3",
-      "means": ["Preparar a liamba para pôr no cobele"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Tamujuntos",
@@ -4366,14 +3807,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Fotar",
-      "syllables": "fo-tar",
-      "audio": "fotar.mp3",
-      "means": ["Tirar foto, fotografar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Swag",
       "syllables": "swag",
       "audio": "swag.mp3",
@@ -4434,14 +3867,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Birutar",
-      "syllables": "bi-ru-tar",
-      "audio": "birutar.mp3",
-      "means": ["Se chatear"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Mana madó",
       "syllables": "ma-na ma-dó",
       "audio": "mana-madó.mp3",
@@ -4460,30 +3885,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Rabuda",
-      "syllables": "ra-bu-da",
-      "audio": "rabuda.mp3",
-      "means": ["Mulher com bunda grande, gostosa, vitaminada"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "adjetivo"
-    },
-    {
-      "word": "Rabo",
-      "syllables": "ra-bo",
-      "audio": "rabo.mp3",
-      "means": ["Bunda, bumbum, nádegas"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "substantivo"
-    },
-    {
-      "word": "Desbuenenar",
-      "syllables": "des-bue-ne-nar",
-      "audio": "desbuenenar.mp3",
-      "means": ["Defecar, cagar, tirar o Ti Mingo da cadeia"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Tirar o ti Mingo da cadeia",
       "syllables": "ti-rar o ti min-go da ca-dei-a",
       "audio": "tirar-o-ti-mingo-da-cadeia.mp3",
@@ -4492,42 +3893,12 @@
       "part-of-speech": ""
     },
     {
-      "word": "Ti",
-      "syllables": "ti",
-      "audio": "ti.mp3",
-      "means": ["Tio, txu"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "substantivo"
-    },
-    {
-      "word": "Txu",
-      "syllables": "txu",
-      "audio": "txu.mp3",
-      "means": ["Tio, ti"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "substantivo"
-    },
-    {
       "word": "Domboló",
       "syllables": "dom-bo-ló",
       "audio": "domboló.mp3",
       "means": ["Toque de dança no estilo kuduro"],
       "author": "Freddy Danilo",
       "part-of-speech": ""
-    },
-    {
-      "word": "Bukar",
-      "syllables": "bu-kar",
-      "audio": "bukar.mp3",
-      "means": ["Estudar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Meu primo foi bukar na Romênia.",
-          "withoutKey": "Meu primo foi estudar na Romênia."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Ladjum",
@@ -4698,20 +4069,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Ngutar",
-      "syllables": "ngu-tar",
-      "audio": "ngutar.mp3",
-      "means": ["Cheirar mal"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Isto está a ngutar, abre a janela!",
-          "withoutKey": "Isto está a cheirar mal, abre a janela!"
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Balo",
       "syllables": "ba-lo",
       "audio": "balo.mp3",
@@ -4832,20 +4189,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Aprumar",
-      "syllables": "a-pru-mar",
-      "audio": "aprumar.mp3",
-      "means": ["Vestir bem"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Ele aprumou-se para a festa.",
-          "withoutKey": "Ele vestiu-se bem para a festa."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Quedzé",
       "syllables": "que-dzé",
       "audio": "quedzé.mp3",
@@ -4942,20 +4285,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Catanar",
-      "syllables": "ca-ta-nar",
-      "audio": "catanar.mp3",
-      "means": ["Diminuir a idade", "Falhar um chute na bola"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele tentou catanar a idade para entrar na academia de futebol.",
-          "withoutKey": "Ele tentou diminuir a idade para entrar na academia de futebol."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Kixikila",
@@ -5086,14 +4415,6 @@
       "means": ["Polícia", "Invesojo, odiador, que não presta, falso"],
       "author": "Rubem Manuel",
       "part-of-speech": ""
-    },
-    {
-      "word": "Xinguilar",
-      "syllables": "xin-gui-lar",
-      "audio": "xinguilar.mp3",
-      "means": ["Entrar em transe", "Ser atingido pelos espíritos"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
     },
     {
       "word": "Xinha",
@@ -5247,34 +4568,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Bifar",
-      "syllables": "bi-far",
-      "audio": "bifar.mp3",
-      "means": ["Abusar", "Disstrack"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O 12 Furos bifou todo o monopólio.",
-          "withoutKey": "O 12 Furos mandou uma disstrack para todo o monopólio."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Bondar",
-      "syllables": "bon-dar",
-      "audio": "bondar.mp3",
-      "means": ["Matar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele bondou o inimigo.",
-          "withoutKey": "Ele matou o inimigo."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Buluzento",
       "syllables": "bu-lu-zen-to",
       "audio": "buluzento.mp3",
@@ -5301,20 +4594,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Balar",
-      "syllables": "ba-lar",
-      "audio": "balar.mp3",
-      "means": ["Lutar"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Eles foram balar na rua.",
-          "withoutKey": "Eles foram lutar na rua."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Bluetooth",
@@ -5359,49 +4638,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Draivar",
-      "syllables": "drai-var",
-      "audio": "draivar.mp3",
-      "means": ["Conduzir"],
-      "author": "Freddy Danilo",
-      "description": "Tem origem do verbo em inglês 'To drive'",
-      "examples": [
-        {
-          "withKey": "Ele aprendeu a draivar com o pai dele.",
-          "withoutKey": "Ele aprendeu a dirigir com o pai dele."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Guiar",
-      "syllables": "gui-ar",
-      "audio": "guiar.mp3",
-      "means": ["Andar de bicicleta"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele foi guiar no parque.",
-          "withoutKey": "Ele foi andar de bicicleta no parque."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Salaboatar",
-      "syllables": "sa-la-bo-a-tar",
-      "audio": "salaboatar.mp3",
-      "means": ["Falar à toa", "Falar muito"],
-      "author": "Freddy Danilo, Delfina Silva",
-      "examples": [
-        {
-          "withKey": "Ele só sabe salaboatar.",
-          "withoutKey": "Ele só sabe falar à toa."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Babi",
       "syllables": "ba-bi",
       "audio": "babi.mp3",
@@ -5429,34 +4665,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Kubar",
-      "syllables": "ku-bar",
-      "audio": "kubar.mp3",
-      "means": ["Morrer, dar o caldo, entregar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O meu tio kubou ontem.",
-          "withoutKey": "O meu tio faleceu ontem."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Entregar",
-      "syllables": "en-tre-gar",
-      "audio": "entregar.mp3",
-      "means": ["Morrer, dar o caldo, kubar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele entregou depois de uma longa doença.",
-          "withoutKey": "Ele faleceu depois de uma longa doença."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Dar o caldo",
@@ -5541,20 +4749,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Jibar",
-      "syllables": "ji-bar",
-      "audio": "jibar.mp3",
-      "means": ["Dar com força"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele jibou a porta e quebrou.",
-          "withoutKey": "Ele bateu com força na porta e quebrou."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Neré",
@@ -5747,34 +4941,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "cagar",
-      "syllables": "ca-gar",
-      "audio": "cagar.mp3",
-      "means": ["Defecar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele foi cagar e demorou muito.",
-          "withoutKey": "Ele foi ao banheiro e demorou muito."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Bumbar",
-      "syllables": "bum-bar",
-      "audio": "bumbar.mp3",
-      "means": ["Trabalhar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele bumbou o dia todo.",
-          "withoutKey": "Ele trabalhou o dia todo."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Dibinguilé",
       "syllables": "di-bin-gui-lé",
       "audio": "dibinguilé.mp3",
@@ -5890,20 +5056,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Rabar",
-      "syllables": "ra-bar",
-      "audio": "rabar.mp3",
-      "means": ["Ralhar", "Reclamar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Minha começou a rabar o emu irmão porque ele não alvou a louça.",
-          "withoutKey": "Minha começou a ralhar o emu irmão porque ele não alvou a louça."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Mbaia",
       "syllables": "mba-i-a",
       "audio": "mbaia.mp3",
@@ -5920,20 +5072,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Mayar",
-      "syllables": "ma-yar",
-      "audio": "mayar.mp3",
-      "means": ["Vacilar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele mayou na hora de falar com ela.",
-          "withoutKey": "Ele vacilou na hora de falar com ela."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Dê braço",
@@ -6204,48 +5342,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Espumar",
-      "syllables": "es-pu-mar",
-      "audio": "espumar.mp3",
-      "means": ["Terminar a relação"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele decidiu espumar com a namorada depois da discussão.",
-          "withoutKey": "Ele decidiu terminar a relação com a namorada depois da discussão."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Mafiar",
-      "syllables": "ma-fi-ar",
-      "audio": "mafiar.mp3",
-      "means": ["Artilhar/decorar a moto", "Falsificar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele passou o dia a mafiar a moto para o evento.",
-          "withoutKey": "Ele passou o dia a decorar a moto para o evento."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Artilhar",
-      "syllables": "ar-ti-lhar",
-      "audio": "artilhar.mp3",
-      "means": ["Decorar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ela adora artilhar a casa para as festas de família.",
-          "withoutKey": "Ela adora decorar a casa para as festas de família."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Cartar água",
       "syllables": "car-tar á-gua",
       "audio": "cartar-água.mp3",
@@ -6290,20 +5386,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Descomprimir",
-      "syllables": "des-com-pri-mir",
-      "audio": "descomprimir.mp3",
-      "means": ["Vestir bem"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele foi descomprimir para a festa.",
-          "withoutKey": "Ele foi vestir bem para a festa."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Taxinho",
       "syllables": "ta-xi-nho",
       "audio": "taxinho.mp3",
@@ -6346,24 +5428,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Bokuar",
-      "syllables": "bo-kuar",
-      "audio": "bokuar.mp3",
-      "means": ["Apanhar", "Bater"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "A polícia ontem bokuou o Marcelo.",
-          "withoutKey": "A polícia ontem apanhou o Marcelo."
-        },
-        {
-          "withKey": "Minha mãe me bokuou bem mal.",
-          "withoutKey": "Minha mãe me bateu muito."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Atrapick",
       "syllables": "a-tra-pi-ck",
       "audio": "atrapick.mp3",
@@ -6378,34 +5442,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Banzelar",
-      "syllables": "ban-ze-lar",
-      "audio": "banzelar.mp3",
-      "means": ["Parar", "Ficar Calmo", "Relaxar", "Curtir"],
-      "author": "Realdino Francisco",
-      "examples": [
-        {
-          "withKey": "Estás muito alterado wy, banzela ainda um pouco.",
-          "withoutKey": "Estás muito alterado wy, fica um pouco calmo."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Mamelar",
-      "syllables": "ma-me-lar",
-      "audio": "mamelar.mp3",
-      "means": ["Pausar", "Ficar calmo"],
-      "author": "Realdino Francisco",
-      "examples": [
-        {
-          "withKey": "Estás muito nervoso, mamela.",
-          "withoutKey": "Estás muito nervoso, fica calmo"
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Pilha",
       "syllables": "pi-lha",
       "audio": "pilha.mp3",
@@ -6418,20 +5454,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Gamar",
-      "syllables": "ga-mar",
-      "audio": "gamar.mp3",
-      "means": ["Roubar, assaltar, tramancar"],
-      "author": "Realdino Francisco, Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "O Marcelo gosta muito de gamar lojas grandes.",
-          "withoutKey": "O Marcelo gosta muito de assaltar lojas grandes."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Cossado",
@@ -6462,20 +5484,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Catar",
-      "syllables": "ca-tar",
-      "audio": "catar.mp3",
-      "means": ["Remover piolho"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ela passou a tarde a catar piolho da irmã.",
-          "withoutKey": "Ela passou a tarde a remover piolho da irmã."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Mbiembiembié",
       "syllables": "mbie-mbie-mbié",
       "audio": "mbiembiembié.mp3",
@@ -6502,20 +5510,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "pelar",
-      "syllables": "pe-lar",
-      "audio": "pelar.mp3",
-      "means": ["Jogar futebol", "jogar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ontem pelamos contra a equipa do Gibelé.",
-          "withoutKey": "Ontem jogamos contra a equipa do Gibelé."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Tropa",
@@ -6552,31 +5546,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Esculachar",
-      "syllables": "es-cu-la-char",
-      "audio": "esculachar.mp3",
-      "means": [
-        "Meter uma outra pessoa numa posição inferior",
-        "Denegrir",
-        "Rebaixar",
-        "Tirar pontos",
-        "Faltar respeito",
-        "Ralhar"
-      ],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "A tua mãe ainda te esculacha assim.",
-          "withoutKey": "A tua mãe ainda te ralha assim."
-        },
-        {
-          "withKey": "Aquela dama me esculhachou muito.",
-          "withoutKey": "Aquela dama me rebaixou muito."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Tucha",
@@ -6697,20 +5666,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Entalar",
-      "syllables": "en-ta-lar",
-      "audio": "entalar.mp3",
-      "means": ["Engravidar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Durante a véspera de ano novo muitas mulheres são entaladas.",
-          "withoutKey": "Durante a vépsera de ano novo muitas mulheres são engravidadas."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Kafriki",
@@ -7014,20 +5969,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Bajular",
-      "syllables": "ba-ju-lar",
-      "audio": "bajular.mp3",
-      "means": ["Mentir, entrar na mente"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Bajular não é algo bom.",
-          "withoutKey": "Mentir não é algo bom."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Bajulação",
       "syllables": "ba-ju-la-ção",
       "audio": "balulação.mp3",
@@ -7138,20 +6079,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Talhar",
-      "syllables": "ta-lhar",
-      "audio": "talhar.mp3",
-      "means": ["Ferir/aleijar alguém"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Me talhei ao preparar o frango.",
-          "withoutKey": "Me cortei ao preparar o frango."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Talha",
@@ -7297,34 +6224,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "kukinar",
-      "syllables": "ku-ki-nar",
-      "audio": "kukinar.mp3",
-      "means": ["dançar"],
-      "author": "Realdino Francisco",
-      "examples": [
-        {
-          "withKey": "Desde os meus 11 anos de idade que kukino fixe.",
-          "withoutKey": "Desde os meus 11 anos de idade que danço muito bem."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "kinar",
-      "syllables": "ki-nar",
-      "audio": "kinar.mp3",
-      "means": ["Comer, pitar, papar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Todas as manhãs eu kino chandula.",
-          "withoutKey": "Todas as manhãs eu como chandula."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "kino",
@@ -7517,20 +6416,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Bobolar",
-      "syllables": "bo-bo-lar",
-      "audio": "bobolar.mp3",
-      "means": ["Comer, kinar, pesar, pitar"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Minha namorada apenas gosta de bobolar no Belas Shopping.",
-          "withoutKey": "Minha namorada apenas gosta de comer no Belas Shopping."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Bandeco",
@@ -7731,20 +6616,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Cabular",
-      "syllables": "ca-bu-lar",
-      "audio": "cabular.mp3",
-      "means": ["Copiar, fazer cola na prova"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele foi apanhado a cabular na prova.",
-          "withoutKey": "Ele foi apanhado a copiar na prova."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Lembido",
       "syllables": "lem-bi-do",
       "audio": "lembido.mp3",
@@ -7771,20 +6642,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Xuxar",
-      "syllables": "xu-xar",
-      "audio": "xuxar.mp3",
-      "means": ["Excluir alguém"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Eles me xuxaram do grupo sem avisar.",
-          "withoutKey": "Eles me excluíram do grupo sem avisar."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Muxima",
@@ -7843,38 +6700,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Chumbar",
-      "syllables": "chum-bar",
-      "audio": "chumbar.mp3",
-      "means": ["Reprovar", "Soldar", "Tratar cáries"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele chumbou na prova de matemática.",
-          "withoutKey": "Ele reprovou na prova de matemática."
-        },
-        {
-          "withKey": "Fui ao dentista para chumbar os meus dentes.",
-          "withoutKey": "Fui ao dentista para tratar das minhas cáries."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Manguitar",
-      "syllables": "man-gui-tar",
-      "audio": "manguitar.mp3",
-      "means": ["Malhar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Hoje vou manguitar na academia.",
-          "withoutKey": "Hoje vou malhar na academia."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Manguito",
       "syllables": "man-gui-to",
       "audio": "manguito.mp3",
@@ -7917,20 +6742,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Pesar",
-      "syllables": "pe-sar",
-      "audio": "pesar.mp3",
-      "means": ["Comer, kinar, pitar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Vamos pesar um pouco de pão antes do treino.",
-          "withoutKey": "Vamos comer um pouco de pão antes do treino."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Chumbo",
       "syllables": "chum-bo",
       "audio": "chumbo.mp3",
@@ -7957,20 +6768,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Bagar",
-      "syllables": "ba-gar",
-      "audio": "bagar.mp3",
-      "means": ["Colocar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele foi bagar os livros na estante.",
-          "withoutKey": "Ele foi colocar os livros na estante."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Bangão",
@@ -8015,20 +6812,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Amarelar",
-      "syllables": "a-ma-re-lar",
-      "audio": "amarelar.mp3",
-      "means": ["Vacilar", "Mayar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele amarelou na hora de falar a verdade.",
-          "withoutKey": "Ele vacilou na hora de falar a verdade."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Rede",
       "syllables": "re-de",
       "audio": "rede.mp3",
@@ -8041,48 +6824,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Descascar",
-      "syllables": "des-cas-car",
-      "audio": "descascar.mp3",
-      "means": ["Cascar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ela vai descascar as batatas para o jantar.",
-          "withoutKey": "Ela vai cascar as batatas para o jantar."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Desgastar",
-      "syllables": "des-gas-tar",
-      "audio": "desgastar.mp3",
-      "means": ["Gastar, lixar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "A chuva desgastou o muro ao longo dos anos.",
-          "withoutKey": "A chuva lixou o muro ao longo dos anos."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Descair",
-      "syllables": "des-ca-ir",
-      "audio": "descair.mp3",
-      "means": ["Descer"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Para chegar à praia, deves descair a Samba.",
-          "withoutKey": "Para chegar à praia, deves descer a Samba."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Pedido",
@@ -8127,20 +6868,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Sapar",
-      "syllables": "sa-par",
-      "audio": "sapar.mp3",
-      "means": ["Ir embora, ir"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ela decidiu sapar para não se envolver mais na discussão.",
-          "withoutKey": "Ela decidiu ir embora para não se envolver mais na discussão."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Nené",
       "syllables": "ne-né",
       "audio": "nené.mp3",
@@ -8167,20 +6894,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Calhar",
-      "syllables": "ca-lhar",
-      "audio": "calhar.mp3",
-      "means": ["Ao acaso"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Tudo pode calhar, não sabemos o que esperar.",
-          "withoutKey": "Tudo pode acontecer ao acaso, não sabemos o que esperar."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Cabrité",
@@ -8406,20 +7119,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Gelar",
-      "syllables": "ge-lar",
-      "audio": "gelar.mp3",
-      "means": ["Beber álcool, nhanhar, torrar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Eles foram gelar no bar ontem à noite.",
-          "withoutKey": "Eles foram beber no bar ontem à noite."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Divisão",
       "syllables": "di-vi-são",
       "audio": "divisão.mp3",
@@ -8562,20 +7261,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Mangonhar",
-      "syllables": "man-go-nhar",
-      "audio": "mangonhar.mp3",
-      "means": ["Preguiçoso"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele só sabe mangonhar o dia todo.",
-          "withoutKey": "Ele só sabe ser preguiçoso o dia todo."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Nabo",
       "syllables": "na-bo",
       "audio": "nabo.mp3",
@@ -8620,20 +7305,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Chular",
-      "syllables": "chu-lar",
-      "audio": "chular.mp3",
-      "means": ["Extorquir, tirar vantagem, partir o braço"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele sempre tenta chular os outros.",
-          "withoutKey": "Ele sempre tenta tirar vantagem dos outros."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Kitaba",
@@ -8866,20 +7537,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Aldrabar",
-      "syllables": "al-dra-bar",
-      "audio": "aldrabar.mp3",
-      "means": ["Enganar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele tentou aldrabar o amigo.",
-          "withoutKey": "Ele tentou enganar o amigo."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Bombó molhou",
       "syllables": "bom-bó mo-lhou",
       "audio": "bombó-molhou.mp3",
@@ -8892,20 +7549,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Bafocar",
-      "syllables": "ba-fo-car",
-      "audio": "bofocar.mp3",
-      "means": ["Esmagar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele bafocou a lata com o pé.",
-          "withoutKey": "Ele esmagou a lata com o pé."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Bluza",
@@ -8935,20 +7578,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Cutar",
-      "syllables": "cu-tar",
-      "audio": "cutar.mp3",
-      "means": ["T-shirt que ficou justa"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "A camisa me cutou.",
-          "withoutKey": "A camisa me ficou justa."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Mbila",
@@ -8993,20 +7622,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Pitiscar",
-      "syllables": "pi-tis-car",
-      "audio": "pitiscar.mp3",
-      "means": ["Comer pouco", "Provar uma comida"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Pitisquei um pouco de franguité.",
-          "withoutKey": "Comi um pouco de grelhado de frango."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Kanibal",
       "syllables": "ka-ni-bal",
       "audio": "kanibal.mp3",
@@ -9019,20 +7634,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Xaxar",
-      "syllables": "xa-xar",
-      "audio": "xaxar.mp3",
-      "means": ["Conquistar, paquerar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele ficou a xaxar a miúda.",
-          "withoutKey": "Ele ficou paquerando a miúda."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Xaxo",
@@ -9082,20 +7683,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Vuzar",
-      "syllables": "vu-zar",
-      "audio": "vuzar.mp3",
-      "means": ["Fazer às pressas"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele vuzou o trabalho para sair mais cedo.",
-          "withoutKey": "Ele fez o trabalho às pressas para sair mais cedo."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Turrum",
       "syllables": "tur-rum",
       "audio": "turrum.mp3",
@@ -9124,20 +7711,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Zombar",
-      "syllables": "zom-bar",
-      "audio": "zombar.mp3",
-      "means": ["Abusar, brincar com a cara de alguém"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele ficou a zombar do amigo.",
-          "withoutKey": "Ele ficou brincando com a cara do amigo."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Truta",
       "syllables": "tru-ta",
       "audio": "truta.mp3",
@@ -9164,34 +7737,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Tramancar",
-      "syllables": "tra-man-car",
-      "audio": "tramancar.mp3",
-      "means": ["Assaltar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele foi pego tramancando na loja.",
-          "withoutKey": "Ele foi pego assaltando na loja."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Totolar",
-      "syllables": "to-to-lar",
-      "audio": "totolar.mp3",
-      "means": ["Ficar com o dedo preso na dobradiça da porta"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele totolou o dedo na porta.",
-          "withoutKey": "Ele ficou com o dedo preso na dobradiça da porta."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "De ketchup",
@@ -9321,39 +7866,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Congelar",
-      "syllables": "con-ge-lar",
-      "audio": "congelar.mp3",
-      "means": [
-        "Debandar",
-        "Ficar debandado",
-        "Ficar sem fazer nada",
-        "Ficar com medo"
-      ],
-      "author": "Josué da Silva",
-      "examples": [
-        {
-          "withKey": "Ele congelou quando viu a polícia.",
-          "withoutKey": "Ele ficou com medo quando viu a polícia."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Embarrar",
-      "syllables": "em-bar-rar",
-      "audio": "embarrar.mp3",
-      "means": ["Guardar só para si"],
-      "author": "Josué da Silva",
-      "examples": [
-        {
-          "withKey": "Ele embarrou todo o dinheiro e não dividiu com ninguém.",
-          "withoutKey": "Ele guardou todo o dinheiro só para si e não dividiu com ninguém."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Tábua",
       "syllables": "tá-bua",
       "audio": "tábua.mp3",
@@ -9384,20 +7896,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Popolar",
-      "syllables": "po-po-lar",
-      "audio": "popolar.mp3",
-      "means": ["Bater alguém"],
-      "author": "Josué da Silva",
-      "examples": [
-        {
-          "withKey": "Ele popolou o amigo depois da discussão.",
-          "withoutKey": "Ele bateu no amigo depois da discussão."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Pagante",
@@ -9485,20 +7983,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Bumbar poster",
-      "syllables": "bum-bar pos-ter",
-      "audio": "bumbar-poster.mp3",
-      "means": ["Assaltar", "Burlar, dar golpe"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Eles foram bumbar poster no centro da cidade.",
-          "withoutKey": "Eles foram assaltar no centro da cidade."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Quadradinho",
@@ -9617,20 +8101,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Dar",
-      "syllables": "dar",
-      "audio": "dar.mp3",
-      "means": ["Bazar, ir"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele deu antes da festa acabar.",
-          "withoutKey": "Ele foi embora antes da festa acabar."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Mekako",
       "syllables": "me-ka-ko",
       "audio": "mekako.mp3",
@@ -9703,20 +8173,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Teketar",
-      "syllables": "te-ke-tar",
-      "audio": "teketar.mp3",
-      "means": ["Tremer"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele começou a teketar de frio.",
-          "withoutKey": "Ele começou a tremer de frio."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Medinho",
       "syllables": "me-di-nho",
       "audio": "medinho.mp3",
@@ -9759,20 +8215,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Rochar",
-      "syllables": "ro-char",
-      "audio": "rochar.mp3",
-      "means": ["Falhar, decepcionar, não atingir os objetivos"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele rochou no último show dele.",
-          "withoutKey": "Ele falhou no último show dele."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Raço",
       "syllables": "ra-ço",
       "audio": "raço.mp3",
@@ -9801,20 +8243,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Pitar",
-      "syllables": "pi-tar",
-      "audio": "pitar.mp3",
-      "means": ["Comer, kinar, papar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele foi pitar no restaurante da Mamá Bená.",
-          "withoutKey": "Ele foi comer no restaurante da Mamá Bená."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Fion",
       "syllables": "fi-on",
       "audio": "fion.mp3",
@@ -9829,35 +8257,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Patar",
-      "syllables": "pa-tar",
-      "audio": "patar.mp3",
-      "means": ["Entrar num evento sem autorização"],
-      "author": "Freddy Danilo",
-      "description": "Em geral acontece em festas.",
-      "examples": [
-        {
-          "withKey": "Ele tentou patar na festa, mas foi barrado.",
-          "withoutKey": "Ele tentou entrar na festa sem autorização, mas foi barrado."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Paiar",
-      "syllables": "pai-ar",
-      "audio": "paiar.mp3",
-      "means": ["Vender"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele foi paiar os produtos na praça.",
-          "withoutKey": "Ele foi vender os produtos na praça."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Nguirra",
       "syllables": "nguir-ra",
       "audio": "nhuirra.mp3",
@@ -9870,20 +8269,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Nhanhar",
-      "syllables": "nha-nhar",
-      "audio": "nhanhar.mp3",
-      "means": ["Beber álcool, gelar, torrar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele foi nhanhar com os amigos.",
-          "withoutKey": "Ele foi beber álcool com os amigos."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Nhanhado",
@@ -10044,6 +8429,1621 @@
       "author": "Freddy Danilo",
       "description": "Termo muito usado no jogo [Não te irrites]",
       "part-of-speech": ""
+    },
+    {
+      "word": "Samerda",
+      "syllables": "sa-mer-da",
+      "audio": "",
+      "means": ["Porcaria", "Merda", "Lixo"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "substantivo feminino"
+    },
+    {
+      "word": "Smirrar",
+      "syllables": "smir-rar",
+      "audio": "",
+      "means": ["Ejacular"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Gozeta",
+      "syllables": "go-ze-ta",
+      "audio": "",
+      "means": ["Secreção vaginal após o orgasmo"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "substantivo feminino"
+    },
+    {
+      "word": "Rata",
+      "syllables": "ra-ta",
+      "audio": "",
+      "means": ["Vagina, buceta, xobota, xuxuta, cona, matako, choco"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "substantivo feminino"
+    },
+    {
+      "word": "kinhunga",
+      "syllables": "ki-nhun-ga",
+      "audio": "",
+      "means": ["Pénis com prepúcio"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "substantivo feminino"
+    },
+    {
+      "word": "vampira",
+      "syllables": "vam-pi-ra",
+      "audio": "",
+      "means": ["Prostituta, puta"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "substantivo feminino"
+    },
+    {
+      "word": "Abater",
+      "syllables": "a-ba-ter",
+      "audio": "",
+      "means": [
+        "Fazer sexo, foder, cunar, perar, tirar água do joelho",
+        "Comer, kinar"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Papar",
+      "syllables": "pa-par",
+      "audio": "",
+      "means": [
+        "Fazer sexo, foder, cunar, perar, tirar água do joelho",
+        "Comer, kinar, pitar"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Cunar",
+      "syllables": "cu-nar",
+      "audio": "",
+      "means": ["Fazer sexo, foder, abater, perar, tirar água do joelho"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Remar",
+      "syllables": "re-mar",
+      "audio": "remar.mp3",
+      "means": ["Movimento feito no sexo"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ontem remei muito a minha dama.",
+          "withoutKey": "Ontem fiz muito sexo com a minha dama."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "aputarar",
+      "syllables": "a-pu-ta-rar",
+      "audio": "aputarar.mp3",
+      "means": ["Se divertir", "Festejar"],
+      "isSensitive": true,
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ontem me aputarei muito na festa do Bonifácio.",
+          "withoutKey": "Ontem me diverti muito na festa do Bonifácio."
+        }
+      ],
+      "description": "Verbo usado geralmente pela população mais jovem.",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Perar",
+      "syllables": "pe-rar",
+      "audio": "perar.mp3",
+      "means": ["Fazer sexo, foder, cunar"],
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "A Halona Vog pera muito bem.",
+          "withoutKey": "A Halona Vog faz sexo muito bem."
+        }
+      ],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Ngombelar",
+      "syllables": "ngo-mbe-lar",
+      "audio": "ngombelar.mp3",
+      "means": ["Violar, estuprar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Não ande de madrugada para não correr o risco de ser ngombelada.",
+          "withoutKey": "Não ande de madrugada para não correr o risco de ser estuprada."
+        }
+      ],
+      "isSensitive": true,
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Arrebentar",
+      "syllables": "ar-re-ben-tar",
+      "audio": "arrebentar.mp3",
+      "means": [
+        "Rebentar",
+        "Estragar",
+        "Fazer sexo",
+        "Foder",
+        "Abater",
+        "Perar",
+        "Tirar água do joelho",
+        "Cunar"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele arrebentou o carro sem querer.",
+          "withoutKey": "Ele estragou o carro sem querer."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Jolar",
+      "syllables": "jo-lar",
+      "isSensitive": true,
+      "audio": "jolar.mp3",
+      "means": [
+        "Atirar com elástico",
+        "Fazer sexo, foder, abater, perar, tirar água do joelho",
+        "Bater"
+      ],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Jolei com elástico nas costas do meu primo.",
+          "withoutKey": "Atirei com elástico nas costas do meu primo."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Fununar",
+      "syllables": "fu-nu-nar",
+      "audio": "fununar.mp3",
+      "means": ["Brincar com o prepúcio"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele ficou a fununar enquanto esperava a dama entrar.",
+          "withoutKey": "Ele ficou a brincar com o prepúcio enquanto esperava a dama entrar."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Matotinar",
+      "syllables": "ma-to-ti-nar",
+      "audio": "",
+      "means": ["Andar a pé, abutar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Bubutar",
+      "syllables": "bu-bu-tar",
+      "audio": "",
+      "means": ["Bater alguém", "Inflamar alguém"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Pacular",
+      "syllables": "pa-cu-lar",
+      "audio": "",
+      "means": ["Clarear a pele"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Desenrascar",
+      "syllables": "de-sen-ras-car",
+      "audio": "",
+      "means": ["Resolver uma situação difícil"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Desmontar",
+      "syllables": "des-mon-tar",
+      "audio": "",
+      "means": ["Roubar, assaltar, tramancar, bizar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Tapar",
+      "syllables": "ta-par",
+      "audio": "",
+      "means": ["Esconder", "Disfarçar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Faz-me rir",
+      "syllables": "faz-me rir",
+      "audio": "",
+      "means": ["Dinheiro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Vambazar",
+      "syllables": "vam-ba-zar",
+      "audio": "",
+      "means": ["Ir embora, ir"],
+      "author": "Realdino Francisco",
+      "description": "De origem da palavra Bazar",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Babular",
+      "syllables": "ba-bu-lar",
+      "audio": "",
+      "means": ["Fugir", "Escapar"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Xcalar",
+      "syllables": "xca-lar",
+      "audio": "",
+      "means": ["Escamar peixe"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Boyar",
+      "syllables": "bo-yar",
+      "audio": "",
+      "means": ["Flutuar na água", "Não servir"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Ralar",
+      "syllables": "ra-lar",
+      "audio": "",
+      "means": ["Ir embora, ir", "Fugir, espacar, sabalar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Bufar",
+      "syllables": "bu-far",
+      "audio": "",
+      "means": ["Lançar gases, peidar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Bazar",
+      "syllables": "ba-zar",
+      "audio": "",
+      "means": ["Ir embora, ir"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Sabalar",
+      "syllables": "sa-ba-lar",
+      "audio": "",
+      "means": ["Ir", "Ir embora", "Dançar", "Roubar, pinar, bizar"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Pausar",
+      "syllables": "pau-sar",
+      "audio": "",
+      "means": ["Mamelar", "Ficar calmo", "Relaxar", "Banzelar"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Scarrar",
+      "syllables": "scar-rar",
+      "audio": "",
+      "means": ["Fumar, mafar"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Mafar",
+      "syllables": "ma-far",
+      "audio": "",
+      "means": ["Fumar, scarrar"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Tchimpar",
+      "syllables": "tchim-par",
+      "audio": "",
+      "means": ["Fumar, scarrar, mafar"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Pilhar",
+      "syllables": "pi-lhar",
+      "audio": "",
+      "means": ["Ajudar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Pinar",
+      "syllables": "pi-nar",
+      "audio": "",
+      "means": ["Roubar, assaltar, tramancar", "Saltar na piscina"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Disparatar",
+      "syllables": "dis-pa-ra-tar",
+      "audio": "",
+      "means": ["Ofender"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Campar",
+      "syllables": "cam-par",
+      "audio": "",
+      "means": ["Dormir"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Quadrar",
+      "syllables": "qua-drar",
+      "audio": "",
+      "means": ["Morrer"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Bizar",
+      "syllables": "bi-zar",
+      "audio": "",
+      "means": ["Roubar, assaltar, tramancar", "Dar com força"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Fofar",
+      "syllables": "fo-far",
+      "audio": "",
+      "means": ["Faltar respeito"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Txobolar",
+      "syllables": "txo-bo-lar",
+      "audio": "",
+      "means": ["Aleijar, fatigar", "Cair"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Fatigar",
+      "syllables": "fa-ti-gar",
+      "audio": "",
+      "means": ["Aleijar, txobolar, talhar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Pipocar",
+      "syllables": "pi-po-car",
+      "audio": "",
+      "means": ["Fazer sucesso, ir muito bem"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Boicotar",
+      "syllables": "boi-co-tar",
+      "audio": "",
+      "means": ["Reirar, falar mal de algo, invejar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Panicar",
+      "syllables": "pa-ni-car",
+      "audio": "",
+      "means": ["Lutar, fazer confusão"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Disflizar",
+      "syllables": "dis-fli-zar",
+      "audio": "",
+      "means": ["Desfrisar, fazer pemanente no cabelo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Facar",
+      "syllables": "fa-car",
+      "audio": "",
+      "means": ["Roubar, assaltar, tramancar, bizar", "Burlar, dar golpe"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Ferrar",
+      "syllables": "fer-rar",
+      "audio": "",
+      "means": ["Dormir, campar", "Servir pouca comida para alguém"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Soltar",
+      "syllables": "sol-tar",
+      "audio": "",
+      "means": ["Sair da cadeia/prisão"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Diogar",
+      "syllables": "di-o-gar",
+      "audio": "",
+      "means": ["Vomitar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Banhar",
+      "syllables": "ba-nhar",
+      "audio": "",
+      "means": ["Tomar banho"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Biznar",
+      "syllables": "biz-nar",
+      "audio": "",
+      "means": ["Roubar, assaltar, tramancar, bizar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Cossar",
+      "syllables": "cos-sar",
+      "audio": "",
+      "means": ["Fazer sucesso"],
+      "author": "Bonifácio Tchivole",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Pregar",
+      "syllables": "pre-gar",
+      "audio": "",
+      "means": ["Evangelizar, falar da palavra de Deus"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Rapar",
+      "syllables": "ra-par",
+      "audio": "",
+      "means": ["Cortar cabelo/pelos", "Cantar", "Fazer freestyle"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Abutar",
+      "syllables": "a-bu-tar",
+      "audio": "abutar.mp3",
+      "means": ["Andar a pé, matotinar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Torrar",
+      "syllables": "tor-rar",
+      "audio": "torrar.mp3",
+      "means": ["Beber álcool, gelar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Bakobar",
+      "syllables": "ba-ko-bar",
+      "audio": "bakobar.mp3",
+      "means": ["Preparar a liamba para pôr no cobele"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Fotar",
+      "syllables": "fo-tar",
+      "audio": "fotar.mp3",
+      "means": ["Tirar foto, fotografar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Birutar",
+      "syllables": "bi-ru-tar",
+      "audio": "birutar.mp3",
+      "means": ["Se chatear"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Rabuda",
+      "syllables": "ra-bu-da",
+      "audio": "rabuda.mp3",
+      "means": ["Mulher com bunda grande, gostosa, vitaminada"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "adjetivo"
+    },
+    {
+      "word": "Rabo",
+      "syllables": "ra-bo",
+      "audio": "rabo.mp3",
+      "means": ["Bunda, bumbum, nádegas"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "substantivo"
+    },
+    {
+      "word": "Desbuenenar",
+      "syllables": "des-bue-ne-nar",
+      "audio": "desbuenenar.mp3",
+      "means": ["Defecar, cagar, tirar o Ti Mingo da cadeia"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Ti",
+      "syllables": "ti",
+      "audio": "ti.mp3",
+      "means": ["Tio, txu"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "substantivo"
+    },
+    {
+      "word": "Txu",
+      "syllables": "txu",
+      "audio": "txu.mp3",
+      "means": ["Tio, ti"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "substantivo"
+    },
+    {
+      "word": "Bukar",
+      "syllables": "bu-kar",
+      "audio": "bukar.mp3",
+      "means": ["Estudar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Meu primo foi bukar na Romênia.",
+          "withoutKey": "Meu primo foi estudar na Romênia."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Ngutar",
+      "syllables": "ngu-tar",
+      "audio": "ngutar.mp3",
+      "means": ["Cheirar mal"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Isto está a ngutar, abre a janela!",
+          "withoutKey": "Isto está a cheirar mal, abre a janela!"
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Aprumar",
+      "syllables": "a-pru-mar",
+      "audio": "aprumar.mp3",
+      "means": ["Vestir bem"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ele aprumou-se para a festa.",
+          "withoutKey": "Ele vestiu-se bem para a festa."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Catanar",
+      "syllables": "ca-ta-nar",
+      "audio": "catanar.mp3",
+      "means": ["Diminuir a idade", "Falhar um chute na bola"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele tentou catanar a idade para entrar na academia de futebol.",
+          "withoutKey": "Ele tentou diminuir a idade para entrar na academia de futebol."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Xinguilar",
+      "syllables": "xin-gui-lar",
+      "audio": "xinguilar.mp3",
+      "means": ["Entrar em transe", "Ser atingido pelos espíritos"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Bifar",
+      "syllables": "bi-far",
+      "audio": "bifar.mp3",
+      "means": ["Abusar", "Disstrack"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O 12 Furos bifou todo o monopólio.",
+          "withoutKey": "O 12 Furos mandou uma disstrack para todo o monopólio."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Bondar",
+      "syllables": "bon-dar",
+      "audio": "bondar.mp3",
+      "means": ["Matar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele bondou o inimigo.",
+          "withoutKey": "Ele matou o inimigo."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Balar",
+      "syllables": "ba-lar",
+      "audio": "balar.mp3",
+      "means": ["Lutar"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Eles foram balar na rua.",
+          "withoutKey": "Eles foram lutar na rua."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Draivar",
+      "syllables": "drai-var",
+      "audio": "draivar.mp3",
+      "means": ["Conduzir"],
+      "author": "Freddy Danilo",
+      "description": "Tem origem do verbo em inglês 'To drive'",
+      "examples": [
+        {
+          "withKey": "Ele aprendeu a draivar com o pai dele.",
+          "withoutKey": "Ele aprendeu a dirigir com o pai dele."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Guiar",
+      "syllables": "gui-ar",
+      "audio": "guiar.mp3",
+      "means": ["Andar de bicicleta"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi guiar no parque.",
+          "withoutKey": "Ele foi andar de bicicleta no parque."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Salaboatar",
+      "syllables": "sa-la-bo-a-tar",
+      "audio": "salaboatar.mp3",
+      "means": ["Falar à toa", "Falar muito"],
+      "author": "Freddy Danilo, Delfina Silva",
+      "examples": [
+        {
+          "withKey": "Ele só sabe salaboatar.",
+          "withoutKey": "Ele só sabe falar à toa."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Kubar",
+      "syllables": "ku-bar",
+      "audio": "kubar.mp3",
+      "means": ["Morrer, dar o caldo, entregar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O meu tio kubou ontem.",
+          "withoutKey": "O meu tio faleceu ontem."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Entregar",
+      "syllables": "en-tre-gar",
+      "audio": "entregar.mp3",
+      "means": ["Morrer, dar o caldo, kubar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele entregou depois de uma longa doença.",
+          "withoutKey": "Ele faleceu depois de uma longa doença."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Jibar",
+      "syllables": "ji-bar",
+      "audio": "jibar.mp3",
+      "means": ["Dar com força"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele jibou a porta e quebrou.",
+          "withoutKey": "Ele bateu com força na porta e quebrou."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "cagar",
+      "syllables": "ca-gar",
+      "audio": "cagar.mp3",
+      "means": ["Defecar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi cagar e demorou muito.",
+          "withoutKey": "Ele foi ao banheiro e demorou muito."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Bumbar",
+      "syllables": "bum-bar",
+      "audio": "bumbar.mp3",
+      "means": ["Trabalhar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele bumbou o dia todo.",
+          "withoutKey": "Ele trabalhou o dia todo."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Rabar",
+      "syllables": "ra-bar",
+      "audio": "rabar.mp3",
+      "means": ["Ralhar", "Reclamar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Minha começou a rabar o emu irmão porque ele não alvou a louça.",
+          "withoutKey": "Minha começou a ralhar o emu irmão porque ele não alvou a louça."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Mayar",
+      "syllables": "ma-yar",
+      "audio": "mayar.mp3",
+      "means": ["Vacilar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele mayou na hora de falar com ela.",
+          "withoutKey": "Ele vacilou na hora de falar com ela."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Espumar",
+      "syllables": "es-pu-mar",
+      "audio": "espumar.mp3",
+      "means": ["Terminar a relação"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele decidiu espumar com a namorada depois da discussão.",
+          "withoutKey": "Ele decidiu terminar a relação com a namorada depois da discussão."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Mafiar",
+      "syllables": "ma-fi-ar",
+      "audio": "mafiar.mp3",
+      "means": ["Artilhar/decorar a moto", "Falsificar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele passou o dia a mafiar a moto para o evento.",
+          "withoutKey": "Ele passou o dia a decorar a moto para o evento."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Artilhar",
+      "syllables": "ar-ti-lhar",
+      "audio": "artilhar.mp3",
+      "means": ["Decorar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ela adora artilhar a casa para as festas de família.",
+          "withoutKey": "Ela adora decorar a casa para as festas de família."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Descomprimir",
+      "syllables": "des-com-pri-mir",
+      "audio": "descomprimir.mp3",
+      "means": ["Vestir bem"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi descomprimir para a festa.",
+          "withoutKey": "Ele foi vestir bem para a festa."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Bokuar",
+      "syllables": "bo-kuar",
+      "audio": "bokuar.mp3",
+      "means": ["Apanhar", "Bater"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "A polícia ontem bokuou o Marcelo.",
+          "withoutKey": "A polícia ontem apanhou o Marcelo."
+        },
+        {
+          "withKey": "Minha mãe me bokuou bem mal.",
+          "withoutKey": "Minha mãe me bateu muito."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Banzelar",
+      "syllables": "ban-ze-lar",
+      "audio": "banzelar.mp3",
+      "means": ["Parar", "Ficar Calmo", "Relaxar", "Curtir"],
+      "author": "Realdino Francisco",
+      "examples": [
+        {
+          "withKey": "Estás muito alterado wy, banzela ainda um pouco.",
+          "withoutKey": "Estás muito alterado wy, fica um pouco calmo."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Mamelar",
+      "syllables": "ma-me-lar",
+      "audio": "mamelar.mp3",
+      "means": ["Pausar", "Ficar calmo"],
+      "author": "Realdino Francisco",
+      "examples": [
+        {
+          "withKey": "Estás muito nervoso, mamela.",
+          "withoutKey": "Estás muito nervoso, fica calmo"
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Gamar",
+      "syllables": "ga-mar",
+      "audio": "gamar.mp3",
+      "means": ["Roubar, assaltar, tramancar"],
+      "author": "Realdino Francisco, Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "O Marcelo gosta muito de gamar lojas grandes.",
+          "withoutKey": "O Marcelo gosta muito de assaltar lojas grandes."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Catar",
+      "syllables": "ca-tar",
+      "audio": "catar.mp3",
+      "means": ["Remover piolho"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ela passou a tarde a catar piolho da irmã.",
+          "withoutKey": "Ela passou a tarde a remover piolho da irmã."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "pelar",
+      "syllables": "pe-lar",
+      "audio": "pelar.mp3",
+      "means": ["Jogar futebol", "jogar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ontem pelamos contra a equipa do Gibelé.",
+          "withoutKey": "Ontem jogamos contra a equipa do Gibelé."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Esculachar",
+      "syllables": "es-cu-la-char",
+      "audio": "esculachar.mp3",
+      "means": [
+        "Meter uma outra pessoa numa posição inferior",
+        "Denegrir",
+        "Rebaixar",
+        "Tirar pontos",
+        "Faltar respeito",
+        "Ralhar"
+      ],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "A tua mãe ainda te esculacha assim.",
+          "withoutKey": "A tua mãe ainda te ralha assim."
+        },
+        {
+          "withKey": "Aquela dama me esculhachou muito.",
+          "withoutKey": "Aquela dama me rebaixou muito."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Entalar",
+      "syllables": "en-ta-lar",
+      "audio": "entalar.mp3",
+      "means": ["Engravidar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Durante a véspera de ano novo muitas mulheres são entaladas.",
+          "withoutKey": "Durante a vépsera de ano novo muitas mulheres são engravidadas."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Bajular",
+      "syllables": "ba-ju-lar",
+      "audio": "bajular.mp3",
+      "means": ["Mentir, entrar na mente"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Bajular não é algo bom.",
+          "withoutKey": "Mentir não é algo bom."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Talhar",
+      "syllables": "ta-lhar",
+      "audio": "talhar.mp3",
+      "means": ["Ferir/aleijar alguém"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Me talhei ao preparar o frango.",
+          "withoutKey": "Me cortei ao preparar o frango."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "kukinar",
+      "syllables": "ku-ki-nar",
+      "audio": "kukinar.mp3",
+      "means": ["dançar"],
+      "author": "Realdino Francisco",
+      "examples": [
+        {
+          "withKey": "Desde os meus 11 anos de idade que kukino fixe.",
+          "withoutKey": "Desde os meus 11 anos de idade que danço muito bem."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "kinar",
+      "syllables": "ki-nar",
+      "audio": "kinar.mp3",
+      "means": ["Comer, pitar, papar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Todas as manhãs eu kino chandula.",
+          "withoutKey": "Todas as manhãs eu como chandula."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Bobolar",
+      "syllables": "bo-bo-lar",
+      "audio": "bobolar.mp3",
+      "means": ["Comer, kinar, pesar, pitar"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Minha namorada apenas gosta de bobolar no Belas Shopping.",
+          "withoutKey": "Minha namorada apenas gosta de comer no Belas Shopping."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Cabular",
+      "syllables": "ca-bu-lar",
+      "audio": "cabular.mp3",
+      "means": ["Copiar, fazer cola na prova"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi apanhado a cabular na prova.",
+          "withoutKey": "Ele foi apanhado a copiar na prova."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Xuxar",
+      "syllables": "xu-xar",
+      "audio": "xuxar.mp3",
+      "means": ["Excluir alguém"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Eles me xuxaram do grupo sem avisar.",
+          "withoutKey": "Eles me excluíram do grupo sem avisar."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Chumbar",
+      "syllables": "chum-bar",
+      "audio": "chumbar.mp3",
+      "means": ["Reprovar", "Soldar", "Tratar cáries"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele chumbou na prova de matemática.",
+          "withoutKey": "Ele reprovou na prova de matemática."
+        },
+        {
+          "withKey": "Fui ao dentista para chumbar os meus dentes.",
+          "withoutKey": "Fui ao dentista para tratar das minhas cáries."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Manguitar",
+      "syllables": "man-gui-tar",
+      "audio": "manguitar.mp3",
+      "means": ["Malhar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Hoje vou manguitar na academia.",
+          "withoutKey": "Hoje vou malhar na academia."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Pesar",
+      "syllables": "pe-sar",
+      "audio": "pesar.mp3",
+      "means": ["Comer, kinar, pitar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Vamos pesar um pouco de pão antes do treino.",
+          "withoutKey": "Vamos comer um pouco de pão antes do treino."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Bagar",
+      "syllables": "ba-gar",
+      "audio": "bagar.mp3",
+      "means": ["Colocar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi bagar os livros na estante.",
+          "withoutKey": "Ele foi colocar os livros na estante."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Amarelar",
+      "syllables": "a-ma-re-lar",
+      "audio": "amarelar.mp3",
+      "means": ["Vacilar", "Mayar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele amarelou na hora de falar a verdade.",
+          "withoutKey": "Ele vacilou na hora de falar a verdade."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Descascar",
+      "syllables": "des-cas-car",
+      "audio": "descascar.mp3",
+      "means": ["Cascar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ela vai descascar as batatas para o jantar.",
+          "withoutKey": "Ela vai cascar as batatas para o jantar."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Desgastar",
+      "syllables": "des-gas-tar",
+      "audio": "desgastar.mp3",
+      "means": ["Gastar, lixar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "A chuva desgastou o muro ao longo dos anos.",
+          "withoutKey": "A chuva lixou o muro ao longo dos anos."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Descair",
+      "syllables": "des-ca-ir",
+      "audio": "descair.mp3",
+      "means": ["Descer"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Para chegar à praia, deves descair a Samba.",
+          "withoutKey": "Para chegar à praia, deves descer a Samba."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Sapar",
+      "syllables": "sa-par",
+      "audio": "sapar.mp3",
+      "means": ["Ir embora, ir"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ela decidiu sapar para não se envolver mais na discussão.",
+          "withoutKey": "Ela decidiu ir embora para não se envolver mais na discussão."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Calhar",
+      "syllables": "ca-lhar",
+      "audio": "calhar.mp3",
+      "means": ["Ao acaso"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Tudo pode calhar, não sabemos o que esperar.",
+          "withoutKey": "Tudo pode acontecer ao acaso, não sabemos o que esperar."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Gelar",
+      "syllables": "ge-lar",
+      "audio": "gelar.mp3",
+      "means": ["Beber álcool, nhanhar, torrar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Eles foram gelar no bar ontem à noite.",
+          "withoutKey": "Eles foram beber no bar ontem à noite."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Mangonhar",
+      "syllables": "man-go-nhar",
+      "audio": "mangonhar.mp3",
+      "means": ["Preguiçoso"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele só sabe mangonhar o dia todo.",
+          "withoutKey": "Ele só sabe ser preguiçoso o dia todo."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Chular",
+      "syllables": "chu-lar",
+      "audio": "chular.mp3",
+      "means": ["Extorquir, tirar vantagem, partir o braço"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele sempre tenta chular os outros.",
+          "withoutKey": "Ele sempre tenta tirar vantagem dos outros."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Aldrabar",
+      "syllables": "al-dra-bar",
+      "audio": "aldrabar.mp3",
+      "means": ["Enganar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele tentou aldrabar o amigo.",
+          "withoutKey": "Ele tentou enganar o amigo."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Bafocar",
+      "syllables": "ba-fo-car",
+      "audio": "bofocar.mp3",
+      "means": ["Esmagar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele bafocou a lata com o pé.",
+          "withoutKey": "Ele esmagou a lata com o pé."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Cutar",
+      "syllables": "cu-tar",
+      "audio": "cutar.mp3",
+      "means": ["T-shirt que ficou justa"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "A camisa me cutou.",
+          "withoutKey": "A camisa me ficou justa."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Pitiscar",
+      "syllables": "pi-tis-car",
+      "audio": "pitiscar.mp3",
+      "means": ["Comer pouco", "Provar uma comida"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Pitisquei um pouco de franguité.",
+          "withoutKey": "Comi um pouco de grelhado de frango."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Xaxar",
+      "syllables": "xa-xar",
+      "audio": "xaxar.mp3",
+      "means": ["Conquistar, paquerar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele ficou a xaxar a miúda.",
+          "withoutKey": "Ele ficou paquerando a miúda."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Vuzar",
+      "syllables": "vu-zar",
+      "audio": "vuzar.mp3",
+      "means": ["Fazer às pressas"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele vuzou o trabalho para sair mais cedo.",
+          "withoutKey": "Ele fez o trabalho às pressas para sair mais cedo."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Zombar",
+      "syllables": "zom-bar",
+      "audio": "zombar.mp3",
+      "means": ["Abusar, brincar com a cara de alguém"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele ficou a zombar do amigo.",
+          "withoutKey": "Ele ficou brincando com a cara do amigo."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Tramancar",
+      "syllables": "tra-man-car",
+      "audio": "tramancar.mp3",
+      "means": ["Assaltar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi pego tramancando na loja.",
+          "withoutKey": "Ele foi pego assaltando na loja."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Totolar",
+      "syllables": "to-to-lar",
+      "audio": "totolar.mp3",
+      "means": ["Ficar com o dedo preso na dobradiça da porta"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele totolou o dedo na porta.",
+          "withoutKey": "Ele ficou com o dedo preso na dobradiça da porta."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Congelar",
+      "syllables": "con-ge-lar",
+      "audio": "congelar.mp3",
+      "means": [
+        "Debandar",
+        "Ficar debandado",
+        "Ficar sem fazer nada",
+        "Ficar com medo"
+      ],
+      "author": "Josué da Silva",
+      "examples": [
+        {
+          "withKey": "Ele congelou quando viu a polícia.",
+          "withoutKey": "Ele ficou com medo quando viu a polícia."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Embarrar",
+      "syllables": "em-bar-rar",
+      "audio": "embarrar.mp3",
+      "means": ["Guardar só para si"],
+      "author": "Josué da Silva",
+      "examples": [
+        {
+          "withKey": "Ele embarrou todo o dinheiro e não dividiu com ninguém.",
+          "withoutKey": "Ele guardou todo o dinheiro só para si e não dividiu com ninguém."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Popolar",
+      "syllables": "po-po-lar",
+      "audio": "popolar.mp3",
+      "means": ["Bater alguém"],
+      "author": "Josué da Silva",
+      "examples": [
+        {
+          "withKey": "Ele popolou o amigo depois da discussão.",
+          "withoutKey": "Ele bateu no amigo depois da discussão."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Bumbar poster",
+      "syllables": "bum-bar pos-ter",
+      "audio": "bumbar-poster.mp3",
+      "means": ["Assaltar", "Burlar, dar golpe"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Eles foram bumbar poster no centro da cidade.",
+          "withoutKey": "Eles foram assaltar no centro da cidade."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Dar",
+      "syllables": "dar",
+      "audio": "dar.mp3",
+      "means": ["Bazar, ir"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele deu antes da festa acabar.",
+          "withoutKey": "Ele foi embora antes da festa acabar."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Teketar",
+      "syllables": "te-ke-tar",
+      "audio": "teketar.mp3",
+      "means": ["Tremer"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele começou a teketar de frio.",
+          "withoutKey": "Ele começou a tremer de frio."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Rochar",
+      "syllables": "ro-char",
+      "audio": "rochar.mp3",
+      "means": ["Falhar, decepcionar, não atingir os objetivos"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele rochou no último show dele.",
+          "withoutKey": "Ele falhou no último show dele."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Pitar",
+      "syllables": "pi-tar",
+      "audio": "pitar.mp3",
+      "means": ["Comer, kinar, papar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi pitar no restaurante da Mamá Bená.",
+          "withoutKey": "Ele foi comer no restaurante da Mamá Bená."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Patar",
+      "syllables": "pa-tar",
+      "audio": "patar.mp3",
+      "means": ["Entrar num evento sem autorização"],
+      "author": "Freddy Danilo",
+      "description": "Em geral acontece em festas.",
+      "examples": [
+        {
+          "withKey": "Ele tentou patar na festa, mas foi barrado.",
+          "withoutKey": "Ele tentou entrar na festa sem autorização, mas foi barrado."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Paiar",
+      "syllables": "pai-ar",
+      "audio": "paiar.mp3",
+      "means": ["Vender"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi paiar os produtos na praça.",
+          "withoutKey": "Ele foi vender os produtos na praça."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Nhanhar",
+      "syllables": "nha-nhar",
+      "audio": "nhanhar.mp3",
+      "means": ["Beber álcool, gelar, torrar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi nhanhar com os amigos.",
+          "withoutKey": "Ele foi beber álcool com os amigos."
+        }
+      ],
+      "part-of-speech": "verbo"
     }
   ]
 }
