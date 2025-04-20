@@ -235,7 +235,7 @@
       "means": ["Cumprimento"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Greeting"]
     },
     {
       "word": "Peke",
@@ -244,7 +244,7 @@
       "means": ["Chapéu, loya"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Hat, loya"]
     },
     {
       "word": "Toca",
@@ -253,7 +253,7 @@
       "means": ["Gorro"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Hat"]
     },
     {
       "word": "Loya",
@@ -262,7 +262,7 @@
       "means": ["Chapéu, peke"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Hat, loya"]
     },
     {
       "word": "Bufo",
@@ -271,7 +271,7 @@
       "means": ["Peido, gases", "Fofoqueiro, xibu"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Fart, gas", "Gossiper"]
     },
     {
       "word": "Angolino",
@@ -281,7 +281,7 @@
       "author": "Freddy Danilo",
       "description": "Termo muito usado como zoeira para chamar um angolano",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["From Angola, Angolan"]
     },
     {
       "word": "Mangurra",
@@ -290,7 +290,7 @@
       "means": ["Natural de angola, angolano, angolino"],
       "author": "Rubem Manuel",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["From Angola, Angolan"]
     },
     {
       "word": "Nguelé",
@@ -299,7 +299,7 @@
       "means": ["Igreja"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Church"]
     },
     {
       "word": "Nguelu",
@@ -308,7 +308,7 @@
       "means": ["Igreja"],
       "author": "Alessandro de Almeida",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Church"]
     },
     {
       "word": "Xibú",
@@ -317,7 +317,7 @@
       "means": ["Autocarro"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Bus"]
     },
     {
       "word": "Babete",
@@ -326,7 +326,7 @@
       "means": ["Mentira, bungle bang"],
       "author": "Alessandro de Almeida",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Lie"]
     },
     {
       "word": "Movimento",
@@ -335,7 +335,7 @@
       "means": ["Coisa por fazer", "Esquema de assalto", "Prostituição"],
       "author": "Alessandro de Almeida",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Something to do", "Robbery scheme", "Prostitution"]
     },
     {
       "word": "Pica",
@@ -344,7 +344,7 @@
       "means": ["Liamba, djamba, boy, marijuana, maconha, kuxi", "Injeção"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["marijuana, weed", "Injection"]
     },
     {
       "word": "Fisga",
@@ -353,7 +353,7 @@
       "means": ["Estilingue"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Wooden lingshot"]
     },
     {
       "word": "Piri",
@@ -362,7 +362,7 @@
       "means": ["Polícia"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Police"]
     },
     {
       "word": "Mano",
@@ -371,7 +371,7 @@
       "means": ["Amigo", "Irmão"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Friend", "Brother"]
     },
     {
       "word": "Caipirinha",
@@ -380,7 +380,7 @@
       "means": ["Suco de fruta com álcool"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Fruit juice with alcohol"]
     },
     {
       "word": "Xé",
@@ -389,7 +389,7 @@
       "means": ["Interjeição de surpresa ou espanto"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Interjection of surprise or astonishment"]
     },
     {
       "word": "Breda",
@@ -399,7 +399,7 @@
       "author": "Freddy Danilo",
       "description": "De origem da palavra Bread",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Bread"]
     },
     {
       "word": "Papucho",
@@ -408,7 +408,7 @@
       "means": ["Comida, kino"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Food"]
     },
     {
       "word": "Makulo",
@@ -417,7 +417,7 @@
       "means": ["Oxiuros", "Infeção anal"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Pinworms", "Anal infection"]
     },
     {
       "word": "Kwanhama",
@@ -426,7 +426,7 @@
       "means": ["Matador", "Ciente", "Sem medo", "Delinquente"],
       "author": "Alessandro de Almeida",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Killer", "Fearless", "Delinquent", "Gangstar"]
     },
     {
       "word": "Farinhento",
@@ -435,16 +435,16 @@
       "means": ["Pobre, sem dinheiro"],
       "author": "Alessandro de Almeida",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Poor, someone without money"]
     },
     {
       "word": "Sambapito",
       "syllables": "sam-ba-pi-to",
       "audio": "",
-      "means": ["Chupa chupa"],
+      "means": ["Chupa chupa, pirulito"],
       "author": "Alessandro de Almeida",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["lollipop"]
     },
     {
       "word": "Chandula",
@@ -453,7 +453,7 @@
       "means": ["Pão com frango, magoga"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Bread with chicken"]
     },
     {
       "word": "Cucu",
@@ -462,7 +462,7 @@
       "means": ["Cunhado, cunhada, cucsi, irmão de luxo, irmã de luxo"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Brother-in-law, sister-in-law"]
     },
     {
       "word": "Cucsi",
@@ -471,7 +471,7 @@
       "means": ["Cunhado, cunhada, cucu, irmão de luxo, irmã de luxo"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Brother-in-law, sister-in-law"]
     },
     {
       "word": "irmã de luxo",
@@ -480,7 +480,7 @@
       "means": ["Cunhada, cucu, cucsi"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Sister-in-law"]
     },
     {
       "word": "Mulumbeiro",
@@ -489,7 +489,7 @@
       "means": ["Corcunda, mukuna"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Hunchback"]
     },
     {
       "word": "Mukuna",
@@ -498,7 +498,7 @@
       "means": ["Corcunda, mulumbeiro"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Hunchback"]
     },
     {
       "word": "irmão de luxo",
