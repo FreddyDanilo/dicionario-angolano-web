@@ -1,18 +1,491 @@
 {
   "words": [
     {
-      "word": "Swag",
-      "syllables": "swag",
+      "word": "Samerda",
+      "syllables": "sa-mer-da",
       "audio": "",
-      "means": ["Estilo"],
+      "means": ["Porcaria", "Merda", "Lixo"],
       "author": "Freddy Danilo",
-      "description": "De origem da palavra em inglês Swagg.",
+      "isSensitive": true,
+      "part-of-speech": "substantivo feminino"
+    },
+    {
+      "word": "Scurimbwin",
+      "syllables": "scu-ri-mbwin",
+      "audio": "",
+      "means": ["Pessoa de tom de pele muito escura, kizaka preta, negro"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Kizaka Preta",
+      "syllables": "ki-za-ka pre-ta",
+      "audio": "",
+      "means": ["Pessoa de tom de pele muito escura, scurimbwin, negro"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Fodelhão",
+      "syllables": "fo-de-lhão",
+      "audio": "",
+      "means": ["Homem que fode muito/faz muito sexo, mulherengo"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Smirrar",
+      "syllables": "smir-rar",
+      "audio": "",
+      "means": ["Ejacular"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Gozeta",
+      "syllables": "go-ze-ta",
+      "audio": "",
+      "means": ["Secreção vaginal após o orgasmo"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "substantivo feminino"
+    },
+    {
+      "word": "Vem às 14h",
+      "syllables": "vem às 14h",
+      "audio": "",
+      "means": ["Vamos fazer sexo, foder", "Bom clima para fazer sexo, foder"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Do game",
+      "syllables": "do ga-me",
+      "audio": "",
+      "means": ["Prostituta, puta, garota de programa, yabará"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Game",
+      "syllables": "ga-me",
+      "audio": "",
+      "means": ["Prostituição", "Esquema de assalto"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Trigo limpo",
+      "syllables": "tri-go lim-po",
+      "audio": "",
+      "means": ["Sexo sem preservativo"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Trigueira",
+      "syllables": "tri-guei-ra",
+      "audio": "",
+      "means": ["Sexo sem preservativo"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Rata",
+      "syllables": "ra-ta",
+      "audio": "",
+      "means": ["Vagina, buceta, xobota, xuxuta, cona, matako, choco"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "substantivo feminino"
+    },
+    {
+      "word": "Kilonga",
+      "syllables": "ki-lon-ga",
+      "audio": "",
+      "means": ["Pénis grande"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Piçudo",
+      "syllables": "pi-çu-do",
+      "audio": "",
+      "means": ["Pénis grande"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "kinhunga",
+      "syllables": "ki-nhun-ga",
+      "audio": "",
+      "means": ["Pénis com prepúcio"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "substantivo feminino"
+    },
+    {
+      "word": "vampira",
+      "syllables": "vam-pi-ra",
+      "audio": "",
+      "means": ["Prostituta, puta"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "substantivo feminino"
+    },
+    {
+      "word": "Voadora",
+      "syllables": "voa-do-ra",
+      "audio": "",
+      "means": ["Prostituta, puta"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Da via",
+      "syllables": "da vi-a",
+      "audio": "",
+      "means": ["Prostituta, puta", "Ladrão"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Pila doce",
+      "syllables": "pi-la do-ce",
+      "audio": "",
+      "means": ["Calção curto"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Naina",
+      "syllables": "nai-na",
+      "audio": "",
+      "means": ["Homosexual, gay, panina"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Tchabu",
+      "syllables": "tcha-bu",
+      "audio": "",
+      "means": ["Prostituta, puta"],
+      "author": "Realdino Francisco",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Crecretché",
+      "syllables": "cre-cre-tché",
+      "audio": "",
+      "means": ["Prostituta, puta"],
+      "author": "Realdino Francisco",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Pilota",
+      "syllables": "pi-lo-ta",
+      "audio": "",
+      "means": ["Pénis, orgão sexual masculino, piloló, pila, piça"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Sucupira",
+      "syllables": "su-cu-pi-ra",
+      "audio": "",
+      "means": ["Prostituta, puta, garota de programa, yabará"],
+      "author": "Realdino Francisco",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Abater",
+      "syllables": "a-ba-ter",
+      "audio": "",
+      "means": [
+        "Fazer sexo, foder, cunar, perar, tirar água do joelho",
+        "Comer, kinar"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Papar",
+      "syllables": "pa-par",
+      "audio": "",
+      "means": [
+        "Fazer sexo, foder, cunar, perar, tirar água do joelho",
+        "Comer, kinar, pitar"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Cunar",
+      "syllables": "cu-nar",
+      "audio": "",
+      "means": ["Fazer sexo, foder, abater, perar, tirar água do joelho"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Bulangiu",
+      "syllables": "bu-lan-giu",
+      "audio": "",
+      "means": ["Idiota, estúpido, burro", "Chupador de pau", "Buluzento"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "description": "De origem da palavra em romeno Bulangiu.",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Paneleiro",
+      "syllables": "pa-ne-lei-ro",
+      "audio": "",
+      "means": ["Panax, panina, gay, homosexual"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Tezudo",
+      "syllables": "te-zu-do",
+      "audio": "",
+      "means": ["Viciado em sexo"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Dúnia",
+      "syllables": "dú-nia",
+      "audio": "",
+      "means": ["Perfume dos mortos"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Roleta",
+      "syllables": "ro-le-ta",
+      "audio": "",
+      "means": ["Infeção no pénis/pila/pipito", "Movimento no matraquilho"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Matador",
+      "syllables": "ma-ta-dor",
+      "audio": "",
+      "means": ["Kamabal, ciente, gangsta"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Safoda",
+      "syllables": "sa-fo-da",
+      "audio": "",
+      "means": ["Manda lixar, estou nem aí"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Tarú",
+      "syllables": "ta-rú",
+      "audio": "",
+      "means": ["Tarado, viciado em sexo, tezudo"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Mirla",
+      "syllables": "mir-lar",
+      "audio": "",
+      "means": ["Maluco(a), louco(a)"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Jolamiongo",
+      "syllables": "jo-la-mi-on-go",
+      "audio": "",
+      "means": ["Estimulante sexual para homens, pau de Cabinda"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Tsitsa",
+      "syllables": "tsi-tsa",
+      "audio": "",
+      "means": ["Vagina, yaba, buceta, xobota, xuxuta, cona, matako, choco"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Yaba",
+      "syllables": "ya-ba",
+      "audio": "",
+      "means": ["Vagina, tsitsa, buceta, xobota, xuxuta, cona, matako, choco"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Cú",
+      "syllables": "cú",
+      "audio": "",
+      "means": ["Toba, ânus, rabo, nádegas, bunda, bumbum"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Mele",
+      "syllables": "me-le",
+      "audio": "",
+      "means": [
+        "Melaço, mel",
+        "Bom, bem, boa",
+        "Que cuia, que faz bem",
+        "Gozeta"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "D4",
+      "syllables": "d4",
+      "audio": "",
+      "means": ["Posição sexual DoggyStyle", "Moto de 4 rodas"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Pipito",
+      "syllables": "pi-pi-to",
+      "audio": "",
+      "means": [
+        "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Me cortaram o pipito.",
+          "withoutKey": "Me fizeram circuncisão."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Kibiona",
+      "syllables": "ki-bi-o-na",
+      "audio": "kibiona.mp3",
+      "means": ["Picar dedo na vagina"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Cona",
+      "syllables": "co-na",
+      "audio": "cona.mp3",
+      "means": ["Vagina, buceta, xobota, xuxuta"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Pila",
+      "syllables": "pi-la",
+      "audio": "pila.mp3",
+      "means": ["Pénis, buja, kilonga, bodogan, pipito, piça"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Piça",
+      "syllables": "pi-ça",
+      "audio": "piça.mp3",
+      "means": ["Pénis, buja, kilonga, bodogan, pipito, pila"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Piloló",
+      "syllables": "pi-lo-ló",
+      "audio": "piloló.mp3",
+      "means": [
+        "Pénis, orgão sexual masculino, buja, kilonga, pila, piça, pipito"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Xtrubulho",
+      "syllables": "xtru-bu-lho",
+      "isSensitive": true,
+      "audio": "xtrubulho.mp3",
+      "means": ["Testículos"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Xbolas",
+      "syllables": "xbo-las",
+      "isSensitive": true,
+      "audio": "xbolas.mp3",
+      "means": ["Testículos"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Tirar água do joelho",
+      "syllables": "ti-rar á-gua do jo-e-lho",
+      "audio": "tirar-água-do-joelho.mp3",
+      "means": ["Fazer sexo, foder"],
+      "isSensitive": true,
+      "author": "Freddy Danilo",
+      "description": "Em alguns casos é usada para se referenciar ao acto de fazer xixi.",
       "part-of-speech": ""
     },
     {
       "word": "Gestora",
       "syllables": "ges-to-ra",
-      "audio": "",
+      "audio": "gestora.mp3",
       "means": [
         "Garota de programa, prostituta, puta, sucupira, yabará",
         "Mulher com mais de um namorado"
@@ -22,86 +495,9 @@
       "part-of-speech": ""
     },
     {
-      "word": "Mãe grande",
-      "syllables": "mãe gran-de",
-      "audio": "",
-      "means": ["Namorada principal", "Esposa"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Numa",
-      "syllables": "nu-ma",
-      "audio": "",
-      "means": ["Bem, bom, boa, purial, levar ovo, mbeta"],
-      "author": "Freddy Danilo, Realdino Francisco",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Purial",
-      "syllables": "pu-ri-al",
-      "audio": "",
-      "means": [
-        "Bem, bom, boa, numa, mbeta, levar ovo",
-        "Original, oficial, origon"
-      ],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Salafraia",
-      "syllables": "sa-la-fra-i-a",
-      "audio": "",
-      "means": ["Fofoqueira, xibu, falsa, judas"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Gasilha",
-      "syllables": "ga-si-lha",
-      "audio": "",
-      "means": ["Refrigerante", "Suborno"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Bakoba",
-      "syllables": "ba-ko-ba",
-      "audio": "",
-      "means": ["Saliva nos cantos dos lábios"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Birutar",
-      "syllables": "bi-ru-tar",
-      "audio": "",
-      "means": ["Se chatear"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Mana madó",
-      "syllables": "ma-na ma-dó",
-      "audio": "",
-      "means": ["Fofoqueira"],
-      "author": "Freddy Danilo",
-      "description": "Muitas das vezes usada para se referenciar a mulheres, que gostam de aparecer",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Madó",
-      "syllables": "ma-dó",
-      "audio": "",
-      "means": ["Fofoqueira"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Mana Madó.",
-      "part-of-speech": ""
-    },
-    {
       "word": "Panina",
       "syllables": "pa-ni-na",
-      "audio": "",
+      "audio": "panina.mp3",
       "means": ["Homosexual"],
       "author": "Freddy Danilo",
       "isSensitive": true,
@@ -110,582 +506,1296 @@
     {
       "word": "Maria rapaz",
       "syllables": "ma-ri-a ra-paz",
-      "audio": "",
+      "audio": "maria-rapaz.mp3",
       "means": ["Lésbica"],
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": ""
     },
     {
-      "word": "Rabuda",
-      "syllables": "ra-bu-da",
-      "audio": "",
-      "means": ["Mulher com bunda grande, gostosa, vitaminada"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "adjetivo"
+      "word": "Toloba",
+      "syllables": "to-lo-ba",
+      "audio": "toloba.mp3",
+      "means": ["Prostituta, puta, garota de programa, yabará, sucupira"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela é a toloba mais famosa do bairro.",
+          "withoutKey": "Ela é a mina do job mais famosa do bairro."
+        }
+      ],
+      "part-of-speech": ""
     },
     {
-      "word": "Rabo",
-      "syllables": "ra-bo",
-      "audio": "",
-      "means": ["Bunda, bumbum, nádegas"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "substantivo"
+      "word": "Catorze Quinze",
+      "syllables": "ca-tor-ze quin-ze",
+      "audio": "catorze-quinze.mp3",
+      "means": ["Aleijada", "Deficiente"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Nunca chame catorze quinze a ninguém.",
+          "withoutKey": "Nunca chame deficiente a ninguém"
+        }
+      ],
+      "part-of-speech": ""
     },
     {
-      "word": "Desbuenenar",
-      "syllables": "des-bue-ne-nar",
-      "audio": "",
-      "means": ["Defecar, cagar, tirar o Ti Mingo da cadeia"],
+      "word": "Aleijada",
+      "syllables": "a-lei-ja-da",
+      "audio": "aleijada.mp3",
+      "means": ["Catorze Quinze", "Deficiente"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele lhe chamou aleijada e ela ficou magoada.",
+          "withoutKey": "Ele khe chamou deficiente e ela ficou magoada."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Jacaré",
+      "syllables": "ja-ca-ré",
+      "audio": "jacaré.mp3",
+      "means": ["Mulherengo", "Que namora muito", "Faz muito sexo"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele é um jacaré, sempre com uma mulher diferente.",
+          "withoutKey": "Ele é um mulherengo, sempre com uma mulher diferente."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Kit",
+      "syllables": "kit",
+      "audio": "kit.mp3",
+      "means": [
+        "Mulher que fica com qualquer um",
+        "Namorada não oficial",
+        "Mulher oferecida",
+        "Coisa, mambo, skidilson"
+      ],
       "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Eu tenho 3 kit no meu bairro.",
+          "withoutKey": "Eu tenho 3 minas do job no meu bairro."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Cair de mota",
+      "syllables": "ca-ir de mo-ta",
+      "audio": "cair-de-moto.mp3",
+      "means": ["Apanhar VIH"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele caiu de mota e agora está bem doente.",
+          "withoutKey": "Ele contraiu VIH e agora está bem doente."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Panó",
+      "syllables": "pa-nó",
+      "audio": "panó.mp3",
+      "means": ["Pornografia, porno, pocoyo, makuku"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele estava assistindo panó no computador.",
+          "withoutKey": "Ele estava assistindo pornografia no computador."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Makuku",
+      "syllables": "ma-ku-ku",
+      "audio": "makuku.mp3",
+      "means": ["Pornografia, porno, pocoyo, panó"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele estava vendo makuku no telefone e a mãe dele lhe apanhou em flagrante.",
+          "withoutKey": "Ele estava vendo pornografia no telefone e a mãe dele lhe apanhou em flagrante."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Pocoyo",
+      "syllables": "po-co-yo",
+      "audio": "pacoyo.mp3",
+      "means": ["Pornografia, porno, panó, makuku"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele estava assistindo pocoyo no quarto.",
+          "withoutKey": "Ele estava assistindo pornografia no quarto."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Sereia",
+      "syllables": "se-rei-a",
+      "audio": "sereia.mp3",
+      "means": ["Pessoa com cabeça grande"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele é sereia.",
+          "withoutKey": "Ele tem cabeça grande."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "kwarra",
+      "syllables": "kwar-ra",
+      "audio": "kwarra.mp3",
+      "means": ["Prostituta, puta, garota de programa"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Aquela kwarra trabalha naquela esquina.",
+          "withoutKey": "Aquela mulher trabalha naquela esquina."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "kenga",
+      "syllables": "ken-ga",
+      "audio": "kenga.mp3",
+      "means": ["Prostituta, puta, garota de programa"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Aquela kenga está sempre na rua.",
+          "withoutKey": "Aquela mulher está sempre na rua."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Xobota",
+      "syllables": "xo-bo-ta",
+      "audio": "xobota.mp3",
+      "means": ["Vagina, xuxuta, cona, choco, orgão sexual femenino"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela está com dor na xobota.",
+          "withoutKey": "Ela está com dor na região íntima."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Choco",
+      "syllables": "cho-co",
+      "audio": "choco.mp3",
+      "means": [
+        "Vagina, xuxuta, cona, orgão sexual femenino, xobota",
+        "Mulher com bunda grande, gostosa, vitaminada",
+        "Mulher"
+      ],
+      "isSensitive": true,
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Aquele choco é muito gostosa.",
+          "withoutKey": "Aquela mulher é muito bonita."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Xobotice",
+      "syllables": "xo-bo-ti-ce",
+      "audio": "xobotice.mp3",
+      "means": ["Falta de respeito", "Ousadia"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Aquela dama ficou a me falar um monte de xobotice.",
+          "withoutKey": "Aquela dama ficou a me falar um monte de respeito."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Xuxuado",
+      "syllables": "xu-xu-a-do",
+      "audio": "xuxuado.mp3",
+      "means": ["Colã que marca a cona/rabo/vagina"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela estava xuxuada naquela calça.",
+          "withoutKey": "Ela estava com a roupa marcando o corpo."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Pula pula",
+      "syllables": "pu-la pu-la",
+      "audio": "pula-pula.mp3",
+      "means": [
+        "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça, pipito"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Essa dama senta bem no pula pula.",
+          "withoutKey": "Essa dama senta bem no pénis."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Tutu",
+      "syllables": "tu-tu",
+      "audio": "tutu.mp3",
+      "means": [
+        "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça, pipito",
+        "Feio"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele é tutu, mas tem um bom coração.",
+          "withoutKey": "Ele é feio, mas tem um bom coração."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Remar",
+      "syllables": "re-mar",
+      "audio": "remar.mp3",
+      "means": ["Movimento feito no sexo"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ontem remei muito a minha dama.",
+          "withoutKey": "Ontem fiz muito sexo com a minha dama."
+        }
+      ],
       "part-of-speech": "verbo"
     },
     {
-      "word": "Tirar o ti Mingo da cadeia",
-      "syllables": "ti-rar o ti min-go da ca-dei-a",
-      "audio": "",
-      "means": ["Defecar, cagar"],
+      "word": "Tuji",
+      "syllables": "tu-ji",
+      "audio": "tuji.mp3",
+      "means": ["Merda"],
       "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Vai a tuji.",
+          "withoutKey": "Vai à merda."
+        }
+      ],
       "part-of-speech": ""
     },
     {
-      "word": "Ti",
-      "syllables": "ti",
-      "audio": "",
-      "means": ["Tio, txu"],
+      "word": "Fogosa",
+      "syllables": "fo-go-sa",
+      "audio": "fogosa.mp3",
+      "means": ["Viciada em sexo", "Mulher gostosa, vitaminada, rabuda"],
       "author": "Freddy Danilo",
-      "part-of-speech": "substantivo"
-    },
-    {
-      "word": "Txu",
-      "syllables": "txu",
-      "audio": "",
-      "means": ["Tio, ti"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "substantivo"
-    },
-    {
-      "word": "Domboló",
-      "syllables": "dom-bo-ló",
-      "audio": "",
-      "means": ["Toque de dança no estilo kuduro"],
-      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela é uma fogosa, todos a querem.",
+          "withoutKey": "Ela é uma mulher gostosa, todos a querem."
+        }
+      ],
       "part-of-speech": ""
     },
     {
-      "word": "Tabú",
-      "syllables": "ta-bú",
-      "audio": "",
-      "means": [
-        "Liamba, djamba, boy, marijuana, maconha",
-        "Preconceito da sociedade"
+      "word": "Muniki",
+      "syllables": "mu-ni-ki",
+      "audio": "muniki.mp3",
+      "means": ["Casa de prostituição"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "A muniki foi fechada pela polícia.",
+          "withoutKey": "A casa de prostituição foi fechada pela polícia."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Kadiapata",
+      "syllables": "ka-dia-pa-ta",
+      "audio": "kadiapata.mp3",
+      "means": ["Deficiente"],
+      "isSensitive": true,
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é kadiapata.",
+          "withoutKey": "Ele é deficiente."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Gota",
+      "syllables": "go-ta",
+      "audio": "gota.mp3",
+      "means": ["Epilepsia"],
+      "isSensitive": true,
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele sofre de gota desde criança.",
+          "withoutKey": "Ele sofre de epilepsia desde criança."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "aputarar",
+      "syllables": "a-pu-ta-rar",
+      "audio": "aputarar.mp3",
+      "means": ["Se divertir", "Festejar"],
+      "isSensitive": true,
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ontem me aputarei muito na festa do Bonifácio.",
+          "withoutKey": "Ontem me diverti muito na festa do Bonifácio."
+        }
+      ],
+      "description": "Verbo usado geralmente pela população mais jovem.",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Tundimbo",
+      "syllables": "tun-dim-bo",
+      "isSensitive": true,
+      "audio": "tundimbo.mp3",
+      "means": ["Sexo, cuno, pocopoco, pero"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Dei um tundimbo de manhã.",
+          "withoutKey": "Fiz sexo de manhã."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Cuno",
+      "syllables": "cu-no",
+      "isSensitive": true,
+      "audio": "cuno.mp3",
+      "means": ["Sexo, tundimbo, pocopoco, pero"],
+      "examples": [
+        {
+          "withKey": "Falta de cuno causa estresse.",
+          "withoutKey": "Falta de sexo causa estresse."
+        }
       ],
       "author": "Freddy Danilo",
       "part-of-speech": ""
     },
     {
-      "word": "Bumbi",
-      "syllables": "bum-bi",
-      "audio": "",
-      "means": ["Pessoa com testículos grandes", "Érnia"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Mbumbi",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Ndin",
-      "syllables": "ndin",
-      "audio": "",
-      "means": ["bom, bem, boa"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Mbanje",
-      "syllables": "mban-je",
-      "audio": "",
-      "means": ["Casa, apartamento, kubico, tchubi"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Xtrubulho",
-      "syllables": "xtru-bu-lho",
+      "word": "Perar",
+      "syllables": "pe-rar",
+      "audio": "perar.mp3",
+      "means": ["Fazer sexo, foder, cunar"],
       "isSensitive": true,
-      "audio": "",
-      "means": ["Testículos"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Xbolas",
-      "syllables": "xbo-las",
-      "isSensitive": true,
-      "audio": "",
-      "means": ["Testículos"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Bunzo",
-      "syllables": "bun-zo",
-      "audio": "",
-      "means": ["Musculoso, alguém no shape, yoga, sarado"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Mbunzo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Yoga",
-      "syllables": "yo-ga",
-      "audio": "",
-      "means": ["Musculoso, alguém no shape, mbunzo, sarado"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Mbunzo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Mbumbi",
-      "syllables": "mbum-bi",
-      "audio": "",
-      "means": ["Pessoa com testículos grandes", "Érnia"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Kilamu",
-      "syllables": "ki-la-mu",
-      "audio": "",
-      "means": ["Diminuitivo do nome Cláudio"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Kibulo",
-      "syllables": "ki-bu-lo",
-      "audio": "",
-      "means": ["Problema, conflito, dikulo, makongo"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Waridu",
-      "syllables": "wa-ri-du",
-      "audio": "",
-      "means": ["Olá, tudo bem?, comekiê"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Whatsiru",
-      "syllables": "wha-tsi-ru",
-      "audio": "",
-      "means": ["Qual é a ideia?"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Feibí",
-      "syllables": "fei-bí",
-      "audio": "",
-      "means": ["Facebook"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Zé",
-      "syllables": "zé",
-      "audio": "",
-      "means": [
-        "Hey",
-        "Nome para alguém que não conheces",
-        "Nome de alguém que conheces mas não queres chamar pelo seu nome",
-        "Burro, buluzento"
+      "examples": [
+        {
+          "withKey": "A Halona Vog pera muito bem.",
+          "withoutKey": "A Halona Vog faz sexo muito bem."
+        }
       ],
-      "author": "Alessandro de Almeida, Albano Tomé",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Liamba",
-      "syllables": "li-am-ba",
-      "audio": "",
-      "means": ["Djamba, boy, marijuana, maconha, kuxi"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Djamba",
-      "syllables": "djam-ba",
-      "audio": "",
-      "means": ["Liamba, boy, marijuana, maconha, kuxi"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Boy",
-      "syllables": "boy",
-      "audio": "",
-      "means": ["Liamba, djamba, marijuana, maconha, kuxi"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Kuxi",
-      "syllables": "ku-xi",
-      "audio": "",
-      "means": ["Liamba, djamba, marijuana, boy, maconha"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Piloto",
-      "syllables": "pi-lo-to",
-      "audio": "",
-      "means": ["Motoqueiro", "Motorista ágil"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Birra",
-      "syllables": "bir-ra",
-      "audio": "",
-      "means": ["Cerveja"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Torra",
-      "syllables": "tor-ra",
-      "audio": "",
-      "means": ["Bebedeira"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Torrar",
-      "syllables": "tor-rar",
-      "audio": "",
-      "means": ["Beber álcool, gelar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo"
     },
     {
-      "word": "Tirar água do joelho",
-      "syllables": "ti-rar á-gua do jo-e-lho",
-      "audio": "",
-      "means": ["Fazer sexo, foder"],
-      "isSensitive": true,
+      "word": "Cú doce",
+      "syllables": "cú do-ce",
+      "audio": "cú-doce.mp3",
+      "means": ["Se achar", "Considerar-se superior"],
       "author": "Freddy Danilo",
-      "description": "Em alguns casos é usada para se referenciar ao acto de fazer xixi.",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Comekiê",
-      "syllables": "co-me-kiê",
-      "audio": "",
-      "means": ["Tudo bem?", "Olá!", "Estás bem?"],
-      "author": "Freddy Danilo",
-      "description": "De origem da frase 'Como é que é?', muito usada como 'Estás bem?' em Angola.",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Mekiê",
-      "syllables": "me-kiê",
-      "audio": "",
-      "means": ["Tudo bem?", "Olá!", "Estás bem?"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Comekiê.",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Mundinho",
-      "syllables": "mun-di-nho",
-      "audio": "",
-      "means": ["Nova geração da população"],
-      "author": "Freddy Danilo",
-      "description": "Muitas vezes usada para se referir a quem começou a cantar rap recentemente e é jovem.",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Espragata",
-      "syllables": "es-pra-ga-ta",
-      "audio": "",
-      "means": ["Espacate"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Bakobar",
-      "syllables": "ba-ko-bar",
-      "audio": "",
-      "means": ["Preparar a liamba para pôr no cobele"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Tamujuntos",
-      "syllables": "ta-mu jun-tos",
-      "audio": "",
-      "means": ["Adeus, até amanhã, nos vemos, até breve, tchau"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Laminagem",
-      "syllables": "la-mi-na-gem",
-      "audio": "",
-      "means": ["Alinhamento do cabelo após o cortar"],
-      "author": "Freddy Danilo",
-      "description": "Geralmente feita com lamina/navalha.",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Mutchupako",
-      "syllables": "mu-tchu-pa-ko",
-      "audio": "",
-      "means": ["Idiota, estúpido, burro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Mamoite",
-      "syllables": "ma-moi-te",
-      "audio": "",
-      "means": ["Mãe, mama"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Papoite",
-      "syllables": "pa-poi-te",
-      "audio": "",
-      "means": ["Pai, papá"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Velho",
-      "syllables": "ve-lho",
-      "audio": "",
-      "means": ["Pai, papá, papoite"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Wawa",
-      "syllables": "wa-wa",
-      "audio": "",
-      "means": ["Autocarro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "ruca",
-      "syllables": "ru-ca",
-      "audio": "",
-      "means": ["Carro, carrinha"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Barraba",
-      "syllables": "bar-ra-ca",
-      "audio": "",
-      "means": ["Careca, sem cabelo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Careca",
-      "syllables": "ca-re-ca",
-      "audio": "",
-      "means": ["Barraba, sem cabelo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Pincho",
-      "syllables": "pin-cho",
-      "audio": "",
-      "means": ["Carne de porco ou vaca grelhada no espeto"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Teipe",
-      "syllables": "tei-pe",
-      "audio": "",
-      "means": ["Televisão, plasma"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Buba",
-      "syllables": "bu-ca",
-      "audio": "",
-      "means": ["Telefone, smartphone"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Digital",
-      "syllables": "di-gi-tal",
-      "audio": "",
-      "means": ["Ecrã de telefone"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "jindungo",
-      "syllables": "jin-dun-go",
-      "audio": "",
-      "means": ["Malagueta, piripíri"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Sakamadesso",
-      "syllables": "sa-ka-ma-des-so",
-      "audio": "",
-      "means": ["Peixe com kizaka e feijão"],
-      "author": "Freddy Danilo",
-      "description": "A sua grafia correcta é N'saka Madesu, mas é pouco usada, ela é uma das receitas mais apreciadas da gastronomia angolana.",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Comando",
-      "syllables": "co-man-do",
-      "audio": "",
-      "means": ["Joystick, controle de playstation"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Xibu",
-      "syllables": "xi-bu",
-      "audio": "",
-      "means": ["Traidor", "Fofoqueiro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Pakistão",
-      "syllables": "pa-kis-tão",
-      "audio": "",
-      "means": ["Quarto, tucha, palé"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Abutar",
-      "syllables": "a-bu-tar",
-      "audio": "",
-      "means": ["Andar a pé, matotinar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Kibiona",
-      "syllables": "ki-bi-o-na",
-      "audio": "",
-      "means": ["Picar dedo na vagina"],
-      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "A minha vizinha faz muito cú doce.",
+          "withoutKey": "A minha vizinha se acha muito."
+        },
+        {
+          "withKey": "Fui tratar o meu BI, o atendente estava a fazer muito cú doce.",
+          "withoutKey": "Fui tratar o meu BI o atendente estava a se sentir muito superior."
+        }
+      ],
       "isSensitive": true,
       "part-of-speech": ""
     },
     {
-      "word": "Cona",
-      "syllables": "co-na",
-      "audio": "",
-      "means": ["Vagina, buceta, xobota, xuxuta"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Pila",
-      "syllables": "pi-la",
-      "audio": "",
-      "means": ["Pénis, buja, kilonga, bodogan, pipito, piça"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Piça",
-      "syllables": "pi-ça",
-      "audio": "",
-      "means": ["Pénis, buja, kilonga, bodogan, pipito, pila"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Piloló",
-      "syllables": "pi-lo-ló",
-      "audio": "",
-      "means": [
-        "Pénis, orgão sexual masculino, buja, kilonga, pila, piça, pipito"
+      "word": "Pocopoco",
+      "syllables": "po-co-po-co",
+      "audio": "poco-poco.mp3",
+      "means": ["Sexo, cuno, tundimbo, pero"],
+      "examples": [
+        {
+          "withKey": "No final de ano em geral tem muito pocopoco.",
+          "withoutKey": "No final de ano em geral fazem muito sexo."
+        }
       ],
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": ""
     },
     {
-      "word": "Makumba",
-      "syllables": "ma-kum-ba",
-      "audio": "",
-      "means": ["Feitiço, magia negra"],
+      "word": "Ngombelar",
+      "syllables": "ngo-mbe-lar",
+      "audio": "ngombelar.mp3",
+      "means": ["Violar, estuprar"],
       "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Não ande de madrugada para não correr o risco de ser ngombelada.",
+          "withoutKey": "Não ande de madrugada para não correr o risco de ser estuprada."
+        }
+      ],
+      "isSensitive": true,
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Arraso",
+      "syllables": "ar-ra-so",
+      "audio": "arraso.mp3",
+      "means": ["Mulher/homem usada(o) para sexo", "Pagante"],
+      "author": "Albano Tomé",
+      "examples": [
+        {
+          "withKey": "Esse é o meu papoite do arraso.",
+          "withoutKey": "Esse é o meu kota que me pera/kota que me paga as contas."
+        },
+        {
+          "withKey": "Tenho duas damas do arraso.",
+          "withoutKey": "Tenho duas damas apenas para perar."
+        }
+      ],
+      "isSensitive": true,
       "part-of-speech": ""
     },
     {
-      "word": "Guarita",
-      "syllables": "gua-ri-ta",
-      "audio": "",
-      "means": ["Segurança, operativo"],
+      "word": "Fodido",
+      "syllables": "fo-di-do",
+      "audio": "fodido.mp3",
+      "means": ["Pessoa admirável", "Alguém em maus lençóis", "Lixado"],
       "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Esse kota é fodido, comprou todas as casas deste bairro.",
+          "withoutKey": "Esse kota é rico/duro/alguém inspirador, comprou todas as casas deste bairro."
+        },
+        {
+          "withKey": "Fiz acidente com o carro da empresa, agora estou fodido.",
+          "withoutKey": "Fiz acidente com o carro da empresa, agora terei problemas com a empresa."
+        },
+        {
+          "withKey": "Fodido, o Kota bem mal no bairro, que manda em todas placas.",
+          "withoutKey": "Rico/Mais velho/, o Kota bem mal no bairro, que manda em todas placas."
+        }
+      ],
+      "isSensitive": true,
       "part-of-speech": ""
     },
     {
-      "word": "Operativo",
-      "syllables": "o-pe-ra-ti-vo",
-      "audio": "",
-      "means": ["Segurança, guarita"],
+      "word": "Lixado",
+      "syllables": "li-xa-do",
+      "audio": "lixado.mp3",
+      "means": ["Alguém em maus lençóis", "Fodido"],
       "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Reprovei, estou lixado.",
+          "withoutKey": "Reprovei, estou em maus lençóis."
+        }
+      ],
+      "isSensitive": true,
       "part-of-speech": ""
     },
     {
-      "word": "Pambala",
-      "syllables": "pam-ba-la",
-      "audio": "",
-      "means": ["Negócio, bizno, biolo"],
-      "author": "Freddy Danilo",
+      "word": "fruta",
+      "syllables": "fru-ta",
+      "audio": "fruta.mp3",
+      "means": ["Gay, homesexual, panina, paneleiro"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "O bairro Cassenda agora está cheio de frutas.",
+          "withoutKey": "O bairro Cassenda agora está cheio de homesexuais."
+        }
+      ],
       "part-of-speech": ""
     },
     {
-      "word": "Kiston",
-      "syllables": "kis-ton",
-      "audio": "",
-      "means": ["Cena, coisa, mambo"],
+      "word": "apupu",
+      "syllables": "a-pu-pu",
+      "isSensitive": true,
+      "audio": "apupu.mp3",
+      "means": ["festa, tchilo", "diversão"],
       "author": "Freddy Danilo",
+      "description": "De origem da palavra Aputaro.",
+      "examples": [
+        {
+          "withKey": "O maior apupu do ano será no dia 31 de dezembro.",
+          "withoutKey": "A maior festa do ano será no dia 31 de dezembro."
+        }
+      ],
       "part-of-speech": ""
     },
     {
-      "word": "Kizé",
-      "syllables": "ki-zé",
-      "audio": "",
-      "means": ["Dinheiro", "Cena", "Mambo"],
+      "word": "Aputaro",
+      "syllables": "a-pu-ta-ro",
+      "audio": "aputaro.mp3",
+      "means": ["festa, tchilo", "diversão"],
       "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Bro, tem um aputaro no Cazenga amanhã às 22h.",
+          "withoutKey": "Bro, tem uma festa no Cazenga amanhã às 22h."
+        }
+      ],
       "part-of-speech": ""
     },
     {
-      "word": "Bizno",
-      "syllables": "biz-no",
-      "audio": "",
-      "means": ["Pambala, negócio, biolo"],
+      "word": "Aputarado",
+      "syllables": "a-pu-ta-ra-do",
+      "audio": "aputarado.mp3",
+      "means": ["Alguém que curte muito de festas", "Extrovertido", "Doidão"],
       "author": "Freddy Danilo",
-      "description": "De origem da palavra em inglês Business.",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "O Alessandão ultimamente está muito aputarado.",
+          "withoutKey": "O Alessandão ultimamente está muito extrovertido."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Raspagem",
+      "syllables": "ras-pa-gem",
+      "audio": "raspagem.mp3",
+      "means": ["Remover gravidez"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela teve que fazer uma raspagem por motivos de saúde.",
+          "withoutKey": "Ela teve que remover a gravidez por motivos de saúde."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Pungo",
+      "syllables": "pun-go",
+      "audio": "pungo.mp3",
+      "means": ["Masturbação masculina, punheta"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "O pessoal da turma pegou ele no pungo.",
+          "withoutKey": "O pessoal da turma pegou ele se masturbando."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Rafeiro",
+      "syllables": "ra-fei-ro",
+      "audio": "rafeiro.mp3",
+      "means": [
+        "Cão de rua",
+        "Pessoa arruaceira",
+        "Alguém que está sempre mal ajeitado"
+      ],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O rafeiro não parava de ladrar.",
+          "withoutKey": "O cão de rua não parava de ladrar."
+        },
+        {
+          "withKey": "Esse rafeiro arranja confusão com todo mundo.",
+          "withoutKey": "Essa arruaceiro arranja confusão com todo mundo."
+        }
+      ],
+      "isSensitive": true,
+      "part-of-speech": ""
+    },
+    {
+      "word": "Matako",
+      "syllables": "ma-ta-ko",
+      "audio": "matako.mp3",
+      "means": ["Órgão sexual feminino"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Aquele bro só fala de matako.",
+          "withoutKey": "Aquele pessoal só fala de coisas eróticas."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Xuxuta",
+      "syllables": "xu-xu-ta",
+      "audio": "xuxuta.mp3",
+      "means": [
+        "Vagina",
+        "Órgão sexual feminino",
+        "Xobota",
+        "Cona",
+        "Matako",
+        "Choco"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela reclamou que doía a xuxuta.",
+          "withoutKey": "Ela reclamou que doía a região íntima."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Baga",
+      "syllables": "ba-ga",
+      "audio": "baga.mp3",
+      "means": [
+        "Pênis",
+        "Órgão sexual masculino",
+        "Pipito",
+        "Pilo",
+        "Pila",
+        "Kilonga"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele sentiu uma dor na baga.",
+          "withoutKey": "Ele sentiu uma dor na região íntima."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Coloca",
+      "syllables": "co-lo-ca",
+      "audio": "coloca.mp3",
+      "means": ["Posição sexual"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Essa coloca é nova para mim!",
+          "withoutKey": "Essa posição é nova para mim!"
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Pacotes",
+      "syllables": "pa-co-tes",
+      "audio": "pacotes.mp3",
+      "means": [
+        "Matabela",
+        "Rabo",
+        "Bunda",
+        "Bumbum",
+        "Nádegas",
+        "Peitos",
+        "Seios",
+        "Xuxa"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela tem uns pacotes enormes!",
+          "withoutKey": "Ela tem umas nádegas enormes!"
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Sair do armário",
+      "syllables": "sa-ir do ar-má-rio",
+      "audio": "sair-do-armário.mp3",
+      "means": ["Assumir ser gay pela primeira vez"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele decidiu sair do armário ontem.",
+          "withoutKey": "Ele decidiu assumir sua orientação ontem."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Feijão",
+      "syllables": "fei-jão",
+      "audio": "feijão.mp3",
+      "means": ["Clitóris"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela disse que o feijão é sensível.",
+          "withoutKey": "Ela disse que o clitóris é sensível."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Arrebentar",
+      "syllables": "ar-re-ben-tar",
+      "audio": "arrebentar.mp3",
+      "means": [
+        "Rebentar",
+        "Estragar",
+        "Fazer sexo",
+        "Foder",
+        "Abater",
+        "Perar",
+        "Tirar água do joelho",
+        "Cunar"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele arrebentou o carro sem querer.",
+          "withoutKey": "Ele estragou o carro sem querer."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Matabela",
+      "syllables": "ma-ta-be-la",
+      "audio": "matabela.mp3",
+      "means": [
+        "Órgãos sexuais feminino, rabo, cona, bunda, xobota, xuxuta, xuxa"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela me mandou uma foto a mostrar a matabela.",
+          "withoutKey": "Ela me mandou um nude."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Ngombidi",
+      "syllables": "ngo-mbi-di",
+      "audio": "ngombidi.mp3",
+      "means": ["Adulto que faz sexo com menores de idade", "estuprador"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "O ngombidi foi preso pela polícia.",
+          "withoutKey": "O estuprador foi preso pela polícia."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Gigoló",
+      "syllables": "gi-go-ló",
+      "audio": "gigoló.mp3",
+      "means": ["Garoto de programa"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele é famoso por ser gigoló.",
+          "withoutKey": "Ele é famoso por ser garoto de programa."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Chupangui",
+      "syllables": "chu-pan-gui",
+      "audio": "chupangui.mp3",
+      "means": ["Menino de rua, mendigo"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "O chupangui pediu dinheiro na rua.",
+          "withoutKey": "O menino de rua pediu dinheiro na rua."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Chulo",
+      "syllables": "chu-lo",
+      "audio": "chulo.mp3",
+      "means": ["Garoto de programa"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "A mulher lhe deixou porque ele é chulo.",
+          "withoutKey": "A mulher lhe deixou porque ele é garoto de programa."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Pula",
+      "syllables": "pu-la",
+      "audio": "pula.mp3",
+      "isSensitive": true,
+      "means": ["Branco"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Não é correto chamar alguém de pula.",
+          "withoutKey": "Não é correto chamar alguém de branco."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Kilombo",
+      "syllables": "ki-lom-bo",
+      "audio": "kilombo.mp3",
+      "means": ["Albino"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Quem é kilombo sobre muito preconceito infelizmente.",
+          "withoutKey": "Quem é albino sobre muito preconceito infelizmente."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Langa",
+      "syllables": "lan-ga",
+      "isSensitive": true,
+      "audio": "langa.mp3",
+      "means": ["Natural do Congo"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O langa é muito trabalhador.",
+          "withoutKey": "O congolês é muito trabalhador."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Mamadu",
+      "syllables": "ma-ma-du",
+      "isSensitive": true,
+      "audio": "mamadu.mp3",
+      "means": ["Natural do Mali ou Senegal"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O Mamadu é muito simpático.",
+          "withoutKey": "O maliano é muito simpático."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Tezo",
+      "syllables": "te-zo",
+      "audio": "tezo.mp3",
+      "means": ["Excitado"],
+      "isSensitive": true,
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele estava tezo quando a Fulana sentou no colo dele.",
+          "withoutKey": "Ele estava excitado quando a Fulana sentou no colo dele."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Cambaio",
+      "syllables": "cam-bai-o",
+      "audio": "cambaio.mp3",
+      "means": ["Pessoa com pernas tortas"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele é um cambaio, mas joga futebol muito bem.",
+          "withoutKey": "Ele tem pernas tortas, mas joga futebol muito bem."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Yabará",
+      "syllables": "ya-ba-rá",
+      "isSensitive": true,
+      "audio": "yabará.mp3",
+      "means": ["Garota de programa, prostituta, puta"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele assumiu uma yabará.",
+          "withoutKey": "Ele assumiu uma garota de programa."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Puta",
+      "syllables": "pu-ta",
+      "isSensitive": true,
+      "audio": "puta.mp3",
+      "means": [
+        "Garota de programa, prostituta, yabará, zaranza, habilidosa, vampira, voadora"
+      ],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O alto número de putas tem preocupado o estado.",
+          "withoutKey": "O alto número de garotas de programa tem preocupado o estado."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Habilidosa",
+      "syllables": "ha-bi-li-do-sa",
+      "isSensitive": true,
+      "audio": "habilidosa.mp3",
+      "means": [
+        "Garota de programa, prostituta, yabará, zaranza, vampira, voadora, puta"
+      ],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Não namora com ela, essa é habilidosa.",
+          "withoutKey": "Não namora com ela, essa é garota de programa."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Minete",
+      "syllables": "mi-ne-te",
+      "isSensitive": true,
+      "audio": "minete.mp3",
+      "means": ["Chupar vágina"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Minha namorada pediu para lhe fazer minete.",
+          "withoutKey": "Minha namorada pediu para lhe chupar a vágina."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Bobó",
+      "syllables": "bo-bó",
+      "isSensitive": true,
+      "audio": "bobó.mp3",
+      "means": ["Chupar pênis"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Broche.",
+      "examples": [
+        {
+          "withKey": "Ela me fez bobó a noite toda.",
+          "withoutKey": "Ela me chupou o pau a noite toda."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Broche",
+      "syllables": "bro-che",
+      "isSensitive": true,
+      "audio": "broche.mp3",
+      "means": ["Chupar pênis"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Aquela miúda faz um bom broche.",
+          "withoutKey": "Aquela miúda chupa muito bem o pênis."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Cunete",
+      "syllables": "cu-ne-te",
+      "isSensitive": true,
+      "audio": "cunete.mp3",
+      "means": ["Chupar o ânus"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Lhe fizeram cunete na cadeia.",
+          "withoutKey": "Lhe chuparam o ânus na cadeia."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Jolar",
+      "syllables": "jo-lar",
+      "isSensitive": true,
+      "audio": "jolar.mp3",
+      "means": [
+        "Atirar com elástico",
+        "Fazer sexo, foder, abater, perar, tirar água do joelho",
+        "Bater"
+      ],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Jolei com elástico nas costas do meu primo.",
+          "withoutKey": "Atirei com elástico nas costas do meu primo."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Gera",
+      "syllables": "ge-ra",
+      "isSensitive": true,
+      "audio": "gera.mp3",
+      "means": ["Muitos homens fazendo sexo com uma mulher, comboio, orgia"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ela apanhou uma gera na semana passada",
+          "withoutKey": "Ela fez sexo muitos homens na semana passada"
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Comboio",
+      "syllables": "com-boi-o",
+      "isSensitive": true,
+      "audio": "comboio.mp3",
+      "means": ["Muitos homens fazendo sexo com uma mulher, gera, orgia"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ela foi pega a lhe darem comboio.",
+          "withoutKey": "Ela foi pega a fazer sexo com muitos homens."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Geraldo",
+      "syllables": "ge-ral-do",
+      "isSensitive": true,
+      "audio": "geraldo.mp3",
+      "means": ["Muitos homens fazendo sexo com uma mulher, orgia"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Gera, muitas das vezes usado para se referir ao filho originado de uma orgia/gera",
+      "examples": [
+        {
+          "withKey": "O filho dela é um Geraldo, ninguém sabe quem é o pai.",
+          "withoutKey": "O filho dela é resultado de uma orgia, ninguém sabe quem é o pai."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Buja",
+      "syllables": "bu-ja",
+      "audio": "buja.mp3",
+      "means": ["Pénis, orgão sexual masculino, pila, baga, kilonga, piça"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele mostrou a buja para a namorada dele.",
+          "withoutKey": "Ele mostrou o pénis para a namorada dele."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Punheta",
+      "syllables": "pu-nhe-ta",
+      "audio": "punheta.mp3",
+      "means": ["Masturbação masculina, pungo"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Lhe apanharam a bater punheta na escola.",
+          "withoutKey": "Lhe apanharam a se masturbar na escola."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Bodogan",
+      "syllables": "bo-do-gan",
+      "audio": "bodogan.mp3",
+      "means": [
+        "Pénis, orgão sexual masculino, buja, kilonga, pila, piça, pipito, piloló"
+      ],
+      "author": "Josué da Silva",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele machucou o bodogan despois de se masturbar o dia todo.",
+          "withoutKey": "Ele machucou o pénis despois de se masturbar o dia todo."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Tchuco",
+      "syllables": "tchu-co",
+      "audio": "tchuco.mp3",
+      "means": ["Sexo, tundimbo, pocopoco, pero, cuno"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Eles foram apanhados a fazer tchuco no carro.",
+          "withoutKey": "Eles foram apanhados a fazer sexo no carro."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Tantan",
+      "syllables": "tan-tan",
+      "audio": "tantan.mp3",
+      "means": ["Maluco(a)"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele é tantan, sempre a fazer coisas estranhas.",
+          "withoutKey": "Ele é maluco, sempre a fazer coisas estranhas."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Xaramapetxe",
+      "syllables": "xa-ra-ma-pe-txe",
+      "audio": "xaramapetxe.mp3",
+      "means": ["Cala a boca"],
+      "author": "Nelson Campos",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Xaramapetxe, estou a tentar me concentrar!",
+          "withoutKey": "Cala a boca, estou a tentar me concentrar!"
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Fununar",
+      "syllables": "fu-nu-nar",
+      "audio": "fununar.mp3",
+      "means": ["Brincar com o prepúcio"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele ficou a fununar enquanto esperava a dama entrar.",
+          "withoutKey": "Ele ficou a brincar com o prepúcio enquanto esperava a dama entrar."
+        }
+      ],
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Vavata",
+      "syllables": "va-va-ta",
+      "audio": "vavata.mp3",
+      "means": ["Vagina, cona"],
+      "author": "Realdino Francisco",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela foi ao ginecologista porque estava com dor na vavata.",
+          "withoutKey": "Ela foi ao ginecologista porque estava com dor na vagina."
+        }
+      ],
+      "part-of-speech": ""
+    },
+    {
+      "word": "Bumbo",
+      "syllables": "bum-bo",
+      "audio": "bumbo.mp3",
+      "means": ["Escuro, negro"],
+      "isSensitive": true,
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Não é correto chamar as pessoas de bumbo.",
+          "withoutKey": "Não é correto chamar as pessoas de escuras."
+        }
+      ],
       "part-of-speech": ""
     },
     {
@@ -695,15 +1805,6 @@
       "means": ["Andar a pé, abutar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo"
-    },
-    {
-      "word": "Samerda",
-      "syllables": "sa-mer-da",
-      "audio": "",
-      "means": ["Porcaria", "Merda", "Lixo"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
     },
     {
       "word": "Bubutar",
@@ -760,24 +1861,6 @@
       "means": ["Roubar, assaltar, tramancar, bizar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo"
-    },
-    {
-      "word": "Scurimbwin",
-      "syllables": "scu-ri-mbwin",
-      "audio": "",
-      "means": ["Pessoa de tom de pele muito escura, kizaka preta, negro"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Kizaka Preta",
-      "syllables": "ki-za-ka pre-ta",
-      "audio": "",
-      "means": ["Pessoa de tom de pele muito escura, scurimbwin, negro"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
     },
     {
       "word": "Criminal",
@@ -949,15 +2032,6 @@
       "part-of-speech": "verbo"
     },
     {
-      "word": "Fodelhão",
-      "syllables": "fo-de-lhão",
-      "audio": "",
-      "means": ["Homem que fode muito/faz muito sexo, mulherengo"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
       "word": "Fliki",
       "syllables": "fli-ki",
       "audio": "",
@@ -1070,24 +2144,6 @@
       "part-of-speech": "verbo"
     },
     {
-      "word": "Smirrar",
-      "syllables": "smir-rar",
-      "audio": "",
-      "means": ["Ejacular"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Gozeta",
-      "syllables": "go-ze-ta",
-      "audio": "",
-      "means": ["Secreção vaginal após o orgasmo"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
       "word": "Angolino",
       "syllables": "an-go-li-no",
       "audio": "",
@@ -1121,15 +2177,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Vem às 14h",
-      "syllables": "vem às 14h",
-      "audio": "",
-      "means": ["Vamos fazer sexo, foder", "Bom clima para fazer sexo, foder"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
       "word": "Xibú",
       "syllables": "xi-bú",
       "audio": "",
@@ -1143,24 +2190,6 @@
       "audio": "",
       "means": ["Mentira, bungle bang"],
       "author": "Alessandro de Almeida",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Do game",
-      "syllables": "do ga-me",
-      "audio": "",
-      "means": ["Prostituta, puta, garota de programa, yabará"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Game",
-      "syllables": "ga-me",
-      "audio": "",
-      "means": ["Prostituição", "Esquema de assalto"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
       "part-of-speech": ""
     },
     {
@@ -1269,24 +2298,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Trigo limpo",
-      "syllables": "tri-go lim-po",
-      "audio": "",
-      "means": ["Sexo sem preservativo"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Trigueira",
-      "syllables": "tri-guei-ra",
-      "audio": "",
-      "means": ["Sexo sem preservativo"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
       "word": "Chandula",
       "syllables": "chan-du-la",
       "audio": "",
@@ -1351,15 +2362,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Rata",
-      "syllables": "ra-ta",
-      "audio": "",
-      "means": ["Vagina, buceta, xobota, xuxuta, cona, matako, choco"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
       "word": "Ngapa",
       "syllables": "nga-pa",
       "audio": "",
@@ -1379,29 +2381,11 @@
       "part-of-speech": ""
     },
     {
-      "word": "Kilonga",
-      "syllables": "ki-lon-ga",
-      "audio": "",
-      "means": ["Pénis grande"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
       "word": "Franguité",
       "syllables": "fran-gui-té",
       "audio": "",
       "means": ["Churrasco de frango"],
       "author": "Alessandro de Almeida",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Piçudo",
-      "syllables": "pi-çu-do",
-      "audio": "",
-      "means": ["Pénis grande"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
       "part-of-speech": ""
     },
     {
@@ -1482,42 +2466,6 @@
       "audio": "",
       "means": ["Chiclete, pastilha elástica"],
       "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "kinhunga",
-      "syllables": "ki-nhun-ga",
-      "audio": "",
-      "means": ["Pénis com prepúcio"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "vampira",
-      "syllables": "vam-pi-ra",
-      "audio": "",
-      "means": ["Prostituta, puta"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Voadora",
-      "syllables": "voa-do-ra",
-      "audio": "",
-      "means": ["Prostituta, puta"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Da via",
-      "syllables": "da vi-a",
-      "audio": "",
-      "means": ["Prostituta, puta", "Ladrão"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
       "part-of-speech": ""
     },
     {
@@ -1668,15 +2616,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Pila doce",
-      "syllables": "pi-la do-ce",
-      "audio": "",
-      "means": ["Calção curto"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
       "word": "Bungle Bang",
       "syllables": "bun-gle bang",
       "audio": "",
@@ -1738,15 +2677,6 @@
       "audio": "",
       "means": ["Chapada", "Curva, kikonda, rotunda"],
       "author": "Alessandro de Almeida",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Naina",
-      "syllables": "nai-na",
-      "audio": "",
-      "means": ["Homosexual, gay, panina"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
       "part-of-speech": ""
     },
     {
@@ -1958,24 +2888,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Tchabu",
-      "syllables": "tcha-bu",
-      "audio": "",
-      "means": ["Prostituta, puta"],
-      "author": "Realdino Francisco",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Crecretché",
-      "syllables": "cre-cre-tché",
-      "audio": "",
-      "means": ["Prostituta, puta"],
-      "author": "Realdino Francisco",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
       "word": "Litana",
       "syllables": "li-ta-na",
       "audio": "",
@@ -2061,15 +2973,6 @@
       "audio": "",
       "means": ["Roubar, assaltar, tramancar"],
       "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Pilota",
-      "syllables": "pi-lo-ta",
-      "audio": "",
-      "means": ["Pénis, orgão sexual masculino, piloló, pila, piça"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
       "part-of-speech": ""
     },
     {
@@ -2289,63 +3192,11 @@
       "part-of-speech": ""
     },
     {
-      "word": "Sucupira",
-      "syllables": "su-cu-pi-ra",
-      "audio": "",
-      "means": ["Prostituta, puta, garota de programa, yabará"],
-      "author": "Realdino Francisco",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
       "word": "Cassule",
       "syllables": "cas-su-le",
       "audio": "",
       "means": ["Último filho(a)", "Puto, criança"],
       "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Abater",
-      "syllables": "a-ba-ter",
-      "audio": "",
-      "means": [
-        "Fazer sexo, foder, cunar, perar, tirar água do joelho",
-        "Comer, kinar"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Papar",
-      "syllables": "pa-par",
-      "audio": "",
-      "means": [
-        "Fazer sexo, foder, cunar, perar, tirar água do joelho",
-        "Comer, kinar, pitar"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Cunar",
-      "syllables": "cu-nar",
-      "audio": "",
-      "means": ["Fazer sexo, foder, abater, perar, tirar água do joelho"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Bulangiu",
-      "syllables": "bu-lan-giu",
-      "audio": "",
-      "means": ["Idiota, estúpido, burro", "Chupador de pau", "Buluzento"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "description": "De origem da palavra em romeno Bulangiu.",
       "part-of-speech": ""
     },
     {
@@ -2418,15 +3269,6 @@
       "means": ["Chapada, galheta, mbaia, lamparina"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Bofatada.",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Paneleiro",
-      "syllables": "pa-ne-lei-ro",
-      "audio": "",
-      "means": ["Panax, panina, gay, homosexual"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
       "part-of-speech": ""
     },
     {
@@ -2522,15 +3364,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Tezudo",
-      "syllables": "te-zu-do",
-      "audio": "",
-      "means": ["Viciado em sexo"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
       "word": "Embroksitudiu",
       "syllables": "em-bro-ksi-tu-diu",
       "audio": "",
@@ -2611,15 +3444,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Dúnia",
-      "syllables": "dú-nia",
-      "audio": "",
-      "means": ["Perfume dos mortos"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
       "word": "Djoba",
       "syllables": "djo-ba",
       "audio": "",
@@ -2652,15 +3476,6 @@
       "part-of-speech": "verbo"
     },
     {
-      "word": "Roleta",
-      "syllables": "ro-le-ta",
-      "audio": "",
-      "means": ["Infeção no pénis/pila/pipito", "Movimento no matraquilho"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
       "word": "Tala",
       "syllables": "ta-la",
       "audio": "",
@@ -2670,56 +3485,11 @@
       "part-of-speech": ""
     },
     {
-      "word": "Giba",
-      "syllables": "gi-ba",
-      "audio": "",
-      "means": ["Peito de pombo, deformação nos ossos do tronco"],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Chodó",
-      "syllables": "cho-dó",
-      "audio": "",
-      "means": [
-        "Algo feito muito bem, incrível, bom, boa",
-        "Meu querido/minha querida"
-      ],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Fotar",
-      "syllables": "fo-tar",
-      "audio": "",
-      "means": ["Tirar foto, fotografar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Nhempá",
       "syllables": "nhem-pá",
       "audio": "",
       "means": ["Quinhentos, 500"],
       "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Matador",
-      "syllables": "ma-ta-dor",
-      "audio": "",
-      "means": ["Kamabal, ciente, gangsta"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Safoda",
-      "syllables": "sa-fo-da",
-      "audio": "",
-      "means": ["Manda lixar, estou nem aí"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
       "part-of-speech": ""
     },
     {
@@ -2744,24 +3514,6 @@
       "audio": "",
       "means": ["Bairro Cazenga"],
       "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Tarú",
-      "syllables": "ta-rú",
-      "audio": "",
-      "means": ["Tarado, viciado em sexo, tezudo"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Mirla",
-      "syllables": "mir-lar",
-      "audio": "",
-      "means": ["Maluco(a), louco(a)"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
       "part-of-speech": ""
     },
     {
@@ -2822,15 +3574,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Jolamiongo",
-      "syllables": "jo-la-mi-on-go",
-      "audio": "",
-      "means": ["Estimulante sexual para homens, pau de Cabinda"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
       "word": "Pau de Cabinda",
       "syllables": "pau de ca-bin-da",
       "audio": "",
@@ -2877,24 +3620,6 @@
       "means": ["Roubar, assaltar, tramancar, bizar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo"
-    },
-    {
-      "word": "Tsitsa",
-      "syllables": "tsi-tsa",
-      "audio": "",
-      "means": ["Vagina, yaba, buceta, xobota, xuxuta, cona, matako, choco"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Yaba",
-      "syllables": "ya-ba",
-      "audio": "",
-      "means": ["Vagina, tsitsa, buceta, xobota, xuxuta, cona, matako, choco"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
     },
     {
       "word": "Funge",
@@ -2989,15 +3714,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Cú",
-      "syllables": "cú",
-      "audio": "",
-      "means": ["Toba, ânus, rabo, nádegas, bunda, bumbum"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
       "word": "Caché",
       "syllables": "ca-ché",
       "audio": "",
@@ -3069,20 +3785,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Mele",
-      "syllables": "me-le",
-      "audio": "",
-      "means": [
-        "Melaço, mel",
-        "Bom, bem, boa",
-        "Que cuia, que faz bem",
-        "Gozeta"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
       "word": "Guita",
       "syllables": "gui-ta",
       "audio": "",
@@ -3136,15 +3838,6 @@
       "audio": "",
       "means": ["Cueca, boxer, roupa interior, bikini"],
       "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "D4",
-      "syllables": "d4",
-      "audio": "",
-      "means": ["Posição sexual DoggyStyle", "Moto de 4 rodas"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
       "part-of-speech": ""
     },
     {
@@ -3205,20 +3898,621 @@
       "part-of-speech": ""
     },
     {
-      "word": "Pipito",
-      "syllables": "pi-pi-to",
-      "audio": "",
+      "word": "Digital",
+      "syllables": "di-gi-tal",
+      "audio": "digital.mp3",
+      "means": ["Ecrã de telefone"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "jindungo",
+      "syllables": "jin-dun-go",
+      "audio": "jindungo.mp3",
+      "means": ["Malagueta, piripíri"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Sakamadesso",
+      "syllables": "sa-ka-ma-des-so",
+      "audio": "sakamadesso.mp3",
+      "means": ["Peixe com kizaka e feijão"],
+      "author": "Freddy Danilo",
+      "description": "A sua grafia correcta é N'saka Madesu, mas é pouco usada, ela é uma das receitas mais apreciadas da gastronomia angolana.",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Comando",
+      "syllables": "co-man-do",
+      "audio": "comando.mp3",
+      "means": ["Joystick, controle de playstation", "Mercenário"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Xibu",
+      "syllables": "xi-bu",
+      "audio": "xibu.mp3",
+      "means": ["Traidor", "Fofoqueiro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Pakistão",
+      "syllables": "pa-kis-tão",
+      "audio": "pakistão.mp3",
+      "means": ["Quarto, tucha, palé"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Abutar",
+      "syllables": "a-bu-tar",
+      "audio": "abutar.mp3",
+      "means": ["Andar a pé, matotinar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Makumba",
+      "syllables": "ma-kum-ba",
+      "audio": "makumba.mp3",
+      "means": ["Feitiço, magia negra"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Guarita",
+      "syllables": "gua-ri-ta",
+      "audio": "guarita.mp3",
+      "means": ["Segurança, operativo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Operativo",
+      "syllables": "o-pe-ra-ti-vo",
+      "audio": "operativo.mp3",
+      "means": ["Segurança, guarita"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Pambala",
+      "syllables": "pam-ba-la",
+      "audio": "pambala.mp3",
+      "means": ["Negócio, bizno, biolo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Kiston",
+      "syllables": "kis-ton",
+      "audio": "kiston.mp3",
+      "means": ["Cena, coisa, mambo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Kizé",
+      "syllables": "ki-zé",
+      "audio": "kizé.mp3",
+      "means": ["Dinheiro", "Cena", "Mambo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Bizno",
+      "syllables": "biz-no",
+      "audio": "bizno.mp3",
+      "means": ["Pambala, negócio, biolo"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra em inglês Business.",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Tabú",
+      "syllables": "ta-bú",
+      "audio": "tabú.mp3",
       "means": [
-        "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça"
+        "Liamba, djamba, boy, marijuana, maconha",
+        "Preconceito da sociedade"
       ],
       "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Me cortaram o pipito.",
-          "withoutKey": "Me fizeram circuncisão."
-        }
+      "part-of-speech": ""
+    },
+    {
+      "word": "Bumbi",
+      "syllables": "bum-bi",
+      "audio": "bumbi.mp3",
+      "means": ["Pessoa com testículos grandes", "Érnia"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Mbumbi",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Ndin",
+      "syllables": "ndin",
+      "audio": "ndin.mp3",
+      "means": ["bom, bem, boa"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Mbanje",
+      "syllables": "mban-je",
+      "audio": "mbanje.mp3",
+      "means": ["Casa, apartamento, kubico, tchubi"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Bunzo",
+      "syllables": "bun-zo",
+      "audio": "bunzo.mp3",
+      "means": ["Musculoso, alguém no shape, yoga, sarado"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Mbunzo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Yoga",
+      "syllables": "yo-ga",
+      "audio": "yoga.mp3",
+      "means": ["Musculoso, alguém no shape, mbunzo, sarado"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Mbunzo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Mbumbi",
+      "syllables": "mbum-bi",
+      "audio": "mbumbi.mp3",
+      "means": ["Pessoa com testículos grandes", "Érnia"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Pulungunza",
+      "syllables": "pu-lun-gun-za",
+      "audio": "pulungunza.mp3",
+      "means": ["Energia", "Força"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Kilamu",
+      "syllables": "ki-la-mu",
+      "audio": "kilamu.mp3",
+      "means": ["Diminuitivo do nome Cláudio"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Kibulo",
+      "syllables": "ki-bu-lo",
+      "audio": "kibulo.mp3",
+      "means": ["Problema, conflito, dikulo, makongo"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Waridu",
+      "syllables": "wa-ri-du",
+      "audio": "waridu.mp3",
+      "means": ["Olá, tudo bem?, comekiê"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Whatsiru",
+      "syllables": "wha-tsi-ru",
+      "audio": "whatsiru.mp3",
+      "means": ["Qual é a ideia?"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Feibí",
+      "syllables": "fei-bí",
+      "audio": "feibí.mp3",
+      "means": ["Facebook"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Zé",
+      "syllables": "zé",
+      "audio": "zé.mp3",
+      "means": [
+        "Hey",
+        "Nome para alguém que não conheces",
+        "Nome de alguém que conheces mas não queres chamar pelo seu nome",
+        "Burro, buluzento"
       ],
+      "author": "Alessandro de Almeida, Albano Tomé",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Liamba",
+      "syllables": "li-am-ba",
+      "audio": "liamba.mp3",
+      "means": ["Djamba, boy, marijuana, maconha, kuxi"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Djamba",
+      "syllables": "djam-ba",
+      "audio": "djamba.mp3",
+      "means": ["Liamba, boy, marijuana, maconha, kuxi"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Boy",
+      "syllables": "boy",
+      "audio": "boy.mp3",
+      "means": ["Liamba, djamba, marijuana, maconha, kuxi"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Kuxi",
+      "syllables": "ku-xi",
+      "audio": "kuxi.mp3",
+      "means": ["Liamba, djamba, marijuana, boy, maconha"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Piloto",
+      "syllables": "pi-lo-to",
+      "audio": "piloto.mp3",
+      "means": ["Motoqueiro", "Motorista ágil"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Birra",
+      "syllables": "bir-ra",
+      "audio": "birra.mp3",
+      "means": ["Cerveja"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Torra",
+      "syllables": "tor-ra",
+      "audio": "torra.mp3",
+      "means": ["Bebedeira"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Torrar",
+      "syllables": "tor-rar",
+      "audio": "torrar.mp3",
+      "means": ["Beber álcool, gelar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Comekiê",
+      "syllables": "co-me-kiê",
+      "audio": "comekiê.mp3",
+      "means": ["Tudo bem?", "Olá!", "Estás bem?"],
+      "author": "Freddy Danilo",
+      "description": "De origem da frase 'Como é que é?', muito usada como 'Estás bem?' em Angola.",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Mekiê",
+      "syllables": "me-kiê",
+      "audio": "mekiê.mp3",
+      "means": ["Tudo bem?", "Olá!", "Estás bem?"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Comekiê.",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Mundinho",
+      "syllables": "mun-di-nho",
+      "audio": "mundinho.mp3",
+      "means": ["Nova geração da população"],
+      "author": "Freddy Danilo",
+      "description": "Muitas vezes usada para se referir a quem começou a cantar rap recentemente e é jovem.",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Espragata",
+      "syllables": "es-pra-ga-ta",
+      "audio": "espragata.mp3",
+      "means": ["Espacate"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Bakobar",
+      "syllables": "ba-ko-bar",
+      "audio": "bakobar.mp3",
+      "means": ["Preparar a liamba para pôr no cobele"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Tamujuntos",
+      "syllables": "ta-mu jun-tos",
+      "audio": "tamujuntos.mp3",
+      "means": ["Adeus, até amanhã, nos vemos, até breve, tchau"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Laminagem",
+      "syllables": "la-mi-na-gem",
+      "audio": "laminagem.mp3",
+      "means": ["Alinhamento do cabelo após o cortar"],
+      "author": "Freddy Danilo",
+      "description": "Geralmente feita com lamina/navalha.",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Mutchupako",
+      "syllables": "mu-tchu-pa-ko",
+      "audio": "mutchupako.mp3",
+      "means": ["Idiota, estúpido, burro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Mamoite",
+      "syllables": "ma-moi-te",
+      "audio": "mamoite.mp3",
+      "means": ["Mãe, mama"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Papoite",
+      "syllables": "pa-poi-te",
+      "audio": "papoite.mp3",
+      "means": ["Pai, papá"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Velho",
+      "syllables": "ve-lho",
+      "audio": "velho.mp3",
+      "means": ["Pai, papá, papoite"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Wawa",
+      "syllables": "wa-wa",
+      "audio": "wawa.mp3",
+      "means": ["Autocarro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "ruca",
+      "syllables": "ru-ca",
+      "audio": "ruca.mp3",
+      "means": ["Carro, carrinha"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Barraba",
+      "syllables": "bar-ra-ca",
+      "audio": "barraba.mp3",
+      "means": ["Careca, sem cabelo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Careca",
+      "syllables": "ca-re-ca",
+      "audio": "careca.mp3",
+      "means": ["Barraba, sem cabelo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Pincho",
+      "syllables": "pin-cho",
+      "audio": "pincho.mp3",
+      "means": ["Carne de porco ou vaca grelhada no espeto"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Teipe",
+      "syllables": "tei-pe",
+      "audio": "teipe.mp3",
+      "means": ["Televisão, plasma"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Buba",
+      "syllables": "bu-ca",
+      "audio": "buba.mp3",
+      "means": ["Telefone, smartphone"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Giba",
+      "syllables": "gi-ba",
+      "audio": "giba.mp3",
+      "means": ["Peito de pombo, deformação nos ossos do tronco"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Chodó",
+      "syllables": "cho-dó",
+      "audio": "chodó.mp3",
+      "means": [
+        "Algo feito muito bem, incrível, bom, boa",
+        "Meu querido/minha querida"
+      ],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Fotar",
+      "syllables": "fo-tar",
+      "audio": "fotar.mp3",
+      "means": ["Tirar foto, fotografar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Swag",
+      "syllables": "swag",
+      "audio": "swag.mp3",
+      "means": ["Estilo"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra em inglês Swagg.",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Mãe grande",
+      "syllables": "mãe gran-de",
+      "audio": "mãe-grande.mp3",
+      "means": ["Namorada principal", "Esposa"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Numa",
+      "syllables": "nu-ma",
+      "audio": "numa.mp3",
+      "means": ["Bem, bom, boa, purial, levar ovo, mbeta"],
+      "author": "Freddy Danilo, Realdino Francisco",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Purial",
+      "syllables": "pu-ri-al",
+      "audio": "purial.mp3",
+      "means": [
+        "Bem, bom, boa, numa, mbeta, levar ovo",
+        "Original, oficial, origon"
+      ],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Salafraia",
+      "syllables": "sa-la-fra-i-a",
+      "audio": "salafraia.mp3",
+      "means": ["Fofoqueira, xibu, falsa, judas"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Gasilha",
+      "syllables": "ga-si-lha",
+      "audio": "gasilha.mp3",
+      "means": ["Refrigerante", "Suborno"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Bakoba",
+      "syllables": "ba-ko-ba",
+      "audio": "bakoba.mp3",
+      "means": ["Saliva nos cantos dos lábios"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Birutar",
+      "syllables": "bi-ru-tar",
+      "audio": "birutar.mp3",
+      "means": ["Se chatear"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Mana madó",
+      "syllables": "ma-na ma-dó",
+      "audio": "mana-madó.mp3",
+      "means": ["Fofoqueira"],
+      "author": "Freddy Danilo",
+      "description": "Muitas das vezes usada para se referenciar a mulheres, que gostam de aparecer",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Madó",
+      "syllables": "ma-dó",
+      "audio": "madó.mp3",
+      "means": ["Fofoqueira"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Mana Madó.",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Rabuda",
+      "syllables": "ra-bu-da",
+      "audio": "rabuda.mp3",
+      "means": ["Mulher com bunda grande, gostosa, vitaminada"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "adjetivo"
+    },
+    {
+      "word": "Rabo",
+      "syllables": "ra-bo",
+      "audio": "rabo.mp3",
+      "means": ["Bunda, bumbum, nádegas"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "substantivo"
+    },
+    {
+      "word": "Desbuenenar",
+      "syllables": "des-bue-ne-nar",
+      "audio": "desbuenenar.mp3",
+      "means": ["Defecar, cagar, tirar o Ti Mingo da cadeia"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo"
+    },
+    {
+      "word": "Tirar o ti Mingo da cadeia",
+      "syllables": "ti-rar o ti min-go da ca-dei-a",
+      "audio": "tirar-o-ti-mingo-da-cadeia.mp3",
+      "means": ["Defecar, cagar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": ""
+    },
+    {
+      "word": "Ti",
+      "syllables": "ti",
+      "audio": "ti.mp3",
+      "means": ["Tio, txu"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "substantivo"
+    },
+    {
+      "word": "Txu",
+      "syllables": "txu",
+      "audio": "txu.mp3",
+      "means": ["Tio, ti"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "substantivo"
+    },
+    {
+      "word": "Domboló",
+      "syllables": "dom-bo-ló",
+      "audio": "domboló.mp3",
+      "means": ["Toque de dança no estilo kuduro"],
+      "author": "Freddy Danilo",
       "part-of-speech": ""
     },
     {
@@ -3432,21 +4726,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Toloba",
-      "syllables": "to-lo-ba",
-      "audio": "toloba.mp3",
-      "means": ["Prostituta, puta, garota de programa, yabará, sucupira"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ela é a toloba mais famosa do bairro.",
-          "withoutKey": "Ela é a mina do job mais famosa do bairro."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Buni",
       "syllables": "bu-ni",
       "audio": "buni.mp3",
@@ -3499,21 +4778,6 @@
         {
           "withKey": "Ele vive na baxeira, mas está a planear em se mudar.",
           "withoutKey": "Ele vive na periferia, mas está a planear em se mudar."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Catorze Quinze",
-      "syllables": "ca-tor-ze quin-ze",
-      "audio": "catorze-quinze.mp3",
-      "means": ["Aleijada", "Deficiente"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Nunca chame catorze quinze a ninguém.",
-          "withoutKey": "Nunca chame deficiente a ninguém"
         }
       ],
       "part-of-speech": ""
@@ -3580,36 +4844,6 @@
         }
       ],
       "part-of-speech": "verbo"
-    },
-    {
-      "word": "Aleijada",
-      "syllables": "a-lei-ja-da",
-      "audio": "aleijada.mp3",
-      "means": ["Catorze Quinze", "Deficiente"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele lhe chamou aleijada e ela ficou magoada.",
-          "withoutKey": "Ele khe chamou deficiente e ela ficou magoada."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Jacaré",
-      "syllables": "ja-ca-ré",
-      "audio": "jacaré.mp3",
-      "means": ["Mulherengo", "Que namora muito", "Faz muito sexo"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele é um jacaré, sempre com uma mulher diferente.",
-          "withoutKey": "Ele é um mulherengo, sempre com uma mulher diferente."
-        }
-      ],
-      "part-of-speech": ""
     },
     {
       "word": "Quedzé",
@@ -3722,26 +4956,6 @@
         }
       ],
       "part-of-speech": "verbo"
-    },
-    {
-      "word": "Kit",
-      "syllables": "kit",
-      "audio": "kit.mp3",
-      "means": [
-        "Mulher que fica com qualquer um",
-        "Namorada não oficial",
-        "Mulher oferecida",
-        "Coisa, mambo, skidilson"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Eu tenho 3 kit no meu bairro.",
-          "withoutKey": "Eu tenho 3 minas do job no meu bairro."
-        }
-      ],
-      "part-of-speech": ""
     },
     {
       "word": "Kixikila",
@@ -4103,36 +5317,6 @@
       "part-of-speech": "verbo"
     },
     {
-      "word": "Cair de mota",
-      "syllables": "ca-ir de mo-ta",
-      "audio": "cair-de-moto.mp3",
-      "means": ["Apanhar VIH"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele caiu de mota e agora está bem doente.",
-          "withoutKey": "Ele contraiu VIH e agora está bem doente."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Panó",
-      "syllables": "pa-nó",
-      "audio": "panó.mp3",
-      "means": ["Pornografia, porno, pocoyo, makuku"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele estava assistindo panó no computador.",
-          "withoutKey": "Ele estava assistindo pornografia no computador."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Bluetooth",
       "syllables": "blue-tooth",
       "audio": "bluetooth.mp3",
@@ -4142,36 +5326,6 @@
         {
           "withKey": "Ele comprou um Bluetooth novo.",
           "withoutKey": "Ele comprou uma caixa de som sem fios nova."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Makuku",
-      "syllables": "ma-ku-ku",
-      "audio": "makuku.mp3",
-      "means": ["Pornografia, porno, pocoyo, panó"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele estava vendo makuku no telefone e a mãe dele lhe apanhou em flagrante.",
-          "withoutKey": "Ele estava vendo pornografia no telefone e a mãe dele lhe apanhou em flagrante."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Pocoyo",
-      "syllables": "po-co-yo",
-      "audio": "pacoyo.mp3",
-      "means": ["Pornografia, porno, panó, makuku"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele estava assistindo pocoyo no quarto.",
-          "withoutKey": "Ele estava assistindo pornografia no quarto."
         }
       ],
       "part-of-speech": ""
@@ -4263,21 +5417,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Sereia",
-      "syllables": "se-rei-a",
-      "audio": "sereia.mp3",
-      "means": ["Pessoa com cabeça grande"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele é sereia.",
-          "withoutKey": "Ele tem cabeça grande."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Kamabwin",
       "syllables": "ka-ma-bwin",
       "audio": "kamabwin.mp3",
@@ -4362,21 +5501,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "kwarra",
-      "syllables": "kwar-ra",
-      "audio": "kwarra.mp3",
-      "means": ["Prostituta, puta, garota de programa"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Aquela kwarra trabalha naquela esquina.",
-          "withoutKey": "Aquela mulher trabalha naquela esquina."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Koxito",
       "syllables": "ko-xi-to",
       "audio": "koxito.mp3",
@@ -4414,21 +5538,6 @@
         {
           "withKey": "Ele foi passar o fim de semana no kimbo.",
           "withoutKey": "Ele foi passar o fim de semana na roça."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "kenga",
-      "syllables": "ken-ga",
-      "audio": "kenga.mp3",
-      "means": ["Prostituta, puta, garota de programa"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Aquela kenga está sempre na rua.",
-          "withoutKey": "Aquela mulher está sempre na rua."
         }
       ],
       "part-of-speech": ""
@@ -4546,21 +5655,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Xobota",
-      "syllables": "xo-bo-ta",
-      "audio": "xobota.mp3",
-      "means": ["Vagina, xuxuta, cona, choco, orgão sexual femenino"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ela está com dor na xobota.",
-          "withoutKey": "Ela está com dor na região íntima."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Bucha",
       "syllables": "bu-cha",
       "audio": "bucha.mp3",
@@ -4603,40 +5697,6 @@
         {
           "withKey": "Ele é um lobaksi.",
           "withoutKey": "Ele só faz agachamentos."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Choco",
-      "syllables": "cho-co",
-      "audio": "choco.mp3",
-      "means": [
-        "Vagina, xuxuta, cona, orgão sexual femenino, xobota",
-        "Mulher com bunda grande, gostosa, vitaminada",
-        "Mulher"
-      ],
-      "isSensitive": true,
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Aquele choco é muito gostosa.",
-          "withoutKey": "Aquela mulher é muito bonita."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Xobotice",
-      "syllables": "xo-bo-ti-ce",
-      "audio": "xobotice.mp3",
-      "means": ["Falta de respeito", "Ousadia"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Aquela dama ficou a me falar um monte de xobotice.",
-          "withoutKey": "Aquela dama ficou a me falar um monte de respeito."
         }
       ],
       "part-of-speech": ""
@@ -4715,21 +5775,6 @@
       "part-of-speech": "verbo"
     },
     {
-      "word": "Xuxuado",
-      "syllables": "xu-xu-a-do",
-      "audio": "xuxuado.mp3",
-      "means": ["Colã que marca a cona/rabo/vagina"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ela estava xuxuada naquela calça.",
-          "withoutKey": "Ela estava com a roupa marcando o corpo."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Dibinguilé",
       "syllables": "di-bin-gui-lé",
       "audio": "dibinguilé.mp3",
@@ -4767,41 +5812,6 @@
         {
           "withKey": "Ele está da bonita depois da promoção no trabalho.",
           "withoutKey": "Ele está bem depois da promoção no trabalho."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Pula pula",
-      "syllables": "pu-la pu-la",
-      "audio": "pula-pula.mp3",
-      "means": [
-        "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça, pipito"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Essa dama senta bem no pula pula.",
-          "withoutKey": "Essa dama senta bem no pénis."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Tutu",
-      "syllables": "tu-tu",
-      "audio": "tutu.mp3",
-      "means": [
-        "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça, pipito",
-        "Feio"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele é tutu, mas tem um bom coração.",
-          "withoutKey": "Ele é feio, mas tem um bom coração."
         }
       ],
       "part-of-speech": ""
@@ -4894,21 +5904,6 @@
       "part-of-speech": "verbo"
     },
     {
-      "word": "Remar",
-      "syllables": "re-mar",
-      "audio": "remar.mp3",
-      "means": ["Movimento feito no sexo"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ontem remei muito a minha dama.",
-          "withoutKey": "Ontem fiz muito sexo com a minha dama."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Mbaia",
       "syllables": "mba-i-a",
       "audio": "mbaia.mp3",
@@ -4939,21 +5934,6 @@
         }
       ],
       "part-of-speech": "verbo"
-    },
-    {
-      "word": "Tuji",
-      "syllables": "tu-ji",
-      "audio": "tuji.mp3",
-      "means": ["Merda"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Vai a tuji.",
-          "withoutKey": "Vai à merda."
-        }
-      ],
-      "part-of-speech": ""
     },
     {
       "word": "Dê braço",
@@ -4993,21 +5973,6 @@
         {
           "withKey": "Ele é um sardão, nunca alinha em nada.",
           "withoutKey": "Ele é um burro, nunca alinha em nada."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Fogosa",
-      "syllables": "fo-go-sa",
-      "audio": "fogosa.mp3",
-      "means": ["Viciada em sexo", "Mulher gostosa, vitaminada, rabuda"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ela é uma fogosa, todos a querem.",
-          "withoutKey": "Ela é uma mulher gostosa, todos a querem."
         }
       ],
       "part-of-speech": ""
@@ -5325,36 +6290,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Muniki",
-      "syllables": "mu-ni-ki",
-      "audio": "muniki.mp3",
-      "means": ["Casa de prostituição"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "A muniki foi fechada pela polícia.",
-          "withoutKey": "A casa de prostituição foi fechada pela polícia."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Kadiapata",
-      "syllables": "ka-dia-pa-ta",
-      "audio": "kadiapata.mp3",
-      "means": ["Deficiente"],
-      "isSensitive": true,
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele é kadiapata.",
-          "withoutKey": "Ele é deficiente."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Descomprimir",
       "syllables": "des-com-pri-mir",
       "audio": "descomprimir.mp3",
@@ -5367,21 +6302,6 @@
         }
       ],
       "part-of-speech": "verbo"
-    },
-    {
-      "word": "Gota",
-      "syllables": "go-ta",
-      "audio": "gota.mp3",
-      "means": ["Epilepsia"],
-      "isSensitive": true,
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele sofre de gota desde criança.",
-          "withoutKey": "Ele sofre de epilepsia desde criança."
-        }
-      ],
-      "part-of-speech": ""
     },
     {
       "word": "Taxinho",
@@ -5570,22 +6490,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "aputarar",
-      "syllables": "a-pu-ta-rar",
-      "audio": "aputarar.mp3",
-      "means": ["Se divertir", "Festejar"],
-      "isSensitive": true,
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ontem me aputarei muito na festa do Bonifácio.",
-          "withoutKey": "Ontem me diverti muito na festa do Bonifácio."
-        }
-      ],
-      "description": "Verbo usado geralmente pela população mais jovem.",
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Mbunzo",
       "syllables": "mbun-zo",
       "audio": "mbunzo.mp3",
@@ -5598,51 +6502,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Tundimbo",
-      "syllables": "tun-dim-bo",
-      "isSensitive": true,
-      "audio": "tundimbo.mp3",
-      "means": ["Sexo, cuno, pocopoco, pero"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Dei um tundimbo de manhã.",
-          "withoutKey": "Fiz sexo de manhã."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Cuno",
-      "syllables": "cu-no",
-      "isSensitive": true,
-      "audio": "cuno.mp3",
-      "means": ["Sexo, tundimbo, pocopoco, pero"],
-      "examples": [
-        {
-          "withKey": "Falta de cuno causa estresse.",
-          "withoutKey": "Falta de sexo causa estresse."
-        }
-      ],
-      "author": "Freddy Danilo",
-      "part-of-speech": ""
-    },
-    {
-      "word": "Perar",
-      "syllables": "pe-rar",
-      "audio": "perar.mp3",
-      "means": ["Fazer sexo, foder, cunar"],
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "A Halona Vog pera muito bem.",
-          "withoutKey": "A Halona Vog faz sexo muito bem."
-        }
-      ],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo"
     },
     {
       "word": "pelar",
@@ -5692,25 +6551,6 @@
           "withoutKey": "O Gilberto é rico, comprou o último modelo da linha S da Samsung."
         }
       ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Cú doce",
-      "syllables": "cú do-ce",
-      "audio": "cú-doce.mp3",
-      "means": ["Se achar", "Considerar-se superior"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "A minha vizinha faz muito cú doce.",
-          "withoutKey": "A minha vizinha se acha muito."
-        },
-        {
-          "withKey": "Fui tratar o meu BI, o atendente estava a fazer muito cú doce.",
-          "withoutKey": "Fui tratar o meu BI o atendente estava a se sentir muito superior."
-        }
-      ],
-      "isSensitive": true,
       "part-of-speech": ""
     },
     {
@@ -5799,21 +6639,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Pocopoco",
-      "syllables": "po-co-po-co",
-      "audio": "poco-poco.mp3",
-      "means": ["Sexo, cuno, tundimbo, pero"],
-      "examples": [
-        {
-          "withKey": "No final de ano em geral tem muito pocopoco.",
-          "withoutKey": "No final de ano em geral fazem muito sexo."
-        }
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
       "word": "Né",
       "syllables": "né",
       "audio": "né.mp3",
@@ -5885,21 +6710,6 @@
           "withoutKey": "Durante a vépsera de ano novo muitas mulheres são engravidadas."
         }
       ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Ngombelar",
-      "syllables": "ngo-mbe-lar",
-      "audio": "ngombelar.mp3",
-      "means": ["Violar, estuprar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Não ande de madrugada para não correr o risco de ser ngombelada.",
-          "withoutKey": "Não ande de madrugada para não correr o risco de ser estuprada."
-        }
-      ],
-      "isSensitive": true,
       "part-of-speech": "verbo"
     },
     {
@@ -6087,25 +6897,6 @@
           "withoutKey": "Uma senhora do meu prédio me contratou para pintar o seu apartamento."
         }
       ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Arraso",
-      "syllables": "ar-ra-so",
-      "audio": "arraso.mp3",
-      "means": ["Mulher/homem usada(o) para sexo", "Pagante"],
-      "author": "Albano Tomé",
-      "examples": [
-        {
-          "withKey": "Esse é o meu papoite do arraso.",
-          "withoutKey": "Esse é o meu kota que me pera/kota que me paga as contas."
-        },
-        {
-          "withKey": "Tenho duas damas do arraso.",
-          "withoutKey": "Tenho duas damas apenas para perar."
-        }
-      ],
-      "isSensitive": true,
       "part-of-speech": ""
     },
     {
@@ -6648,59 +7439,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Fodido",
-      "syllables": "fo-di-do",
-      "audio": "fodido.mp3",
-      "means": ["Pessoa admirável", "Alguém em maus lençóis", "Lixado"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Esse kota é fodido, comprou todas as casas deste bairro.",
-          "withoutKey": "Esse kota é rico/duro/alguém inspirador, comprou todas as casas deste bairro."
-        },
-        {
-          "withKey": "Fiz acidente com o carro da empresa, agora estou fodido.",
-          "withoutKey": "Fiz acidente com o carro da empresa, agora terei problemas com a empresa."
-        },
-        {
-          "withKey": "Fodido, o Kota bem mal no bairro, que manda em todas placas.",
-          "withoutKey": "Rico/Mais velho/, o Kota bem mal no bairro, que manda em todas placas."
-        }
-      ],
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "Lixado",
-      "syllables": "li-xa-do",
-      "audio": "lixado.mp3",
-      "means": ["Alguém em maus lençóis", "Fodido"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Reprovei, estou lixado.",
-          "withoutKey": "Reprovei, estou em maus lençóis."
-        }
-      ],
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
-      "word": "fruta",
-      "syllables": "fru-ta",
-      "audio": "fruta.mp3",
-      "means": ["Gay, homesexual, panina, paneleiro"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "O bairro Cassenda agora está cheio de frutas.",
-          "withoutKey": "O bairro Cassenda agora está cheio de homesexuais."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "lapapa",
       "syllables": "la-pa-pa",
       "audio": "lapapa.mp3",
@@ -6806,52 +7544,6 @@
         {
           "withKey": "Quando vou à praia costumo a comer 2 bandecos.",
           "withoutKey": "Quando vou à praia costumo a comer 2 tigelas de comida(comida vendida na rua)."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "apupu",
-      "syllables": "a-pu-pu",
-      "isSensitive": true,
-      "audio": "apupu.mp3",
-      "means": ["festa, tchilo", "diversão"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Aputaro.",
-      "examples": [
-        {
-          "withKey": "O maior apupu do ano será no dia 31 de dezembro.",
-          "withoutKey": "A maior festa do ano será no dia 31 de dezembro."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Aputaro",
-      "syllables": "a-pu-ta-ro",
-      "audio": "aputaro.mp3",
-      "means": ["festa, tchilo", "diversão"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Bro, tem um aputaro no Cazenga amanhã às 22h.",
-          "withoutKey": "Bro, tem uma festa no Cazenga amanhã às 22h."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Aputarado",
-      "syllables": "a-pu-ta-ra-do",
-      "audio": "aputarado.mp3",
-      "means": ["Alguém que curte muito de festas", "Extrovertido", "Doidão"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "O Alessandão ultimamente está muito aputarado.",
-          "withoutKey": "O Alessandão ultimamente está muito extrovertido."
         }
       ],
       "part-of-speech": ""
@@ -7011,36 +7703,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Raspagem",
-      "syllables": "ras-pa-gem",
-      "audio": "raspagem.mp3",
-      "means": ["Remover gravidez"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ela teve que fazer uma raspagem por motivos de saúde.",
-          "withoutKey": "Ela teve que remover a gravidez por motivos de saúde."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Pungo",
-      "syllables": "pun-go",
-      "audio": "pungo.mp3",
-      "means": ["Masturbação masculina, punheta"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "O pessoal da turma pegou ele no pungo.",
-          "withoutKey": "O pessoal da turma pegou ele se masturbando."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Caso",
       "syllables": "ca-so",
       "audio": "caso.mp3",
@@ -7181,29 +7843,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Rafeiro",
-      "syllables": "ra-fei-ro",
-      "audio": "rafeiro.mp3",
-      "means": [
-        "Cão de rua",
-        "Pessoa arruaceira",
-        "Alguém que está sempre mal ajeitado"
-      ],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O rafeiro não parava de ladrar.",
-          "withoutKey": "O cão de rua não parava de ladrar."
-        },
-        {
-          "withKey": "Esse rafeiro arranja confusão com todo mundo.",
-          "withoutKey": "Essa arruaceiro arranja confusão com todo mundo."
-        }
-      ],
-      "isSensitive": true,
-      "part-of-speech": ""
-    },
-    {
       "word": "Chumbar",
       "syllables": "chum-bar",
       "audio": "chumbar.mp3",
@@ -7320,65 +7959,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Matako",
-      "syllables": "ma-ta-ko",
-      "audio": "matako.mp3",
-      "means": ["Órgão sexual feminino"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Aquele bro só fala de matako.",
-          "withoutKey": "Aquele pessoal só fala de coisas eróticas."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Xuxuta",
-      "syllables": "xu-xu-ta",
-      "audio": "xuxuta.mp3",
-      "means": [
-        "Vagina",
-        "Órgão sexual feminino",
-        "Xobota",
-        "Cona",
-        "Matako",
-        "Choco"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ela reclamou que doía a xuxuta.",
-          "withoutKey": "Ela reclamou que doía a região íntima."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Baga",
-      "syllables": "ba-ga",
-      "audio": "baga.mp3",
-      "means": [
-        "Pênis",
-        "Órgão sexual masculino",
-        "Pipito",
-        "Pilo",
-        "Pila",
-        "Kilonga"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele sentiu uma dor na baga.",
-          "withoutKey": "Ele sentiu uma dor na região íntima."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Bagar",
       "syllables": "ba-gar",
       "audio": "bagar.mp3",
@@ -7391,21 +7971,6 @@
         }
       ],
       "part-of-speech": "verbo"
-    },
-    {
-      "word": "Coloca",
-      "syllables": "co-lo-ca",
-      "audio": "coloca.mp3",
-      "means": ["Posição sexual"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Essa coloca é nova para mim!",
-          "withoutKey": "Essa posição é nova para mim!"
-        }
-      ],
-      "part-of-speech": ""
     },
     {
       "word": "Bangão",
@@ -7450,45 +8015,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Pacotes",
-      "syllables": "pa-co-tes",
-      "audio": "pacotes.mp3",
-      "means": [
-        "Matabela",
-        "Rabo",
-        "Bunda",
-        "Bumbum",
-        "Nádegas",
-        "Peitos",
-        "Seios",
-        "Xuxa"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ela tem uns pacotes enormes!",
-          "withoutKey": "Ela tem umas nádegas enormes!"
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Sair do armário",
-      "syllables": "sa-ir do ar-má-rio",
-      "audio": "sair-do-armário.mp3",
-      "means": ["Assumir ser gay pela primeira vez"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele decidiu sair do armário ontem.",
-          "withoutKey": "Ele decidiu assumir sua orientação ontem."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Amarelar",
       "syllables": "a-ma-re-lar",
       "audio": "amarelar.mp3",
@@ -7503,21 +8029,6 @@
       "part-of-speech": "verbo"
     },
     {
-      "word": "Feijão",
-      "syllables": "fei-jão",
-      "audio": "feijão.mp3",
-      "means": ["Clitóris"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ela disse que o feijão é sensível.",
-          "withoutKey": "Ela disse que o clitóris é sensível."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Rede",
       "syllables": "re-de",
       "audio": "rede.mp3",
@@ -7530,30 +8041,6 @@
         }
       ],
       "part-of-speech": ""
-    },
-    {
-      "word": "Arrebentar",
-      "syllables": "ar-re-ben-tar",
-      "audio": "arrebentar.mp3",
-      "means": [
-        "Rebentar",
-        "Estragar",
-        "Fazer sexo",
-        "Foder",
-        "Abater",
-        "Perar",
-        "Tirar água do joelho",
-        "Cunar"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele arrebentou o carro sem querer.",
-          "withoutKey": "Ele estragou o carro sem querer."
-        }
-      ],
-      "part-of-speech": "verbo"
     },
     {
       "word": "Descascar",
@@ -7663,23 +8150,6 @@
         {
           "withKey": "A mãe deu banho no nené com muito cuidado.",
           "withoutKey": "A mãe deu banho no bebê com muito cuidado."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Matabela",
-      "syllables": "ma-ta-be-la",
-      "audio": "matabela.mp3",
-      "means": [
-        "Órgãos sexuais feminino, rabo, cona, bunda, xobota, xuxuta, xuxa"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ela me mandou uma foto a mostrar a matabela.",
-          "withoutKey": "Ela me mandou um nude."
         }
       ],
       "part-of-speech": ""
@@ -7797,21 +8267,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Ngombidi",
-      "syllables": "ngo-mbi-di",
-      "audio": "ngombidi.mp3",
-      "means": ["Adulto que faz sexo com menores de idade", "estuprador"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "O ngombidi foi preso pela polícia.",
-          "withoutKey": "O estuprador foi preso pela polícia."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Dar cabo",
       "syllables": "dar ca-bo",
       "audio": "dar-cabo.mp3",
@@ -7896,21 +8351,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Gigoló",
-      "syllables": "gi-go-ló",
-      "audio": "gigoló.mp3",
-      "means": ["Garoto de programa"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele é famoso por ser gigoló.",
-          "withoutKey": "Ele é famoso por ser garoto de programa."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Nelay",
       "syllables": "ne-lay",
       "audio": "nelay.mp3",
@@ -7989,21 +8429,6 @@
         {
           "withKey": "Ele malha todos os dias para ter divisão.",
           "withoutKey": "Ele malha todos os dias para ter músculos definidos."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Chupangui",
-      "syllables": "chu-pan-gui",
-      "audio": "chupangui.mp3",
-      "means": ["Menino de rua, mendigo"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "O chupangui pediu dinheiro na rua.",
-          "withoutKey": "O menino de rua pediu dinheiro na rua."
         }
       ],
       "part-of-speech": ""
@@ -8211,51 +8636,6 @@
       "part-of-speech": "verbo"
     },
     {
-      "word": "Chulo",
-      "syllables": "chu-lo",
-      "audio": "chulo.mp3",
-      "means": ["Garoto de programa"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "A mulher lhe deixou porque ele é chulo.",
-          "withoutKey": "A mulher lhe deixou porque ele é garoto de programa."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Pula",
-      "syllables": "pu-la",
-      "audio": "pula.mp3",
-      "isSensitive": true,
-      "means": ["Branco"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Não é correto chamar alguém de pula.",
-          "withoutKey": "Não é correto chamar alguém de branco."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Kilombo",
-      "syllables": "ki-lom-bo",
-      "audio": "kilombo.mp3",
-      "means": ["Albino"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Quem é kilombo sobre muito preconceito infelizmente.",
-          "withoutKey": "Quem é albino sobre muito preconceito infelizmente."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Kitaba",
       "syllables": "ki-ta-ba",
       "audio": "kitaba.mp3",
@@ -8354,36 +8734,6 @@
         {
           "withKey": "Ela vestiu um bibi novo.",
           "withoutKey": "Ela vestiu uma camiseta nova."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Langa",
-      "syllables": "lan-ga",
-      "isSensitive": true,
-      "audio": "langa.mp3",
-      "means": ["Natural do Congo"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O langa é muito trabalhador.",
-          "withoutKey": "O congolês é muito trabalhador."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Mamadu",
-      "syllables": "ma-ma-du",
-      "isSensitive": true,
-      "audio": "mamadu.mp3",
-      "means": ["Natural do Mali ou Senegal"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O Mamadu é muito simpático.",
-          "withoutKey": "O maliano é muito simpático."
         }
       ],
       "part-of-speech": ""
@@ -8516,21 +8866,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Tezo",
-      "syllables": "te-zo",
-      "audio": "tezo.mp3",
-      "means": ["Excitado"],
-      "isSensitive": true,
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele estava tezo quando a Fulana sentou no colo dele.",
-          "withoutKey": "Ele estava excitado quando a Fulana sentou no colo dele."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Aldrabar",
       "syllables": "al-dra-bar",
       "audio": "aldrabar.mp3",
@@ -8543,21 +8878,6 @@
         }
       ],
       "part-of-speech": "verbo"
-    },
-    {
-      "word": "Cambaio",
-      "syllables": "cam-bai-o",
-      "audio": "cambaio.mp3",
-      "means": ["Pessoa com pernas tortas"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele é um cambaio, mas joga futebol muito bem.",
-          "withoutKey": "Ele tem pernas tortas, mas joga futebol muito bem."
-        }
-      ],
-      "part-of-speech": ""
     },
     {
       "word": "Bombó molhou",
@@ -8673,70 +8993,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Yabará",
-      "syllables": "ya-ba-rá",
-      "isSensitive": true,
-      "audio": "yabará.mp3",
-      "means": ["Garota de programa, prostituta, puta"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele assumiu uma yabará.",
-          "withoutKey": "Ele assumiu uma garota de programa."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Puta",
-      "syllables": "pu-ta",
-      "isSensitive": true,
-      "audio": "puta.mp3",
-      "means": [
-        "Garota de programa, prostituta, yabará, zaranza, habilidosa, vampira, voadora"
-      ],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O alto número de putas tem preocupado o estado.",
-          "withoutKey": "O alto número de garotas de programa tem preocupado o estado."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Habilidosa",
-      "syllables": "ha-bi-li-do-sa",
-      "isSensitive": true,
-      "audio": "habilidosa.mp3",
-      "means": [
-        "Garota de programa, prostituta, yabará, zaranza, vampira, voadora, puta"
-      ],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Não namora com ela, essa é habilidosa.",
-          "withoutKey": "Não namora com ela, essa é garota de programa."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Minete",
-      "syllables": "mi-ne-te",
-      "isSensitive": true,
-      "audio": "minete.mp3",
-      "means": ["Chupar vágina"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Minha namorada pediu para lhe fazer minete.",
-          "withoutKey": "Minha namorada pediu para lhe chupar a vágina."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Pitiscar",
       "syllables": "pi-tis-car",
       "audio": "pitiscar.mp3",
@@ -8760,117 +9016,6 @@
         {
           "withKey": "Ele é kanibal, se andares com ele, ninguém no bairro vai te tramancar.",
           "withoutKey": "Ele é gangsta, se andares com ele, ninguém no bairro vai te assaltar."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Bobó",
-      "syllables": "bo-bó",
-      "isSensitive": true,
-      "audio": "bobó.mp3",
-      "means": ["Chupar pênis"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Broche.",
-      "examples": [
-        {
-          "withKey": "Ela me fez bobó a noite toda.",
-          "withoutKey": "Ela me chupou o pau a noite toda."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Broche",
-      "syllables": "bro-che",
-      "isSensitive": true,
-      "audio": "broche.mp3",
-      "means": ["Chupar pênis"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Aquela miúda faz um bom broche.",
-          "withoutKey": "Aquela miúda chupa muito bem o pênis."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Cunete",
-      "syllables": "cu-ne-te",
-      "isSensitive": true,
-      "audio": "cunete.mp3",
-      "means": ["Chupar o ânus"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Lhe fizeram cunete na cadeia.",
-          "withoutKey": "Lhe chuparam o ânus na cadeia."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Jolar",
-      "syllables": "jo-lar",
-      "isSensitive": true,
-      "audio": "jolar.mp3",
-      "means": [
-        "Atirar com elástico",
-        "Fazer sexo, foder, abater, perar, tirar água do joelho",
-        "Bater"
-      ],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Jolei com elástico nas costas do meu primo.",
-          "withoutKey": "Atirei com elástico nas costas do meu primo."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
-      "word": "Gera",
-      "syllables": "ge-ra",
-      "isSensitive": true,
-      "audio": "gera.mp3",
-      "means": ["Muitos homens fazendo sexo com uma mulher, comboio, orgia"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ela apanhou uma gera na semana passada",
-          "withoutKey": "Ela fez sexo muitos homens na semana passada"
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Comboio",
-      "syllables": "com-boi-o",
-      "isSensitive": true,
-      "audio": "comboio.mp3",
-      "means": ["Muitos homens fazendo sexo com uma mulher, gera, orgia"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ela foi pega a lhe darem comboio.",
-          "withoutKey": "Ela foi pega a fazer sexo com muitos homens."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Geraldo",
-      "syllables": "ge-ral-do",
-      "isSensitive": true,
-      "audio": "geraldo.mp3",
-      "means": ["Muitos homens fazendo sexo com uma mulher, orgia"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Gera, muitas das vezes usado para se referir ao filho originado de uma orgia/gera",
-      "examples": [
-        {
-          "withKey": "O filho dela é um Geraldo, ninguém sabe quem é o pai.",
-          "withoutKey": "O filho dela é resultado de uma orgia, ninguém sabe quem é o pai."
         }
       ],
       "part-of-speech": ""
@@ -8951,21 +9096,6 @@
       "part-of-speech": "verbo"
     },
     {
-      "word": "Buja",
-      "syllables": "bu-ja",
-      "audio": "buja.mp3",
-      "means": ["Pénis, orgão sexual masculino, pila, baga, kilonga, piça"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele mostrou a buja para a namorada dele.",
-          "withoutKey": "Ele mostrou o pénis para a namorada dele."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Turrum",
       "syllables": "tur-rum",
       "audio": "turrum.mp3",
@@ -9006,21 +9136,6 @@
         }
       ],
       "part-of-speech": "verbo"
-    },
-    {
-      "word": "Punheta",
-      "syllables": "pu-nhe-ta",
-      "audio": "punheta.mp3",
-      "means": ["Masturbação masculina, pungo"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Lhe apanharam a bater punheta na escola.",
-          "withoutKey": "Lhe apanharam a se masturbar na escola."
-        }
-      ],
-      "part-of-speech": ""
     },
     {
       "word": "Truta",
@@ -9149,23 +9264,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Bodogan",
-      "syllables": "bo-do-gan",
-      "audio": "bodogan.mp3",
-      "means": [
-        "Pénis, orgão sexual masculino, buja, kilonga, pila, piça, pipito, piloló"
-      ],
-      "author": "Josué da Silva",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele machucou o bodogan despois de se masturbar o dia todo.",
-          "withoutKey": "Ele machucou o pénis despois de se masturbar o dia todo."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Ule",
       "syllables": "u-le",
       "audio": "ule.mp3",
@@ -9175,36 +9273,6 @@
         {
           "withKey": "Quando era criança brincava muito de ule.",
           "withoutKey": "Quando era criança brincava de luta de papelão."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Tchuco",
-      "syllables": "tchu-co",
-      "audio": "tchuco.mp3",
-      "means": ["Sexo, tundimbo, pocopoco, pero, cuno"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Eles foram apanhados a fazer tchuco no carro.",
-          "withoutKey": "Eles foram apanhados a fazer sexo no carro."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Tantan",
-      "syllables": "tan-tan",
-      "audio": "tantan.mp3",
-      "means": ["Maluco(a)"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele é tantan, sempre a fazer coisas estranhas.",
-          "withoutKey": "Ele é maluco, sempre a fazer coisas estranhas."
         }
       ],
       "part-of-speech": ""
@@ -9349,21 +9417,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Xaramapetxe",
-      "syllables": "xa-ra-ma-pe-txe",
-      "audio": "xaramapetxe.mp3",
-      "means": ["Cala a boca"],
-      "author": "Nelson Campos",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Xaramapetxe, estou a tentar me concentrar!",
-          "withoutKey": "Cala a boca, estou a tentar me concentrar!"
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
       "word": "Diarrumba",
       "syllables": "di-ar-rumba",
       "audio": "diarrumba.mp3",
@@ -9420,21 +9473,6 @@
       "part-of-speech": ""
     },
     {
-      "word": "Fununar",
-      "syllables": "fu-nu-nar",
-      "audio": "fununar.mp3",
-      "means": ["Brincar com o prepúcio"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele ficou a fununar enquanto esperava a dama entrar.",
-          "withoutKey": "Ele ficou a brincar com o prepúcio enquanto esperava a dama entrar."
-        }
-      ],
-      "part-of-speech": "verbo"
-    },
-    {
       "word": "Melaúla",
       "syllables": "me-la-ú-la",
       "audio": "melaúla.mp3",
@@ -9444,21 +9482,6 @@
         {
           "withKey": "Ela adicionou melaúla ao prato.",
           "withoutKey": "Ela adicionou molho ao prato."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Vavata",
-      "syllables": "va-va-ta",
-      "audio": "vavata.mp3",
-      "means": ["Vagina, cona"],
-      "author": "Realdino Francisco",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ela foi ao ginecologista porque estava com dor na vavata.",
-          "withoutKey": "Ela foi ao ginecologista porque estava com dor na vagina."
         }
       ],
       "part-of-speech": ""
@@ -9491,21 +9514,6 @@
         {
           "withKey": "Minha namorada me enviou um vídeo a dançar quadradinho.",
           "withoutKey": "Minha namorada me enviou um vídeo a fazer twerk."
-        }
-      ],
-      "part-of-speech": ""
-    },
-    {
-      "word": "Bumbo",
-      "syllables": "bum-bo",
-      "audio": "bumbo.mp3",
-      "means": ["Escuro, negro"],
-      "isSensitive": true,
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Não é correto chamar as pessoas de bumbo.",
-          "withoutKey": "Não é correto chamar as pessoas de escuras."
         }
       ],
       "part-of-speech": ""
