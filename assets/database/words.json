@@ -7,7 +7,7 @@
       "means": ["Inflamação", "Caroço no corpo"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Inflammation", "Lump on the body"]
     },
     {
       "word": "Gasosa",
@@ -16,7 +16,7 @@
       "means": ["Suborno", "Refrigerante"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Bribe", "Soda", "Drinks"]
     },
     {
       "word": "Kiksi",
@@ -25,7 +25,10 @@
       "means": ["Dar arranque na moto", "Dar o tranco na moto"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": [
+        "Kickstart the motorcycle",
+        "Give a jolt to the motorcycle"
+      ]
     },
     {
       "word": "Criminal",
@@ -34,7 +37,7 @@
       "means": ["Grupo de amigos, tropas"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Group of friends, crew"]
     },
     {
       "word": "Quentinho",
@@ -43,7 +46,7 @@
       "means": ["Recém-chegado, novo, último grito"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Recently arrived", "the latest trend", "new"]
     },
     {
       "word": "Último grito",
@@ -52,7 +55,7 @@
       "means": ["Recém-chegado, novo"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Recently arrived", "new"]
     },
     {
       "word": "Lombongo",
@@ -61,7 +64,7 @@
       "means": ["Dinheiro", "Guito"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Money", "Cash"]
     },
     {
       "word": "Guito",
@@ -70,7 +73,7 @@
       "means": ["Dinheiro"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Money", "Cash"]
     },
     {
       "word": "Jabá",
@@ -79,7 +82,7 @@
       "means": ["Dinheiro"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Money", "Cash"]
     },
     {
       "word": "Bedame",
@@ -88,16 +91,16 @@
       "means": ["Faca"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Knife"]
     },
     {
       "word": "Tanuma",
       "syllables": "ta-nu-ma",
       "audio": "",
-      "means": ["Está bem, ok, está fixe,  sem problemas"],
+      "means": ["Está bem, ok, está fixe, sem problemas"],
       "author": "Realdino Francisco",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["It's fine, ok, no problem"]
     },
     {
       "word": "Do babulo",
@@ -106,7 +109,7 @@
       "means": ["Amigo próximo"],
       "author": "Realdino Francisco",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Close friend"]
     },
     {
       "word": "Babulo",
@@ -115,7 +118,7 @@
       "means": ["Luta, conflito"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Fight, conflict"]
     },
     {
       "word": "Kumbú",
@@ -124,7 +127,7 @@
       "means": ["Dinheiro"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Money"]
     },
     {
       "word": "Burlador",
@@ -133,7 +136,7 @@
       "means": ["Mentiroso, aldrabão", "Quem dá golpe em pessoas"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Liar, fraudster", "Someone who scams people"]
     },
     {
       "word": "Cena",
@@ -142,7 +145,7 @@
       "means": ["Coisa, mambo, skidilson, kit, kibi", "Seis"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Thing, stuff", "Six"]
     },
     {
       "word": "Mambo",
@@ -151,7 +154,7 @@
       "means": ["Cena, coisa, kit, skidilson, kibi"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["thing, stuff"]
     },
     {
       "word": "Kibi",
@@ -160,7 +163,7 @@
       "means": ["Cena, coisa, mambo, kit, skidilson, kizé"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["thing, stuff"]
     },
     {
       "word": "Fliki",
@@ -169,7 +172,7 @@
       "means": ["Salto mortal"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Backflip"]
     },
     {
       "word": "Gatuno",
@@ -178,7 +181,7 @@
       "means": ["Ladrão"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Thief"]
     },
     {
       "word": "Batuqueiro",
@@ -187,7 +190,7 @@
       "means": ["Ladrão de carros"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Car thief"]
     },
     {
       "word": "Patada",
@@ -196,7 +199,7 @@
       "means": ["Pista", "Conselho", "Dicas"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Tip", "Trick", "Advice", "Suggestion"]
     },
     {
       "word": "Peladeiro",
@@ -205,7 +208,7 @@
       "means": ["Quem joga muito futebol"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Footballer, someone who plays football a lot"]
     },
     {
       "word": "Guleiro",
@@ -214,7 +217,7 @@
       "means": ["Viciado"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Addicted"]
     },
     {
       "word": "Canoa",
@@ -223,7 +226,7 @@
       "means": ["Pão, ténis feio, ténis grande"],
       "author": "Freddy Danilo",
       "part-of-speech": "",
-      "english-meanings": []
+      "english-meanings": ["Ugly shoes", "Big shoes"]
     },
     {
       "word": "Rala",
