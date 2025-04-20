@@ -54,6 +54,12 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
       "português de angola",
       "português angolano",
       "angolino",
+      "angolano",
+      `o que significa ${word.word}`,
+      `o que é ${word.word}`,
+      `${word.word} em angolano`,
+      `${word.word} significado`,
+      `${word.word} significado angola`,
     ].join(", "),
     alternates: {
       canonical: `${process.env.NEXT_PUBLIC_URL!}word/${word.word}`,
