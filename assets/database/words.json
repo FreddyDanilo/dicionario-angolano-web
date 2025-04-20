@@ -10189,7 +10189,7 @@
       "means": ["Se chatear"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": ["Get upset"]
+      "english-meanings": ["To get upset"]
     },
     {
       "word": "Rabuda",
@@ -11046,11 +11046,11 @@
         {
           "withKey": "Ele sempre tenta chular os outros.",
           "withoutKey": "Ele sempre tenta tirar vantagem dos outros.",
-          "translation": ""
+          "translation": "He always tries to take advantage of others."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["to extort", "to take advantage of"]
     },
     {
       "word": "Aldrabar",
@@ -11062,11 +11062,11 @@
         {
           "withKey": "Ele tentou aldrabar o amigo.",
           "withoutKey": "Ele tentou enganar o amigo.",
-          "translation": ""
+          "translation": "He tried to deceive his friend."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["to deceive", "to cheat", "to fool"]
     },
     {
       "word": "Bafocar",
@@ -11078,11 +11078,11 @@
         {
           "withKey": "Ele bafocou a lata com o pé.",
           "withoutKey": "Ele esmagou a lata com o pé.",
-          "translation": ""
+          "translation": "He crushed the can with his foot."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["to crush", "to smash"]
     },
     {
       "word": "Cutar",
@@ -11094,11 +11094,11 @@
         {
           "withKey": "A camisa me cutou.",
           "withoutKey": "A camisa me ficou justa.",
-          "translation": ""
+          "translation": "The shirt became tight on me."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["to fit tight", "to become tight"]
     },
     {
       "word": "Pitiscar",
@@ -11110,11 +11110,11 @@
         {
           "withKey": "Pitisquei um pouco de franguité.",
           "withoutKey": "Comi um pouco de grelhado de frango.",
-          "translation": ""
+          "translation": "I had a little bit of grilled chicken."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["to nibble", "to snack"]
     },
     {
       "word": "Xaxar",
@@ -11126,11 +11126,11 @@
         {
           "withKey": "Ele ficou a xaxar a miúda.",
           "withoutKey": "Ele ficou paquerando a miúda.",
-          "translation": ""
+          "translation": "He was flirting with the girl."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["to flirt"]
     },
     {
       "word": "Vuzar",
@@ -11142,11 +11142,11 @@
         {
           "withKey": "Ele vuzou o trabalho para sair mais cedo.",
           "withoutKey": "Ele fez o trabalho às pressas para sair mais cedo.",
-          "translation": ""
+          "translation": "He rushed the work to leave earlier."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["to rush", "to hurry"]
     },
     {
       "word": "Zombar",
@@ -11158,11 +11158,11 @@
         {
           "withKey": "Ele ficou a zombar do amigo.",
           "withoutKey": "Ele ficou brincando com a cara do amigo.",
-          "translation": ""
+          "translation": "He kept making fun of his friend."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["to mock", "to tease", "to make fun"]
     },
     {
       "word": "Tramancar",
@@ -11174,11 +11174,11 @@
         {
           "withKey": "Ele foi pego tramancando na loja.",
           "withoutKey": "Ele foi pego assaltando na loja.",
-          "translation": ""
+          "translation": "He was caught robbing the store."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["to rob", "to steal"]
     },
     {
       "word": "Totolar",
@@ -11190,11 +11190,11 @@
         {
           "withKey": "Ele totolou o dedo na porta.",
           "withoutKey": "Ele ficou com o dedo preso na dobradiça da porta.",
-          "translation": ""
+          "translation": "He got his finger caught in the door hinge."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["to get one's finger caught in the door"]
     },
     {
       "word": "Congelar",
@@ -11211,11 +11211,11 @@
         {
           "withKey": "Ele congelou quando viu a polícia.",
           "withoutKey": "Ele ficou com medo quando viu a polícia.",
-          "translation": ""
+          "translation": "He froze when he saw the police."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["to freeze in fear", "to freeze up", "to panic"]
     },
     {
       "word": "Embarrar",
@@ -11227,11 +11227,11 @@
         {
           "withKey": "Ele embarrou todo o dinheiro e não dividiu com ninguém.",
           "withoutKey": "Ele guardou todo o dinheiro só para si e não dividiu com ninguém.",
-          "translation": ""
+          "translation": "He kept all the money to himself and didn't share with anyone."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["to hoard", "to keep to oneself"]
     },
     {
       "word": "Popolar",
@@ -11243,11 +11243,11 @@
         {
           "withKey": "Ele popolou o amigo depois da discussão.",
           "withoutKey": "Ele bateu no amigo depois da discussão.",
-          "translation": ""
+          "translation": "He hit his friend after the argument."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["to hit", "to beat up"]
     },
     {
       "word": "Bumbar poster",
@@ -11259,11 +11259,11 @@
         {
           "withKey": "Eles foram bumbar poster no centro da cidade.",
           "withoutKey": "Eles foram assaltar no centro da cidade.",
-          "translation": ""
+          "translation": "They went to rob in the city center."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["to rob", "to scam", "to hustle"]
     },
     {
       "word": "Dar",
@@ -11275,11 +11275,11 @@
         {
           "withKey": "Ele deu antes da festa acabar.",
           "withoutKey": "Ele foi embora antes da festa acabar.",
-          "translation": ""
+          "translation": "He left before the party ended."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["to leave", "to go"]
     },
     {
       "word": "Teketar",
@@ -11291,11 +11291,11 @@
         {
           "withKey": "Ele começou a teketar de frio.",
           "withoutKey": "Ele começou a tremer de frio.",
-          "translation": ""
+          "translation": "He started to shiver from the cold."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["to shiver", "to tremble"]
     },
     {
       "word": "Rochar",
@@ -11307,11 +11307,11 @@
         {
           "withKey": "Ele rochou no último show dele.",
           "withoutKey": "Ele falhou no último show dele.",
-          "translation": ""
+          "translation": "He failed at his last show."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["to fail", "to flop", "to mess up"]
     },
     {
       "word": "Pitar",
@@ -11323,11 +11323,11 @@
         {
           "withKey": "Ele foi pitar no restaurante da Mamá Bená.",
           "withoutKey": "Ele foi comer no restaurante da Mamá Bená.",
-          "translation": ""
+          "translation": "He went to eat at Mamá Bená's restaurant."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To eat"]
     },
     {
       "word": "Patar",
@@ -11340,11 +11340,14 @@
         {
           "withKey": "Ele tentou patar na festa, mas foi barrado.",
           "withoutKey": "Ele tentou entrar na festa sem autorização, mas foi barrado.",
-          "translation": ""
+          "translation": "He tried to crash the party, but got stopped."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": [
+        "To crash a (party/event)",
+        "To enter (without authorization/uninvited)"
+      ]
     },
     {
       "word": "Paiar",
