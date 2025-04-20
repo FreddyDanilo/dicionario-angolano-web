@@ -2,7 +2,7 @@ import Link from "next/link";
 import { PlaySound } from "@/app/components/play-sound";
 import { ROUTES } from "@/constants/urls";
 import { Word } from "@/interfaces/word";
-import { TriangleAlertIcon } from "lucide-react";
+import { LanguagesIcon, TriangleAlertIcon } from "lucide-react";
 import { Fragment } from "react";
 import { WordRhymes } from "./word-rhymes";
 import { WordExamples } from "./word-examples";
@@ -59,6 +59,21 @@ export function WordDetails({ word }: Props) {
 
         <WordMeans means={word.means} />
       </div>
+
+      {word["english-meanings"].length > 0 && (
+        <div className="grid gap-2">
+          <h2 className="flex items-center gap-2 text-lg font-bold text-gray-700">
+            <LanguagesIcon size={18} />
+            {pluralize({
+              value: "Meaning",
+              size: word["english-meanings"].length,
+            })}{" "}
+            in english
+          </h2>
+
+          <WordMeans means={word["english-meanings"]} />
+        </div>
+      )}
 
       <WordExamples examples={word.examples} />
 

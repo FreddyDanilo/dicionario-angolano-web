@@ -16,9 +16,17 @@ export function WordExamples({ examples }: Props) {
 
       <div className="grid gap-2 pl-2">
         {examples.map((example, index) => (
-          <div key={index} className="border-l-2 border-l-gray-300 pl-2">
-            <p className="font-bold">{example.withKey}</p>
-            <p className="font-bold">{example.withoutKey}</p>
+          <div key={index}>
+            <div className="border-l-2 border-l-gray-300 pl-2">
+              <p className="font-bold">{example.withKey}</p>
+              <p className="font-bold">{example.withoutKey}</p>
+            </div>
+
+            {example.translation && (
+              <div className="border-l-2 border-l-yellow-300 pl-2">
+                <p className="font-bold">{example.translation}</p>
+              </div>
+            )}
           </div>
         ))}
       </div>

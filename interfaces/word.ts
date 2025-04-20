@@ -8,11 +8,13 @@ export interface Word {
   isSensitive?: boolean;
   syllables?: string;
   "part-of-speech"?: string;
+  "english-meanings": string[];
 }
 
 export interface Example {
   withKey: string;
   withoutKey: string;
+  translation: string;
 }
 
 export interface Mean {

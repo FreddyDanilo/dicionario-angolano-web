@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Word } from "@/interfaces/word";
 import {
+  LanguagesIcon,
   MessageCircleMoreIcon,
   TriangleAlertIcon,
   Volume2Icon,
@@ -14,6 +15,7 @@ interface Props {
 export function WordItem({ item }: Props) {
   const hasAudio = item.audio;
   const hasExample = item.examples;
+  const hasEnglishMeanings = item["english-meanings"].length > 0;
 
   return (
     <Link
@@ -31,6 +33,15 @@ export function WordItem({ item }: Props) {
         {item.isSensitive && (
           <div title="Palavra sensível" className="flex items-center gap-1">
             <TriangleAlertIcon size={16} className="text-yellow-500" />
+          </div>
+        )}
+
+        {hasEnglishMeanings && (
+          <div
+            title="Tradução em inglês disponível"
+            className="flex items-center gap-1"
+          >
+            <LanguagesIcon size={16} className="text-gray-700" />
           </div>
         )}
 
