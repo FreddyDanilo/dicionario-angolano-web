@@ -12,18 +12,18 @@ async function sortWords() {
     // const withExamples = jsonData.words.filter((word) => word.examples);
     // const withoutExamples = jsonData.words.filter((word) => !word.examples);
 
-    const withExamples = jsonData.words.filter((word) => !word.audio);
-    const withoutExamples = jsonData.words.filter((word) => word.audio);
+    // const withExamples = jsonData.words.filter((word) => !word.audio);
+    // const withoutExamples = jsonData.words.filter((word) => word.audio);
 
     // const withExamples = jsonData.words.filter((word) => word.isSensitive);
     // const withoutExamples = jsonData.words.filter((word) => !word.isSensitive);
 
-    // const withExamples = jsonData.words.filter(
-    //   (word) => !word["part-of-speech"],
-    // );
-    // const withoutExamples = jsonData.words.filter(
-    //   (word) => word["part-of-speech"],
-    // );
+    const withExamples = jsonData.words.filter(
+      (word) => !word["part-of-speech"],
+    );
+    const withoutExamples = jsonData.words.filter(
+      (word) => word["part-of-speech"],
+    );
 
     const sortedData = {
       words: [...withExamples, ...withoutExamples],

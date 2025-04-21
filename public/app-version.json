@@ -1,8 +1,10 @@
 {
-  "version": "3.0.7",
+  "version": "4.0.0",
   "news": [
-    "+70 áudios adicionados",
-    "Performance aumentada",
-    "Sistema de busca melhorado"
+    "+80 áudios adicionados",
+    "+1 palavra adicionada",
+    "+1 significado adicionado",
+    "+250 classes gramaticais adicionadas",
+    "+100 significados em inglês"
   ]
 }
