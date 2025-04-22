@@ -25,10 +25,10 @@ export function Footer() {
                 title="Angolino"
               />
               <div>
-                <p className="text-sm font-bold">
-                  Dicionário de Português de Angola
+                <p className="text-sm font-bold">Dicionário angolano</p>
+                <p className="text-xs font-bold text-gray-700">
+                  Português de Angola
                 </p>
-                <p className="text-xs font-bold text-gray-700">Angolino</p>
               </div>
             </Link>
 
@@ -100,17 +100,17 @@ export function Footer() {
           </Link>
           <span className="text-xs text-gray-700">•</span>
           <Link
-            href={ROUTES.contact}
-            className="text-xs font-semibold text-gray-700 hover:underline"
-          >
-            Contato
-          </Link>
-          <span className="text-xs text-gray-700">•</span>
-          <Link
             href={ROUTES.disclaimer}
             className="text-xs font-semibold text-gray-700 hover:underline"
           >
             Disclaimer
+            <span className="text-xs text-gray-700">•</span>
+          </Link>
+          <Link
+            href={ROUTES.contact}
+            className="text-xs font-semibold text-gray-700 hover:underline"
+          >
+            Contato
           </Link>
         </div>
       </div>
