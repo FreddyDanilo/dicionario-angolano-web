@@ -17,6 +17,24 @@ export function GoogleAnalytics() {
           gtag('config', '${process.env.NEXT_PUBLIC_GA}');
         `}
       </Script>
+
+      <Script
+        async
+        type="application/javascript"
+        src="https://news.google.com/swg/js/v1/swg-basic.js"
+      />
+      <Script id="swg-basic">
+        {`
+          (self.SWG_BASIC = self.SWG_BASIC || []).push(basicSubscriptions => {
+            basicSubscriptions.init({
+              type: "NewsArticle",
+              isPartOfType: ["Product"],
+              isPartOfProductId: "CAowqJu7DA:openaccess",
+              clientOptions: { theme: "light", lang: "pt-BR" },
+            });
+          });
+        `}
+      </Script>
     </Fragment>
   );
 }
