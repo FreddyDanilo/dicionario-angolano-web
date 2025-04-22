@@ -21,7 +21,7 @@ export function RandomWords() {
   const [words, setWords] = useState<Word[]>([]);
 
   useEffect(() => {
-    setWords(getRandomWords({ size: 24 }));
+    setWords(getRandomWords({ size: 32 }));
   }, []);
 
   return (

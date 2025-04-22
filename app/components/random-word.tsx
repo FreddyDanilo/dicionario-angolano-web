@@ -4,6 +4,7 @@ import Link from "next/link";
 import data from "@/assets/database/words.json";
 import { ArrowRight, LoaderCircleIcon } from "lucide-react";
 import { Fragment, useEffect, useState } from "react";
+import { capitalizeFirst } from "@/helpers/capitalize-first";
 
 function getRandomWord() {
   const filteredWords = data.words.filter((item) => !item.isSensitive);
@@ -40,13 +41,13 @@ export function RandomWord() {
               </div>
             </div>
 
-            <p className="font-bold capitalize">{word}</p>
+            <p className="font-bold">{capitalizeFirst(word)}</p>
           </div>
 
           <div>
             <p className="text-sm font-semibold text-gray-700">Significados</p>
 
-            <p className="font-bold capitalize">{means[0]}</p>
+            <p className="font-bold">{capitalizeFirst(means[0])}</p>
           </div>
         </Fragment>
       )}

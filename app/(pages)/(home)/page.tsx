@@ -38,92 +38,100 @@ export default function HomePage() {
   const { totalWords } = getTotalWords();
 
   return (
-    <div className="mx-auto grid w-full max-w-[1080px]">
-      <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
-        <div className="grid gap-4">
-          <RandomWords />
+    <div className="">
+      <div className="mx-auto grid w-full max-w-[1080px]">
+        <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
+          <div className="grid gap-4">
+            <RandomWords />
 
-          <Suspense>
-            <div className="md:row-start-1">
-              <BlogHighlightsPosts />
-            </div>
-          </Suspense>
+            <Suspense>
+              <div className="md:row-start-1">
+                <BlogHighlightsPosts />
+              </div>
+            </Suspense>
 
-          <Suspense>
-            <QuizHighlights />
-          </Suspense>
-        </div>
+            <Suspense>
+              <QuizHighlights />
+            </Suspense>
+          </div>
 
-        <div className="grid gap-4 md:sticky md:top-[96px]">
-          <RandomWord />
+          <div className="grid gap-4 md:sticky md:top-[96px]">
+            <RandomWord />
 
-          <Dudopost />
+            <Dudopost />
 
-          <Suspense>
-            <BlogCategories />
-          </Suspense>
+            <Suspense>
+              <BlogCategories />
+            </Suspense>
+          </div>
         </div>
       </div>
 
-      <div className="grid gap-4 p-4 pt-0">
-        <div className="grid gap-2">
-          <h2 className="text-xl font-bold text-gray-700">
-            O que é o Angolino?
-          </h2>
+      <div className="bg-[url('/wallpaper.png')] bg-cover bg-center">
+        <div className="mx-auto grid w-full max-w-[1080px] p-4">
+          <div className="grid gap-4 rounded-md bg-white p-8">
+            <div className="grid gap-2">
+              <h2 className="text-xl font-bold text-gray-700">
+                O que é o Angolino?
+              </h2>
 
-          <p>
-            O Angolino é um projeto dedicado à preservação e promoção do
-            português angolano. Nosso objetivo é fornecer uma plataforma para
-            que todos possam aprender e entender melhor as palavras e expressões
-            que fazem parte da rica cultura linguística de Angola.
-          </p>
+              <p>
+                O Angolino é um projeto dedicado à preservação e promoção do
+                português angolano. Nosso objetivo é fornecer uma plataforma
+                para que todos possam aprender e entender melhor as palavras e
+                expressões que fazem parte da rica cultura linguística de
+                Angola.
+              </p>
 
-          <p>
-            Não se trata de gírias, mas de palavras autênticas do nosso
-            português, muitas das quais têm origem nas línguas nacionais de
-            Angola. É importante ressaltar que estas palavras fazem parte da
-            identidade e cultura de nosso povo, e não devem ser tratadas como
-            gírias.
-          </p>
+              <p>
+                Não se trata de gírias, mas de palavras autênticas do nosso
+                português, muitas das quais têm origem nas línguas nacionais de
+                Angola. É importante ressaltar que estas palavras fazem parte da
+                identidade e cultura de nosso povo, e não devem ser tratadas
+                como gírias.
+              </p>
 
-          <p>
-            Atualmente, contamos com aproximadamente {totalWords} palavras
-            registradas em nossa plataforma, e estamos constantemente
-            trabalhando para expandir nosso conteúdo e trazer mais riqueza para
-            a nossa língua.
-          </p>
-        </div>
+              <p>
+                Atualmente, contamos com aproximadamente {totalWords} palavras
+                registradas em nossa plataforma, e estamos constantemente
+                trabalhando para expandir nosso conteúdo e trazer mais riqueza
+                para a nossa língua.
+              </p>
+            </div>
 
-        <div className="grid gap-2">
-          <h2 className="text-lg font-bold text-gray-700">
-            Como consultar no Angolino?
-          </h2>
+            <div className="grid gap-2">
+              <h2 className="text-lg font-bold text-gray-700">
+                Como consultar no Angolino?
+              </h2>
 
-          <p>
-            Para obter os melhores resultados ao buscar palavras no Angolino,
-            prefira pesquisar por termos no masculino singular ou por verbos no
-            infinitivo.
-          </p>
+              <p>
+                Para obter os melhores resultados ao buscar palavras no
+                Angolino, prefira pesquisar por termos no masculino singular ou
+                por verbos no infinitivo.
+              </p>
 
-          <p>
-            Por se tratar de um dicionário em constante crescimento e que inclui
-            palavras com origens nas línguas nacionais ou regionais, algumas
-            palavras podem estar escritas de formas diferentes.
-          </p>
+              <p>
+                Por se tratar de um dicionário em constante crescimento e que
+                inclui palavras com origens nas línguas nacionais ou regionais,
+                algumas palavras podem estar escritas de formas diferentes.
+              </p>
 
-          <p>
-            Para facilitar, o Angolino possui um algoritmo de busca inteligente
-            que permite encontrar palavras mesmo que sejam digitadas conforme
-            sua pronúncia.
-          </p>
-          <p>
-            Por exemplo, para encontrar a palavra{" "}
-            <span className="font-bold">&quot;kwanza&quot;</span>, você pode
-            digitar{" "}
-            <span className="font-bold">&quot;cuanza ou quanza&quot;</span>.
-            Assim, enquanto a pronúncia for a mesma, o sistema ajudará você a
-            localizar a palavra desejada.
-          </p>
+              <p>
+                Para facilitar, o Angolino possui um algoritmo de busca
+                inteligente que permite encontrar palavras mesmo que sejam
+                digitadas conforme sua pronúncia.
+              </p>
+
+              <p>
+                Por exemplo, para encontrar a palavra{" "}
+                <span className="font-bold">&quot;kwanza&quot;</span>, você pode
+                digitar{" "}
+                <span className="font-bold">&quot;cuanza ou quanza&quot;</span>.
+                Assim, enquanto a pronúncia for a mesma, o sistema ajudará você
+                a localizar a palavra desejada.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </div>

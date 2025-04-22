@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getWord } from "@/data-access/get-word";
+import { capitalizeFirst } from "@/helpers/capitalize-first";
 
 interface Props {
   means: string[];
@@ -27,13 +28,13 @@ export function WordMeans({ means }: Props) {
                   href={checkLink(item)!}
                   className="cursor-pointer hover:underline"
                 >
-                  {item}
+                  {capitalizeFirst(item)}
                 </Link>
                 {i + 1 !== array.length ? ", " : ""}
               </span>
             ) : (
-              <span key={item + i}>
-                {item + (i + 1 !== array.length ? ", " : "")}
+              <span key={item + i} className=" ">
+                {capitalizeFirst(item) + (i + 1 !== array.length ? ", " : "")}
               </span>
             ),
           )}
