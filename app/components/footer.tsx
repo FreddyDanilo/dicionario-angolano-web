@@ -104,8 +104,8 @@ export function Footer() {
             className="text-xs font-semibold text-gray-700 hover:underline"
           >
             Disclaimer
-            <span className="text-xs text-gray-700">•</span>
           </Link>
+          <span className="text-xs text-gray-700">•</span>
           <Link
             href={ROUTES.contact}
             className="text-xs font-semibold text-gray-700 hover:underline"
