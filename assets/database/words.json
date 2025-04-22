@@ -1,1011 +1,6 @@
 {
   "words": [
     {
-      "word": "Feijão",
-      "syllables": "fei-jão",
-      "audio": "feijão.mp3",
-      "means": ["Clitóris"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ela disse que o feijão é sensível.",
-          "withoutKey": "Ela disse que o clitóris é sensível.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Matabela",
-      "syllables": "ma-ta-be-la",
-      "audio": "matabela.mp3",
-      "means": [
-        "Órgãos sexuais feminino, rabo, cona, bunda, xobota, xuxuta, xuxa"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ela me mandou uma foto a mostrar a matabela.",
-          "withoutKey": "Ela me mandou um nude.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Ngombidi",
-      "syllables": "ngo-mbi-di",
-      "audio": "ngombidi.mp3",
-      "means": ["Adulto que faz sexo com menores de idade", "estuprador"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "O ngombidi foi preso pela polícia.",
-          "withoutKey": "O estuprador foi preso pela polícia.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Gigoló",
-      "syllables": "gi-go-ló",
-      "audio": "gigoló.mp3",
-      "means": ["Garoto de programa"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele é famoso por ser gigoló.",
-          "withoutKey": "Ele é famoso por ser garoto de programa.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Chupangui",
-      "syllables": "chu-pan-gui",
-      "audio": "chupangui.mp3",
-      "means": ["Menino de rua, mendigo"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "O chupangui pediu dinheiro na rua.",
-          "withoutKey": "O menino de rua pediu dinheiro na rua.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Chulo",
-      "syllables": "chu-lo",
-      "audio": "chulo.mp3",
-      "means": ["Garoto de programa"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "A mulher lhe deixou porque ele é chulo.",
-          "withoutKey": "A mulher lhe deixou porque ele é garoto de programa.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Pula",
-      "syllables": "pu-la",
-      "audio": "pula.mp3",
-      "isSensitive": true,
-      "means": ["Branco"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Não é correto chamar alguém de pula.",
-          "withoutKey": "Não é correto chamar alguém de branco.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Kilombo",
-      "syllables": "ki-lom-bo",
-      "audio": "kilombo.mp3",
-      "means": ["Albino"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Quem é kilombo sobre muito preconceito infelizmente.",
-          "withoutKey": "Quem é albino sobre muito preconceito infelizmente.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Langa",
-      "syllables": "lan-ga",
-      "isSensitive": true,
-      "audio": "langa.mp3",
-      "means": ["Natural do Congo"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O langa é muito trabalhador.",
-          "withoutKey": "O congolês é muito trabalhador.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Mamadu",
-      "syllables": "ma-ma-du",
-      "isSensitive": true,
-      "audio": "mamadu.mp3",
-      "means": ["Natural do Mali ou Senegal"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O Mamadu é muito simpático.",
-          "withoutKey": "O maliano é muito simpático.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Tezo",
-      "syllables": "te-zo",
-      "audio": "tezo.mp3",
-      "means": ["Excitado"],
-      "isSensitive": true,
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele estava tezo quando a Fulana sentou no colo dele.",
-          "withoutKey": "Ele estava excitado quando a Fulana sentou no colo dele.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Cambaio",
-      "syllables": "cam-bai-o",
-      "audio": "cambaio.mp3",
-      "means": ["Pessoa com pernas tortas"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele é um cambaio, mas joga futebol muito bem.",
-          "withoutKey": "Ele tem pernas tortas, mas joga futebol muito bem.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Yabará",
-      "syllables": "ya-ba-rá",
-      "isSensitive": true,
-      "audio": "yabará.mp3",
-      "means": ["Garota de programa, prostituta, puta"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele assumiu uma yabará.",
-          "withoutKey": "Ele assumiu uma garota de programa.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Puta",
-      "syllables": "pu-ta",
-      "isSensitive": true,
-      "audio": "puta.mp3",
-      "means": [
-        "Garota de programa, prostituta, yabará, zaranza, habilidosa, vampira, voadora"
-      ],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O alto número de putas tem preocupado o estado.",
-          "withoutKey": "O alto número de garotas de programa tem preocupado o estado.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Habilidosa",
-      "syllables": "ha-bi-li-do-sa",
-      "isSensitive": true,
-      "audio": "habilidosa.mp3",
-      "means": [
-        "Garota de programa, prostituta, yabará, zaranza, vampira, voadora, puta"
-      ],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Não namora com ela, essa é habilidosa.",
-          "withoutKey": "Não namora com ela, essa é garota de programa.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Minete",
-      "syllables": "mi-ne-te",
-      "isSensitive": true,
-      "audio": "minete.mp3",
-      "means": ["Chupar vágina"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Minha namorada pediu para lhe fazer minete.",
-          "withoutKey": "Minha namorada pediu para lhe chupar a vágina.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Bobó",
-      "syllables": "bo-bó",
-      "isSensitive": true,
-      "audio": "bobó.mp3",
-      "means": ["Chupar pênis"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Broche.",
-      "examples": [
-        {
-          "withKey": "Ela me fez bobó a noite toda.",
-          "withoutKey": "Ela me chupou o pau a noite toda.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Broche",
-      "syllables": "bro-che",
-      "isSensitive": true,
-      "audio": "broche.mp3",
-      "means": ["Chupar pênis"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Aquela miúda faz um bom broche.",
-          "withoutKey": "Aquela miúda chupa muito bem o pênis.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Cunete",
-      "syllables": "cu-ne-te",
-      "isSensitive": true,
-      "audio": "cunete.mp3",
-      "means": ["Chupar o ânus"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Lhe fizeram cunete na cadeia.",
-          "withoutKey": "Lhe chuparam o ânus na cadeia.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Gera",
-      "syllables": "ge-ra",
-      "isSensitive": true,
-      "audio": "gera.mp3",
-      "means": ["Muitos homens fazendo sexo com uma mulher, comboio, orgia"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ela apanhou uma gera na semana passada",
-          "withoutKey": "Ela fez sexo muitos homens na semana passada",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Comboio",
-      "syllables": "com-boi-o",
-      "isSensitive": true,
-      "audio": "comboio.mp3",
-      "means": ["Muitos homens fazendo sexo com uma mulher, gera, orgia"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ela foi pega a lhe darem comboio.",
-          "withoutKey": "Ela foi pega a fazer sexo com muitos homens.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Geraldo",
-      "syllables": "ge-ral-do",
-      "isSensitive": true,
-      "audio": "geraldo.mp3",
-      "means": ["Muitos homens fazendo sexo com uma mulher, orgia"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Gera, muitas das vezes usado para se referir ao filho originado de uma orgia/gera",
-      "examples": [
-        {
-          "withKey": "O filho dela é um Geraldo, ninguém sabe quem é o pai.",
-          "withoutKey": "O filho dela é resultado de uma orgia, ninguém sabe quem é o pai.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Buja",
-      "syllables": "bu-ja",
-      "audio": "buja.mp3",
-      "means": ["Pénis, orgão sexual masculino, pila, baga, kilonga, piça"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele mostrou a buja para a namorada dele.",
-          "withoutKey": "Ele mostrou o pénis para a namorada dele.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Punheta",
-      "syllables": "pu-nhe-ta",
-      "audio": "punheta.mp3",
-      "means": ["Masturbação masculina, pungo"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Lhe apanharam a bater punheta na escola.",
-          "withoutKey": "Lhe apanharam a se masturbar na escola.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Bodogan",
-      "syllables": "bo-do-gan",
-      "audio": "bodogan.mp3",
-      "means": [
-        "Pénis, orgão sexual masculino, buja, kilonga, pila, piça, pipito, piloló"
-      ],
-      "author": "Josué da Silva",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele machucou o bodogan despois de se masturbar o dia todo.",
-          "withoutKey": "Ele machucou o pénis despois de se masturbar o dia todo.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Tchuco",
-      "syllables": "tchu-co",
-      "audio": "tchuco.mp3",
-      "means": ["Sexo, tundimbo, pocopoco, pero, cuno"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Eles foram apanhados a fazer tchuco no carro.",
-          "withoutKey": "Eles foram apanhados a fazer sexo no carro.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Tantan",
-      "syllables": "tan-tan",
-      "audio": "tantan.mp3",
-      "means": ["Maluco(a)"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele é tantan, sempre a fazer coisas estranhas.",
-          "withoutKey": "Ele é maluco, sempre a fazer coisas estranhas.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Xaramapetxe",
-      "syllables": "xa-ra-ma-pe-txe",
-      "audio": "xaramapetxe.mp3",
-      "means": ["Cala a boca"],
-      "author": "Nelson Campos",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Xaramapetxe, estou a tentar me concentrar!",
-          "withoutKey": "Cala a boca, estou a tentar me concentrar!",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Vavata",
-      "syllables": "va-va-ta",
-      "audio": "vavata.mp3",
-      "means": ["Vagina, cona"],
-      "author": "Realdino Francisco",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ela foi ao ginecologista porque estava com dor na vavata.",
-          "withoutKey": "Ela foi ao ginecologista porque estava com dor na vagina.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Bumbo",
-      "syllables": "bum-bo",
-      "audio": "bumbo.mp3",
-      "means": ["Escuro, negro"],
-      "isSensitive": true,
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Não é correto chamar as pessoas de bumbo.",
-          "withoutKey": "Não é correto chamar as pessoas de escuras.",
-          "translation": ""
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Digital",
-      "syllables": "di-gi-tal",
-      "audio": "digital.mp3",
-      "means": ["Ecrã de telefone"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "jindungo",
-      "syllables": "jin-dun-go",
-      "audio": "jindungo.mp3",
-      "means": ["Malagueta, piripíri"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Sakamadesso",
-      "syllables": "sa-ka-ma-des-so",
-      "audio": "sakamadesso.mp3",
-      "means": ["Peixe com kizaka e feijão"],
-      "author": "Freddy Danilo",
-      "description": "A sua grafia correcta é N'saka Madesu, mas é pouco usada, ela é uma das receitas mais apreciadas da gastronomia angolana.",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Comando",
-      "syllables": "co-man-do",
-      "audio": "comando.mp3",
-      "means": ["Joystick, controle de playstation", "Mercenário"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Xibu",
-      "syllables": "xi-bu",
-      "audio": "xibu.mp3",
-      "means": ["Traidor", "Fofoqueiro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Pakistão",
-      "syllables": "pa-kis-tão",
-      "audio": "pakistão.mp3",
-      "means": ["Quarto, tucha, palé"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Makumba",
-      "syllables": "ma-kum-ba",
-      "audio": "makumba.mp3",
-      "means": ["Feitiço, magia negra"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Guarita",
-      "syllables": "gua-ri-ta",
-      "audio": "guarita.mp3",
-      "means": ["Segurança, operativo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Operativo",
-      "syllables": "o-pe-ra-ti-vo",
-      "audio": "operativo.mp3",
-      "means": ["Segurança, guarita"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Pambala",
-      "syllables": "pam-ba-la",
-      "audio": "pambala.mp3",
-      "means": ["Negócio, bizno, biolo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Kiston",
-      "syllables": "kis-ton",
-      "audio": "kiston.mp3",
-      "means": ["Cena, coisa, mambo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Kizé",
-      "syllables": "ki-zé",
-      "audio": "kizé.mp3",
-      "means": ["Dinheiro", "Cena", "Mambo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Bizno",
-      "syllables": "biz-no",
-      "audio": "bizno.mp3",
-      "means": ["Pambala, negócio, biolo"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra em inglês Business.",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Tabú",
-      "syllables": "ta-bú",
-      "audio": "tabú.mp3",
-      "means": [
-        "Liamba, djamba, boy, marijuana, maconha",
-        "Preconceito da sociedade"
-      ],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Bumbi",
-      "syllables": "bum-bi",
-      "audio": "bumbi.mp3",
-      "means": ["Pessoa com testículos grandes", "Érnia"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Mbumbi",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Ndin",
-      "syllables": "ndin",
-      "audio": "ndin.mp3",
-      "means": ["bom, bem, boa"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Mbanje",
-      "syllables": "mban-je",
-      "audio": "mbanje.mp3",
-      "means": ["Casa, apartamento, kubico, tchubi"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Bunzo",
-      "syllables": "bun-zo",
-      "audio": "bunzo.mp3",
-      "means": ["Musculoso, alguém no shape, yoga, sarado"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Mbunzo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Yoga",
-      "syllables": "yo-ga",
-      "audio": "yoga.mp3",
-      "means": ["Musculoso, alguém no shape, mbunzo, sarado"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Mbunzo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Mbumbi",
-      "syllables": "mbum-bi",
-      "audio": "mbumbi.mp3",
-      "means": ["Pessoa com testículos grandes", "Érnia"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Pulungunza",
-      "syllables": "pu-lun-gun-za",
-      "audio": "pulungunza.mp3",
-      "means": ["Energia", "Força"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Kilamu",
-      "syllables": "ki-la-mu",
-      "audio": "kilamu.mp3",
-      "means": ["Diminuitivo do nome Cláudio"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Kibulo",
-      "syllables": "ki-bu-lo",
-      "audio": "kibulo.mp3",
-      "means": ["Problema, conflito, dikulo, makongo"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Waridu",
-      "syllables": "wa-ri-du",
-      "audio": "waridu.mp3",
-      "means": ["Olá, tudo bem?, comekiê"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Whatsiru",
-      "syllables": "wha-tsi-ru",
-      "audio": "whatsiru.mp3",
-      "means": ["Qual é a ideia?"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Feibí",
-      "syllables": "fei-bí",
-      "audio": "feibí.mp3",
-      "means": ["Facebook"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Zé",
-      "syllables": "zé",
-      "audio": "zé.mp3",
-      "means": [
-        "Hey",
-        "Nome para alguém que não conheces",
-        "Nome de alguém que conheces mas não queres chamar pelo seu nome",
-        "Burro, buluzento"
-      ],
-      "author": "Alessandro de Almeida, Albano Tomé",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Liamba",
-      "syllables": "li-am-ba",
-      "audio": "liamba.mp3",
-      "means": ["Djamba, boy, marijuana, maconha, kuxi"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Djamba",
-      "syllables": "djam-ba",
-      "audio": "djamba.mp3",
-      "means": ["Liamba, boy, marijuana, maconha, kuxi"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Boy",
-      "syllables": "boy",
-      "audio": "boy.mp3",
-      "means": ["Liamba, djamba, marijuana, maconha, kuxi"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Kuxi",
-      "syllables": "ku-xi",
-      "audio": "kuxi.mp3",
-      "means": ["Liamba, djamba, marijuana, boy, maconha"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Piloto",
-      "syllables": "pi-lo-to",
-      "audio": "piloto.mp3",
-      "means": ["Motoqueiro", "Motorista ágil"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Birra",
-      "syllables": "bir-ra",
-      "audio": "birra.mp3",
-      "means": ["Cerveja"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Torra",
-      "syllables": "tor-ra",
-      "audio": "torra.mp3",
-      "means": ["Bebedeira"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Comekiê",
-      "syllables": "co-me-kiê",
-      "audio": "comekiê.mp3",
-      "means": ["Tudo bem?", "Olá!", "Estás bem?"],
-      "author": "Freddy Danilo",
-      "description": "De origem da frase 'Como é que é?', muito usada como 'Estás bem?' em Angola.",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Mekiê",
-      "syllables": "me-kiê",
-      "audio": "mekiê.mp3",
-      "means": ["Tudo bem?", "Olá!", "Estás bem?"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Comekiê.",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Mundinho",
-      "syllables": "mun-di-nho",
-      "audio": "mundinho.mp3",
-      "means": ["Nova geração da população"],
-      "author": "Freddy Danilo",
-      "description": "Muitas vezes usada para se referir a quem começou a cantar rap recentemente e é jovem.",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Espragata",
-      "syllables": "es-pra-ga-ta",
-      "audio": "espragata.mp3",
-      "means": ["Espacate"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Tamujuntos",
-      "syllables": "ta-mu jun-tos",
-      "audio": "tamujuntos.mp3",
-      "means": ["Adeus, até amanhã, nos vemos, até breve, tchau"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Laminagem",
-      "syllables": "la-mi-na-gem",
-      "audio": "laminagem.mp3",
-      "means": ["Alinhamento do cabelo após o cortar"],
-      "author": "Freddy Danilo",
-      "description": "Geralmente feita com lamina/navalha.",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Mutchupako",
-      "syllables": "mu-tchu-pa-ko",
-      "audio": "mutchupako.mp3",
-      "means": ["Idiota, estúpido, burro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Mamoite",
-      "syllables": "ma-moi-te",
-      "audio": "mamoite.mp3",
-      "means": ["Mãe, mama"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Papoite",
-      "syllables": "pa-poi-te",
-      "audio": "papoite.mp3",
-      "means": ["Pai, papá"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Velho",
-      "syllables": "ve-lho",
-      "audio": "velho.mp3",
-      "means": ["Pai, papá, papoite"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Wawa",
-      "syllables": "wa-wa",
-      "audio": "wawa.mp3",
-      "means": ["Autocarro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "ruca",
-      "syllables": "ru-ca",
-      "audio": "ruca.mp3",
-      "means": ["Carro, carrinha"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Barraba",
-      "syllables": "bar-ra-ca",
-      "audio": "barraba.mp3",
-      "means": ["Careca, sem cabelo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Careca",
-      "syllables": "ca-re-ca",
-      "audio": "careca.mp3",
-      "means": ["Barraba, sem cabelo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Pincho",
-      "syllables": "pin-cho",
-      "audio": "pincho.mp3",
-      "means": ["Carne de porco ou vaca grelhada no espeto"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Teipe",
-      "syllables": "tei-pe",
-      "audio": "teipe.mp3",
-      "means": ["Televisão, plasma"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Buba",
-      "syllables": "bu-ca",
-      "audio": "buba.mp3",
-      "means": ["Telefone, smartphone"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
-      "word": "Giba",
-      "syllables": "gi-ba",
-      "audio": "giba.mp3",
-      "means": ["Peito de pombo, deformação nos ossos do tronco"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": []
-    },
-    {
       "word": "Chodó",
       "syllables": "cho-dó",
       "audio": "chodó.mp3",
@@ -8916,6 +7911,1020 @@
       "english-meanings": []
     },
     {
+      "word": "Feijão",
+      "syllables": "fei-jão",
+      "audio": "feijão.mp3",
+      "means": ["Clitóris"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela disse que o feijão é sensível.",
+          "withoutKey": "Ela disse que o clitóris é sensível.",
+          "translation": "She said the clitoris is sensitive."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Clitoris"]
+    },
+    {
+      "word": "Matabela",
+      "syllables": "ma-ta-be-la",
+      "audio": "matabela.mp3",
+      "means": [
+        "Órgãos sexuais feminino, rabo, cona, bunda, xobota, xuxuta, xuxa"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela me mandou uma foto a mostrar a matabela.",
+          "withoutKey": "Ela me mandou um nude.",
+          "translation": "She sent me a nude."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Pussy"]
+    },
+    {
+      "word": "Ngombidi",
+      "syllables": "ngo-mbi-di",
+      "audio": "ngombidi.mp3",
+      "means": ["Adulto que faz sexo com menores de idade", "estuprador"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "O ngombidi foi preso pela polícia.",
+          "withoutKey": "O estuprador foi preso pela polícia.",
+          "translation": "The rapist was arrested by the police."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Adult who has sex with minors", "rapist"]
+    },
+    {
+      "word": "Gigoló",
+      "syllables": "gi-go-ló",
+      "audio": "gigoló.mp3",
+      "means": ["Garoto de programa"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele é famoso por ser gigoló.",
+          "withoutKey": "Ele é famoso por ser garoto de programa.",
+          "translation": "He is famous for being a male prostitute."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Male prostitute, womanizer"]
+    },
+    {
+      "word": "Chupangui",
+      "syllables": "chu-pan-gui",
+      "audio": "chupangui.mp3",
+      "means": ["Menino de rua, mendigo"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "O chupangui pediu dinheiro na rua.",
+          "withoutKey": "O menino de rua pediu dinheiro na rua.",
+          "translation": "The street kid asked for money on the street."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["beggar"]
+    },
+    {
+      "word": "Chulo",
+      "syllables": "chu-lo",
+      "audio": "chulo.mp3",
+      "means": ["Garoto de programa"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "A mulher lhe deixou porque ele é chulo.",
+          "withoutKey": "A mulher lhe deixou porque ele é garoto de programa.",
+          "translation": "The woman left him because he is a male prostitute."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Male prostitute, womanizer"]
+    },
+    {
+      "word": "Pula",
+      "syllables": "pu-la",
+      "audio": "pula.mp3",
+      "isSensitive": true,
+      "means": ["Branco"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Não é correto chamar alguém de pula.",
+          "withoutKey": "Não é correto chamar alguém de branco.",
+          "translation": "It is not correct to call someone white."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["White person"]
+    },
+    {
+      "word": "Kilombo",
+      "syllables": "ki-lom-bo",
+      "audio": "kilombo.mp3",
+      "means": ["Albino"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Quem é kilombo sobre muito preconceito infelizmente.",
+          "withoutKey": "Quem é albino sobre muito preconceito infelizmente.",
+          "translation": "Whoever is albino unfortunately faces a lot of prejudice."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Albino"]
+    },
+    {
+      "word": "Langa",
+      "syllables": "lan-ga",
+      "isSensitive": true,
+      "audio": "langa.mp3",
+      "means": ["Natural do Congo"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O langa é muito trabalhador.",
+          "withoutKey": "O congolês é muito trabalhador.",
+          "translation": "The Congolese is very hardworking."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Someone from Congo"]
+    },
+    {
+      "word": "Mamadu",
+      "syllables": "ma-ma-du",
+      "isSensitive": true,
+      "audio": "mamadu.mp3",
+      "means": ["Natural do Mali ou Senegal"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O Mamadu é muito simpático.",
+          "withoutKey": "O maliano é muito simpático.",
+          "translation": "The Malian is very friendly."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Someone from Mali or Senegal"]
+    },
+    {
+      "word": "Tezo",
+      "syllables": "te-zo",
+      "audio": "tezo.mp3",
+      "means": ["Excitado"],
+      "isSensitive": true,
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele estava tezo quando a Fulana sentou no colo dele.",
+          "withoutKey": "Ele estava excitado quando a Fulana sentou no colo dele.",
+          "translation": "He was excited when Fulana sat on his lap."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["sexually excited"]
+    },
+    {
+      "word": "Cambaio",
+      "syllables": "cam-bai-o",
+      "audio": "cambaio.mp3",
+      "means": ["Pessoa com pernas tortas"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele é um cambaio, mas joga futebol muito bem.",
+          "withoutKey": "Ele tem pernas tortas, mas joga futebol muito bem.",
+          "translation": "He has crooked legs, but he plays soccer very well."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Person with crooked legs"]
+    },
+    {
+      "word": "Yabará",
+      "syllables": "ya-ba-rá",
+      "isSensitive": true,
+      "audio": "yabará.mp3",
+      "means": ["Garota de programa, prostituta, puta"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele assumiu uma yabará.",
+          "withoutKey": "Ele assumiu uma garota de programa.",
+          "translation": "He took over a prostitute."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Prostitute, whore"]
+    },
+    {
+      "word": "Puta",
+      "syllables": "pu-ta",
+      "isSensitive": true,
+      "audio": "puta.mp3",
+      "means": [
+        "Garota de programa, prostituta, yabará, zaranza, habilidosa, vampira, voadora"
+      ],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O alto número de putas tem preocupado o estado.",
+          "withoutKey": "O alto número de garotas de programa tem preocupado o estado.",
+          "translation": "The high number of prostitutes has worried the state."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Prostitute, whore"]
+    },
+    {
+      "word": "Habilidosa",
+      "syllables": "ha-bi-li-do-sa",
+      "isSensitive": true,
+      "audio": "habilidosa.mp3",
+      "means": [
+        "Garota de programa, prostituta, yabará, zaranza, vampira, voadora, puta"
+      ],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Não namora com ela, essa é habilidosa.",
+          "withoutKey": "Não namora com ela, essa é garota de programa.",
+          "translation": "Don't date her, she's a prostitute."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Prostitute, whore"]
+    },
+    {
+      "word": "Minete",
+      "syllables": "mi-ne-te",
+      "isSensitive": true,
+      "audio": "minete.mp3",
+      "means": ["Chupar vágina"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Minha namorada pediu para lhe fazer minete.",
+          "withoutKey": "Minha namorada pediu para lhe chupar a vágina.",
+          "translation": "My girlfriend asked to perform oral sex on her."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["To suck pussy"]
+    },
+    {
+      "word": "Bobó",
+      "syllables": "bo-bó",
+      "isSensitive": true,
+      "audio": "bobó.mp3",
+      "means": ["Chupar pênis"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Broche.",
+      "examples": [
+        {
+          "withKey": "Ela me fez bobó a noite toda.",
+          "withoutKey": "Ela me chupou o pau a noite toda.",
+          "translation": "She sucked my dick all night."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["To suck dick"]
+    },
+    {
+      "word": "Broche",
+      "syllables": "bro-che",
+      "isSensitive": true,
+      "audio": "broche.mp3",
+      "means": ["Chupar pênis"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Aquela miúda faz um bom broche.",
+          "withoutKey": "Aquela miúda chupa muito bem o pênis.",
+          "translation": "That girl sucks cock very well."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["To suck cock"]
+    },
+    {
+      "word": "Cunete",
+      "syllables": "cu-ne-te",
+      "isSensitive": true,
+      "audio": "cunete.mp3",
+      "means": ["Chupar o ânus"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Lhe fizeram cunete na cadeia.",
+          "withoutKey": "Lhe chuparam o ânus na cadeia.",
+          "translation": "They sucked his anus in jail."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["To suck the anus"]
+    },
+    {
+      "word": "Gera",
+      "syllables": "ge-ra",
+      "isSensitive": true,
+      "audio": "gera.mp3",
+      "means": ["Muitos homens fazendo sexo com uma mulher, comboio, orgia"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ela apanhou uma gera na semana passada",
+          "withoutKey": "Ela fez sexo muitos homens na semana passada",
+          "translation": "She had sex with many men last week."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Many men having sex with one woman, orgy"]
+    },
+    {
+      "word": "Comboio",
+      "syllables": "com-boi-o",
+      "isSensitive": true,
+      "audio": "comboio.mp3",
+      "means": ["Muitos homens fazendo sexo com uma mulher, gera, orgia"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ela foi pega a lhe darem comboio.",
+          "withoutKey": "Ela foi pega a fazer sexo com muitos homens.",
+          "translation": "She was caught having sex with many men."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Many men having sex with one woman, orgy"]
+    },
+    {
+      "word": "Geraldo",
+      "syllables": "ge-ral-do",
+      "isSensitive": true,
+      "audio": "geraldo.mp3",
+      "means": ["Muitos homens fazendo sexo com uma mulher, orgia"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Gera, muitas das vezes usado para se referir ao filho originado de uma orgia/gera",
+      "examples": [
+        {
+          "withKey": "O filho dela é um Geraldo, ninguém sabe quem é o pai.",
+          "withoutKey": "O filho dela é resultado de uma orgia, ninguém sabe quem é o pai.",
+          "translation": "Her son is the result of an orgy, no one knows who the father is."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Many men having sex with one woman, orgy"]
+    },
+    {
+      "word": "Buja",
+      "syllables": "bu-ja",
+      "audio": "buja.mp3",
+      "means": ["Pénis, orgão sexual masculino, pila, baga, kilonga, piça"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele mostrou a buja para a namorada dele.",
+          "withoutKey": "Ele mostrou o pénis para a namorada dele.",
+          "translation": "He showed his cock to his girlfriend."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Dick, cock"]
+    },
+    {
+      "word": "Punheta",
+      "syllables": "pu-nhe-ta",
+      "audio": "punheta.mp3",
+      "means": ["Masturbação masculina, pungo"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Lhe apanharam a bater punheta na escola.",
+          "withoutKey": "Lhe apanharam a se masturbar na escola.",
+          "translation": "They caught him masturbating at school."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["masturbation, wank, jerk off"]
+    },
+    {
+      "word": "Bodogan",
+      "syllables": "bo-do-gan",
+      "audio": "bodogan.mp3",
+      "means": [
+        "Pénis, orgão sexual masculino, buja, kilonga, pila, piça, pipito, piloló"
+      ],
+      "author": "Josué da Silva",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele machucou o bodogan despois de se masturbar o dia todo.",
+          "withoutKey": "Ele machucou o pénis despois de se masturbar o dia todo.",
+          "translation": "He hurt his cock after masturbating all day."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Dick, cock"]
+    },
+    {
+      "word": "Tchuco",
+      "syllables": "tchu-co",
+      "audio": "tchuco.mp3",
+      "means": ["Sexo, tundimbo, pocopoco, pero, cuno"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Eles foram apanhados a fazer tchuco no carro.",
+          "withoutKey": "Eles foram apanhados a fazer sexo no carro.",
+          "translation": "They were caught having sex in the car."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Sex"]
+    },
+    {
+      "word": "Tantan",
+      "syllables": "tan-tan",
+      "audio": "tantan.mp3",
+      "means": ["Maluco(a)"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele é tantan, sempre a fazer coisas estranhas.",
+          "withoutKey": "Ele é maluco, sempre a fazer coisas estranhas.",
+          "translation": "He is crazy, always doing strange things."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Crazy"]
+    },
+    {
+      "word": "Xaramapetxe",
+      "syllables": "xa-ra-ma-pe-txe",
+      "audio": "xaramapetxe.mp3",
+      "means": ["Cala a boca"],
+      "author": "Nelson Campos",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Xaramapetxe, estou a tentar me concentrar!",
+          "withoutKey": "Cala a boca, estou a tentar me concentrar!",
+          "translation": "Shut up, I'm trying to concentrate!"
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["Shut up"]
+    },
+    {
+      "word": "Vavata",
+      "syllables": "va-va-ta",
+      "audio": "vavata.mp3",
+      "means": ["Vagina, cona"],
+      "author": "Realdino Francisco",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela foi ao ginecologista porque estava com dor na vavata.",
+          "withoutKey": "Ela foi ao ginecologista porque estava com dor na vagina.",
+          "translation": "She went to the gynecologist because she had pain in her pussy."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["pussy"]
+    },
+    {
+      "word": "Bumbo",
+      "syllables": "bum-bo",
+      "audio": "bumbo.mp3",
+      "means": ["Escuro, negro"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Não é correto chamar as pessoas de bumbo.",
+          "withoutKey": "Não é correto chamar as pessoas de escuras.",
+          "translation": "It is not correct to call black people."
+        }
+      ],
+      "part-of-speech": "",
+      "english-meanings": ["black people"]
+    },
+    {
+      "word": "Digital",
+      "syllables": "di-gi-tal",
+      "audio": "digital.mp3",
+      "means": ["Ecrã de telefone"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Phone screen"]
+    },
+    {
+      "word": "jindungo",
+      "syllables": "jin-dun-go",
+      "audio": "jindungo.mp3",
+      "means": ["Malagueta, piripíri"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["pepper"]
+    },
+    {
+      "word": "Sakamadesso",
+      "syllables": "sa-ka-ma-des-so",
+      "audio": "sakamadesso.mp3",
+      "means": ["Peixe com kizaka e feijão"],
+      "author": "Freddy Danilo",
+      "description": "A sua grafia correcta é N'saka Madesu, mas é pouco usada, ela é uma das receitas mais apreciadas da gastronomia angolana.",
+      "part-of-speech": "",
+      "english-meanings": [
+        "Fish with kizaka and beans (National food from Angola)"
+      ]
+    },
+    {
+      "word": "Comando",
+      "syllables": "co-man-do",
+      "audio": "comando.mp3",
+      "means": ["Joystick, controle de playstation", "Mercenário"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Joystick", "Mercenary"]
+    },
+    {
+      "word": "Xibu",
+      "syllables": "xi-bu",
+      "audio": "xibu.mp3",
+      "means": ["Traidor, betrayer", "Fofoqueiro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Traitor", "Gossip"]
+    },
+    {
+      "word": "Pakistão",
+      "syllables": "pa-kis-tão",
+      "audio": "pakistão.mp3",
+      "means": ["Quarto, tucha, palé"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Room"]
+    },
+    {
+      "word": "Makumba",
+      "syllables": "ma-kum-ba",
+      "audio": "makumba.mp3",
+      "means": ["Feitiço, magia negra"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["black magic"]
+    },
+    {
+      "word": "Guarita",
+      "syllables": "gua-ri-ta",
+      "audio": "guarita.mp3",
+      "means": ["Segurança, operativo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["controller, gater"]
+    },
+    {
+      "word": "Operativo",
+      "syllables": "o-pe-ra-ti-vo",
+      "audio": "operativo.mp3",
+      "means": ["Segurança, guarita"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["controller, gater"]
+    },
+    {
+      "word": "Pambala",
+      "syllables": "pam-ba-la",
+      "audio": "pambala.mp3",
+      "means": ["Negócio, bizno, biolo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Business"]
+    },
+    {
+      "word": "Kiston",
+      "syllables": "kis-ton",
+      "audio": "kiston.mp3",
+      "means": ["Cena, coisa, mambo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["thing, stuff"]
+    },
+    {
+      "word": "Kizé",
+      "syllables": "ki-zé",
+      "audio": "kizé.mp3",
+      "means": ["Dinheiro", "Cena", "Mambo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Money, cash", "thing, stuff"]
+    },
+    {
+      "word": "Bizno",
+      "syllables": "biz-no",
+      "audio": "bizno.mp3",
+      "means": ["Pambala, negócio, biolo"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra em inglês Business.",
+      "part-of-speech": "",
+      "english-meanings": ["business"]
+    },
+    {
+      "word": "Tabú",
+      "syllables": "ta-bú",
+      "audio": "tabú.mp3",
+      "means": [
+        "Liamba, djamba, boy, marijuana, maconha",
+        "Preconceito da sociedade"
+      ],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["marijuana, weed", "Society's prejudice"]
+    },
+    {
+      "word": "Bumbi",
+      "syllables": "bum-bi",
+      "audio": "bumbi.mp3",
+      "means": ["Pessoa com testículos grandes", "Érnia"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Mbumbi",
+      "part-of-speech": "",
+      "english-meanings": ["Person with large testicles", "Hernia"]
+    },
+    {
+      "word": "Ndin",
+      "syllables": "ndin",
+      "audio": "ndin.mp3",
+      "means": ["bom, bem, boa"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["good", "well"]
+    },
+    {
+      "word": "Mbanje",
+      "syllables": "mban-je",
+      "audio": "mbanje.mp3",
+      "means": ["Casa, apartamento, kubico, tchubi"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["House, apartment, residence"]
+    },
+    {
+      "word": "Bunzo",
+      "syllables": "bun-zo",
+      "audio": "bunzo.mp3",
+      "means": ["Musculoso, alguém no shape, yoga, sarado"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Mbunzo",
+      "part-of-speech": "",
+      "english-meanings": ["Muscular, someone in shape"]
+    },
+    {
+      "word": "Yoga",
+      "syllables": "yo-ga",
+      "audio": "yoga.mp3",
+      "means": ["Musculoso, alguém no shape, mbunzo, sarado"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Mbunzo",
+      "part-of-speech": "",
+      "english-meanings": ["Muscular, someone in shape"]
+    },
+    {
+      "word": "Mbumbi",
+      "syllables": "mbum-bi",
+      "audio": "mbumbi.mp3",
+      "means": ["Pessoa com testículos grandes", "Érnia"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Person with large testicles", "Hernia"]
+    },
+    {
+      "word": "Pulungunza",
+      "syllables": "pu-lun-gun-za",
+      "audio": "pulungunza.mp3",
+      "means": ["Energia", "Força"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Energy", "Strength"]
+    },
+    {
+      "word": "Kilamu",
+      "syllables": "ki-la-mu",
+      "audio": "kilamu.mp3",
+      "means": ["Diminuitivo do nome Cláudio"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "",
+      "english-meanings": ["Diminutive of the name Cláudio"]
+    },
+    {
+      "word": "Kibulo",
+      "syllables": "ki-bu-lo",
+      "audio": "kibulo.mp3",
+      "means": ["Problema, conflito, dikulo, makongo"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "",
+      "english-meanings": ["Problem, conflict"]
+    },
+    {
+      "word": "Waridu",
+      "syllables": "wa-ri-du",
+      "audio": "waridu.mp3",
+      "means": ["Olá, tudo bem?, comekiê"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "",
+      "english-meanings": ["How are you?"]
+    },
+    {
+      "word": "Whatsiru",
+      "syllables": "wha-tsi-ru",
+      "audio": "whatsiru.mp3",
+      "means": ["Qual é a ideia?"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "",
+      "english-meanings": ["What's the idea?", "What will we do?"]
+    },
+    {
+      "word": "Feibí",
+      "syllables": "fei-bí",
+      "audio": "feibí.mp3",
+      "means": ["Facebook"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "",
+      "english-meanings": ["Facebook"]
+    },
+    {
+      "word": "Zé",
+      "syllables": "zé",
+      "audio": "zé.mp3",
+      "means": [
+        "Hey",
+        "Nome para alguém que não conheces",
+        "Nome de alguém que conheces mas não queres chamar pelo seu nome",
+        "Burro, buluzento"
+      ],
+      "author": "Alessandro de Almeida, Albano Tomé",
+      "part-of-speech": "",
+      "english-meanings": [
+        "Name for someone you don't know",
+        "Name of someone you know but don't want to call by their name"
+      ]
+    },
+    {
+      "word": "Liamba",
+      "syllables": "li-am-ba",
+      "audio": "liamba.mp3",
+      "means": ["Djamba, boy, marijuana, maconha, kuxi"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["marijuana, weed"]
+    },
+    {
+      "word": "Djamba",
+      "syllables": "djam-ba",
+      "audio": "djamba.mp3",
+      "means": ["Liamba, boy, marijuana, maconha, kuxi"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["marijuana, weed"]
+    },
+    {
+      "word": "Boy",
+      "syllables": "boy",
+      "audio": "boy.mp3",
+      "means": ["Liamba, djamba, marijuana, maconha, kuxi"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["marijuana, weed"]
+    },
+    {
+      "word": "Kuxi",
+      "syllables": "ku-xi",
+      "audio": "kuxi.mp3",
+      "means": ["Liamba, djamba, marijuana, boy, maconha"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Marijuana, weed"]
+    },
+    {
+      "word": "Piloto",
+      "syllables": "pi-lo-to",
+      "audio": "piloto.mp3",
+      "means": ["Motoqueiro", "Motorista ágil"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Motorcyclist", "Agile driver"]
+    },
+    {
+      "word": "Birra",
+      "syllables": "bir-ra",
+      "audio": "birra.mp3",
+      "means": ["Cerveja"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Beer"]
+    },
+    {
+      "word": "Torra",
+      "syllables": "tor-ra",
+      "audio": "torra.mp3",
+      "means": ["Bebedeira"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Drinking spree"]
+    },
+    {
+      "word": "Comekiê",
+      "syllables": "co-me-kiê",
+      "audio": "comekiê.mp3",
+      "means": ["Tudo bem?", "Olá!", "Estás bem?"],
+      "author": "Freddy Danilo",
+      "description": "De origem da frase 'Como é que é?', muito usada como 'Estás bem?' em Angola.",
+      "part-of-speech": "",
+      "english-meanings": ["How are you?", "Hello!"]
+    },
+    {
+      "word": "Mekiê",
+      "syllables": "me-kiê",
+      "audio": "mekiê.mp3",
+      "means": ["Tudo bem?", "Olá!", "Estás bem?"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Comekiê.",
+      "part-of-speech": "",
+      "english-meanings": ["How are you?", "Hello!"]
+    },
+    {
+      "word": "Mundinho",
+      "syllables": "mun-di-nho",
+      "audio": "mundinho.mp3",
+      "means": ["Nova geração da população"],
+      "author": "Freddy Danilo",
+      "description": "Muitas vezes usada para se referir a quem começou a cantar rap recentemente e é jovem.",
+      "part-of-speech": "",
+      "english-meanings": ["New generation of the population"]
+    },
+    {
+      "word": "Espragata",
+      "syllables": "es-pra-ga-ta",
+      "audio": "espragata.mp3",
+      "means": ["Espacate"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Splits"]
+    },
+    {
+      "word": "Tamujuntos",
+      "syllables": "ta-mu jun-tos",
+      "audio": "tamujuntos.mp3",
+      "means": ["Adeus, até amanhã, nos vemos, até breve, tchau"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": [
+        "Goodbye, see you tomorrow, see you, see you soon, bye"
+      ]
+    },
+    {
+      "word": "Laminagem",
+      "syllables": "la-mi-na-gem",
+      "audio": "laminagem.mp3",
+      "means": ["Alinhamento do cabelo após o cortar"],
+      "author": "Freddy Danilo",
+      "description": "Geralmente feita com lamina/navalha.",
+      "part-of-speech": "",
+      "english-meanings": ["Hair alignment after cutting"]
+    },
+    {
+      "word": "Mutchupako",
+      "syllables": "mu-tchu-pa-ko",
+      "audio": "mutchupako.mp3",
+      "means": ["Idiota, estúpido, burro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Idiot, stupid, dumb"]
+    },
+    {
+      "word": "Mamoite",
+      "syllables": "ma-moi-te",
+      "audio": "mamoite.mp3",
+      "means": ["Mãe, mama"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Mother"]
+    },
+    {
+      "word": "Papoite",
+      "syllables": "pa-poi-te",
+      "audio": "papoite.mp3",
+      "means": ["Pai, papá"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Father"]
+    },
+    {
+      "word": "Velho",
+      "syllables": "ve-lho",
+      "audio": "velho.mp3",
+      "means": ["Pai, papá, papoite"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Father"]
+    },
+    {
+      "word": "Wawa",
+      "syllables": "wa-wa",
+      "audio": "wawa.mp3",
+      "means": ["Autocarro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Bus"]
+    },
+    {
+      "word": "ruca",
+      "syllables": "ru-ca",
+      "audio": "ruca.mp3",
+      "means": ["Carro, carrinha"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Car, van"]
+    },
+    {
+      "word": "Barraba",
+      "syllables": "bar-ra-ca",
+      "audio": "barraba.mp3",
+      "means": ["Careca, sem cabelo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Bald, without hair"]
+    },
+    {
+      "word": "Careca",
+      "syllables": "ca-re-ca",
+      "audio": "careca.mp3",
+      "means": ["Barraba, sem cabelo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Bald, without hair"]
+    },
+    {
+      "word": "Pincho",
+      "syllables": "pin-cho",
+      "audio": "pincho.mp3",
+      "means": ["Carne de porco ou vaca grelhada no espeto"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Pork or beef grilled on a skewer"]
+    },
+    {
+      "word": "Teipe",
+      "syllables": "tei-pe",
+      "audio": "teipe.mp3",
+      "means": ["Televisão, plasma"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["Television"]
+    },
+    {
+      "word": "Buba",
+      "syllables": "bu-ca",
+      "audio": "buba.mp3",
+      "means": ["Telefone, smartphone"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": ["smartphone"]
+    },
+    {
+      "word": "Giba",
+      "syllables": "gi-ba",
+      "audio": "giba.mp3",
+      "means": ["Peito de pombo, deformação nos ossos do tronco"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "",
+      "english-meanings": [
+        "Pigeon chest, deformation in the bones of the trunk"
+      ]
+    },
+    {
       "word": "Garantia",
       "syllables": "ga-ran-tia",
       "audio": "",
@@ -9367,7 +9376,7 @@
         }
       ],
       "part-of-speech": "",
-      "english-meanings": ["Dick"]
+      "english-meanings": ["Dick, cock"]
     },
     {
       "word": "Coloca",
