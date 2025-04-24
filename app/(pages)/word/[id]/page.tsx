@@ -12,6 +12,7 @@ import { SharePage } from "@/app/components/share-page";
 import { Suspense } from "react";
 import { Donate } from "@/app/components/donate";
 import { QuizHighlights } from "@/app/components/quiz-highlights";
+import { Newsletter } from "@/app/components/newsletter";
 
 interface Props {
   params: Promise<{ id: string }>;
@@ -77,31 +78,35 @@ export default async function WordPage(props: Props) {
   if (!word) return redirect(ROUTES.words);
 
   return (
-    <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
-      <div className="flex flex-col gap-4 md:min-h-[70vh]">
-        <WordDetails word={word} />
+    <>
+      <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
+        <div className="flex flex-col gap-4 md:min-h-[70vh]">
+          <WordDetails word={word} />
 
-        <MistakeFound />
+          <MistakeFound />
 
-        <SharePage title={word.word} />
+          <SharePage title={word.word} />
 
-        <Download />
+          <Download />
 
-        <Donate />
+          <Donate />
 
-        <Suspense>
-          <BlogHighlightsPosts />
-        </Suspense>
+          <Suspense>
+            <BlogHighlightsPosts />
+          </Suspense>
 
-        <Suspense>
-          <QuizHighlights />
-        </Suspense>
+          <Suspense>
+            <QuizHighlights />
+          </Suspense>
+        </div>
+
+        <div className="grid gap-4 md:sticky md:top-[96px]">
+          <RandomWord />
+          <Dudopost />
+        </div>
       </div>
 
-      <div className="grid gap-4 md:sticky md:top-[96px]">
-        <RandomWord />
-        <Dudopost />
-      </div>
-    </div>
+      <Newsletter />
+    </>
   );
 }

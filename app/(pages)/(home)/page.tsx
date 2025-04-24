@@ -9,6 +9,7 @@ import { Suspense } from "react";
 import { QuizHighlights } from "@/app/components/quiz-highlights";
 import { MegaphoneIcon } from "lucide-react";
 import data from "@/public/app-version.json";
+import { Newsletter } from "@/app/components/newsletter";
 
 const app = data as AppVersion;
 
@@ -76,6 +77,8 @@ export default function HomePage() {
           </div>
         </div>
       </div>
+
+      <Newsletter />
 
       <div className="bg-[url('/wallpaper.png')] bg-cover bg-center">
         <div className="mx-auto grid w-full max-w-[1080px] p-4">

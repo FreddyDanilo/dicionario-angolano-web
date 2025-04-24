@@ -27,7 +27,7 @@ export async function sendSuggestion(data: unknown) {
 
   const { word, name, email, suggestion } = result.data;
 
-  await db.collection("suggestion").add({
+  await db.collection("suggestions").add({
     word,
     name,
     email: email || null,
