@@ -13,10 +13,10 @@ export function Download() {
             src="/google-play.png"
             width={150}
             height={28}
-            alt="Baixar dicionário angolano na google play"
+            alt="Baixar no google play"
             sizes="100vw"
             className="rounded"
-            title="Baixar dicionário angolano na google pla"
+            title="Baixar no google play"
           />
         </Link>
 
@@ -25,10 +25,10 @@ export function Download() {
             src="/apple-store.png"
             width={150}
             height={28}
-            alt="Baixar dicionário angolano na app store"
+            alt="Baixar na app store"
             sizes="100vw"
             className="rounded"
-            title="Baixar dicionário angolano na app store"
+            title="Baixar na app store"
           />
         </Link> */}
       </div>
