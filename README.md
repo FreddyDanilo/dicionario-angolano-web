@@ -1,3 +1,3 @@
-# Dicionário de Português de Angola - Angolino
+# Dicionário de Português de Angola
 
 node scripts/sort-words.js

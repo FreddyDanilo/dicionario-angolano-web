@@ -19,7 +19,7 @@ export function Footer() {
                 src="/logo.png"
                 width={28}
                 height={28}
-                alt="Dicionário de Português de Angola - Angolino"
+                alt="Dicionário de Português de Angola"
                 sizes="100vw"
                 className="rounded"
                 title="Angolino"
@@ -38,10 +38,6 @@ export function Footer() {
             </p>
 
             <Profile />
-
-            <p className="text-xs font-semibold text-gray-700">
-              &copy; Angolino 2024 - {currentYear}. Todos direitos reservados
-            </p>
           </div>
 
           <div className="flex flex-1 flex-col gap-2 md:items-end md:text-right">
@@ -69,8 +65,10 @@ export function Footer() {
             </Link>
           </div>
         </div>
+      </div>
 
-        <div className="flex w-full flex-wrap items-center justify-center gap-2 border-t border-gray-300 p-4 md:py-8">
+      <div className="border-t border-b border-gray-300 bg-gray-50">
+        <div className="mx-auto flex max-w-[1080px] flex-wrap items-center justify-center gap-2 p-4 md:py-8">
           <Link
             href={ROUTES.privacy_policy}
             className="text-xs font-semibold text-gray-700 hover:underline"
@@ -113,6 +111,16 @@ export function Footer() {
             Contato
           </Link>
         </div>
+      </div>
+
+      <div className="mx-auto grid w-full max-w-[1080px] p-4 md:py-8">
+        <p className="text-center text-xs font-semibold text-gray-700">
+          &copy; 2024 - {currentYear}{" "}
+          <Link href={ROUTES.about_us} className="font-semibold">
+            Dicionário angolano
+          </Link>{" "}
+          - Todos os direitos reservados
+        </p>
       </div>
     </footer>
   );

@@ -2,14 +2,14 @@ import { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Política de Privacidade - Angolino",
+  title: "Política de Privacidade- Dicionário angolano",
   description:
     "Mergulhe nas expressões vibrantes e únicas do português angolano com o nosso dicionário exclusivo. Surpreenda-se ao descobrir o verdadeiro significado por trás das palavras que dão vida à cultura de Angola. Seja você estudante, professor, pesquisador, jornalista ou tradutor, esta ferramenta essencial vai te conectar profundamente com a alma linguística e cultural do país. Não perca a chance de enriquecer seu vocabulário e entender Angola como nunca antes!",
   openGraph: {
     url: `${process.env.NEXT_PUBLIC_URL!}privacy-policy`,
     type: "website",
-    title: "Política de Privacidade - Angolino",
-    siteName: "Angolino",
+    title: "Política de Privacidade- Dicionário angolano",
+    siteName: "Dicionário angolano",
     images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
   },
   keywords: ["angolino", "angolano", "dicionário", "angola", "mwangolé"],
@@ -27,17 +27,17 @@ export default function PrivacyPolicyPage() {
           Política de Privacidade
         </h1>
         <p>
-          O Angolino valoriza a privacidade de seus usuários e se compromete a
-          proteger as informações pessoais coletadas através de nosso site e
-          aplicativo de dicionário.
+          O Dicionário angolano valoriza a privacidade de seus usuários e se
+          compromete a proteger as informações pessoais coletadas através de
+          nosso site e aplicativo de dicionário.
         </p>
         <p>
           Esta política de privacidade descreve como coletamos, utilizamos,
           armazenamos e protegemos os dados dos usuários.
         </p>
         <p>
-          Ao utilizar o Angolino, você concorda com os termos descritos nesta
-          política.
+          Ao utilizar o Dicionário angolano, você concorda com os termos
+          descritos nesta política.
         </p>
       </div>
 
@@ -56,7 +56,7 @@ export default function PrivacyPolicyPage() {
           1.2. Informações coletadas automaticamente
         </h3>
         <p className="font-bold">
-          Durante o uso do Angolino, podemos coletar automaticamente:
+          Durante o uso do Dicionário angolano, podemos coletar automaticamente:
         </p>
         <ul className="list-inside list-disc pl-4">
           <li>
@@ -82,7 +82,7 @@ export default function PrivacyPolicyPage() {
         <ul className="list-inside list-disc pl-4">
           <li>
             Fornecer e melhorar a funcionalidade do site e do aplicativo
-            Angolino.
+            Dicionário angolano.
           </li>
           <li>
             Personalizar a experiência do usuário com base em suas interações.
@@ -115,8 +115,8 @@ export default function PrivacyPolicyPage() {
             Quando exigido por lei ou para responder a solicitações legais.
           </li>
           <li>
-            Para proteger os direitos, a propriedade ou a segurança do Angolino
-            e de seus usuários.
+            Para proteger os direitos, a propriedade ou a segurança do
+            Dicionário angolano e de seus usuários.
           </li>
         </ul>
       </div>
@@ -139,10 +139,10 @@ export default function PrivacyPolicyPage() {
           5. Cookies e Tecnologias Semelhantes
         </h2>
         <p>
-          O Angolino utiliza cookies e tecnologias semelhantes para melhorar a
-          navegação, analisar o uso do site e personalizar o conteúdo. Você pode
-          gerenciar ou desativar cookies diretamente nas configurações do seu
-          navegador ou dispositivo.
+          O Dicionário angolano utiliza cookies e tecnologias semelhantes para
+          melhorar a navegação, analisar o uso do site e personalizar o
+          conteúdo. Você pode gerenciar ou desativar cookies diretamente nas
+          configurações do seu navegador ou dispositivo.
         </p>
       </div>
 

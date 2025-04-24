@@ -8,13 +8,13 @@ import { ROUTES } from "@/constants/urls";
 import { NewspaperIcon } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Blog - Dicionário de Português de Angola - Angolino",
-  description: "Explore as últimas atualizações no blog Angolino",
+  title: "Blog - Dicionário de Português de Angola",
+  description: "Explore as últimas atualizações no blog Dicionário angolano",
   openGraph: {
     url: process.env.NEXT_PUBLIC_URL_NAKED,
     type: "website",
-    title: "Blog - Dicionário de Português de Angola - Angolino",
-    siteName: "Angolino",
+    title: "Blog - Dicionário de Português de Angola",
+    siteName: "Dicionário angolano",
     images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
   },
   keywords: [

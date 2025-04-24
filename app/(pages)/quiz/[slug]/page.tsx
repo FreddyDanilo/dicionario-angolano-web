@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (!quiz) {
     return {
-      title: "Quiz não encontrado - Angolino",
+      title: "Quiz não encontrado- Dicionário angolano",
       description:
         "O quiz que você está a procurar não foi encontrado no nosso site.",
       alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}quiz/${slug}` },
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: `${process.env.NEXT_PUBLIC_URL!}quiz/${slug}`,
       type: "website",
       title: `${quiz.title} - Quiz`,
-      siteName: "Angolino",
+      siteName: "Dicionário angolano",
       images: [`${process.env.NEXT_PUBLIC_URL_NAKED!}${smallCoverUrl}`],
     },
     twitter: {

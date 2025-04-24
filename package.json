@@ -1,6 +1,6 @@
 {
   "type": "module",
-  "name": "angolino",
+  "name": "dicionario-angolano",
   "version": "0.1.0",
   "private": true,
   "scripts": {

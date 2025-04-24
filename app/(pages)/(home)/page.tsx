@@ -20,14 +20,14 @@ type AppVersion = {
 };
 
 export const metadata: Metadata = {
-  title: "Dicionário de Português de Angola - Angolino",
+  title: "Dicionário de Português de Angola",
   description:
     "Mergulhe nas expressões vibrantes e únicas do português angolano com o nosso dicionário exclusivo. Surpreenda-se ao descobrir o verdadeiro significado por trás das palavras que dão vida à cultura de Angola. Seja você estudante, professor, pesquisador, jornalista ou tradutor, esta ferramenta essencial vai te conectar profundamente com a alma linguística e cultural do país. Não perca a chance de enriquecer seu vocabulário e entender Angola como nunca antes!",
   openGraph: {
     url: process.env.NEXT_PUBLIC_URL_NAKED,
     type: "website",
-    title: "Dicionário de Português de Angola - Angolino",
-    siteName: "Angolino",
+    title: "Dicionário de Português de Angola",
+    siteName: "Dicionário angolano",
     images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
   },
   keywords: [
@@ -85,15 +85,15 @@ export default function HomePage() {
           <div className="grid gap-4 rounded-md bg-white p-8">
             <div className="grid gap-2">
               <h2 className="text-xl font-bold text-gray-700">
-                O que é o Angolino?
+                O que é o Dicionário angolano?
               </h2>
 
               <p>
-                O Angolino é um projeto dedicado à preservação e promoção do
-                português angolano. Nosso objetivo é fornecer uma plataforma
-                para que todos possam aprender e entender melhor as palavras e
-                expressões que fazem parte da rica cultura linguística de
-                Angola.
+                O Dicionário angolano é um projeto dedicado à preservação e
+                promoção do português angolano. Nosso objetivo é fornecer uma
+                plataforma para que todos possam aprender e entender melhor as
+                palavras e expressões que fazem parte da rica cultura
+                linguística de Angola.
               </p>
 
               <p>
@@ -114,13 +114,13 @@ export default function HomePage() {
 
             <div className="grid gap-2">
               <h2 className="text-lg font-bold text-gray-700">
-                Como consultar no Angolino?
+                Como consultar no Dicionário angolano?
               </h2>
 
               <p>
                 Para obter os melhores resultados ao buscar palavras no
-                Angolino, prefira pesquisar por termos no masculino singular ou
-                por verbos no infinitivo.
+                Dicionário angolano, prefira pesquisar por termos no masculino
+                singular ou por verbos no infinitivo.
               </p>
 
               <p>
@@ -130,8 +130,8 @@ export default function HomePage() {
               </p>
 
               <p>
-                Para facilitar, o Angolino possui um algoritmo de busca
-                inteligente que permite encontrar palavras mesmo que sejam
+                Para facilitar, o Dicionário angolano possui um algoritmo de
+                busca inteligente que permite encontrar palavras mesmo que sejam
                 digitadas conforme sua pronúncia.
               </p>
 

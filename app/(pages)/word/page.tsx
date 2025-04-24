@@ -22,14 +22,14 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
   if (!query)
     return {
-      title: "Dicionário de Português de Angola - Angolino",
+      title: "Dicionário de Português de Angola",
       description:
         "Mergulhe nas expressões vibrantes e únicas do português angolano com o nosso dicionário exclusivo.",
       openGraph: {
         url: `${process.env.NEXT_PUBLIC_URL!}word`,
         type: "website",
-        title: "Dicionário de Português de Angola - Angolino",
-        siteName: "Angolino",
+        title: "Dicionário de Português de Angola",
+        siteName: "Dicionário angolano",
         images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
       },
       keywords: query,
@@ -49,7 +49,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
       url: `${process.env.NEXT_PUBLIC_URL!}word?query=${query}`,
       type: "website",
       title: query + " - resultados da busca",
-      siteName: "Angolino",
+      siteName: "Dicionário angolano",
       images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
     },
     keywords: query,

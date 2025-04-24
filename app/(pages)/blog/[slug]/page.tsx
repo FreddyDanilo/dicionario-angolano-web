@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (!post) {
     return {
-      title: "Postagem não encontrada - Angolino",
+      title: "Postagem não encontrada- Dicionário angolano",
       description:
         "A postagem que você está a procurar não foi encontrada no nosso site.",
       alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}blog/${slug}` },
@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: `${process.env.NEXT_PUBLIC_URL!}blog/${slug}`,
       type: "website",
       title: post.title,
-      siteName: "Angolino",
+      siteName: "Dicionário angolano",
       images: [`${process.env.NEXT_PUBLIC_URL_NAKED!}${post.smallCoverUrl}`],
     },
     twitter: {

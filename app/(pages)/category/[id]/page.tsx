@@ -27,7 +27,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
       url: `${process.env.NEXT_PUBLIC_URL!}category/${category}`,
       type: "website",
       title: `Categoria ${category}`,
-      siteName: "Angolino",
+      siteName: "Dicionário angolano",
       images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
     },
     keywords: [category, "dicionário", "angolano"],

@@ -3,14 +3,14 @@ import { ROUTES } from "@/constants/urls";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Transparência - Angolino",
+  title: "Transparência- Dicionário angolano",
   description:
-    "Saiba tudo sobre como o Angolino opera, desde os nossos objetivos até as práticas que mantêm a confiança dos nossos usuários. A transparência é uma prioridade para nós.",
+    "Saiba tudo sobre como o Dicionário angolano opera, desde os nossos objetivos até as práticas que mantêm a confiança dos nossos usuários. A transparência é uma prioridade para nós.",
   openGraph: {
     url: `${process.env.NEXT_PUBLIC_URL!}transparency`,
     type: "website",
-    title: "Transparência - Angolino",
-    siteName: "Angolino",
+    title: "Transparência- Dicionário angolano",
+    siteName: "Dicionário angolano",
     images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
   },
   keywords: [
@@ -33,9 +33,9 @@ export default function TransparencyPage() {
       <div className="grid gap-2">
         <h1 className="text-xl font-bold text-gray-700">Transparência</h1>
         <p>
-          No Angolino, acreditamos que a confiança é fundamental para o
-          relacionamento com nossos usuários. Por isso, nos esforçamos para ser
-          transparentes sobre como operamos, nossas práticas e nossos
+          No Dicionário angolano, acreditamos que a confiança é fundamental para
+          o relacionamento com nossos usuários. Por isso, nos esforçamos para
+          ser transparentes sobre como operamos, nossas práticas e nossos
           compromissos com a qualidade e a segurança.
         </p>
       </div>
@@ -78,9 +78,9 @@ export default function TransparencyPage() {
           3. Transparência nas Operações
         </h2>
         <p>
-          O Angolino é operado de forma transparente. Compartilhamos claramente
-          nossas práticas de coleta de dados, como são usados e quem tem acesso
-          a eles.
+          O Dicionário angolano é operado de forma transparente. Compartilhamos
+          claramente nossas práticas de coleta de dados, como são usados e quem
+          tem acesso a eles.
         </p>
         <p>
           Trabalhamos constantemente para melhorar nossos processos e garantir
@@ -92,10 +92,10 @@ export default function TransparencyPage() {
       <div className="grid gap-2">
         <h2 className="font-bold text-gray-700">4. Fontes de Receita</h2>
         <p>
-          Para manter a operação do Angolino, utilizamos várias fontes de
-          receita, incluindo publicidade, parcerias e outros serviços. Isso nos
-          permite continuar oferecendo nosso dicionário e outros recursos de
-          forma gratuita para todos os usuários.
+          Para manter a operação do Dicionário angolano, utilizamos várias
+          fontes de receita, incluindo publicidade, parcerias e outros serviços.
+          Isso nos permite continuar oferecendo nosso dicionário e outros
+          recursos de forma gratuita para todos os usuários.
         </p>
         <p>
           Garantimos que nossa receita não comprometa a experiência ou os
@@ -121,8 +121,8 @@ export default function TransparencyPage() {
       <div className="grid gap-2">
         <h2 className="font-bold text-gray-700">6. Responsabilidade Social</h2>
         <p>
-          O Angolino está comprometido com a responsabilidade social. Além de
-          proporcionar um dicionário útil, buscamos apoiar iniciativas
+          O Dicionário angolano está comprometido com a responsabilidade social.
+          Além de proporcionar um dicionário útil, buscamos apoiar iniciativas
           culturais, educacionais e sociais em Angola.
         </p>
         <p>

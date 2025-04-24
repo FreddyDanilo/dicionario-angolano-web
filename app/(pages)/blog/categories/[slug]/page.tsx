@@ -34,7 +34,7 @@ export async function generateMetadata({
 
   if (!posts || posts.length === 0) {
     return {
-      title: "Categoria não encontrada - Angolino",
+      title: "Categoria não encontrada- Dicionário angolano",
       description: "Não foram encontrados posts nesta categoria.",
       alternates: {
         canonical: `${process.env.NEXT_PUBLIC_URL!}blog/categories/${slug}`,
@@ -49,7 +49,7 @@ export async function generateMetadata({
       url: `${process.env.NEXT_PUBLIC_URL!}blog/categories/${slug}`,
       type: "website",
       title: `Postagens na categoria: ${category}`,
-      siteName: "Angolino",
+      siteName: "Dicionário angolano",
       images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
     },
     twitter: {

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     url: process.env.NEXT_PUBLIC_URL_NAKED,
     type: "website",
     title: "Quiz - Teste os seus conhecimentos",
-    siteName: "Angolino",
+    siteName: "Dicionário angolano",
     images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
   },
   keywords: [

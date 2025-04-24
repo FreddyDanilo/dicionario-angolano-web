@@ -24,7 +24,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
   if (!word) {
     return {
-      title: "Palavra não encontrada - Angolino",
+      title: "Palavra não encontrada- Dicionário angolano",
       description:
         "A palavra pesquisada não foi encontrada no Dicionário de Português de Angola.",
       alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}word/${id}` },
@@ -32,18 +32,18 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   }
 
   return {
-    title: `${word.word} - Angolino, Dicionário de Português de Angola`,
+    title: `${word.word} - Dicionário de Português de Angola`,
     description: `A palavra ${word.word} significa: ${word.means.slice(0, 3).join(", ")}.`,
     openGraph: {
       url: `${process.env.NEXT_PUBLIC_URL!}word/${word.word}`,
       type: "website",
-      title: `${word.word} - Angolino, Dicionário de Português de Angola`,
-      siteName: "Angolino",
+      title: `${word.word} - Dicionário de Português de Angola`,
+      siteName: "Dicionário angolano",
       images: [`${process.env.NEXT_PUBLIC_URL!}words/${word.word}.png`],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${word.word} - Angolino, Dicionário de Português de Angola`,
+      title: `${word.word} - Dicionário de Português de Angola`,
       description: `A palavra ${word.word} significa: ${word.means.slice(0, 3).join(", ")}.`,
       images: `${process.env.NEXT_PUBLIC_URL!}words/${word.word}.png`,
     },

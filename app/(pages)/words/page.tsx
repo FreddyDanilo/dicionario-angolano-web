@@ -6,14 +6,14 @@ import { WordItem } from "@/app/components/word-item";
 import { getWords } from "@/data-access/get-words";
 
 export const metadata: Metadata = {
-  title: "Dicionário de Português de Angola - Angolino",
+  title: "Dicionário de Português de Angola",
   description:
     "Mergulhe nas expressões vibrantes e únicas do português angolano com o nosso dicionário exclusivo. Surpreenda-se ao descobrir o verdadeiro significado por trás das palavras que dão vida à cultura de Angola. Seja você estudante, professor, pesquisador, jornalista ou tradutor, esta ferramenta essencial vai te conectar profundamente com a alma linguística e cultural do país. Não perca a chance de enriquecer seu vocabulário e entender Angola como nunca antes!",
   openGraph: {
     url: `${process.env.NEXT_PUBLIC_URL}words`,
     type: "website",
-    title: "Dicionário de Português de Angola - Angolino",
-    siteName: "Angolino",
+    title: "Dicionário de Português de Angola",
+    siteName: "Dicionário angolano",
     images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
   },
   keywords: ["angolino", "angolano", "dicionário", "angola", "mwangolé"],

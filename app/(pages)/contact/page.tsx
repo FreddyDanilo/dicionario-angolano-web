@@ -3,15 +3,15 @@ import { ContactForm } from "@/app/components/contact-form";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contato - Angolino",
+  title: "Contato- Dicionário angolano",
   description:
-    "Entre em contato com a equipe do Angolino para dúvidas, sugestões ou comentários. Estamos aqui para ajudar!",
+    "Entre em contato com a equipe do Dicionário angolano para dúvidas, sugestões ou comentários. Estamos aqui para ajudar!",
   openGraph: {
     url: `${process.env.NEXT_PUBLIC_URL!}contact`,
     type: "website",
-    title: "Contato - Angolino",
+    title: "Contato- Dicionário angolano",
     description:
-      "Entre em contato com a equipe do Angolino para dúvidas, sugestões ou comentários. Estamos aqui para ajudar!",
+      "Entre em contato com a equipe do Dicionário angolano para dúvidas, sugestões ou comentários. Estamos aqui para ajudar!",
     images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
   },
   keywords: [
@@ -34,10 +34,10 @@ export default function ContactPage() {
       <div className="grid gap-2">
         <h1 className="text-xl font-bold text-gray-700">Entre em Contato</h1>
         <p>
-          Se você tiver dúvidas, sugestões ou comentários sobre o Angolino,
-          ficaremos felizes em ouvir você. Por favor, seja gentil, pois, às
-          vezes, nossas mães leem nossos e-mails. Preencha o formulário abaixo
-          para entrar em contato conosco.
+          Se você tiver dúvidas, sugestões ou comentários sobre o Dicionário
+          angolano, ficaremos felizes em ouvir você. Por favor, seja gentil,
+          pois, às vezes, nossas mães leem nossos e-mails. Preencha o formulário
+          abaixo para entrar em contato conosco.
         </p>
       </div>
 

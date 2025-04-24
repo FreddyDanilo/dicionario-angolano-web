@@ -13,7 +13,7 @@ export function BrandItem() {
           src="/logo.png"
           width={0}
           height={0}
-          alt="Dicionário de Português de Angola - Angolino"
+          alt="Dicionário de Português de Angola"
           sizes="100vw"
           className="aspect-square w-11 rounded-md md:w-[28px]"
           title="Angolino"

@@ -3,14 +3,14 @@ import { Metadata } from "next";
 import { ROUTES } from "@/constants/urls";
 
 export const metadata: Metadata = {
-  title: "Termos de Uso - Angolino",
+  title: "Termos de Uso- Dicionário angolano",
   description:
-    "Conheça os Termos de Uso do Angolino, o dicionário exclusivo que conecta você ao português angolano. Entenda suas responsabilidades ao utilizar nossos serviços e saiba mais sobre nossas diretrizes de uso.",
+    "Conheça os Termos de Uso do Dicionário angolano, o dicionário exclusivo que conecta você ao português angolano. Entenda suas responsabilidades ao utilizar nossos serviços e saiba mais sobre nossas diretrizes de uso.",
   openGraph: {
     url: `${process.env.NEXT_PUBLIC_URL!}terms-of-use`,
     type: "website",
-    title: "Termos de Uso - Angolino",
-    siteName: "Angolino",
+    title: "Termos de Uso- Dicionário angolano",
+    siteName: "Dicionário angolano",
     images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
   },
   keywords: ["angolino", "termos de uso", "dicionário", "angolano", "angola"],
@@ -26,9 +26,9 @@ export default function TermsOfUsePage() {
       <div className="grid gap-2">
         <h1 className="text-xl font-bold text-gray-700">Termos de Uso</h1>
         <p>
-          Bem-vindo ao Angolino! Ao utilizar nosso site e aplicativo, você
-          concorda com os Termos de Uso descritos abaixo. Caso não concorde com
-          qualquer parte destes termos, recomendamos que não utilize nossos
+          Bem-vindo ao Dicionário angolano! Ao utilizar nosso site e aplicativo,
+          você concorda com os Termos de Uso descritos abaixo. Caso não concorde
+          com qualquer parte destes termos, recomendamos que não utilize nossos
           serviços.
         </p>
       </div>
@@ -36,8 +36,8 @@ export default function TermsOfUsePage() {
       <div className="grid gap-2">
         <h2 className="font-bold text-gray-700">1. Uso do Serviço</h2>
         <p>
-          O Angolino oferece um dicionário exclusivo para explorar o português
-          angolano.
+          O Dicionário angolano oferece um dicionário exclusivo para explorar o
+          português angolano.
         </p>
         <p className="font-bold">
           O uso do serviço deve seguir estas diretrizes:
@@ -54,8 +54,8 @@ export default function TermsOfUsePage() {
       <div className="grid gap-2">
         <h2 className="font-bold text-gray-700">2. Propriedade Intelectual</h2>
         <p>
-          A maior parte do conteúdo disponível no Angolino, incluindo textos,
-          gráficos, logotipos e imagens, é de nossa propriedade.
+          A maior parte do conteúdo disponível no Dicionário angolano, incluindo
+          textos, gráficos, logotipos e imagens, é de nossa propriedade.
         </p>
         <p>
           Você tem a permissão para copiar, distribuir, modificar ou criar
@@ -68,9 +68,10 @@ export default function TermsOfUsePage() {
           3. Limitação de Responsabilidade
         </h2>
         <p>
-          O Angolino não se responsabiliza por danos diretos, indiretos,
-          incidentais ou consequenciais decorrentes do uso ou incapacidade de
-          uso do serviço. Utilizar o Angolino é por sua conta e risco.
+          O Dicionário angolano não se responsabiliza por danos diretos,
+          indiretos, incidentais ou consequenciais decorrentes do uso ou
+          incapacidade de uso do serviço. Utilizar o Dicionário angolano é por
+          sua conta e risco.
         </p>
       </div>
 
@@ -93,7 +94,7 @@ export default function TermsOfUsePage() {
       <div className="grid gap-2">
         <h2 className="font-bold text-gray-700">5. Política de Privacidade</h2>
         <p>
-          O uso do Angolino está sujeito à nossa &nbsp;
+          O uso do Dicionário angolano está sujeito à nossa &nbsp;
           <Link
             href={ROUTES.privacy_policy}
             className="font-bold hover:underline"
