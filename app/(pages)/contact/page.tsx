@@ -3,13 +3,13 @@ import { ContactForm } from "@/app/components/contact-form";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contato- Dicionário angolano",
+  title: "Contato - Dicionário angolano",
   description:
     "Entre em contato com a equipe do Dicionário angolano para dúvidas, sugestões ou comentários. Estamos aqui para ajudar!",
   openGraph: {
     url: `${process.env.NEXT_PUBLIC_URL!}contact`,
     type: "website",
-    title: "Contato- Dicionário angolano",
+    title: "Contato - Dicionário angolano",
     description:
       "Entre em contato com a equipe do Dicionário angolano para dúvidas, sugestões ou comentários. Estamos aqui para ajudar!",
     images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],

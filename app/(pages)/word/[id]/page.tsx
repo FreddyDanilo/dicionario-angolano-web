@@ -24,7 +24,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
   if (!word) {
     return {
-      title: "Palavra não encontrada- Dicionário angolano",
+      title: "Palavra não encontrada - Dicionário angolano",
       description:
         "A palavra pesquisada não foi encontrada no Dicionário de Português de Angola.",
       alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}word/${id}` },

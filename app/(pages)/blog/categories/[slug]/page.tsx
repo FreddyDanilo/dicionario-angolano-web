@@ -34,7 +34,7 @@ export async function generateMetadata({
 
   if (!posts || posts.length === 0) {
     return {
-      title: "Categoria não encontrada- Dicionário angolano",
+      title: "Categoria não encontrada - Dicionário angolano",
       description: "Não foram encontrados posts nesta categoria.",
       alternates: {
         canonical: `${process.env.NEXT_PUBLIC_URL!}blog/categories/${slug}`,

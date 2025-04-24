@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (!post) {
     return {
-      title: "Postagem não encontrada- Dicionário angolano",
+      title: "Postagem não encontrada - Dicionário angolano",
       description:
         "A postagem que você está a procurar não foi encontrada no nosso site.",
       alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}blog/${slug}` },
