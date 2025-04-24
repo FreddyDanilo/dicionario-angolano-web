@@ -14,9 +14,7 @@ export function ContactForm() {
     formState: { errors },
   } = useForm<ContactFormData>({ resolver: zodResolver(contactSchema) });
 
-  const onSubmit = (data: ContactFormData) => {
-    handleContactFormSubmit(data);
-  };
+  const onSubmit = handleContactFormSubmit;
 
   return (
     <form

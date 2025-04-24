@@ -9,6 +9,7 @@ import { WordExamples } from "./word-examples";
 import { pluralize } from "@/helpers/pluralize";
 import { WordMeans } from "./word-means";
 import { WordAuthors } from "./word-authors";
+import { WordSuggestionForm } from "./word-suggestion-form";
 
 interface Props {
   word: Word;
@@ -92,6 +93,8 @@ export function WordDetails({ word }: Props) {
       )}
 
       <WordRhymes word={word.word} />
+
+      <WordSuggestionForm word={word.word} />
 
       <WordAuthors authors={word.author.split(",")} />
     </Fragment>
