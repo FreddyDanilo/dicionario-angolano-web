@@ -139,7 +139,7 @@ export default function HomePage() {
                 <MegaphoneIcon size={16} className="text-gray-600" />
 
                 <span className="text-sm font-semibold text-gray-600">
-                  Última atualização {data.date && `aos ${data.date}`}
+                  Última atualização {data?.date && `aos ${data.date}`}
                 </span>
               </div>
 
