@@ -10,6 +10,14 @@ import { QuizHighlights } from "@/app/components/quiz-highlights";
 import { MegaphoneIcon } from "lucide-react";
 import data from "@/public/app-version.json";
 
+const app = data as AppVersion;
+
+type AppVersion = {
+  version: string;
+  news: string[];
+  date?: string;
+};
+
 export const metadata: Metadata = {
   title: "Dicionário de Português de Angola - Angolino",
   description:
@@ -139,11 +147,11 @@ export default function HomePage() {
                 <MegaphoneIcon size={16} className="text-gray-600" />
 
                 <span className="text-sm font-semibold text-gray-600">
-                  Última atualização {data?.date && `aos ${data.date}`}
+                  Última atualização {app?.date && `aos ${app.date}`}
                 </span>
               </div>
 
-              <p>{data.news.join(", ")}</p>
+              <p>{app.news.join(", ")}</p>
             </div>
           </div>
         </div>
