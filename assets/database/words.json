@@ -1,2015 +1,6 @@
 {
   "words": [
     {
-      "word": "Pimpão",
-      "syllables": "pim-pão",
-      "audio": "pimpão.mp3",
-      "means": ["Palhaço", "Brincalhão"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele é um pimpão, sempre a fazer piadas.",
-          "withoutKey": "Ele é um brincalhão, sempre a fazer piadas.",
-          "translation": "He is a joker, always making jokes."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Clown", "Playful"]
-    },
-    {
-      "word": "Katubaku",
-      "syllables": "ka-tu-ba-ku",
-      "audio": "katubatu.mp3",
-      "means": ["Feia"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ela se sente katubaku, mas é muito simpática.",
-          "withoutKey": "Ela se sente feia, mas é muito simpática.",
-          "translation": "She feels ugly, but she is very nice."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Ugly"]
-    },
-    {
-      "word": "Atrapick",
-      "syllables": "a-tra-pi-ck",
-      "audio": "atrapick.mp3",
-      "means": ["Atrapalhado", "Assustado", "Se bater"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "O Tio Jojo está atrapick com aquela dama.",
-          "withoutKey": "O Tio Jojo está atrapalhado/está a se bater com aquela dama.",
-          "translation": "Uncle Jojo is clumsy with that lady."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Clumsy", "Scared"]
-    },
-    {
-      "word": "Pilha",
-      "syllables": "pi-lha",
-      "audio": "pilha.mp3",
-      "means": ["Ter coragem de fazer algo"],
-      "author": "Realdino Francisco",
-      "examples": [
-        {
-          "withKey": "Tens muita pilha. Foste mesmo sozinho no Cazenga?",
-          "withoutKey": "Tens muita coragem. Foste mesmo sozinho no Cazenga?",
-          "translation": "You have a lot of courage. Did you really go to Cazenga alone?"
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Have the courage to do something"]
-    },
-    {
-      "word": "Cossado",
-      "syllables": "cos-sa-do",
-      "audio": "cassado.mp3",
-      "means": ["Muito bom, levar ovo, pausado, numa, purial"],
-      "author": "Bonifácio Tchivole",
-      "examples": [
-        {
-          "withKey": "Comprei uma pasta da Puma bem cossada.",
-          "withoutKey": "Comprei uma pasta da puma muito boa/bonita.",
-          "translation": "I bought a very good/beautiful Puma bag."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Very good, very well"]
-    },
-    {
-      "word": "Rompimento",
-      "syllables": "rom-pi-men-to",
-      "audio": "rompimento.mp3",
-      "means": ["Batalha de freestyle"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O rompimento entre os dois Gladiadores foi épico!",
-          "withoutKey": "A batalha de freestyle entre os dois Gladiadores foi épica!",
-          "translation": "The freestyle battle between the two Gladiators was epic!"
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Freestyle battle"]
-    },
-    {
-      "word": "Mbiembiembié",
-      "syllables": "mbie-mbie-mbié",
-      "audio": "mbiembiembié.mp3",
-      "means": ["magia", "armadilha", "que não é possível", "mentira", "azar"],
-      "examples": [
-        {
-          "withKey": "A prova estava difícil, pensamos que era mbiembiembié.",
-          "withoutKey": "A prova estava difícil, pensamos que era azar/armadilha.",
-          "translation": "The test was difficult, we thought it was bad luck/a trap."
-        }
-      ],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": [
-        "magic",
-        "trap",
-        "that is not possible",
-        "lie",
-        "bad luck"
-      ]
-    },
-    {
-      "word": "Mbunzo",
-      "syllables": "mbun-zo",
-      "audio": "mbunzo.mp3",
-      "means": ["Musculoso, alguém no shape, yoga, sarado"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O Dr. Alessandrão está mbunzo.",
-          "withoutKey": "O Dr. Alessandrão está sarado.",
-          "translation": "Dr. Alessandrão is in shape."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Muscular, someone in shape"]
-    },
-    {
-      "word": "Tropa",
-      "syllables": "tro-pa",
-      "audio": "tropa.mp3",
-      "means": ["Amigo", "Militar"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O Simão é um tropa muito fixe.",
-          "withoutKey": "O Simão é um amigo muito fixe.",
-          "translation": "Simão is a very cool friend."
-        },
-        {
-          "withKey": "Ser tropa é duro.",
-          "withoutKey": "Ser militar é difícil.",
-          "translation": "Being a soldier is hard."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Friend", "Military"]
-    },
-    {
-      "word": "Duro",
-      "syllables": "du-ro",
-      "audio": "duro.mp3",
-      "means": ["Inteligente", "Rico"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O Gilberto é o mais duro da turma.",
-          "withoutKey": "O Gilberto é o mais inteligente da turma.",
-          "translation": "Gilberto is the smartest in the class."
-        },
-        {
-          "withKey": "O Gilberto é bem duro, comprou o último modelo da linha S da Samsung.",
-          "withoutKey": "O Gilberto é rico, comprou o último modelo da linha S da Samsung.",
-          "translation": "Gilberto is rich, he bought the latest model of the Samsung S line."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Intelligent", "Rich"]
-    },
-    {
-      "word": "Tucha",
-      "syllables": "tu-cha",
-      "audio": "tucha.mp3",
-      "means": ["Quarto, pakistão, palé", "Metade"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Levei a minha dama no tucha.",
-          "withoutKey": "Levei a minha namorada no quarto.",
-          "translation": "I took my girlfriend to the room."
-        },
-        {
-          "withKey": "Minha mãe me serviu uma tucha de frango.",
-          "withoutKey": "Minha mãe me seviu uma metade de frango.",
-          "translation": "My mother served me half a chicken."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Room", "Half, part, piece"]
-    },
-    {
-      "word": "Batimento",
-      "syllables": "ba-ti-men-to",
-      "audio": "batimento.mp3",
-      "means": ["Desconto"],
-      "examples": [
-        {
-          "withKey": "Naquela loja fazem batimento.",
-          "withoutKey": "Naquela loja fazem desconto.",
-          "translation": "That store offers a discount."
-        }
-      ],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": ["Discount"]
-    },
-    {
-      "word": "Noia",
-      "syllables": "noi-a",
-      "audio": "noia.mp3",
-      "means": ["Ideia"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Bro, estou com umas noias.",
-          "withoutKey": "Bro, estou com umas ideias.",
-          "translation": "Brother, I have some ideas."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Idea"]
-    },
-    {
-      "word": "Vitaminada",
-      "syllables": "vi-ta-mi-na-da",
-      "audio": "vitaminada.mp3",
-      "means": ["Mulher gostosa", "Esbelta"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Aquela dama é vitaminada.",
-          "withoutKey": "Aquela dama é gostosa.",
-          "translation": "That lady is attractive."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Attractive woman,bombshell, hot", "Slender"]
-    },
-    {
-      "word": "Né",
-      "syllables": "né",
-      "audio": "né.mp3",
-      "means": ["Certo?"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Amanhã vamos à praia né?",
-          "withoutKey": "Amanhà vamos à praia, certo?",
-          "translation": "Tomorrow we're going to the beach, right?"
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Right?"]
-    },
-    {
-      "word": "bwé",
-      "syllables": "bwé",
-      "audio": "bwé.mp3",
-      "means": ["muito", "demasiado"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Estás a comer bwé, por isso estás gordo.",
-          "withoutKey": "Estás a comer muito, por isso estás gordo.",
-          "translation": "You are eating too much, that's why you are fat."
-        },
-        {
-          "withKey": "Ontem voltei da festa bwé tarde.",
-          "withoutKey": "Ontem voltei da festa muito tarde.",
-          "translation": "Yesterday I came back from the party very late."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": [
-        "very",
-        "too much",
-        "so much, so many, much, many, a lot"
-      ]
-    },
-    {
-      "word": "zungueiro",
-      "syllables": "zun-guei-ro",
-      "audio": "zungueiro.mp3",
-      "means": ["vendedor(a) ambulante"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "As zungueiras sustentam a economia de Angola.",
-          "withoutKey": "As vendedoras ambulantes sustentam a economia de Angola.",
-          "translation": "Street vendors support the economy of Angola."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["street vendor"]
-    },
-    {
-      "word": "Peixe seco",
-      "syllables": "pei-xe se-co",
-      "audio": "peixe-seco.mp3",
-      "means": ["Cueca, bikini, boxer"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Manda o teu irmão ir lavar os seus peixe seco.",
-          "withoutKey": "Manda o teu irmão ir lavar as suas cuecas.",
-          "translation": "Tell your brother to go wash his underwear."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Underwear, boxer"]
-    },
-    {
-      "word": "Kafriki",
-      "syllables": "ka-fri-ki",
-      "audio": "kafriki.mp3",
-      "means": ["Mata leão"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Um lutador do UFC lhe meteram no kafriki.",
-          "withoutKey": "Um lutador do UFC lhe meteram no mata leão.",
-          "translation": "A UFC fighter was put in a rear-naked choke."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Rear-naked choke"]
-    },
-    {
-      "word": "maka",
-      "syllables": "ma-ka",
-      "audio": "maka.mp3",
-      "means": ["problema, conflito, dikulo, makongo"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "No meu bairro existe muitas makas.",
-          "withoutKey": "No meu bairro existe muito problemas.",
-          "translation": "In my neighborhood there are many problems."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["problem, conflict, trouble"]
-    },
-    {
-      "word": "dizumba",
-      "syllables": "di-zum-ba",
-      "audio": "dizumba.mp3",
-      "means": ["problema, conflito, maka, dikulo"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Meu primo ontem na festa nos meteu numa dizumba grande.",
-          "withoutKey": "Meu primo ontem na festa nos meteu num grande problema.",
-          "translation": "My cousin got us into a big problem at the party yesterday."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["problem, conflict, trouble"]
-    },
-    {
-      "word": "dikulo",
-      "syllables": "di-ku-lo",
-      "audio": "dikulo.mp3",
-      "means": ["problema, conflito, maka"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Meu amigo Gilberto está cheio de dikulos.",
-          "withoutKey": "Meu amigo Gilberto está cheio de problemas.",
-          "translation": "My friend Gilberto is full of problems."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["problem, conflict, trouble"]
-    },
-    {
-      "word": "kunga",
-      "syllables": "kun-ga",
-      "audio": "kunga.mp3",
-      "means": ["Castigo"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Levei uma kunga por chegar atrasado.",
-          "withoutKey": "Tive um castigo por chegar atrasado.",
-          "translation": "I got a punishment for being late."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Punishment"]
-    },
-    {
-      "word": "kunanga",
-      "syllables": "ku-nan-ga",
-      "audio": "kunanga.mp3",
-      "means": ["Desempregado"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele está kunanga há meses.",
-          "withoutKey": "Ele está desempregado há meses.",
-          "translation": "He has been unemployed for months."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Unemployed"]
-    },
-    {
-      "word": "Koxito",
-      "syllables": "ko-xi-to",
-      "audio": "koxito.mp3",
-      "means": ["Muito pouco, beka"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Só me deram um koxito de comida.",
-          "withoutKey": "Só me deram um pouco de comida.",
-          "translation": "They only gave me a little bit of food."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Very little"]
-    },
-    {
-      "word": "Kilí",
-      "syllables": "ki-lí",
-      "audio": "kilí.mp3",
-      "means": ["Cliente"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O kilí está a reclamar do preço.",
-          "withoutKey": "O cliente está a reclamar do preço.",
-          "translation": "The client is complaining about the price."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Client, customer"]
-    },
-    {
-      "word": "Kimbo",
-      "syllables": "kim-bo",
-      "audio": "kimbo.mp3",
-      "means": ["Zona Rural"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele foi passar o fim de semana no kimbo.",
-          "withoutKey": "Ele foi passar o fim de semana na roça.",
-          "translation": "He went to spend the weekend in the countryside."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Rural Zone"]
-    },
-    {
-      "word": "Neré",
-      "syllables": "ne-ré",
-      "audio": "neré.mp3",
-      "means": ["Energia"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Neré foi de manhã.",
-          "withoutKey": "A energia foi de manhã.",
-          "translation": "The power went out in the morning."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Energy, power"]
-    },
-    {
-      "word": "Inuvé",
-      "syllables": "i-nu-vé",
-      "audio": "inuvé.mp3",
-      "means": ["Está bem"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Tudo inuvé por aqui.",
-          "withoutKey": "Tudo está bem por aqui.",
-          "translation": "Everything is fine around here."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["It's okay", "It's good"]
-    },
-    {
-      "word": "Intrujão",
-      "syllables": "in-tru-jão",
-      "audio": "intrujão.mp3",
-      "means": ["Mentiroso, aldrabão"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele é um intrujão, nunca lhe acredita.",
-          "withoutKey": "Ele é um mentiroso, nunca lhe acredita.",
-          "translation": "He is a liar, never believe him."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Liar, trickster"]
-    },
-    {
-      "word": "Batata",
-      "syllables": "ba-ta-ta",
-      "audio": "batata.mp3",
-      "means": ["Bícepes"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Quando vou no ginásio apenas treino muita batata.",
-          "withoutKey": "Qaundo vou no ginásio apena treino o bícepes.",
-          "translation": "When I go to the gym I only train biceps a lot."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Biceps"]
-    },
-    {
-      "word": "Grife",
-      "syllables": "gri-fe",
-      "audio": "grife.mp3",
-      "means": ["Roupa"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele só usa grife caro.",
-          "withoutKey": "Ele só usa roupas caras.",
-          "translation": "He only wears expensive clothes."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Clothes"]
-    },
-    {
-      "word": "Chipala",
-      "syllables": "chi-pa-la",
-      "audio": "chipala.mp3",
-      "means": ["Cabeça"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele bateu a chipala na parede e cresceu uma butata.",
-          "withoutKey": "Ele bateu a cabeça na parede e cresceu uma butata.",
-          "translation": "He hit his head on the wall and a bump grew."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Head"]
-    },
-    {
-      "word": "Djigubili",
-      "syllables": "dji-gu-bi-li",
-      "audio": "djigubili.mp3",
-      "means": ["Mendigo", "Pessoa que pede muito"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "O djigubili está sempre a pedir dinheiro na rua, não quer trabalhar.",
-          "withoutKey": "O mendigo está sempre a pedir dinheiro na rua, não quer trabalhar.",
-          "translation": "The beggar is always asking for money on the street, he doesn't want to work."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Beggar"]
-    },
-    {
-      "word": "Bucha",
-      "syllables": "bu-cha",
-      "audio": "bucha.mp3",
-      "means": [
-        "Pão, breda",
-        "Perna, coxa grossa",
-        "Agachamentos",
-        "Bunda, bumbum, nádegas"
-      ],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Comprei 7 buchas bem quente.",
-          "withoutKey": "Comprei 7 pães quente.",
-          "translation": "I bought 7 very hot breads."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": [
-        "Bread",
-        "Leg, thick thigh",
-        "Squats",
-        "Butt, buttocks, ass"
-      ]
-    },
-    {
-      "word": "Rei lobo",
-      "syllables": "rei lo-bo",
-      "audio": "rei-lobo.mp3",
-      "means": ["Homem que faz muito agachamento, lobaksi"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Ele é o rei lobo da academia.",
-          "withoutKey": "Ele faz muitos agachamentos na academia.",
-          "translation": "He does a lot of squats at the gym."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Man who does a lot of squats"]
-    },
-    {
-      "word": "Lobaksi",
-      "syllables": "lo-ba-ksi",
-      "audio": "lobaksi.mp3",
-      "means": ["Homem que faz muito agachamento, rei lobo"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Ele é um lobaksi.",
-          "withoutKey": "Ele só faz agachamentos.",
-          "translation": "He only does squats."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Man who does a lot of squats"]
-    },
-    {
-      "word": "Kadia",
-      "syllables": "ka-dia",
-      "audio": "kadia.mp3",
-      "means": ["Pessoa à toa, ocioso"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele é um kadia, não faz nada o dia todo.",
-          "withoutKey": "Ele é uma pessoa à toa, não faz nada o dia todo.",
-          "translation": "He is an idle person, he does nothing all day."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Idle person"]
-    },
-    {
-      "word": "Kandja",
-      "syllables": "kan-dja",
-      "audio": "kandja.mp3",
-      "means": [
-        "Lavador de carros",
-        "Quem faz o serviço de acarretar/cartar água"
-      ],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O kandja lavou o carro muito bem.",
-          "withoutKey": "O lavador de carros fez um bom trabalho.",
-          "translation": "The car washer did a good job."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Car washer", "Someone who carries/carts water"]
-    },
-    {
-      "word": "kapanga",
-      "syllables": "ka-pan-ga",
-      "audio": "kapanga.mp3",
-      "means": ["Guarda costas"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele contratou um kapanga para protegê-lo.",
-          "withoutKey": "Ele contratou um guarda-costas para protegê-lo.",
-          "translation": "He hired a bodyguard to protect him."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Bodyguard"]
-    },
-    {
-      "word": "Dibinguilé",
-      "syllables": "di-bin-gui-lé",
-      "audio": "dibinguilé.mp3",
-      "means": ["Óbito, funeral"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O dibinguilé foi muito triste.",
-          "withoutKey": "O funeral foi muito triste.",
-          "translation": "The funeral was very sad."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Death, funeral"]
-    },
-    {
-      "word": "Wassa",
-      "syllables": "was-sa",
-      "audio": "wassa.mp3",
-      "means": ["Não me tocou", "Não me afeta"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Wassa, isso não é problema meu.",
-          "withoutKey": "Não me dói, isso não é problema meu.",
-          "translation": "It doesn't hurt me, this is not my problem."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["It didn't touch me", "It doesn't affect me"]
-    },
-    {
-      "word": "Da bonita",
-      "syllables": "da bo-ni-ta",
-      "audio": "da-bonita.mp3",
-      "means": ["Bem, bom, cuia"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele está da bonita depois da promoção no trabalho.",
-          "withoutKey": "Ele está bem depois da promoção no trabalho.",
-          "translation": "He is good after the promotion at work."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Well, good"]
-    },
-    {
-      "word": "Mikate",
-      "syllables": "mi-ka-te",
-      "audio": "mikate.mp3",
-      "means": [
-        "Bolinho, bolo pequeno que parece bola de berlim",
-        "Kafriki, mata leão"
-      ],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele comprou um mikate na padaria.",
-          "withoutKey": "Ele comprou um bolinho na padaria.",
-          "translation": "He bought a small cake at the bakery."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": [
-        "Small cake, small cake that looks like a berliner",
-        "rear naked choke"
-      ]
-    },
-    {
-      "word": "Coisinho",
-      "syllables": "coi-si-nho",
-      "audio": "coisinho.mp3",
-      "means": ["Alguém que não sabes o nome, fulano, cicrano, zé"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O coisinho já foi embora sem avisar.",
-          "withoutKey": "O fulano já foi embora sem avisar.",
-          "translation": "That guy already left without saying goodbye."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": [
-        "Someone whose name you don't know, so-and-so, what's-his-name"
-      ]
-    },
-    {
-      "word": "Bulukutu",
-      "syllables": "bu-lu-ku-tu",
-      "audio": "bulukutu.mp3",
-      "means": ["Chá"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele tomou um bulukutu antes de dormir.",
-          "withoutKey": "Ele tomou um chá antes de dormir.",
-          "translation": "He drank tea before sleeping."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Tea"]
-    },
-    {
-      "word": "Biba",
-      "syllables": "bi-ba",
-      "audio": "biba.mp3",
-      "means": ["Irritante"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Ele é muito biba, sempre a reclamar.",
-          "withoutKey": "Ele é muito irritante, sempre a reclamar.",
-          "translation": "He is very annoying, always complaining."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Annoying"]
-    },
-    {
-      "word": "Nuceque",
-      "syllables": "nu-ce-que",
-      "audio": "nuceque.mp3",
-      "means": ["Desculpa esfarrapada"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Sem com nuceque para justificar o atraso.",
-          "withoutKey": "Sempre com desculpas desfarrapadas para justificar o atraso.",
-          "translation": "Always with flimsy excuses to justify the delay."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Lame excuse"]
-    },
-    {
-      "word": "Mbaia",
-      "syllables": "mba-i-a",
-      "audio": "mbaia.mp3",
-      "means": ["Chapada, galheta", "Ultrapassagem na rodovia"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele deu uma mbaia no carro da frente.",
-          "withoutKey": "Ele fez uma ultrapassagem no carro da frente.",
-          "translation": "He overtook the car in front."
-        },
-        {
-          "withKey": "Minha vizinha levou uma mbaia.",
-          "withoutKey": "Minha vizinha levou uma chapada.",
-          "translation": "My neighbor got a slap."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Slap", "Overtaking on the highway"]
-    },
-    {
-      "word": "Dê braço",
-      "syllables": "dê bra-ço",
-      "audio": "dê-braço.mp3",
-      "means": ["Flexão"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele fez 20 dê braço hoje.",
-          "withoutKey": "Ele fez 20 flexões hoje.",
-          "translation": "He did 20 push-ups today."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Push-up"]
-    },
-    {
-      "word": "Guda",
-      "syllables": "gu-da",
-      "audio": "guda.mp3",
-      "means": ["Grande"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele comprou uma televisão guda.",
-          "withoutKey": "Ele comprou uma televisão grande.",
-          "translation": "He bought a big television."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Big"]
-    },
-    {
-      "word": "Sardão",
-      "syllables": "sar-dão",
-      "audio": "sardão.mp3",
-      "means": ["Burro, buluzento"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele é um sardão, nunca alinha em nada.",
-          "withoutKey": "Ele é um burro, nunca alinha em nada.",
-          "translation": "He is a donkey, he never gets anything right."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Donkey, clumsy"]
-    },
-    {
-      "word": "Malembe",
-      "syllables": "ma-lem-be",
-      "audio": "malembe.mp3",
-      "means": ["Devagar", "Vai com calma"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Malembe Malembe, não precisas correr.",
-          "withoutKey": "Devagar, não precisas correr.",
-          "translation": "Slowly slowly, you don't need to run."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Slowly", "Take it easy"]
-    },
-    {
-      "word": "Chodó",
-      "syllables": "cho-dó",
-      "audio": "chodó.mp3",
-      "means": [
-        "Algo feito muito bem, incrível, bom, boa",
-        "Meu querido/minha querida"
-      ],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": [
-        "Something done very well, incredible, good",
-        "My dear"
-      ]
-    },
-    {
-      "word": "Swag",
-      "syllables": "swag",
-      "audio": "swag.mp3",
-      "means": ["Estilo"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra em inglês Swagg.",
-      "part-of-speech": "",
-      "english-meanings": ["Style"]
-    },
-    {
-      "word": "Mãe grande",
-      "syllables": "mãe gran-de",
-      "audio": "mãe-grande.mp3",
-      "means": ["Namorada principal", "Esposa"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": ["Main girlfriend", "Wife"]
-    },
-    {
-      "word": "Numa",
-      "syllables": "nu-ma",
-      "audio": "numa.mp3",
-      "means": ["Bem, bom, boa, purial, levar ovo, mbeta"],
-      "author": "Freddy Danilo, Realdino Francisco",
-      "part-of-speech": "",
-      "english-meanings": ["Well, good"]
-    },
-    {
-      "word": "Purial",
-      "syllables": "pu-ri-al",
-      "audio": "purial.mp3",
-      "means": [
-        "Bem, bom, boa, numa, mbeta, levar ovo",
-        "Original, oficial, origon"
-      ],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": ["Well, good", "Original, official"]
-    },
-    {
-      "word": "Salafraia",
-      "syllables": "sa-la-fra-i-a",
-      "audio": "salafraia.mp3",
-      "means": ["Fofoqueira, xibu, falsa, judas"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": ["Gossip"]
-    },
-    {
-      "word": "Gasilha",
-      "syllables": "ga-si-lha",
-      "audio": "gasilha.mp3",
-      "means": ["Refrigerante", "Suborno"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": ["Soda, sweet drink", "Bribe"]
-    },
-    {
-      "word": "Bakoba",
-      "syllables": "ba-ko-ba",
-      "audio": "bakoba.mp3",
-      "means": ["Saliva nos cantos dos lábios"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": ["Saliva in the corners of the lips"]
-    },
-    {
-      "word": "Mana madó",
-      "syllables": "ma-na ma-dó",
-      "audio": "mana-madó.mp3",
-      "means": ["Fofoqueira"],
-      "author": "Freddy Danilo",
-      "description": "Muitas das vezes usada para se referenciar a mulheres, que gostam de aparecer",
-      "part-of-speech": "",
-      "english-meanings": ["Gossip"]
-    },
-    {
-      "word": "Madó",
-      "syllables": "ma-dó",
-      "audio": "madó.mp3",
-      "means": ["Fofoqueira"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Mana Madó.",
-      "part-of-speech": "",
-      "english-meanings": ["Gossip"]
-    },
-    {
-      "word": "Tirar o ti Mingo da cadeia",
-      "syllables": "ti-rar o ti min-go da ca-dei-a",
-      "audio": "tirar-o-ti-mingo-da-cadeia.mp3",
-      "means": ["Defecar, cagar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": ["To defecate, to shit, to poop"]
-    },
-    {
-      "word": "Domboló",
-      "syllables": "dom-bo-ló",
-      "audio": "domboló.mp3",
-      "means": ["Toque de dança no estilo kuduro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": [
-        "Dance move in the kuduro style (National dance of Angola)"
-      ]
-    },
-    {
-      "word": "Ladjum",
-      "syllables": "la-djum",
-      "audio": "ladjum.mp3",
-      "means": ["Dentro"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O salário está ladjum.",
-          "withoutKey": "O salário já caiu.",
-          "translation": "The salary has already been deposited."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Inside"]
-    },
-    {
-      "word": "Buki",
-      "syllables": "bu-ki",
-      "audio": "buki.mp3",
-      "means": ["Estudos", "Bloco"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Minha prima lhe deram com buki no namorado dela.",
-          "withoutKey": "Minha prima lhe deram com bloco no namorado dela.",
-          "translation": "My cousin hit her boyfriend with a brick."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Studies", "brick"]
-    },
-    {
-      "word": "Buloko",
-      "syllables": "bu-lo-ko",
-      "audio": "buloko.mp3",
-      "means": ["Bloco, buki", "Sucesso"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Essa música é buloko!",
-          "withoutKey": "Essa música é sucesso!",
-          "translation": "This song is a hit!"
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["brick", "Success, hit"]
-    },
-    {
-      "word": "Facada",
-      "syllables": "fa-ca-da",
-      "audio": "facada.mp3",
-      "means": ["Apunhalado, Esfaqueado"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele levou uma facada no braço.",
-          "withoutKey": "Ele foi apunhalado no braço.",
-          "translation": "He was stabbed in the arm."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Stabbed"]
-    },
-    {
-      "word": "Pedrada",
-      "syllables": "pe-dra-da",
-      "audio": "pedrada.mp3",
-      "means": ["Hit, benga, sucesso, gelo"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Essa música é pedrada!",
-          "withoutKey": "Essa música é sucesso!",
-          "translation": "This song is a hit!"
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Hit, success"]
-    },
-    {
-      "word": "Bega",
-      "syllables": "be-ga",
-      "audio": "bega.mp3",
-      "means": ["Hambúrguer"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele comeu um bega no almoço.",
-          "withoutKey": "Ele comeu um hambúrguer no almoço.",
-          "translation": "He ate a hamburger for lunch."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Hamburger"]
-    },
-    {
-      "word": "Trochuda",
-      "syllables": "tro-chu-da",
-      "audio": "trochuda.mp3",
-      "means": ["Mulher gostosa, vitaminada, rabuda"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Aquela trochuda chamou a atenção de todos.",
-          "withoutKey": "Aquela mulher chamou a atenção de todos.",
-          "translation": "That woman caught everyone's attention."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Hot woman, woman with big ass"]
-    },
-    {
-      "word": "Uni",
-      "syllables": "u-ni",
-      "audio": "uni.mp3",
-      "means": ["Universidade"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele está na uni a estudar medicina.",
-          "withoutKey": "Ele está na universidade a estudar medicina.",
-          "translation": "He is at university studying medicine."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["University"]
-    },
-    {
-      "word": "Sculão",
-      "syllables": "scu-lão",
-      "audio": "sculão.mp3",
-      "means": ["Escola"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele foi para o sculão cedo.",
-          "withoutKey": "Ele foi para a escola cedo.",
-          "translation": "He went to school early."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["School"]
-    },
-    {
-      "word": "Susu",
-      "syllables": "su-su",
-      "audio": "susu.mp3",
-      "means": ["Escola"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Hoje não vou ao susu, estou cansado.",
-          "withoutKey": "Hoje não vou à escola, estou cansado.",
-          "translation": "I'm not going to school today, I'm tired."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["School"]
-    },
-    {
-      "word": "Ngulo",
-      "syllables": "ngu-lo",
-      "audio": "ngulo.mp3",
-      "means": ["Porco"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O ngulo do vizinho está a fazer barulho.",
-          "withoutKey": "O porco do vizinho está a fazer barulho.",
-          "translation": "The neighbor's pig is making noise."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Pig"]
-    },
-    {
-      "word": "Nguto",
-      "syllables": "ngu-to",
-      "audio": "nguto.mp3",
-      "means": ["Cheiro"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Minha dama veio a cheirar nguto",
-          "withoutKey": "Minha namorada veio a cheirar suor",
-          "translation": "My girlfriend came smelling of sweat."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Smell"]
-    },
-    {
-      "word": "Balo",
-      "syllables": "ba-lo",
-      "audio": "balo.mp3",
-      "means": ["Luta, conflito"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Ontem vi o balo do Josué com o Holy.",
-          "withoutKey": "Ontem vi a luta Josué com o Holy.",
-          "translation": "Yesterday I saw the fight between Josué and Holy."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Fight, conflict"]
-    },
-    {
-      "word": "Buni",
-      "syllables": "bu-ni",
-      "audio": "buni.mp3",
-      "means": ["Telefone, smartphone, buba"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O meu buni está sem carga.",
-          "withoutKey": "O meu telefone está sem bateria.",
-          "translation": "My smartphone is out of battery."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["smartphone"]
-    },
-    {
-      "word": "Skwata",
-      "syllables": "skwa-ta",
-      "audio": "skwata.mp3",
-      "means": ["Mandar um cão morder alguém"],
-      "author": "Freddy Danilo",
-      "description": "A palavra skwata é orianda da língua Umbundu e significa agarrar/dar corrida/atacar.",
-      "examples": [
-        {
-          "withKey": "Ele mandou o cão skwatar o gatuno.",
-          "withoutKey": "Ele mandou o cão atacar o ladrão.",
-          "translation": "He told the dog to attack the thief."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["To tell a dog to bite someone"]
-    },
-    {
-      "word": "Cimeira",
-      "syllables": "ci-mei-ra",
-      "audio": "cimeira.mp3",
-      "means": ["Bairro bom", "Cidade"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Ele foi morar na cimeira.",
-          "withoutKey": "Ele foi morar na cidade.",
-          "translation": "He went to live in the city."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["City"]
-    },
-    {
-      "word": "Baxeira",
-      "syllables": "ba-xei-ra",
-      "audio": "baxeira.mp3",
-      "means": ["periferia"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Ele vive na baxeira, mas está a planear em se mudar.",
-          "withoutKey": "Ele vive na periferia, mas está a planear em se mudar.",
-          "translation": "He lives in the outskirts, but he is planning to move."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Periphery"]
-    },
-    {
-      "word": "Ciente",
-      "syllables": "ci-en-te",
-      "audio": "ciente.mp3",
-      "means": ["Gatuno", "Gangsta", "Badjabu", "Pertubado"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Aquele ciente roubou o telefone do meu amigo.",
-          "withoutKey": "Aquele gatuno roubou o celular do meu amigo.",
-          "translation": "That thief stole my friend's cell phone."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Thief", "Gangsta"]
-    },
-    {
-      "word": "Badjabu",
-      "syllables": "ba-dja-bu",
-      "audio": "badjabu.mp3",
-      "means": ["Gatuno", "Gangsta", "Ciente", "Pertubado"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Cuidado com aquele badjabu, ele é perigoso.",
-          "withoutKey": "Cuidado com aquele gatuno, ele é perigoso.",
-          "translation": "Be careful with that thief, he is dangerous."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Thief", "Gangsta"]
-    },
-    {
-      "word": "Pertubado",
-      "syllables": "per-tu-ba-do",
-      "audio": "pertubado.mp3",
-      "means": [
-        "Gatuno",
-        "Gangsta",
-        "Ciente",
-        "Badjabu",
-        "Delinquente",
-        "Surumbado"
-      ],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Aquele pertubado está sempre a causar problemas.",
-          "withoutKey": "Aquele delinquente está sempre a causar problemas.",
-          "translation": "That delinquent is always causing problems."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Thief", "Gangsta", "Aware", "Delinquent"]
-    },
-    {
-      "word": "Quedzé",
-      "syllables": "que-dzé",
-      "audio": "quedzé.mp3",
-      "means": ["Isto é"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Quedzé, o que eu quero você não me dá, mas o que queres devo te dar!",
-          "withoutKey": "Isto é, o que eu quero você não me dá, mas o que queres devo te dar!",
-          "translation": "That is, what I want you don't give me, but what you want I must give you!"
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["This is"]
-    },
-    {
-      "word": "Borla",
-      "syllables": "bor-la",
-      "audio": "borla.mp3",
-      "means": ["Grátis", "Livre"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "A entrada é de borla hoje.",
-          "withoutKey": "A entrada é grátis hoje.",
-          "translation": "The entrance is free today."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Free"]
-    },
-    {
-      "word": "Cuyuyu",
-      "syllables": "cu-yu-yu",
-      "audio": "cuyuyu.mp3",
-      "means": ["Muito bom"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Este prato está no cuyuyu!",
-          "withoutKey": "Este prato está no ponto!",
-          "translation": "This dish is perfect!"
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Very good, good"]
-    },
-    {
-      "word": "Mindaje",
-      "syllables": "min-da-je",
-      "audio": "mindaje.mp3",
-      "means": ["Paturrilha"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Meu sobrinho anda muito, por isso tem mindaje.",
-          "withoutKey": "Meu sobrinho anda muito, por isso tem a panturrilha definida.",
-          "translation": "My nephew walks a lot, that's why he has defined calves."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Calf muscle"]
-    },
-    {
-      "word": "jardada",
-      "syllables": "jar-da-da",
-      "audio": "jardada.mp3",
-      "means": ["Mulher com bunda grande obtida com procedimentos estéticos"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Aquela jardada chama a atenção de todos.",
-          "withoutKey": "Aquela mulher com bunda grande chama a atenção de todos.",
-          "translation": "That woman with big ass catches everyone's attention."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": [
-        "Woman with big ass, obtained with aesthetic procedures"
-      ]
-    },
-    {
-      "word": "Kambwá",
-      "syllables": "kam-bwá",
-      "audio": "kambwá.mp3",
-      "means": ["Cão, cachorro"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "O kambwá do vizinho ladra muito.",
-          "withoutKey": "O cão do vizinho late muito.",
-          "translation": "The neighbor's dog barks a lot."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Dog"]
-    },
-    {
-      "word": "kibuto",
-      "syllables": "ki-bu-to",
-      "audio": "kibuto.mp3",
-      "means": ["Muito"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele comeu um kibuto hoje.",
-          "withoutKey": "Ele comeu muito hoje.",
-          "translation": "He ate a lot today."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["A lot"]
-    },
-    {
-      "word": "Kixikila",
-      "syllables": "ki-xi-ki-la",
-      "audio": "kixikila.mp3",
-      "means": [
-        "Espécie de crédito feito em grupo, onde mensalmente um membro do grupo é beneficiado"
-      ],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Eles fizeram kixikila para comprar uma televisão.",
-          "withoutKey": "Eles fizeram um crédito em grupo para comprar uma televisão.",
-          "translation": "They made a group credit to buy a television."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": [
-        "A type of credit made in a group, where monthly a member of the group benefits"
-      ]
-    },
-    {
-      "word": "Kupapata",
-      "syllables": "ku-pa-pa-ta",
-      "audio": "kupapata.mp3",
-      "means": [
-        "Moto com carroceria",
-        "Moto de duas rodas que faz serviço de táxi"
-      ],
-      "author": "Freddy Danilo, Rubem Manuel",
-      "description": "A palavra kupapata é orianda da língua Umbundu e significa apalpar/empaputar, quando você desce da moto de táxi a primeira coisa que você faz é tirar o dinheiro do bolso.",
-      "examples": [
-        {
-          "withKey": "Ele apanhou uma kupapata para ir ao mercado.",
-          "withoutKey": "Ele apanhou uma mototáxi para ir ao mercado.",
-          "translation": "He took a motorcycle taxi to go to the market."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Two-wheeled motorcycle that provides taxi service"]
-    },
-    {
-      "word": "Lábia",
-      "syllables": "lá-bia",
-      "audio": "lábia.mp3",
-      "means": ["Conversa fiada"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele tem muita lábia, mas não cumpre o que promete.",
-          "withoutKey": "Ele tem muita conversa fiada, mas não cumpre o que promete.",
-          "translation": "He has a lot of smooth talk, but he doesn't deliver on his promises."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Smooth talk, idle talk"]
-    },
-    {
-      "word": "Mayuya",
-      "syllables": "ma-yu-ya",
-      "audio": "mayuya.mp3",
-      "means": ["Coisa não de origem, falso", "Coisa que não presta"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Este telefone é mayuya.",
-          "withoutKey": "Este celular é falso.",
-          "translation": "This cell phone is fake."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Non-original thing, fake", "Useless thing"]
-    },
-    {
-      "word": "Sulão",
-      "syllables": "su-lão",
-      "audio": "sulão.mp3",
-      "means": ["Escola", "Praia do Mussulo"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Amanhã terei exame no sulão.",
-          "withoutKey": "Amanhã terei exame na escola.",
-          "translation": "Tomorrow I will have an exam at school."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["School", "Mussulo Beach (nicknamed Sulão)"]
-    },
-    {
-      "word": "Xuxu",
-      "syllables": "xu-xu",
-      "audio": "xuxu.mp3",
-      "means": ["Mulher próxima"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele anda sempre com a xuxu dele.",
-          "withoutKey": "Ele anda sempre com a mulher dele.",
-          "translation": "He always walks with his woman."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Close woman"]
-    },
-    {
-      "word": "Agarrado",
-      "syllables": "a-ga-rra-do",
-      "audio": "agarrado.mp3",
-      "means": [
-        "Alguém que não gosta de colaborar",
-        "Mão de vaca",
-        "Alguém que não dá dinheiro na namorada"
-      ],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele é muito agarrado, nunca paga nada.",
-          "withoutKey": "Ele é muito mão de vaca, nunca paga nada.",
-          "translation": "He is very miserly, he never pays for anything."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": [
-        "Someone who doesn't like to collaborate",
-        "miserly",
-        "Someone who doesn't give money to his girlfriend"
-      ]
-    },
-    {
-      "word": "Lisa",
-      "syllables": "li-sa",
-      "audio": "lisa.mp3",
-      "means": ["Lisboa"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele foi estudar na Lisa.",
-          "withoutKey": "Ele foi estudar em Lisboa.",
-          "translation": "He went to study in Lisbon."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Lisbon (nicknamed Lisa)"]
-    },
-    {
-      "word": "Magala",
-      "syllables": "ma-ga-la",
-      "audio": "magala.mp3",
-      "means": ["Polícia", "Invesojo, odiador, que não presta, falso"],
-      "author": "Rubem Manuel",
-      "part-of-speech": "",
-      "english-meanings": ["Police", "Envious, hater, worthless"]
-    },
-    {
-      "word": "Xinha",
-      "syllables": "xi-nha",
-      "audio": "xinha.mp3",
-      "means": ["Resto da liamba/cigarro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": ["Remnant of marijuana/cigarette"]
-    },
-    {
-      "word": "Tamu",
-      "syllables": "ta-mu",
-      "audio": "tamu.mp3",
-      "means": ["Estamos"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": ["We are"]
-    },
-    {
-      "word": "Nomalanga",
-      "syllables": "no-ma-lan-ga",
-      "audio": "nomalanga.mp3",
-      "means": ["Não vacila, não maya"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "",
-      "english-meanings": ["Don't hesitate"]
-    },
-    {
-      "word": "Biolo",
-      "syllables": "bi-o-lo",
-      "audio": "biolo.mp3",
-      "means": ["Negócio, bizno, pambala"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele tem um biolo de vender roupas.",
-          "withoutKey": "Ele tem um negócio de vender roupas.",
-          "translation": "He has a business selling clothes."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Business"]
-    },
-    {
-      "word": "Betume",
-      "syllables": "be-tu-me",
-      "audio": "betume.mp3",
-      "means": ["Maquilhagem"],
-      "author": "Freddy Danilo",
-      "description": "Geralmente usada para se referir ao excesso de maquilhagem.",
-      "examples": [
-        {
-          "withKey": "Ela passou muito betume no rosto.",
-          "withoutKey": "Ela usou muita maquiagem no rosto.",
-          "translation": "She put on too much makeup on her face."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Makeup"]
-    },
-    {
-      "word": "Bidon",
-      "syllables": "bi-don",
-      "audio": "bidon.mp3",
-      "means": ["Garrafa de plástico"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele bebeu água do bidon.",
-          "withoutKey": "Ele bebeu água mineral.",
-          "translation": "He drank mineral water."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Plastic bottle"]
-    },
-    {
-      "word": "Benga",
-      "syllables": "ben-ga",
-      "audio": "benga.mp3",
-      "means": ["Bom", "Sucesso", "Música famosa"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Essa música é uma benga!",
-          "withoutKey": "Essa música é um sucesso!",
-          "translation": "This song is a hit!"
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Good", "Success", "Famous music", "hit"]
-    },
-    {
-      "word": "Bebucho",
-      "syllables": "be-bu-cho",
-      "audio": "bebucho.mp3",
-      "means": ["Gordo"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele está bebucho depois de comer muita carne de porco.",
-          "withoutKey": "Ele está gordo depois de comer muita carne de porco.",
-          "translation": "He is fat after eating a lot of pork."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["someone fat"]
-    },
-    {
-      "word": "Finingó",
-      "syllables": "fi-nin-gó",
-      "audio": "finingó.mp3",
-      "means": ["Magro, fininho"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ficou fingó na cadeia.",
-          "withoutKey": "Ficou magro na cadeia.",
-          "translation": "He got thin in jail."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["someone thin"]
-    },
-    {
-      "word": "Fininho",
-      "syllables": "fi-ni-nho",
-      "audio": "fininho.mp3",
-      "means": ["Magro, finingó"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele está fininho, precisa ganhar peso.",
-          "withoutKey": "Ele está magro, precisa ganhar peso.",
-          "translation": "He is thin, he needs to gain weight."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["someone thin"]
-    },
-    {
-      "word": "Auá",
-      "syllables": "a-uá",
-      "audio": "auá.mp3",
-      "means": ["Caramba"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Auá, que susto!",
-          "withoutKey": "Caramba, que susto!",
-          "translation": "Wow, what a fright!"
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Wow"]
-    },
-    {
-      "word": "Lume",
-      "syllables": "lu-me",
-      "audio": "lume.mp3",
-      "means": ["Isqueiro"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Você tem um lume?",
-          "withoutKey": "Você tem um isqueiro?",
-          "translation": "Do you have a lighter?"
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Lighter"]
-    },
-    {
-      "word": "Buluzento",
-      "syllables": "bu-lu-zen-to",
-      "audio": "buluzento.mp3",
-      "means": ["Burro", "Bobo"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele é buluzento, não entende nada.",
-          "withoutKey": "Ele é burro, não entende nada.",
-          "translation": "He is dumb, he doesn't understand anything."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Dumb", "Silly"]
-    },
-    {
-      "word": "Gilson",
-      "syllables": "gil-son",
-      "audio": "gilson.mp3",
-      "means": ["Burro", "À toa", "Mal feito"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Esse trabalho está gilson.",
-          "withoutKey": "Esse trabalho está mal feito.",
-          "translation": "This work is poorly done."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Dumb", "Poorly done"]
-    },
-    {
-      "word": "Bluetooth",
-      "syllables": "blue-tooth",
-      "audio": "bluetooth.mp3",
-      "means": ["Caixa de som/coluna sem fios"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele comprou um Bluetooth novo.",
-          "withoutKey": "Ele comprou uma caixa de som sem fios nova.",
-          "translation": "He bought a new wireless speaker."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Wireless speaker"]
-    },
-    {
-      "word": "Cabulo",
-      "syllables": "ca-bu-lo",
-      "audio": "cabulo.mp3",
-      "means": ["Pessoa com orelha feia/pequena"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Ele é cabulo.",
-          "withoutKey": "Ele tem orelhas pequenas.",
-          "translation": "He has small ears."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Person with ugly/small ears"]
-    },
-    {
-      "word": "Skimini",
-      "syllables": "ski-mi-ni",
-      "audio": "skimini.mp3",
-      "means": ["Inimizade"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Eles se fizeram skimini.",
-          "withoutKey": "Eles deixaram de se falar.",
-          "translation": "They stopped talking to each other."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Enmity", "Stop talking to each other"]
-    },
-    {
-      "word": "Babi",
-      "syllables": "ba-bi",
-      "audio": "babi.mp3",
-      "means": ["Dinheiro"],
-      "author": "Freddy Danilo",
-      "description": "Em geral se refere a casa dos 1000, 7babi - 7 mil kwanzas.",
-      "examples": [
-        {
-          "withKey": "Ele ganhou 5 babi no trabalho.",
-          "withoutKey": "Ele ganhou 5 mil kwanzas no trabalho.",
-          "translation": "He earned 5 thousand kwanzas at work."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Money, cash"]
-    },
-    {
-      "word": "Kamabwin",
-      "syllables": "ka-ma-bwin",
-      "audio": "kamabwin.mp3",
-      "means": ["Pessoa sem dente"],
-      "author": "Freddy Danilo",
-      "examples": [
-        {
-          "withKey": "Meu filho ficou kamabwin.",
-          "withoutKey": "Meu filho ficou sem dentes.",
-          "translation": "My son became toothless."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Toothless person"]
-    },
-    {
-      "word": "Dar o caldo",
-      "syllables": "dar o cal-do",
-      "audio": "dar-o-caldo.mp3",
-      "means": ["Morrer, kubar"],
-      "author": "Alessandro de Almeida",
-      "examples": [
-        {
-          "withKey": "Ele deu o caldo depois do acidente.",
-          "withoutKey": "Ele faleceu depois do acidente.",
-          "translation": "He passed away after the accident."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["To die, to pass away"]
-    },
-    {
-      "word": "Feijão",
-      "syllables": "fei-jão",
-      "audio": "feijão.mp3",
-      "means": ["Clitóris"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ela disse que o feijão é sensível.",
-          "withoutKey": "Ela disse que o clitóris é sensível.",
-          "translation": "She said the clitoris is sensitive."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Clitoris"]
-    },
-    {
-      "word": "Matabela",
-      "syllables": "ma-ta-be-la",
-      "audio": "matabela.mp3",
-      "means": [
-        "Órgãos sexuais feminino, rabo, cona, bunda, xobota, xuxuta, xuxa"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ela me mandou uma foto a mostrar a matabela.",
-          "withoutKey": "Ela me mandou um nude.",
-          "translation": "She sent me a nude."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Pussy"]
-    },
-    {
-      "word": "Ngombidi",
-      "syllables": "ngo-mbi-di",
-      "audio": "ngombidi.mp3",
-      "means": ["Adulto que faz sexo com menores de idade", "estuprador"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "O ngombidi foi preso pela polícia.",
-          "withoutKey": "O estuprador foi preso pela polícia.",
-          "translation": "The rapist was arrested by the police."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Adult who has sex with minors", "rapist"]
-    },
-    {
-      "word": "Gigoló",
-      "syllables": "gi-go-ló",
-      "audio": "gigoló.mp3",
-      "means": ["Garoto de programa"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Ele é famoso por ser gigoló.",
-          "withoutKey": "Ele é famoso por ser garoto de programa.",
-          "translation": "He is famous for being a male prostitute."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["Male prostitute, womanizer"]
-    },
-    {
-      "word": "Chupangui",
-      "syllables": "chu-pan-gui",
-      "audio": "chupangui.mp3",
-      "means": ["Menino de rua, mendigo"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "O chupangui pediu dinheiro na rua.",
-          "withoutKey": "O menino de rua pediu dinheiro na rua.",
-          "translation": "The street kid asked for money on the street."
-        }
-      ],
-      "part-of-speech": "",
-      "english-meanings": ["beggar"]
-    },
-    {
       "word": "Chulo",
       "syllables": "chu-lo",
       "audio": "chulo.mp3",
@@ -5078,6 +3069,2015 @@
       "author": "Freddy Danilo",
       "part-of-speech": "",
       "english-meanings": ["Hunchback"]
+    },
+    {
+      "word": "Pimpão",
+      "syllables": "pim-pão",
+      "audio": "pimpão.mp3",
+      "means": ["Palhaço", "Brincalhão"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é um pimpão, sempre a fazer piadas.",
+          "withoutKey": "Ele é um brincalhão, sempre a fazer piadas.",
+          "translation": "He is a joker, always making jokes."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Clown", "Playful"]
+    },
+    {
+      "word": "Katubaku",
+      "syllables": "ka-tu-ba-ku",
+      "audio": "katubatu.mp3",
+      "means": ["Feia"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ela se sente katubaku, mas é muito simpática.",
+          "withoutKey": "Ela se sente feia, mas é muito simpática.",
+          "translation": "She feels ugly, but she is very nice."
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Ugly"]
+    },
+    {
+      "word": "Atrapick",
+      "syllables": "a-tra-pi-ck",
+      "audio": "atrapick.mp3",
+      "means": ["Atrapalhado", "Assustado", "Se bater"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "O Tio Jojo está atrapick com aquela dama.",
+          "withoutKey": "O Tio Jojo está atrapalhado/está a se bater com aquela dama.",
+          "translation": "Uncle Jojo is clumsy with that lady."
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Clumsy", "Scared"]
+    },
+    {
+      "word": "Pilha",
+      "syllables": "pi-lha",
+      "audio": "pilha.mp3",
+      "means": ["Ter coragem de fazer algo"],
+      "author": "Realdino Francisco",
+      "examples": [
+        {
+          "withKey": "Tens muita pilha. Foste mesmo sozinho no Cazenga?",
+          "withoutKey": "Tens muita coragem. Foste mesmo sozinho no Cazenga?",
+          "translation": "You have a lot of courage. Did you really go to Cazenga alone?"
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Have the courage to do something"]
+    },
+    {
+      "word": "Cossado",
+      "syllables": "cos-sa-do",
+      "audio": "cassado.mp3",
+      "means": ["Muito bom, levar ovo, pausado, numa, purial"],
+      "author": "Bonifácio Tchivole",
+      "examples": [
+        {
+          "withKey": "Comprei uma pasta da Puma bem cossada.",
+          "withoutKey": "Comprei uma pasta da puma muito boa/bonita.",
+          "translation": "I bought a very good/beautiful Puma bag."
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Very good, very well"]
+    },
+    {
+      "word": "Rompimento",
+      "syllables": "rom-pi-men-to",
+      "audio": "rompimento.mp3",
+      "means": ["Batalha de freestyle"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O rompimento entre os dois Gladiadores foi épico!",
+          "withoutKey": "A batalha de freestyle entre os dois Gladiadores foi épica!",
+          "translation": "The freestyle battle between the two Gladiators was epic!"
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Freestyle battle"]
+    },
+    {
+      "word": "Mbiembiembié",
+      "syllables": "mbie-mbie-mbié",
+      "audio": "mbiembiembié.mp3",
+      "means": ["magia", "armadilha", "que não é possível", "mentira", "azar"],
+      "examples": [
+        {
+          "withKey": "A prova estava difícil, pensamos que era mbiembiembié.",
+          "withoutKey": "A prova estava difícil, pensamos que era azar/armadilha.",
+          "translation": "The test was difficult, we thought it was bad luck/a trap."
+        }
+      ],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": [
+        "magic",
+        "trap",
+        "that is not possible",
+        "lie",
+        "bad luck"
+      ]
+    },
+    {
+      "word": "Mbunzo",
+      "syllables": "mbun-zo",
+      "audio": "mbunzo.mp3",
+      "means": ["Musculoso, alguém no shape, yoga, sarado"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O Dr. Alessandrão está mbunzo.",
+          "withoutKey": "O Dr. Alessandrão está sarado.",
+          "translation": "Dr. Alessandrão is in shape."
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Muscular, someone in shape"]
+    },
+    {
+      "word": "Tropa",
+      "syllables": "tro-pa",
+      "audio": "tropa.mp3",
+      "means": ["Amigo", "Militar"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O Simão é um tropa muito fixe.",
+          "withoutKey": "O Simão é um amigo muito fixe.",
+          "translation": "Simão is a very cool friend."
+        },
+        {
+          "withKey": "Ser tropa é duro.",
+          "withoutKey": "Ser militar é difícil.",
+          "translation": "Being a soldier is hard."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Friend", "Military"]
+    },
+    {
+      "word": "Duro",
+      "syllables": "du-ro",
+      "audio": "duro.mp3",
+      "means": ["Inteligente", "Rico"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O Gilberto é o mais duro da turma.",
+          "withoutKey": "O Gilberto é o mais inteligente da turma.",
+          "translation": "Gilberto is the smartest in the class."
+        },
+        {
+          "withKey": "O Gilberto é bem duro, comprou o último modelo da linha S da Samsung.",
+          "withoutKey": "O Gilberto é rico, comprou o último modelo da linha S da Samsung.",
+          "translation": "Gilberto is rich, he bought the latest model of the Samsung S line."
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Intelligent", "Rich"]
+    },
+    {
+      "word": "Tucha",
+      "syllables": "tu-cha",
+      "audio": "tucha.mp3",
+      "means": ["Quarto, pakistão, palé", "Metade"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Levei a minha dama no tucha.",
+          "withoutKey": "Levei a minha namorada no quarto.",
+          "translation": "I took my girlfriend to the room."
+        },
+        {
+          "withKey": "Minha mãe me serviu uma tucha de frango.",
+          "withoutKey": "Minha mãe me seviu uma metade de frango.",
+          "translation": "My mother served me half a chicken."
+        }
+      ],
+      "part-of-speech": "Substantivo e advérbio",
+      "english-meanings": ["Room", "Half, part, piece"]
+    },
+    {
+      "word": "Batimento",
+      "syllables": "ba-ti-men-to",
+      "audio": "batimento.mp3",
+      "means": ["Desconto"],
+      "examples": [
+        {
+          "withKey": "Naquela loja fazem batimento.",
+          "withoutKey": "Naquela loja fazem desconto.",
+          "translation": "That store offers a discount."
+        }
+      ],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Discount"]
+    },
+    {
+      "word": "Noia",
+      "syllables": "noi-a",
+      "audio": "noia.mp3",
+      "means": ["Ideia"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Bro, estou com umas noias.",
+          "withoutKey": "Bro, estou com umas ideias.",
+          "translation": "Brother, I have some ideas."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Idea"]
+    },
+    {
+      "word": "Vitaminada",
+      "syllables": "vi-ta-mi-na-da",
+      "audio": "vitaminada.mp3",
+      "means": ["Mulher gostosa", "Esbelta"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Aquela dama é vitaminada.",
+          "withoutKey": "Aquela dama é gostosa.",
+          "translation": "That lady is attractive."
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Attractive woman,bombshell, hot", "Slender"]
+    },
+    {
+      "word": "Né",
+      "syllables": "né",
+      "audio": "né.mp3",
+      "means": ["Certo?"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Amanhã vamos à praia né?",
+          "withoutKey": "Amanhà vamos à praia, certo?",
+          "translation": "Tomorrow we're going to the beach, right?"
+        }
+      ],
+      "part-of-speech": "Interjeição",
+      "english-meanings": ["Right?"]
+    },
+    {
+      "word": "bwé",
+      "syllables": "bwé",
+      "audio": "bwé.mp3",
+      "means": ["muito", "demasiado"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Estás a comer bwé, por isso estás gordo.",
+          "withoutKey": "Estás a comer muito, por isso estás gordo.",
+          "translation": "You are eating too much, that's why you are fat."
+        },
+        {
+          "withKey": "Ontem voltei da festa bwé tarde.",
+          "withoutKey": "Ontem voltei da festa muito tarde.",
+          "translation": "Yesterday I came back from the party very late."
+        }
+      ],
+      "part-of-speech": "Advérbio",
+      "english-meanings": [
+        "very",
+        "too much",
+        "so much, so many, much, many, a lot"
+      ]
+    },
+    {
+      "word": "zungueiro",
+      "syllables": "zun-guei-ro",
+      "audio": "zungueiro.mp3",
+      "means": ["vendedor(a) ambulante"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "As zungueiras sustentam a economia de Angola.",
+          "withoutKey": "As vendedoras ambulantes sustentam a economia de Angola.",
+          "translation": "Street vendors support the economy of Angola."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["street vendor"]
+    },
+    {
+      "word": "Peixe seco",
+      "syllables": "pei-xe se-co",
+      "audio": "peixe-seco.mp3",
+      "means": ["Cueca, bikini, boxer"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Manda o teu irmão ir lavar os seus peixe seco.",
+          "withoutKey": "Manda o teu irmão ir lavar as suas cuecas.",
+          "translation": "Tell your brother to go wash his underwear."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Underwear, boxer"]
+    },
+    {
+      "word": "Kafriki",
+      "syllables": "ka-fri-ki",
+      "audio": "kafriki.mp3",
+      "means": ["Mata leão"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Um lutador do UFC lhe meteram no kafriki.",
+          "withoutKey": "Um lutador do UFC lhe meteram no mata leão.",
+          "translation": "A UFC fighter was put in a rear-naked choke."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Rear-naked choke"]
+    },
+    {
+      "word": "maka",
+      "syllables": "ma-ka",
+      "audio": "maka.mp3",
+      "means": ["problema, conflito, dikulo, makongo"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "No meu bairro existe muitas makas.",
+          "withoutKey": "No meu bairro existe muito problemas.",
+          "translation": "In my neighborhood there are many problems."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["problem, conflict, trouble"]
+    },
+    {
+      "word": "dizumba",
+      "syllables": "di-zum-ba",
+      "audio": "dizumba.mp3",
+      "means": ["problema, conflito, maka, dikulo"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Meu primo ontem na festa nos meteu numa dizumba grande.",
+          "withoutKey": "Meu primo ontem na festa nos meteu num grande problema.",
+          "translation": "My cousin got us into a big problem at the party yesterday."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["problem, conflict, trouble"]
+    },
+    {
+      "word": "dikulo",
+      "syllables": "di-ku-lo",
+      "audio": "dikulo.mp3",
+      "means": ["problema, conflito, maka"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Meu amigo Gilberto está cheio de dikulos.",
+          "withoutKey": "Meu amigo Gilberto está cheio de problemas.",
+          "translation": "My friend Gilberto is full of problems."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["problem, conflict, trouble"]
+    },
+    {
+      "word": "kunga",
+      "syllables": "kun-ga",
+      "audio": "kunga.mp3",
+      "means": ["Castigo"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Levei uma kunga por chegar atrasado.",
+          "withoutKey": "Tive um castigo por chegar atrasado.",
+          "translation": "I got a punishment for being late."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Punishment"]
+    },
+    {
+      "word": "kunanga",
+      "syllables": "ku-nan-ga",
+      "audio": "kunanga.mp3",
+      "means": ["Desempregado"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele está kunanga há meses.",
+          "withoutKey": "Ele está desempregado há meses.",
+          "translation": "He has been unemployed for months."
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Unemployed"]
+    },
+    {
+      "word": "Koxito",
+      "syllables": "ko-xi-to",
+      "audio": "koxito.mp3",
+      "means": ["Muito pouco, beka"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Só me deram um koxito de comida.",
+          "withoutKey": "Só me deram um pouco de comida.",
+          "translation": "They only gave me a little bit of food."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Very little"]
+    },
+    {
+      "word": "Kilí",
+      "syllables": "ki-lí",
+      "audio": "kilí.mp3",
+      "means": ["Cliente"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O kilí está a reclamar do preço.",
+          "withoutKey": "O cliente está a reclamar do preço.",
+          "translation": "The client is complaining about the price."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Client, customer"]
+    },
+    {
+      "word": "Kimbo",
+      "syllables": "kim-bo",
+      "audio": "kimbo.mp3",
+      "means": ["Zona Rural"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi passar o fim de semana no kimbo.",
+          "withoutKey": "Ele foi passar o fim de semana na roça.",
+          "translation": "He went to spend the weekend in the countryside."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Rural Zone"]
+    },
+    {
+      "word": "Neré",
+      "syllables": "ne-ré",
+      "audio": "neré.mp3",
+      "means": ["Energia"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Neré foi de manhã.",
+          "withoutKey": "A energia foi de manhã.",
+          "translation": "The power went out in the morning."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Energy, power"]
+    },
+    {
+      "word": "Inuvé",
+      "syllables": "i-nu-vé",
+      "audio": "inuvé.mp3",
+      "means": ["Está bem"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Tudo inuvé por aqui.",
+          "withoutKey": "Tudo está bem por aqui.",
+          "translation": "Everything is fine around here."
+        }
+      ],
+      "part-of-speech": "Advérbio",
+      "english-meanings": ["It's okay", "It's good"]
+    },
+    {
+      "word": "Intrujão",
+      "syllables": "in-tru-jão",
+      "audio": "intrujão.mp3",
+      "means": ["Mentiroso, aldrabão"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é um intrujão, nunca lhe acredita.",
+          "withoutKey": "Ele é um mentiroso, nunca lhe acredita.",
+          "translation": "He is a liar, never believe him."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Liar, trickster"]
+    },
+    {
+      "word": "Batata",
+      "syllables": "ba-ta-ta",
+      "audio": "batata.mp3",
+      "means": ["Bícepes"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Quando vou no ginásio apenas treino muita batata.",
+          "withoutKey": "Qaundo vou no ginásio apena treino o bícepes.",
+          "translation": "When I go to the gym I only train biceps a lot."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Biceps"]
+    },
+    {
+      "word": "Grife",
+      "syllables": "gri-fe",
+      "audio": "grife.mp3",
+      "means": ["Roupa"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele só usa grife caro.",
+          "withoutKey": "Ele só usa roupas caras.",
+          "translation": "He only wears expensive clothes."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Clothes"]
+    },
+    {
+      "word": "Chipala",
+      "syllables": "chi-pa-la",
+      "audio": "chipala.mp3",
+      "means": ["Cabeça"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele bateu a chipala na parede e cresceu uma butata.",
+          "withoutKey": "Ele bateu a cabeça na parede e cresceu uma butata.",
+          "translation": "He hit his head on the wall and a bump grew."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Head"]
+    },
+    {
+      "word": "Djigubili",
+      "syllables": "dji-gu-bi-li",
+      "audio": "djigubili.mp3",
+      "means": ["Mendigo", "Pessoa que pede muito"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "O djigubili está sempre a pedir dinheiro na rua, não quer trabalhar.",
+          "withoutKey": "O mendigo está sempre a pedir dinheiro na rua, não quer trabalhar.",
+          "translation": "The beggar is always asking for money on the street, he doesn't want to work."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Beggar"]
+    },
+    {
+      "word": "Bucha",
+      "syllables": "bu-cha",
+      "audio": "bucha.mp3",
+      "means": [
+        "Pão, breda",
+        "Perna, coxa grossa",
+        "Agachamentos",
+        "Bunda, bumbum, nádegas"
+      ],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Comprei 7 buchas bem quente.",
+          "withoutKey": "Comprei 7 pães quente.",
+          "translation": "I bought 7 very hot breads."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": [
+        "Bread",
+        "Leg, thick thigh",
+        "Squats",
+        "Butt, buttocks, ass"
+      ]
+    },
+    {
+      "word": "Rei lobo",
+      "syllables": "rei lo-bo",
+      "audio": "rei-lobo.mp3",
+      "means": ["Homem que faz muito agachamento, lobaksi"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ele é o rei lobo da academia.",
+          "withoutKey": "Ele faz muitos agachamentos na academia.",
+          "translation": "He does a lot of squats at the gym."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Man who does a lot of squats"]
+    },
+    {
+      "word": "Lobaksi",
+      "syllables": "lo-ba-ksi",
+      "audio": "lobaksi.mp3",
+      "means": ["Homem que faz muito agachamento, rei lobo"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ele é um lobaksi.",
+          "withoutKey": "Ele só faz agachamentos.",
+          "translation": "He only does squats."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Man who does a lot of squats"]
+    },
+    {
+      "word": "Kadia",
+      "syllables": "ka-dia",
+      "audio": "kadia.mp3",
+      "means": ["Pessoa à toa, ocioso"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é um kadia, não faz nada o dia todo.",
+          "withoutKey": "Ele é uma pessoa à toa, não faz nada o dia todo.",
+          "translation": "He is an idle person, he does nothing all day."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Idle person"]
+    },
+    {
+      "word": "Kandja",
+      "syllables": "kan-dja",
+      "audio": "kandja.mp3",
+      "means": [
+        "Lavador de carros",
+        "Quem faz o serviço de acarretar/cartar água"
+      ],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O kandja lavou o carro muito bem.",
+          "withoutKey": "O lavador de carros fez um bom trabalho.",
+          "translation": "The car washer did a good job."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Car washer", "Someone who carries/carts water"]
+    },
+    {
+      "word": "kapanga",
+      "syllables": "ka-pan-ga",
+      "audio": "kapanga.mp3",
+      "means": ["Guarda costas"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele contratou um kapanga para protegê-lo.",
+          "withoutKey": "Ele contratou um guarda-costas para protegê-lo.",
+          "translation": "He hired a bodyguard to protect him."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Bodyguard"]
+    },
+    {
+      "word": "Dibinguilé",
+      "syllables": "di-bin-gui-lé",
+      "audio": "dibinguilé.mp3",
+      "means": ["Óbito, funeral"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O dibinguilé foi muito triste.",
+          "withoutKey": "O funeral foi muito triste.",
+          "translation": "The funeral was very sad."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Death, funeral"]
+    },
+    {
+      "word": "Wassa",
+      "syllables": "was-sa",
+      "audio": "wassa.mp3",
+      "means": ["Não me tocou", "Não me afeta"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Wassa, isso não é problema meu.",
+          "withoutKey": "Não me dói, isso não é problema meu.",
+          "translation": "It doesn't hurt me, this is not my problem."
+        }
+      ],
+      "part-of-speech": "Interjeição",
+      "english-meanings": ["It didn't touch me", "It doesn't affect me"]
+    },
+    {
+      "word": "Da bonita",
+      "syllables": "da bo-ni-ta",
+      "audio": "da-bonita.mp3",
+      "means": ["Bem, bom, cuia"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele está da bonita depois da promoção no trabalho.",
+          "withoutKey": "Ele está bem depois da promoção no trabalho.",
+          "translation": "He is good after the promotion at work."
+        }
+      ],
+      "part-of-speech": "Advérbio",
+      "english-meanings": ["Well, good"]
+    },
+    {
+      "word": "Mikate",
+      "syllables": "mi-ka-te",
+      "audio": "mikate.mp3",
+      "means": [
+        "Bolinho, bolo pequeno que parece bola de berlim",
+        "Kafriki, mata leão"
+      ],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele comprou um mikate na padaria.",
+          "withoutKey": "Ele comprou um bolinho na padaria.",
+          "translation": "He bought a small cake at the bakery."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": [
+        "Small cake, small cake that looks like a berliner",
+        "rear naked choke"
+      ]
+    },
+    {
+      "word": "Coisinho",
+      "syllables": "coi-si-nho",
+      "audio": "coisinho.mp3",
+      "means": ["Alguém que não sabes o nome, fulano, cicrano, zé"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O coisinho já foi embora sem avisar.",
+          "withoutKey": "O fulano já foi embora sem avisar.",
+          "translation": "That guy already left without saying goodbye."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": [
+        "Someone whose name you don't know, so-and-so, what's-his-name"
+      ]
+    },
+    {
+      "word": "Bulukutu",
+      "syllables": "bu-lu-ku-tu",
+      "audio": "bulukutu.mp3",
+      "means": ["Chá"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele tomou um bulukutu antes de dormir.",
+          "withoutKey": "Ele tomou um chá antes de dormir.",
+          "translation": "He drank tea before sleeping."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Tea"]
+    },
+    {
+      "word": "Biba",
+      "syllables": "bi-ba",
+      "audio": "biba.mp3",
+      "means": ["Irritante"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ele é muito biba, sempre a reclamar.",
+          "withoutKey": "Ele é muito irritante, sempre a reclamar.",
+          "translation": "He is very annoying, always complaining."
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Annoying"]
+    },
+    {
+      "word": "Nuceque",
+      "syllables": "nu-ce-que",
+      "audio": "nuceque.mp3",
+      "means": ["Desculpa esfarrapada"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Sem com nuceque para justificar o atraso.",
+          "withoutKey": "Sempre com desculpas desfarrapadas para justificar o atraso.",
+          "translation": "Always with flimsy excuses to justify the delay."
+        }
+      ],
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Lame excuse"]
+    },
+    {
+      "word": "Mbaia",
+      "syllables": "mba-i-a",
+      "audio": "mbaia.mp3",
+      "means": ["Chapada, galheta", "Ultrapassagem na rodovia"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele deu uma mbaia no carro da frente.",
+          "withoutKey": "Ele fez uma ultrapassagem no carro da frente.",
+          "translation": "He overtook the car in front."
+        },
+        {
+          "withKey": "Minha vizinha levou uma mbaia.",
+          "withoutKey": "Minha vizinha levou uma chapada.",
+          "translation": "My neighbor got a slap."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Slap", "Overtaking on the highway"]
+    },
+    {
+      "word": "Dê braço",
+      "syllables": "dê bra-ço",
+      "audio": "dê-braço.mp3",
+      "means": ["Flexão"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele fez 20 dê braço hoje.",
+          "withoutKey": "Ele fez 20 flexões hoje.",
+          "translation": "He did 20 push-ups today."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Push-up"]
+    },
+    {
+      "word": "Guda",
+      "syllables": "gu-da",
+      "audio": "guda.mp3",
+      "means": ["Grande"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele comprou uma televisão guda.",
+          "withoutKey": "Ele comprou uma televisão grande.",
+          "translation": "He bought a big television."
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Big"]
+    },
+    {
+      "word": "Sardão",
+      "syllables": "sar-dão",
+      "audio": "sardão.mp3",
+      "means": ["Burro, buluzento"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é um sardão, nunca alinha em nada.",
+          "withoutKey": "Ele é um burro, nunca alinha em nada.",
+          "translation": "He is a donkey, he never gets anything right."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Donkey, clumsy"]
+    },
+    {
+      "word": "Malembe",
+      "syllables": "ma-lem-be",
+      "audio": "malembe.mp3",
+      "means": ["Devagar", "Vai com calma"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Malembe Malembe, não precisas correr.",
+          "withoutKey": "Devagar, não precisas correr.",
+          "translation": "Slowly slowly, you don't need to run."
+        }
+      ],
+      "part-of-speech": "Advérbio",
+      "english-meanings": ["Slowly", "Take it easy"]
+    },
+    {
+      "word": "Chodó",
+      "syllables": "cho-dó",
+      "audio": "chodó.mp3",
+      "means": [
+        "Algo feito muito bem, incrível, bom, boa",
+        "Meu querido/minha querida"
+      ],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": [
+        "Something done very well, incredible, good",
+        "My dear"
+      ]
+    },
+    {
+      "word": "Swag",
+      "syllables": "swag",
+      "audio": "swag.mp3",
+      "means": ["Estilo"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra em inglês Swagg.",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Style"]
+    },
+    {
+      "word": "Mãe grande",
+      "syllables": "mãe gran-de",
+      "audio": "mãe-grande.mp3",
+      "means": ["Namorada principal", "Esposa"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Main girlfriend", "Wife"]
+    },
+    {
+      "word": "Numa",
+      "syllables": "nu-ma",
+      "audio": "numa.mp3",
+      "means": ["Bem, bom, boa, purial, levar ovo, mbeta"],
+      "author": "Freddy Danilo, Realdino Francisco",
+      "part-of-speech": "Advérbio",
+      "english-meanings": ["Well, good"]
+    },
+    {
+      "word": "Purial",
+      "syllables": "pu-ri-al",
+      "audio": "purial.mp3",
+      "means": [
+        "Bem, bom, boa, numa, mbeta, levar ovo",
+        "Original, oficial, origon"
+      ],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Well, good", "Original, official"]
+    },
+    {
+      "word": "Salafraia",
+      "syllables": "sa-la-fra-i-a",
+      "audio": "salafraia.mp3",
+      "means": ["Fofoqueira, xibu, falsa, judas"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Gossip"]
+    },
+    {
+      "word": "Gasilha",
+      "syllables": "ga-si-lha",
+      "audio": "gasilha.mp3",
+      "means": ["Refrigerante", "Suborno"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Soda, sweet drink", "Bribe"]
+    },
+    {
+      "word": "Bakoba",
+      "syllables": "ba-ko-ba",
+      "audio": "bakoba.mp3",
+      "means": ["Saliva nos cantos dos lábios"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Saliva in the corners of the lips"]
+    },
+    {
+      "word": "Mana madó",
+      "syllables": "ma-na ma-dó",
+      "audio": "mana-madó.mp3",
+      "means": ["Fofoqueira"],
+      "author": "Freddy Danilo",
+      "description": "Muitas das vezes usada para se referenciar a mulheres, que gostam de aparecer",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Gossip"]
+    },
+    {
+      "word": "Madó",
+      "syllables": "ma-dó",
+      "audio": "madó.mp3",
+      "means": ["Fofoqueira"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Mana Madó.",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Gossip"]
+    },
+    {
+      "word": "Tirar o ti Mingo da cadeia",
+      "syllables": "ti-rar o ti min-go da ca-dei-a",
+      "audio": "tirar-o-ti-mingo-da-cadeia.mp3",
+      "means": ["Defecar, cagar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["To defecate, to shit, to poop"]
+    },
+    {
+      "word": "Domboló",
+      "syllables": "dom-bo-ló",
+      "audio": "domboló.mp3",
+      "means": ["Toque de dança no estilo kuduro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": [
+        "Dance move in the kuduro style (National dance of Angola)"
+      ]
+    },
+    {
+      "word": "Ladjum",
+      "syllables": "la-djum",
+      "audio": "ladjum.mp3",
+      "means": ["Dentro"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O salário está ladjum.",
+          "withoutKey": "O salário já caiu.",
+          "translation": "The salary has already been deposited."
+        }
+      ],
+      "part-of-speech": "Advérbio",
+      "english-meanings": ["Inside"]
+    },
+    {
+      "word": "Buki",
+      "syllables": "bu-ki",
+      "audio": "buki.mp3",
+      "means": ["Estudos", "Bloco"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Minha prima lhe deram com buki no namorado dela.",
+          "withoutKey": "Minha prima lhe deram com bloco no namorado dela.",
+          "translation": "My cousin hit her boyfriend with a brick."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Studies", "brick"]
+    },
+    {
+      "word": "Buloko",
+      "syllables": "bu-lo-ko",
+      "audio": "buloko.mp3",
+      "means": ["Bloco, buki", "Sucesso"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Essa música é buloko!",
+          "withoutKey": "Essa música é sucesso!",
+          "translation": "This song is a hit!"
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["brick", "Success, hit"]
+    },
+    {
+      "word": "Facada",
+      "syllables": "fa-ca-da",
+      "audio": "facada.mp3",
+      "means": ["Apunhalado, Esfaqueado"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele levou uma facada no braço.",
+          "withoutKey": "Ele foi apunhalado no braço.",
+          "translation": "He was stabbed in the arm."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Stabbed"]
+    },
+    {
+      "word": "Pedrada",
+      "syllables": "pe-dra-da",
+      "audio": "pedrada.mp3",
+      "means": ["Hit, benga, sucesso, gelo"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Essa música é pedrada!",
+          "withoutKey": "Essa música é sucesso!",
+          "translation": "This song is a hit!"
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Hit, success"]
+    },
+    {
+      "word": "Bega",
+      "syllables": "be-ga",
+      "audio": "bega.mp3",
+      "means": ["Hambúrguer"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele comeu um bega no almoço.",
+          "withoutKey": "Ele comeu um hambúrguer no almoço.",
+          "translation": "He ate a hamburger for lunch."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Hamburger"]
+    },
+    {
+      "word": "Trochuda",
+      "syllables": "tro-chu-da",
+      "audio": "trochuda.mp3",
+      "means": ["Mulher gostosa, vitaminada, rabuda"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Aquela trochuda chamou a atenção de todos.",
+          "withoutKey": "Aquela mulher chamou a atenção de todos.",
+          "translation": "That woman caught everyone's attention."
+        }
+      ],
+      "part-of-speech": "adjetivo",
+      "english-meanings": ["Hot woman, woman with big ass"]
+    },
+    {
+      "word": "Uni",
+      "syllables": "u-ni",
+      "audio": "uni.mp3",
+      "means": ["Universidade"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele está na uni a estudar medicina.",
+          "withoutKey": "Ele está na universidade a estudar medicina.",
+          "translation": "He is at university studying medicine."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["University"]
+    },
+    {
+      "word": "Sculão",
+      "syllables": "scu-lão",
+      "audio": "sculão.mp3",
+      "means": ["Escola"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi para o sculão cedo.",
+          "withoutKey": "Ele foi para a escola cedo.",
+          "translation": "He went to school early."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["School"]
+    },
+    {
+      "word": "Susu",
+      "syllables": "su-su",
+      "audio": "susu.mp3",
+      "means": ["Escola"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Hoje não vou ao susu, estou cansado.",
+          "withoutKey": "Hoje não vou à escola, estou cansado.",
+          "translation": "I'm not going to school today, I'm tired."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["School"]
+    },
+    {
+      "word": "Ngulo",
+      "syllables": "ngu-lo",
+      "audio": "ngulo.mp3",
+      "means": ["Porco"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O ngulo do vizinho está a fazer barulho.",
+          "withoutKey": "O porco do vizinho está a fazer barulho.",
+          "translation": "The neighbor's pig is making noise."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Pig"]
+    },
+    {
+      "word": "Nguto",
+      "syllables": "ngu-to",
+      "audio": "nguto.mp3",
+      "means": ["Cheiro"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Minha dama veio a cheirar nguto",
+          "withoutKey": "Minha namorada veio a cheirar suor",
+          "translation": "My girlfriend came smelling of sweat."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Smell"]
+    },
+    {
+      "word": "Balo",
+      "syllables": "ba-lo",
+      "audio": "balo.mp3",
+      "means": ["Luta, conflito"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ontem vi o balo do Josué com o Holy.",
+          "withoutKey": "Ontem vi a luta Josué com o Holy.",
+          "translation": "Yesterday I saw the fight between Josué and Holy."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Fight, conflict"]
+    },
+    {
+      "word": "Buni",
+      "syllables": "bu-ni",
+      "audio": "buni.mp3",
+      "means": ["Telefone, smartphone, buba"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O meu buni está sem carga.",
+          "withoutKey": "O meu telefone está sem bateria.",
+          "translation": "My smartphone is out of battery."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["smartphone"]
+    },
+    {
+      "word": "Skwata",
+      "syllables": "skwa-ta",
+      "audio": "skwata.mp3",
+      "means": ["Mandar um cão morder alguém"],
+      "author": "Freddy Danilo",
+      "description": "A palavra skwata é orianda da língua Umbundu e significa agarrar/dar corrida/atacar.",
+      "examples": [
+        {
+          "withKey": "Ele mandou o cão skwatar o gatuno.",
+          "withoutKey": "Ele mandou o cão atacar o ladrão.",
+          "translation": "He told the dog to attack the thief."
+        }
+      ],
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["To tell a dog to bite someone"]
+    },
+    {
+      "word": "Cimeira",
+      "syllables": "ci-mei-ra",
+      "audio": "cimeira.mp3",
+      "means": ["Bairro bom", "Cidade"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ele foi morar na cimeira.",
+          "withoutKey": "Ele foi morar na cidade.",
+          "translation": "He went to live in the city."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["City"]
+    },
+    {
+      "word": "Baxeira",
+      "syllables": "ba-xei-ra",
+      "audio": "baxeira.mp3",
+      "means": ["periferia"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ele vive na baxeira, mas está a planear em se mudar.",
+          "withoutKey": "Ele vive na periferia, mas está a planear em se mudar.",
+          "translation": "He lives in the outskirts, but he is planning to move."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Periphery"]
+    },
+    {
+      "word": "Ciente",
+      "syllables": "ci-en-te",
+      "audio": "ciente.mp3",
+      "means": ["Gatuno", "Gangsta", "Badjabu", "Pertubado"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Aquele ciente roubou o telefone do meu amigo.",
+          "withoutKey": "Aquele gatuno roubou o celular do meu amigo.",
+          "translation": "That thief stole my friend's cell phone."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Thief", "Gangsta"]
+    },
+    {
+      "word": "Badjabu",
+      "syllables": "ba-dja-bu",
+      "audio": "badjabu.mp3",
+      "means": ["Gatuno", "Gangsta", "Ciente", "Pertubado"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Cuidado com aquele badjabu, ele é perigoso.",
+          "withoutKey": "Cuidado com aquele gatuno, ele é perigoso.",
+          "translation": "Be careful with that thief, he is dangerous."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Thief", "Gangsta"]
+    },
+    {
+      "word": "Pertubado",
+      "syllables": "per-tu-ba-do",
+      "audio": "pertubado.mp3",
+      "means": [
+        "Gatuno",
+        "Gangsta",
+        "Ciente",
+        "Badjabu",
+        "Delinquente",
+        "Surumbado"
+      ],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Aquele pertubado está sempre a causar problemas.",
+          "withoutKey": "Aquele delinquente está sempre a causar problemas.",
+          "translation": "That delinquent is always causing problems."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Thief", "Gangsta", "Delinquent"]
+    },
+    {
+      "word": "Quedzé",
+      "syllables": "que-dzé",
+      "audio": "quedzé.mp3",
+      "means": ["Isto é"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Quedzé, o que eu quero você não me dá, mas o que queres devo te dar!",
+          "withoutKey": "Isto é, o que eu quero você não me dá, mas o que queres devo te dar!",
+          "translation": "That is, what I want you don't give me, but what you want I must give you!"
+        }
+      ],
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["This is"]
+    },
+    {
+      "word": "Borla",
+      "syllables": "bor-la",
+      "audio": "borla.mp3",
+      "means": ["Grátis", "Livre"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "A entrada é de borla hoje.",
+          "withoutKey": "A entrada é grátis hoje.",
+          "translation": "The entrance is free today."
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Free"]
+    },
+    {
+      "word": "Cuyuyu",
+      "syllables": "cu-yu-yu",
+      "audio": "cuyuyu.mp3",
+      "means": ["Muito bom"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Este prato está no cuyuyu!",
+          "withoutKey": "Este prato está no ponto!",
+          "translation": "This dish is perfect!"
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Very good, good"]
+    },
+    {
+      "word": "Mindaje",
+      "syllables": "min-da-je",
+      "audio": "mindaje.mp3",
+      "means": ["Paturrilha"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Meu sobrinho anda muito, por isso tem mindaje.",
+          "withoutKey": "Meu sobrinho anda muito, por isso tem a panturrilha definida.",
+          "translation": "My nephew walks a lot, that's why he has defined calves."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Calf muscle"]
+    },
+    {
+      "word": "jardada",
+      "syllables": "jar-da-da",
+      "audio": "jardada.mp3",
+      "means": ["Mulher com bunda grande obtida com procedimentos estéticos"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Aquela jardada chama a atenção de todos.",
+          "withoutKey": "Aquela mulher com bunda grande chama a atenção de todos.",
+          "translation": "That woman with big ass catches everyone's attention."
+        }
+      ],
+      "part-of-speech": "adjetivo",
+      "english-meanings": [
+        "Woman with big ass, obtained with aesthetic procedures"
+      ]
+    },
+    {
+      "word": "Kambwá",
+      "syllables": "kam-bwá",
+      "audio": "kambwá.mp3",
+      "means": ["Cão, cachorro"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "O kambwá do vizinho ladra muito.",
+          "withoutKey": "O cão do vizinho late muito.",
+          "translation": "The neighbor's dog barks a lot."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Dog"]
+    },
+    {
+      "word": "kibuto",
+      "syllables": "ki-bu-to",
+      "audio": "kibuto.mp3",
+      "means": ["Muito"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele comeu um kibuto hoje.",
+          "withoutKey": "Ele comeu muito hoje.",
+          "translation": "He ate a lot today."
+        }
+      ],
+      "part-of-speech": "Advérbio",
+      "english-meanings": ["A lot"]
+    },
+    {
+      "word": "Kixikila",
+      "syllables": "ki-xi-ki-la",
+      "audio": "kixikila.mp3",
+      "means": [
+        "Espécie de crédito feito em grupo, onde mensalmente um membro do grupo é beneficiado"
+      ],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Eles fizeram kixikila para comprar uma televisão.",
+          "withoutKey": "Eles fizeram um crédito em grupo para comprar uma televisão.",
+          "translation": "They made a group credit to buy a television."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": [
+        "A type of credit made in a group, where monthly a member of the group benefits"
+      ]
+    },
+    {
+      "word": "Kupapata",
+      "syllables": "ku-pa-pa-ta",
+      "audio": "kupapata.mp3",
+      "means": [
+        "Moto com carroceria",
+        "Moto de duas rodas que faz serviço de táxi"
+      ],
+      "author": "Freddy Danilo, Rubem Manuel",
+      "description": "A palavra kupapata é orianda da língua Umbundu e significa apalpar/empaputar, quando você desce da moto de táxi a primeira coisa que você faz é tirar o dinheiro do bolso.",
+      "examples": [
+        {
+          "withKey": "Ele apanhou uma kupapata para ir ao mercado.",
+          "withoutKey": "Ele apanhou uma mototáxi para ir ao mercado.",
+          "translation": "He took a motorcycle taxi to go to the market."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Two-wheeled motorcycle that provides taxi service"]
+    },
+    {
+      "word": "Lábia",
+      "syllables": "lá-bia",
+      "audio": "lábia.mp3",
+      "means": ["Conversa fiada"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele tem muita lábia, mas não cumpre o que promete.",
+          "withoutKey": "Ele tem muita conversa fiada, mas não cumpre o que promete.",
+          "translation": "He has a lot of smooth talk, but he doesn't deliver on his promises."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Smooth talk, idle talk"]
+    },
+    {
+      "word": "Mayuya",
+      "syllables": "ma-yu-ya",
+      "audio": "mayuya.mp3",
+      "means": ["Coisa não de origem, falso", "Coisa que não presta"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Este telefone é mayuya.",
+          "withoutKey": "Este celular é falso.",
+          "translation": "This cell phone is fake."
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Non-original thing, fake", "Useless thing"]
+    },
+    {
+      "word": "Sulão",
+      "syllables": "su-lão",
+      "audio": "sulão.mp3",
+      "means": ["Escola", "Praia do Mussulo"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Amanhã terei exame no sulão.",
+          "withoutKey": "Amanhã terei exame na escola.",
+          "translation": "Tomorrow I will have an exam at school."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["School", "Mussulo Beach (nicknamed Sulão)"]
+    },
+    {
+      "word": "Xuxu",
+      "syllables": "xu-xu",
+      "audio": "xuxu.mp3",
+      "means": ["Mulher próxima"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele anda sempre com a xuxu dele.",
+          "withoutKey": "Ele anda sempre com a mulher dele.",
+          "translation": "He always walks with his woman."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Close woman"]
+    },
+    {
+      "word": "Agarrado",
+      "syllables": "a-ga-rra-do",
+      "audio": "agarrado.mp3",
+      "means": [
+        "Alguém que não gosta de colaborar",
+        "Mão de vaca",
+        "Alguém que não dá dinheiro na namorada"
+      ],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é muito agarrado, nunca paga nada.",
+          "withoutKey": "Ele é muito mão de vaca, nunca paga nada.",
+          "translation": "He is very miserly, he never pays for anything."
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": [
+        "Someone who doesn't like to collaborate",
+        "miserly",
+        "Someone who doesn't give money to his girlfriend"
+      ]
+    },
+    {
+      "word": "Lisa",
+      "syllables": "li-sa",
+      "audio": "lisa.mp3",
+      "means": ["Lisboa"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele foi estudar na Lisa.",
+          "withoutKey": "Ele foi estudar em Lisboa.",
+          "translation": "He went to study in Lisbon."
+        }
+      ],
+      "part-of-speech": "substantivo",
+      "english-meanings": ["Lisbon (nicknamed Lisa)"]
+    },
+    {
+      "word": "Magala",
+      "syllables": "ma-ga-la",
+      "audio": "magala.mp3",
+      "means": ["Polícia", "Invesojo, odiador, que não presta, falso"],
+      "author": "Rubem Manuel",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Police", "Envious, hater, worthless"]
+    },
+    {
+      "word": "Xinha",
+      "syllables": "xi-nha",
+      "audio": "xinha.mp3",
+      "means": ["Resto da liamba/cigarro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Remnant of marijuana/cigarette"]
+    },
+    {
+      "word": "Tamu",
+      "syllables": "ta-mu",
+      "audio": "tamu.mp3",
+      "means": ["Estamos"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["We are"]
+    },
+    {
+      "word": "Nomalanga",
+      "syllables": "no-ma-lan-ga",
+      "audio": "nomalanga.mp3",
+      "means": ["Não vacila, não maya"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Don't hesitate"]
+    },
+    {
+      "word": "Biolo",
+      "syllables": "bi-o-lo",
+      "audio": "biolo.mp3",
+      "means": ["Negócio, bizno, pambala"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele tem um biolo de vender roupas.",
+          "withoutKey": "Ele tem um negócio de vender roupas.",
+          "translation": "He has a business selling clothes."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Business"]
+    },
+    {
+      "word": "Betume",
+      "syllables": "be-tu-me",
+      "audio": "betume.mp3",
+      "means": ["Maquilhagem"],
+      "author": "Freddy Danilo",
+      "description": "Geralmente usada para se referir ao excesso de maquilhagem.",
+      "examples": [
+        {
+          "withKey": "Ela passou muito betume no rosto.",
+          "withoutKey": "Ela usou muita maquiagem no rosto.",
+          "translation": "She put on too much makeup on her face."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Makeup"]
+    },
+    {
+      "word": "Bidon",
+      "syllables": "bi-don",
+      "audio": "bidon.mp3",
+      "means": ["Garrafa de plástico"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele bebeu água do bidon.",
+          "withoutKey": "Ele bebeu água mineral.",
+          "translation": "He drank mineral water."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Plastic bottle"]
+    },
+    {
+      "word": "Benga",
+      "syllables": "ben-ga",
+      "audio": "benga.mp3",
+      "means": ["Bom", "Sucesso", "Música famosa"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Essa música é uma benga!",
+          "withoutKey": "Essa música é um sucesso!",
+          "translation": "This song is a hit!"
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Good", "Success", "Famous music", "hit"]
+    },
+    {
+      "word": "Bebucho",
+      "syllables": "be-bu-cho",
+      "audio": "bebucho.mp3",
+      "means": ["Gordo"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele está bebucho depois de comer muita carne de porco.",
+          "withoutKey": "Ele está gordo depois de comer muita carne de porco.",
+          "translation": "He is fat after eating a lot of pork."
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["someone fat"]
+    },
+    {
+      "word": "Finingó",
+      "syllables": "fi-nin-gó",
+      "audio": "finingó.mp3",
+      "means": ["Magro, fininho"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ficou fingó na cadeia.",
+          "withoutKey": "Ficou magro na cadeia.",
+          "translation": "He got thin in jail."
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["someone thin"]
+    },
+    {
+      "word": "Fininho",
+      "syllables": "fi-ni-nho",
+      "audio": "fininho.mp3",
+      "means": ["Magro, finingó"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele está fininho, precisa ganhar peso.",
+          "withoutKey": "Ele está magro, precisa ganhar peso.",
+          "translation": "He is thin, he needs to gain weight."
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["someone thin"]
+    },
+    {
+      "word": "Auá",
+      "syllables": "a-uá",
+      "audio": "auá.mp3",
+      "means": ["Caramba"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Auá, que susto!",
+          "withoutKey": "Caramba, que susto!",
+          "translation": "Wow, what a fright!"
+        }
+      ],
+      "part-of-speech": "Interjeição",
+      "english-meanings": ["Wow"]
+    },
+    {
+      "word": "Lume",
+      "syllables": "lu-me",
+      "audio": "lume.mp3",
+      "means": ["Isqueiro"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Você tem um lume?",
+          "withoutKey": "Você tem um isqueiro?",
+          "translation": "Do you have a lighter?"
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Lighter"]
+    },
+    {
+      "word": "Buluzento",
+      "syllables": "bu-lu-zen-to",
+      "audio": "buluzento.mp3",
+      "means": ["Burro", "Bobo"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é buluzento, não entende nada.",
+          "withoutKey": "Ele é burro, não entende nada.",
+          "translation": "He is dumb, he doesn't understand anything."
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Dumb", "Silly"]
+    },
+    {
+      "word": "Gilson",
+      "syllables": "gil-son",
+      "audio": "gilson.mp3",
+      "means": ["Burro", "À toa", "Mal feito"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Esse trabalho está gilson.",
+          "withoutKey": "Esse trabalho está mal feito.",
+          "translation": "This work is poorly done."
+        }
+      ],
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Dumb", "Poorly done"]
+    },
+    {
+      "word": "Bluetooth",
+      "syllables": "blue-tooth",
+      "audio": "bluetooth.mp3",
+      "means": ["Caixa de som/coluna sem fios"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele comprou um Bluetooth novo.",
+          "withoutKey": "Ele comprou uma caixa de som sem fios nova.",
+          "translation": "He bought a new wireless speaker."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Wireless speaker"]
+    },
+    {
+      "word": "Cabulo",
+      "syllables": "ca-bu-lo",
+      "audio": "cabulo.mp3",
+      "means": ["Pessoa com orelha feia/pequena"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Ele é cabulo.",
+          "withoutKey": "Ele tem orelhas pequenas.",
+          "translation": "He has small ears."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Person with ugly/small ears"]
+    },
+    {
+      "word": "Skimini",
+      "syllables": "ski-mi-ni",
+      "audio": "skimini.mp3",
+      "means": ["Inimizade"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Eles se fizeram skimini.",
+          "withoutKey": "Eles deixaram de se falar.",
+          "translation": "They stopped talking to each other."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Enmity", "Stop talking to each other"]
+    },
+    {
+      "word": "Babi",
+      "syllables": "ba-bi",
+      "audio": "babi.mp3",
+      "means": ["Dinheiro"],
+      "author": "Freddy Danilo",
+      "description": "Em geral se refere a casa dos 1000, 7babi - 7 mil kwanzas.",
+      "examples": [
+        {
+          "withKey": "Ele ganhou 5 babi no trabalho.",
+          "withoutKey": "Ele ganhou 5 mil kwanzas no trabalho.",
+          "translation": "He earned 5 thousand kwanzas at work."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Money, cash"]
+    },
+    {
+      "word": "Kamabwin",
+      "syllables": "ka-ma-bwin",
+      "audio": "kamabwin.mp3",
+      "means": ["Pessoa sem dente"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Meu filho ficou kamabwin.",
+          "withoutKey": "Meu filho ficou sem dentes.",
+          "translation": "My son became toothless."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Toothless person"]
+    },
+    {
+      "word": "Dar o caldo",
+      "syllables": "dar o cal-do",
+      "audio": "dar-o-caldo.mp3",
+      "means": ["Morrer, kubar"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ele deu o caldo depois do acidente.",
+          "withoutKey": "Ele faleceu depois do acidente.",
+          "translation": "He passed away after the accident."
+        }
+      ],
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["To die, to pass away"]
+    },
+    {
+      "word": "Feijão",
+      "syllables": "fei-jão",
+      "audio": "feijão.mp3",
+      "means": ["Clitóris"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela disse que o feijão é sensível.",
+          "withoutKey": "Ela disse que o clitóris é sensível.",
+          "translation": "She said the clitoris is sensitive."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Clitoris"]
+    },
+    {
+      "word": "Matabela",
+      "syllables": "ma-ta-be-la",
+      "audio": "matabela.mp3",
+      "means": [
+        "Órgãos sexuais feminino, rabo, cona, bunda, xobota, xuxuta, xuxa"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ela me mandou uma foto a mostrar a matabela.",
+          "withoutKey": "Ela me mandou um nude.",
+          "translation": "She sent me a nude."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Pussy"]
+    },
+    {
+      "word": "Ngombidi",
+      "syllables": "ngo-mbi-di",
+      "audio": "ngombidi.mp3",
+      "means": ["Adulto que faz sexo com menores de idade", "estuprador"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "O ngombidi foi preso pela polícia.",
+          "withoutKey": "O estuprador foi preso pela polícia.",
+          "translation": "The rapist was arrested by the police."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Adult who has sex with minors", "rapist"]
+    },
+    {
+      "word": "Gigoló",
+      "syllables": "gi-go-ló",
+      "audio": "gigoló.mp3",
+      "means": ["Garoto de programa"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Ele é famoso por ser gigoló.",
+          "withoutKey": "Ele é famoso por ser garoto de programa.",
+          "translation": "He is famous for being a male prostitute."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Male prostitute, womanizer"]
+    },
+    {
+      "word": "Chupangui",
+      "syllables": "chu-pan-gui",
+      "audio": "chupangui.mp3",
+      "means": ["Menino de rua, mendigo"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "O chupangui pediu dinheiro na rua.",
+          "withoutKey": "O menino de rua pediu dinheiro na rua.",
+          "translation": "The street kid asked for money on the street."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["beggar"]
     },
     {
       "word": "Mbica",
