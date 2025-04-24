@@ -1,22 +1,37 @@
 import Link from "next/link";
 import { URL } from "@/constants/urls";
-import { DownloadAnimatedIcon } from "./download-animated-icon";
+import Image from "next/image";
 
 export function Download() {
   return (
-    <Link
-      className="text-decoration-none flex items-center justify-between gap-2 rounded-md border border-gray-300 p-4 transition duration-200 hover:border-gray-500"
-      href={URL.google_play}
-      target="_blank"
-    >
-      <div className="flex flex-col gap-1">
-        <p className="font-bold">Aplicativo no Google Play</p>
-      </div>
+    <div className="flex items-center justify-between gap-2 rounded-md border border-gray-300 p-4">
+      <p className="font-bold">Aplicativo</p>
 
-      <div className="relative flex items-center gap-2 rounded-md bg-gray-200 px-3 py-2 transition hover:bg-gray-300">
-        <p className="text-sm font-semibold">Baixar</p>
-        <DownloadAnimatedIcon />
+      <div className="flex flex-wrap justify-end gap-2">
+        <Link href={URL.google_play} target="_blank">
+          <Image
+            src="/google-play.png"
+            width={150}
+            height={28}
+            alt="Baixar dicionário angolano na google play"
+            sizes="100vw"
+            className="rounded"
+            title="Baixar dicionário angolano na google pla"
+          />
+        </Link>
+
+        {/* <Link href={URL.google_play} target="_blank">
+          <Image
+            src="/apple-store.png"
+            width={150}
+            height={28}
+            alt="Baixar dicionário angolano na app store"
+            sizes="100vw"
+            className="rounded"
+            title="Baixar dicionário angolano na app store"
+          />
+        </Link> */}
       </div>
-    </Link>
+    </div>
   );
 }
