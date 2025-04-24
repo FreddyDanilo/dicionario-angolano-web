@@ -7,6 +7,8 @@ import { BlogHighlightsPosts } from "@/app/components/blog-highlights-posts";
 import { BlogCategories } from "@/app/components/blog-categories";
 import { Suspense } from "react";
 import { QuizHighlights } from "@/app/components/quiz-highlights";
+import { MegaphoneIcon } from "lucide-react";
+import data from "@/public/app-version.json";
 
 export const metadata: Metadata = {
   title: "Dicionário de Português de Angola - Angolino",
@@ -130,6 +132,18 @@ export default function HomePage() {
                 Assim, enquanto a pronúncia for a mesma, o sistema ajudará você
                 a localizar a palavra desejada.
               </p>
+            </div>
+
+            <div className="grid gap-2">
+              <div className="flex items-center space-x-2">
+                <MegaphoneIcon size={16} className="text-gray-600" />
+
+                <span className="text-sm font-semibold text-gray-600">
+                  Última atualização {data.date && `aos ${data.date}`}
+                </span>
+              </div>
+
+              <p>{data.news.join(", ")}</p>
             </div>
           </div>
         </div>
