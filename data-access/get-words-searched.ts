@@ -68,38 +68,69 @@ const replaceVariants = (query: string): string[] => {
 const normalizeString = (value: string) => value.toLowerCase().trim();
 
 const allMeans: Mean[] = [];
+const allEnglishMeanings: Mean[] = [];
 
-data.words.map(({ means, word, examples, isSensitive, audio }) => {
-  means.map((mean) => {
+data.words.map((data) => {
+  data.means.map((mean) => {
     const meanArray = mean.split(",");
+
     meanArray.map((value) =>
       allMeans.push({
-        word,
+        word: data.word,
         mean: value.toLocaleLowerCase().trim(),
-        examples,
-        audio,
-        isSensitive,
+        examples: data.examples,
+        audio: data.audio,
+        isSensitive: data.isSensitive,
+      }),
+    );
+  });
+
+  data["english-meanings"].map((mean) => {
+    const englishMeaningsArray = mean.split(",");
+
+    englishMeaningsArray.map((value) =>
+      allEnglishMeanings.push({
+        word: data.word,
+        mean: value.toLocaleLowerCase().trim(),
+        examples: data.examples,
+        audio: data.audio,
+        isSensitive: data.isSensitive,
       }),
     );
   });
 });
 
 export function getWordsSearched({ query }: Props) {
-  if (!query) return { words: [], means: [] };
+  if (!query) return { words: [], means: [], english_meanings: [] };
 
   const normalizedQuery = normalizeString(query);
   const queryVariants = replaceVariants(normalizedQuery).map(normalizeString);
 
+  const filteredWords = data.words.filter(({ word }) =>
+    queryVariants.some((variant) => normalizeString(word).startsWith(variant)),
+  );
+
+  const filteredWordList = filteredWords.map(({ word }) =>
+    normalizeString(word),
+  );
+
+  const filteredMeans = allMeans.filter(({ mean }) =>
+    queryVariants.some(
+      (variant) =>
+        normalizeString(mean).startsWith(variant) &&
+        !filteredWordList.some(
+          (word) => normalizeString(mean) === normalizeString(word),
+        ),
+    ),
+  );
+
+  const filteredEnglishMeanings = allEnglishMeanings.filter(({ mean }) =>
+    queryVariants.some((variant) => normalizeString(mean).startsWith(variant)),
+  );
+
   return {
-    words: data.words.filter(({ word }) =>
-      queryVariants.some((variant) =>
-        normalizeString(word).startsWith(variant),
-      ),
-    ),
-    means: allMeans.filter(({ mean }) =>
-      queryVariants.some((variant) =>
-        normalizeString(mean).startsWith(variant),
-      ),
-    ),
+    words: filteredWords,
+    means: filteredMeans,
+    english_meanings: filteredEnglishMeanings,
   };
 }

@@ -6,6 +6,7 @@ import {
 } from "lucide-react";
 import { ROUTES } from "@/constants/urls";
 import { Mean } from "@/interfaces/word";
+import { capitalizeFirst } from "@/helpers/capitalize-first";
 
 interface Props {
   item: Mean;
@@ -25,9 +26,11 @@ export function WordWithMeanItem({ item }: Props) {
     >
       <div>
         <p className="flex items-center gap-2 font-bold capitalize">
-          {item.word}
+          {capitalizeFirst(item.word)}
         </p>
-        <p className="text-sm font-semibold text-gray-700">{item.mean}</p>
+        <p className="text-sm font-semibold text-gray-700">
+          {capitalizeFirst(item.mean)}
+        </p>
       </div>
 
       <div className="flex items-center gap-1">

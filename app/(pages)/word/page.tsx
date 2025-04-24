@@ -4,7 +4,7 @@ import { RandomWord } from "@/app/components/random-word";
 import { WordItem } from "@/app/components/word-item";
 import { WordWithMeanItem } from "@/app/components/word-with-mean-item";
 import { getWordsSearched } from "@/data-access/get-words-searched";
-import { SearchIcon } from "lucide-react";
+import { LanguagesIcon, SearchIcon } from "lucide-react";
 import { Metadata } from "next";
 import { WordDetails } from "./components/word-details";
 import { pluralize } from "@/helpers/pluralize";
@@ -65,7 +65,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function WordPage({ searchParams }: Props) {
   const { query } = await searchParams;
-  const { words, means } = getWordsSearched({ query });
+  const { words, means, english_meanings } = getWordsSearched({ query });
 
   return (
     <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
@@ -110,6 +110,23 @@ export default async function WordPage({ searchParams }: Props) {
                   className={`grid gap-4 ${means.length === 1 ? "" : "md:grid-cols-2"}`}
                 >
                   {means.map((item, index) => (
+                    <WordWithMeanItem key={item.word + index} item={item} />
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {english_meanings.length > 0 && (
+              <div className="grid gap-2">
+                <p className="flex items-center gap-2 font-bold">
+                  <LanguagesIcon size={22} />
+                  English search results
+                </p>
+
+                <div
+                  className={`grid gap-4 ${means.length === 1 ? "" : "md:grid-cols-2"}`}
+                >
+                  {english_meanings.map((item, index) => (
                     <WordWithMeanItem key={item.word + index} item={item} />
                   ))}
                 </div>
