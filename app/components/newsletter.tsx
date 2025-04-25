@@ -41,11 +41,6 @@ export function Newsletter() {
               className="w-full rounded-md border border-gray-300 p-2 focus:ring-2 focus:ring-indigo-400 focus:outline-none"
               placeholder="Seu endereço de e-mail"
             />
-            {errors.email && (
-              <span className="text-sm text-red-500">
-                {errors.email.message}
-              </span>
-            )}
 
             <button
               type="submit"
@@ -60,6 +55,10 @@ export function Newsletter() {
           <div className="text-center font-semibold text-green-700">
             Obrigado por se inscrever! 🎉
           </div>
+        )}
+
+        {errors.email && (
+          <span className="text-sm text-red-500">{errors.email.message}</span>
         )}
 
         {isError && (
