@@ -1,0 +1,33 @@
+import { PlaySound } from "@/app/components/play-sound";
+import { ROUTES } from "@/constants/urls";
+import Link from "next/link";
+import React from "react";
+
+interface Props {
+  word: string;
+  audio?: string;
+  syllables: string;
+}
+
+export function WordHeader({ word, audio, syllables }: Props) {
+  return (
+    <div>
+      <div className="flex items-center gap-2">
+        <h1 className="text-2xl font-bold capitalize">
+          <Link href={ROUTES.word + `/${word}`} className="hover:underline">
+            {word}
+          </Link>
+        </h1>
+
+        <PlaySound audio={audio} />
+      </div>
+
+      <p
+        className="pl-4 text-sm font-bold text-gray-700"
+        title="Separação silábica"
+      >
+        • {syllables}
+      </p>
+    </div>
+  );
+}

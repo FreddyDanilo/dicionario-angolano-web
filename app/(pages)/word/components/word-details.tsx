@@ -1,82 +1,39 @@
-import Link from "next/link";
-import { PlaySound } from "@/app/components/play-sound";
-import { ROUTES } from "@/constants/urls";
 import { Word } from "@/interfaces/word";
-import { LanguagesIcon, TriangleAlertIcon } from "lucide-react";
 import { Fragment } from "react";
 import { WordRhymes } from "./word-rhymes";
 import { WordExamples } from "./word-examples";
-import { pluralize } from "@/helpers/pluralize";
-import { WordMeans } from "./word-means";
 import { WordAuthors } from "./word-authors";
 import { WordSuggestionForm } from "./word-suggestion-form";
+import { WordPartOfSpeech } from "./word-part-of-speech";
+import { WordEnglishMeanings } from "./word-english-meanings";
+import { WordHeader } from "./word-header";
+import { WordSensitive } from "./word-sensitive";
 
 interface Props {
   word: Word;
 }
 
 export function WordDetails({ word }: Props) {
+  const authors = word.author.split(",");
+  const englishMeanings = word["english-meanings"];
+  const meanings = word.means;
+  const examples = word.examples;
+
   return (
     <Fragment>
-      <div>
-        <div className="flex items-center gap-2">
-          <h1 className="text-2xl font-bold capitalize">
-            <Link
-              href={ROUTES.word + `/${word?.word}`}
-              className="hover:underline"
-            >
-              {word?.word}
-            </Link>
-          </h1>
-          <PlaySound audio={word.audio} />
-        </div>
+      <WordHeader
+        word={word.word}
+        audio={word.audio}
+        syllables={word.syllables}
+      />
 
-        <p
-          className="pl-4 text-sm font-bold text-gray-700"
-          title="Separação silábica"
-        >
-          • {word.syllables}
-        </p>
-      </div>
+      <WordSensitive isSensitive={word.isSensitive} />
 
-      {word.isSensitive && (
-        <div className="grid gap-2">
-          <h2 className="flex items-center gap-2 text-lg font-bold text-gray-700">
-            <TriangleAlertIcon size={18} className="text-yellow-500" />
-            Alerta
-          </h2>
-          <p className="font-bold">
-            Esta palavra pode ser sensível, ofensiva ou pejorativa. Ela pode se
-            referir a partes do corpo ou funções biológicas. Recomendamos usá-la
-            com cuidado e respeito, dependendo do contexto e da audiência.
-          </p>
-        </div>
-      )}
+      <WordEnglishMeanings meanings={meanings} />
 
-      <div className="grid gap-2">
-        <h2 className="text-lg font-bold text-gray-700">
-          {pluralize({ value: "Significado", size: word.means.length })}
-        </h2>
+      <WordEnglishMeanings meanings={englishMeanings} />
 
-        <WordMeans means={word.means} />
-      </div>
-
-      {word["english-meanings"].length > 0 && (
-        <div className="grid gap-2">
-          <h2 className="flex items-center gap-2 text-lg font-bold text-gray-700">
-            <LanguagesIcon size={18} />
-            {pluralize({
-              value: "Meaning",
-              size: word["english-meanings"].length,
-            })}{" "}
-            in english
-          </h2>
-
-          <WordMeans means={word["english-meanings"]} />
-        </div>
-      )}
-
-      <WordExamples examples={word.examples} />
+      <WordExamples examples={examples} />
 
       {word.description && (
         <div className="grid gap-2">
@@ -85,18 +42,13 @@ export function WordDetails({ word }: Props) {
         </div>
       )}
 
-      {word["part-of-speech"] && (
-        <div className="grid gap-2">
-          <h2 className="text-lg font-bold text-gray-700">Classe gramatical</h2>
-          <p className="font-bold capitalize">{word["part-of-speech"]}</p>
-        </div>
-      )}
+      <WordPartOfSpeech pos={word["part-of-speech"]} />
 
       <WordRhymes word={word.word} />
 
       <WordSuggestionForm word={word.word} />
 
-      <WordAuthors authors={word.author.split(",")} />
+      <WordAuthors authors={authors} />
     </Fragment>
   );
 }
