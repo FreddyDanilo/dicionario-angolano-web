@@ -3,7 +3,7 @@
     {
       "word": "Trigo limpo",
       "syllables": "tri-go lim-po",
-      "audio": "",
+      "audio": "trigo-limpo.mp3",
       "means": ["Sexo sem preservativo"],
       "author": "Alessandro de Almeida",
       "isSensitive": true,
@@ -13,7 +13,7 @@
     {
       "word": "Trigueira",
       "syllables": "tri-guei-ra",
-      "audio": "",
+      "audio": "trigueira.mp3",
       "means": ["Sexo sem preservativo"],
       "author": "Alessandro de Almeida",
       "isSensitive": true,
@@ -23,7 +23,7 @@
     {
       "word": "Kilonga",
       "syllables": "ki-lon-ga",
-      "audio": "",
+      "audio": "kilonga.mp3",
       "means": ["Pénis grande"],
       "author": "Alessandro de Almeida",
       "isSensitive": true,
@@ -33,17 +33,17 @@
     {
       "word": "Piçudo",
       "syllables": "pi-çu-do",
-      "audio": "",
-      "means": ["Pénis grande"],
+      "audio": "piçudo.mp3",
+      "means": ["Alguém com pênis grande"],
       "author": "Alessandro de Almeida",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": ["Big cock", "Well-endowed"]
+      "english-meanings": ["Someone with a big cock", "Well-endowed"]
     },
     {
       "word": "Voadora",
       "syllables": "voa-do-ra",
-      "audio": "",
+      "audio": "voadora.mp3",
       "means": ["Prostituta, puta"],
       "author": "Freddy Danilo",
       "isSensitive": true,
@@ -53,7 +53,7 @@
     {
       "word": "Da via",
       "syllables": "da vi-a",
-      "audio": "",
+      "audio": "da-via.mp3",
       "means": ["Prostituta, puta", "Ladrão"],
       "author": "Freddy Danilo",
       "isSensitive": true,
@@ -63,17 +63,17 @@
     {
       "word": "Pila doce",
       "syllables": "pi-la do-ce",
-      "audio": "",
+      "audio": "pila-doce.mp3",
       "means": ["Calção curto"],
       "author": "Alessandro de Almeida",
       "isSensitive": true,
-      "part-of-speech": "Substantivo",
+      "part-of-speech": "Expressão idiomática",
       "english-meanings": ["Short shorts"]
     },
     {
       "word": "Naina",
       "syllables": "nai-na",
-      "audio": "",
+      "audio": "naina.mp3",
       "means": ["Homosexual, gay, panina"],
       "author": "Alessandro de Almeida",
       "isSensitive": true,
@@ -83,7 +83,7 @@
     {
       "word": "Tchabu",
       "syllables": "tcha-bu",
-      "audio": "",
+      "audio": "tchabu.mp3",
       "means": ["Prostituta, puta"],
       "author": "Realdino Francisco",
       "isSensitive": true,
@@ -93,7 +93,7 @@
     {
       "word": "Crecretché",
       "syllables": "cre-cre-tché",
-      "audio": "",
+      "audio": "crecrecthé.mp3",
       "means": ["Prostituta, puta"],
       "author": "Realdino Francisco",
       "isSensitive": true,
@@ -103,7 +103,7 @@
     {
       "word": "Pilota",
       "syllables": "pi-lo-ta",
-      "audio": "",
+      "audio": "pilota.mp3",
       "means": ["Pénis, orgão sexual masculino, piloló, pila, piça"],
       "author": "Freddy Danilo",
       "isSensitive": true,
@@ -113,7 +113,7 @@
     {
       "word": "Sucupira",
       "syllables": "su-cu-pi-ra",
-      "audio": "",
+      "audio": "sucupira.mp3",
       "means": ["Prostituta, puta, garota de programa, yabará"],
       "author": "Realdino Francisco",
       "isSensitive": true,
@@ -792,6 +792,2084 @@
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
       "english-meanings": ["To cut hair/fur", "To sing", "To freestyle"]
+    },
+    {
+      "word": "Scurimbwin",
+      "syllables": "scu-ri-mbwin",
+      "audio": "",
+      "means": ["Pessoa de tom de pele muito escura, kizaka preta, negro"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Very dark-skinned person", "Black person"]
+    },
+    {
+      "word": "Kizaka Preta",
+      "syllables": "ki-za-ka pre-ta",
+      "audio": "",
+      "means": ["Pessoa de tom de pele muito escura, scurimbwin, negro"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Very dark-skinned person", "Black person"]
+    },
+    {
+      "word": "Fodelhão",
+      "syllables": "fo-de-lhão",
+      "audio": "",
+      "means": ["Homem que fode muito/faz muito sexo, mulherengo"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Man who fucks a lot", "Womanizer", "Player"]
+    },
+    {
+      "word": "Vem às 14h",
+      "syllables": "vem às 14h",
+      "audio": "",
+      "means": ["Vamos fazer sexo, foder", "Bom clima para fazer sexo"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Let's have sex", "Good atmosphere for sex"]
+    },
+    {
+      "word": "Do game",
+      "syllables": "do ga-me",
+      "audio": "",
+      "means": ["Prostituta, puta, garota de programa, yabará"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Prostitute", "Whore", "Call girl"]
+    },
+    {
+      "word": "Game",
+      "syllables": "ga-me",
+      "audio": "",
+      "means": ["Prostituição", "Esquema de assalto"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Prostitution", "Robbery scheme"]
+    },
+    {
+      "word": "Franguité",
+      "syllables": "fran-gui-té",
+      "audio": "",
+      "means": ["Churrasco de frango"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Grilled chicken"]
+    },
+    {
+      "word": "Água do chefe",
+      "syllables": "á-gua do che-fe",
+      "audio": "",
+      "means": ["Bebida fermentada", "Água ardente"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Fermented drink", "Moonshine"]
+    },
+    {
+      "word": "Tumba",
+      "syllables": "tum-ba",
+      "audio": "",
+      "means": ["Coxa de frango"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Chicken thigh"]
+    },
+    {
+      "word": "Surumbado",
+      "syllables": "su-rum-ba-do",
+      "audio": "",
+      "means": ["Maluco(a)", "Delinquente", "Kwanhama"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Subastantivo",
+      "english-meanings": ["Crazy", "Delinquent", "Thug"]
+    },
+    {
+      "word": "Dibo",
+      "syllables": "di-bo",
+      "audio": "",
+      "means": ["Delinquente", "Kwanhama", "Kamabal", "Ciente"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Delinquent", "Thug", "Gangster"]
+    },
+    {
+      "word": "Kamabal",
+      "syllables": "ka-ma-bal",
+      "audio": "",
+      "means": ["Delinquente", "Kwanhama", "Dibo", "Ciente"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Delinquent", "Thug", "Gangster"]
+    },
+    {
+      "word": "Rula",
+      "syllables": "ru-la",
+      "audio": "",
+      "means": ["Relógio"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Watch"]
+    },
+    {
+      "word": "Nu Xtragó Nada",
+      "syllables": "nu xtra-gó na-da",
+      "audio": "",
+      "means": ["Está bem, ok, está fixe,  sem problemas"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["It's okay, no problem"]
+    },
+    {
+      "word": "Magoga",
+      "syllables": "ma-go-ga",
+      "audio": "",
+      "means": ["Pão com frango, chandula"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Bread with chicken"]
+    },
+    {
+      "word": "Vovoite",
+      "syllables": "vo-voi-te",
+      "audio": "",
+      "means": ["Avó, avô"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Grandmother, grandfather"]
+    },
+    {
+      "word": "Chuinga",
+      "syllables": "chu-in-ga",
+      "audio": "",
+      "means": ["Chiclete, pastilha elástica"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Chewing gum"]
+    },
+    {
+      "word": "Muzúbia",
+      "syllables": "mu-zú-bia",
+      "audio": "",
+      "means": ["Mulher"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Woman"]
+    },
+    {
+      "word": "Micha",
+      "syllables": "mi-cha",
+      "audio": "",
+      "means": ["Comissão"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Commission"]
+    },
+    {
+      "word": "Piso",
+      "syllables": "pi-so",
+      "audio": "",
+      "means": ["Andar de um prédio", "Sapato, ténis"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Floor (building)", "Shoes, sneakers"]
+    },
+    {
+      "word": "Pão",
+      "syllables": "pão",
+      "audio": "",
+      "means": ["Sapato feio"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Ugly shoes"]
+    },
+    {
+      "word": "Bolo",
+      "syllables": "bo-lo",
+      "audio": "",
+      "means": ["Sapato feio", "Pessoa muito calma"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Ugly shoes", "Very calm person"]
+    },
+    {
+      "word": "Bina",
+      "syllables": "bi-na",
+      "audio": "",
+      "means": ["Bicicleta"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Bicycle"]
+    },
+    {
+      "word": "Kubico",
+      "syllables": "ku-bi-co",
+      "audio": "",
+      "means": ["Casa, apartamento, tchubi"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["House, apartment, residence"]
+    },
+    {
+      "word": "Blaiya",
+      "syllables": "blai-ya",
+      "audio": "",
+      "means": ["Mboa, betinha, miúda"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Girl, young lady"]
+    },
+    {
+      "word": "Beta",
+      "syllables": "be-ta",
+      "audio": "",
+      "means": ["Filhinho(a) de papai e mamãe", "Menino(a) reservado(a)"],
+      "author": "Alessandro de Almeida",
+      "description": "De origem da palavra Betinha(o).",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Daddy's boy/girl", "Reserved boy/girl"]
+    },
+    {
+      "word": "Betinha",
+      "syllables": "be-ti-nha",
+      "audio": "",
+      "means": ["Filhinha(o) de papai e mamãe", "Menina(o) reservada(o)"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Daddy's boy/girl", "Reserved boy/girl"]
+    },
+    {
+      "word": "Tchubi",
+      "syllables": "tchu-bi",
+      "audio": "",
+      "means": ["Casa, apartamento, kubico, residência"],
+      "author": "Freddy Danilo, LK",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["House, apartment, residence"]
+    },
+    {
+      "word": "Panax",
+      "syllables": "pa-nax",
+      "audio": "",
+      "means": ["Bardeia", "Lento", "Bobo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["aimless"]
+    },
+    {
+      "word": "Bardeia",
+      "syllables": "bar-de-ia",
+      "audio": "",
+      "means": ["Panax", "Andar à toa"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["aimless"]
+    },
+    {
+      "word": "Pacotinho",
+      "syllables": "pa-co-ti-nho",
+      "audio": "",
+      "means": ["Bebida quente dos pacotes"],
+      "author": "Freddy Danilo",
+      "description": "Em geral é whisky",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Hot drink (usually whiskey)"]
+    },
+    {
+      "word": "Kinaile",
+      "syllables": "ki-nai-le",
+      "audio": "",
+      "means": ["Cueca, calcinha, boxer"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Underwear, panties, boxers"]
+    },
+    {
+      "word": "Wy",
+      "syllables": "wy",
+      "audio": "",
+      "means": ["Amigo, brada, bro"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Wey",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Friend"]
+    },
+    {
+      "word": "Wey",
+      "syllables": "wey",
+      "audio": "",
+      "means": ["Amigo, brada, bro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Friend"]
+    },
+    {
+      "word": "Bungle Bang",
+      "syllables": "bun-gle bang",
+      "audio": "",
+      "means": ["Mentira"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Lie"]
+    },
+    {
+      "word": "Colabacardi",
+      "syllables": "co-la-ba-car-di",
+      "audio": "",
+      "means": ["Alguém que segue muito outra pessoa por interesse"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Someone who follows others out of interest"]
+    },
+    {
+      "word": "Seguilhão",
+      "syllables": "se-gui-lhão",
+      "audio": "",
+      "means": ["Puto, kandengue", "Alguém mais novo"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Youngster", "Someone younger"]
+    },
+    {
+      "word": "Puto",
+      "syllables": "pu-to",
+      "audio": "",
+      "means": ["Seguilhão, kandengue", "Alguém mais novo"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Youngster", "Someone younger"]
+    },
+    {
+      "word": "Calção do Pelé",
+      "syllables": "cal-ção do pe-lé",
+      "audio": "",
+      "means": ["Calção desportivo"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Sports shorts"]
+    },
+    {
+      "word": "Pin puk",
+      "syllables": "pin puk",
+      "audio": "",
+      "means": ["Polícia", "Dois amigos que andam sempre juntos"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": [
+        "Police, cops",
+        "Two friends who are always together"
+      ]
+    },
+    {
+      "word": "Kikonda",
+      "syllables": "ki-kon-da",
+      "audio": "",
+      "means": ["Curva, bolacha, rotunda"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Curve, roundabout"]
+    },
+    {
+      "word": "Bolacha",
+      "syllables": "bo-la-cha",
+      "audio": "",
+      "means": ["Chapada", "Curva, kikonda, rotunda", "Biscoito"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Slap", "Curve, roundabout", "Cookies"]
+    },
+    {
+      "word": "Placa",
+      "syllables": "pla-ca",
+      "audio": "",
+      "means": ["Local para pausar, quebrada", "Prótese de implante dentário"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Place to hang out", "Dental implant"]
+    },
+    {
+      "word": "Maica",
+      "syllables": "mai-ca",
+      "audio": "",
+      "means": ["Local onde vendem/fumam liamba"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Place where marijuana is sold/smoked"]
+    },
+    {
+      "word": "Azimbora",
+      "syllables": "a-zim-bo-ra",
+      "audio": "",
+      "means": ["Vamos embora"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Let's go"]
+    },
+    {
+      "word": "Kamone",
+      "syllables": "ka-mo-ne",
+      "audio": "",
+      "means": ["Irmão", "Amigo"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Brother", "Friend"]
+    },
+    {
+      "word": "Conscici",
+      "syllables": "cons-ci-ci",
+      "audio": "",
+      "means": ["Estar ciente de algo."],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["To be aware of something"]
+    },
+    {
+      "word": "Turanha",
+      "syllables": "tu-ra-nha",
+      "audio": "",
+      "means": ["Ter olhos", "Querer mais", "Agarrado"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "adjetivo",
+      "english-meanings": ["To want more", "miserly"]
+    },
+    {
+      "word": "Estalo",
+      "syllables": "es-ta-lo",
+      "audio": "",
+      "means": ["Comportamento", "Forma de agir em determinado momento"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Behavior", "Way of acting in a given moment"]
+    },
+    {
+      "word": "Numaia",
+      "syllables": "nu-ma-i-a",
+      "audio": "",
+      "means": ["Não vacila", "Faz mesmo"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Doesn't hesitate", "Actually does it"]
+    },
+    {
+      "word": "Yha",
+      "syllables": "yha",
+      "audio": "",
+      "means": ["Sim"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Advérbio",
+      "english-meanings": ["Yes"]
+    },
+    {
+      "word": "Curú",
+      "syllables": "cu-rú",
+      "audio": "",
+      "means": ["Outras coisas, etc"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Other things, etc"]
+    },
+    {
+      "word": "Nguesso",
+      "syllables": "ngues-so",
+      "audio": "",
+      "means": ["50 kwanzas"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["50 kwanzas (Angolan currency)"]
+    },
+    {
+      "word": "Cawisso",
+      "syllables": "ca-wis-so",
+      "audio": "",
+      "means": ["Burro, buluzento, dibengo"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Donkey, idiot"]
+    },
+    {
+      "word": "Debandado",
+      "syllables": "de-ban-da-do",
+      "audio": "",
+      "means": ["Admirado"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Amazed"]
+    },
+    {
+      "word": "Malaike",
+      "syllables": "ma-lai-ke",
+      "audio": "",
+      "means": ["Alguém que te deixa mal", "Ficar sem entender"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": [
+        "Someone who makes you feel bad",
+        "To not understand"
+      ]
+    },
+    {
+      "word": "Cazola",
+      "syllables": "ca-zo-la",
+      "audio": "",
+      "means": ["Sorte, fezada"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Luck"]
+    },
+    {
+      "word": "Pilhante",
+      "syllables": "pi-lhan-te",
+      "audio": "",
+      "means": ["Pessoa que tem coragem"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Brave person"]
+    },
+    {
+      "word": "Ansudo",
+      "syllables": "an-su-do",
+      "audio": "",
+      "means": ["Atrevido", "Precipitado"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Cheeky"]
+    },
+    {
+      "word": "Ngunga",
+      "syllables": "ngu-nga",
+      "audio": "",
+      "means": ["Igreja, nguelé"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Church"]
+    },
+    {
+      "word": "Vunga",
+      "syllables": "vun-ga",
+      "audio": "",
+      "means": ["Mãe", "Pai"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Mother", "Father"]
+    },
+    {
+      "word": "Yunguidi",
+      "syllables": "yun-ghi-di",
+      "audio": "",
+      "means": ["Sim"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Advérbio",
+      "english-meanings": ["Yes"]
+    },
+    {
+      "word": "Litana",
+      "syllables": "li-ta-na",
+      "audio": "",
+      "means": ["Catana", "Faca grande"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Machete", "Big knife", "sword"]
+    },
+    {
+      "word": "Ngwami",
+      "syllables": "ngwa-mi",
+      "audio": "",
+      "means": ["Pistola, arma, revolver"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["gun"]
+    },
+    {
+      "word": "Pis Pis",
+      "syllables": "pis pis",
+      "audio": "",
+      "means": ["Piscina"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Swimming pool"]
+    },
+    {
+      "word": "Monglas",
+      "syllables": "mon-glas",
+      "audio": "",
+      "means": ["Mongoloide"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Mongoloid"]
+    },
+    {
+      "word": "Bubuta",
+      "syllables": "bu-bu-ta",
+      "audio": "",
+      "means": ["Inflamação", "Caroço no corpo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Inflammation", "Lump on the body"]
+    },
+    {
+      "word": "Gasosa",
+      "syllables": "ga-so-sa",
+      "audio": "",
+      "means": ["Suborno", "Refrigerante"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Bribe", "Soda", "Drinks"]
+    },
+    {
+      "word": "Kiksi",
+      "syllables": "ki-ksi",
+      "audio": "",
+      "means": ["Dar arranque na moto", "Dar o tranco na moto"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": [
+        "Kickstart the motorcycle",
+        "Give a jolt to the motorcycle"
+      ]
+    },
+    {
+      "word": "Criminal",
+      "syllables": "cri-mi-nal",
+      "audio": "",
+      "means": ["Grupo de amigos, tropas"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Group of friends, crew"]
+    },
+    {
+      "word": "Quentinho",
+      "syllables": "quen-ti-nho",
+      "audio": "",
+      "means": ["Recém-chegado, novo, último grito"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Recently arrived", "the latest trend", "new"]
+    },
+    {
+      "word": "Último grito",
+      "syllables": "úl-ti-mo gri-to",
+      "audio": "",
+      "means": ["Recém-chegado, novo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Recently arrived", "new"]
+    },
+    {
+      "word": "Lombongo",
+      "syllables": "lom-bon-go",
+      "audio": "",
+      "means": ["Dinheiro", "Guito"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Money", "Cash"]
+    },
+    {
+      "word": "Guito",
+      "syllables": "gui-to",
+      "audio": "",
+      "means": ["Dinheiro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Money", "Cash"]
+    },
+    {
+      "word": "Jabá",
+      "syllables": "ja-bá",
+      "audio": "",
+      "means": ["Dinheiro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Money", "Cash"]
+    },
+    {
+      "word": "Bedame",
+      "syllables": "be-da-me",
+      "audio": "",
+      "means": ["Faca"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Knife"]
+    },
+    {
+      "word": "Tanuma",
+      "syllables": "ta-nu-ma",
+      "audio": "",
+      "means": ["Está bem, ok, está fixe, sem problemas"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["It's fine, ok, no problem"]
+    },
+    {
+      "word": "Do babulo",
+      "syllables": "do ba-bu-lo",
+      "audio": "",
+      "means": ["Amigo próximo"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Close friend"]
+    },
+    {
+      "word": "Babulo",
+      "syllables": "ba-bu-lo",
+      "audio": "",
+      "means": ["Luta, conflito"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Fight, conflict"]
+    },
+    {
+      "word": "Kumbú",
+      "syllables": "kum-bú",
+      "audio": "",
+      "means": ["Dinheiro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Money"]
+    },
+    {
+      "word": "Burlador",
+      "syllables": "bur-la-dor",
+      "audio": "",
+      "means": ["Mentiroso, aldrabão", "Quem dá golpe em pessoas"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Liar, fraudster", "Someone who scams people"]
+    },
+    {
+      "word": "Cena",
+      "syllables": "ce-na",
+      "audio": "",
+      "means": ["Coisa, mambo, skidilson, kit, kibi", "Seis"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Thing, stuff", "Six"]
+    },
+    {
+      "word": "Xcouma",
+      "syllables": "xcou-ma",
+      "audio": "",
+      "means": ["Coisa, mambo, skidilson, kit, kibi, cena"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Thing, stuff"]
+    },
+    {
+      "word": "Mambo",
+      "syllables": "mam-bo",
+      "audio": "",
+      "means": ["Cena, coisa, kit, skidilson, kibi"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["thing, stuff"]
+    },
+    {
+      "word": "Kibi",
+      "syllables": "ki-bi",
+      "audio": "",
+      "means": ["Cena, coisa, mambo, kit, skidilson, kizé"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["thing, stuff"]
+    },
+    {
+      "word": "Fliki",
+      "syllables": "fli-ki",
+      "audio": "",
+      "means": ["Salto mortal"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Backflip"]
+    },
+    {
+      "word": "Gatuno",
+      "syllables": "ga-tu-no",
+      "audio": "",
+      "means": ["Ladrão"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Thief"]
+    },
+    {
+      "word": "Batuqueiro",
+      "syllables": "ba-tu-quei-ro",
+      "audio": "",
+      "means": ["Ladrão de carros"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Car thief"]
+    },
+    {
+      "word": "Patada",
+      "syllables": "pa-ta-da",
+      "audio": "",
+      "means": ["Pista", "Conselho", "Dicas"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Tip", "Trick", "Advice", "Suggestion"]
+    },
+    {
+      "word": "Peladeiro",
+      "syllables": "pe-la-dei-ro",
+      "audio": "",
+      "means": ["Quem joga muito futebol"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Footballer, someone who plays football a lot"]
+    },
+    {
+      "word": "Guleiro",
+      "syllables": "gu-lei-ro",
+      "audio": "",
+      "means": ["Viciado"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Addicted"]
+    },
+    {
+      "word": "Canoa",
+      "syllables": "ca-no-a",
+      "audio": "",
+      "means": ["Pão, ténis feio, ténis grande"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Ugly shoes", "Big shoes"]
+    },
+    {
+      "word": "Rala",
+      "syllables": "ra-la",
+      "audio": "",
+      "means": ["Cumprimento"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Greeting"]
+    },
+    {
+      "word": "Peke",
+      "syllables": "pe-ke",
+      "audio": "",
+      "means": ["Chapéu, loya"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Hat, loya"]
+    },
+    {
+      "word": "Toca",
+      "syllables": "to-ca",
+      "audio": "",
+      "means": ["Gorro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Hat"]
+    },
+    {
+      "word": "Loya",
+      "syllables": "lo-ya",
+      "audio": "",
+      "means": ["Chapéu, peke"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Hat, loya"]
+    },
+    {
+      "word": "Bufo",
+      "syllables": "bu-fo",
+      "audio": "",
+      "means": ["Peido, gases", "Fofoqueiro, xibu"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Fart, gas", "Gossiper"]
+    },
+    {
+      "word": "Angolino",
+      "syllables": "an-go-li-no",
+      "audio": "",
+      "means": ["Natural de angola, angolano, mangurra"],
+      "author": "Freddy Danilo",
+      "description": "Termo muito usado como zoeira para chamar um angolano",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["From Angola, Angolan"]
+    },
+    {
+      "word": "Mangurra",
+      "syllables": "man-gur-ra",
+      "audio": "",
+      "means": ["Natural de angola, angolano, angolino"],
+      "author": "Rubem Manuel",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["From Angola, Angolan"]
+    },
+    {
+      "word": "Nguelé",
+      "syllables": "ngue-lé",
+      "audio": "",
+      "means": ["Igreja"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Church"]
+    },
+    {
+      "word": "Nguelu",
+      "syllables": "ngue-lu",
+      "audio": "",
+      "means": ["Igreja"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Church"]
+    },
+    {
+      "word": "Xibú",
+      "syllables": "xi-bú",
+      "audio": "",
+      "means": ["Autocarro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Bus"]
+    },
+    {
+      "word": "Babete",
+      "syllables": "ba-be-te",
+      "audio": "",
+      "means": ["Mentira, bungle bang"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Lie"]
+    },
+    {
+      "word": "Movimento",
+      "syllables": "mo-vi-men-to",
+      "audio": "",
+      "means": ["Coisa por fazer", "Esquema de assalto", "Prostituição"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Something to do", "Robbery scheme", "Prostitution"]
+    },
+    {
+      "word": "Pica",
+      "syllables": "pi-ca",
+      "audio": "",
+      "means": ["Liamba, djamba, boy, marijuana, maconha, kuxi", "Injeção"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["marijuana, weed", "Injection"]
+    },
+    {
+      "word": "Fisga",
+      "syllables": "fis-ga",
+      "audio": "",
+      "means": ["Estilingue"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Wooden lingshot"]
+    },
+    {
+      "word": "Piri",
+      "syllables": "pi-ri",
+      "audio": "",
+      "means": ["Polícia"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Police"]
+    },
+    {
+      "word": "Mano",
+      "syllables": "ma-no",
+      "audio": "",
+      "means": ["Amigo", "Irmão"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Friend", "Brother"]
+    },
+    {
+      "word": "Caipirinha",
+      "syllables": "cai-pi-ri-nha",
+      "audio": "",
+      "means": ["Suco de fruta com álcool"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Fruit juice with alcohol"]
+    },
+    {
+      "word": "Xé",
+      "syllables": "xé",
+      "audio": "",
+      "means": ["Interjeição de surpresa ou espanto"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Interjeição",
+      "english-meanings": ["Interjection of surprise or astonishment"]
+    },
+    {
+      "word": "Breda",
+      "syllables": "bre-da",
+      "audio": "",
+      "means": ["Pão"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Bread",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Bread"]
+    },
+    {
+      "word": "Papucho",
+      "syllables": "pa-pu-cho",
+      "audio": "",
+      "means": ["Comida, kino"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Food"]
+    },
+    {
+      "word": "Makulo",
+      "syllables": "ma-ku-lo",
+      "audio": "",
+      "means": ["Oxiuros", "Infeção anal"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Pinworms", "Anal infection"]
+    },
+    {
+      "word": "Kwanhama",
+      "syllables": "kwa-nha-ma",
+      "audio": "",
+      "means": ["Matador", "Ciente", "Sem medo", "Delinquente"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Killer", "Fearless", "Delinquent", "Gangstar"]
+    },
+    {
+      "word": "Farinhento",
+      "syllables": "fa-ri-nhen-to",
+      "audio": "",
+      "means": ["Pobre, sem dinheiro"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Poor, someone without money"]
+    },
+    {
+      "word": "Sambapito",
+      "syllables": "sam-ba-pi-to",
+      "audio": "",
+      "means": ["Chupa chupa, pirulito"],
+      "author": "Alessandro de Almeida",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["lollipop"]
+    },
+    {
+      "word": "Chandula",
+      "syllables": "chan-du-la",
+      "audio": "",
+      "means": ["Pão com frango, magoga"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Bread with chicken"]
+    },
+    {
+      "word": "Cucu",
+      "syllables": "cu-cu",
+      "audio": "",
+      "means": ["Cunhado, cunhada, cucsi, irmão de luxo, irmã de luxo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Brother-in-law, sister-in-law"]
+    },
+    {
+      "word": "Cucsi",
+      "syllables": "cu-csi",
+      "audio": "",
+      "means": ["Cunhado, cunhada, cucu, irmão de luxo, irmã de luxo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Brother-in-law, sister-in-law"]
+    },
+    {
+      "word": "irmã de luxo",
+      "syllables": "ir-mã de lu-xo",
+      "audio": "",
+      "means": ["Cunhada, cucu, cucsi"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Sister-in-law"]
+    },
+    {
+      "word": "Mulumbeiro",
+      "syllables": "mu-lum-bei-ro",
+      "audio": "",
+      "means": ["Corcunda, mukuna"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Hunchback"]
+    },
+    {
+      "word": "Mukuna",
+      "syllables": "mu-ku-na",
+      "audio": "",
+      "means": ["Corcunda, mulumbeiro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Hunchback"]
+    },
+    {
+      "word": "Pausado",
+      "syllables": "pau-sa-do",
+      "audio": "",
+      "means": ["Muito bom, bem, muito boa, mbeta, levar ovo, numa, purial"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Very good, good"]
+    },
+    {
+      "word": "Xepa",
+      "syllables": "xe-pa",
+      "audio": "",
+      "means": ["Fofoqueira", "Irritante, biba"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Gossip", "Annoying"]
+    },
+    {
+      "word": "Funge",
+      "syllables": "fun-ge",
+      "audio": "",
+      "means": ["Comida feita com farinha/fuba de milho/madioca"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Food made with corn/cassava flour"]
+    },
+    {
+      "word": "Xocotona",
+      "syllables": "xo-co-to-na",
+      "audio": "",
+      "means": [
+        "Mulher que se sente superior",
+        "Nome pejorativo para mulheres"
+      ],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": [
+        "Woman who feels superior",
+        "Pejorative name for women"
+      ]
+    },
+    {
+      "word": "Xocoteiro",
+      "syllables": "xo-co-tei-ro",
+      "audio": "",
+      "means": ["Homem que se sente superior", "Mentiroso, aldrabão, intrujão"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Man who feels superior", "Liar, trickster"]
+    },
+    {
+      "word": "Achas achas",
+      "syllables": "a-chas a-chas",
+      "audio": "",
+      "means": ["Tens certeza?"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Are you sure?"]
+    },
+    {
+      "word": "Milindroso",
+      "syllables": "mi-lin-dro-so",
+      "audio": "",
+      "means": ["Perigoso"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Dangerous"]
+    },
+    {
+      "word": "Bade",
+      "syllables": "ba-de",
+      "audio": "",
+      "means": ["Kamabal, ciente, gangsta, sem medo, tropa", "militar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["gangsta, fearless", "military"]
+    },
+    {
+      "word": "De botão",
+      "syllables": "de bo-tão",
+      "audio": "",
+      "means": ["Telefone sem tela digital/touchscreen"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Phone without a touchscreen"]
+    },
+    {
+      "word": "Metucha",
+      "syllables": "me-tu-cha",
+      "audio": "",
+      "means": ["Metade"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Half"]
+    },
+    {
+      "word": "Bumbado",
+      "syllables": "bum-ba-do",
+      "audio": "",
+      "means": ["Quem/que recebeu feitiço"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Who/that received a spell"]
+    },
+    {
+      "word": "Maike",
+      "syllables": "mai-ke",
+      "audio": "",
+      "means": ["Microfone"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra em inglês Microphone(mic).",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Microphone"]
+    },
+    {
+      "word": "Caché",
+      "syllables": "ca-ché",
+      "audio": "",
+      "means": [
+        "Dinheiro recebido após uma atuação",
+        "Preço da atuação de um artista",
+        "Dinheiro, jabá, lombongo, kizé"
+      ],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": [
+        "Money received after a performance",
+        "Price of an artist's performance",
+        "Money, cash"
+      ]
+    },
+    {
+      "word": "Galo",
+      "syllables": "ga-lo",
+      "audio": "",
+      "means": ["Inflamação"],
+      "author": "Freddy Danilo",
+      "description": "Geralmente usada para se referir à inflamações na cabeça.",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Inflammation"]
+    },
+    {
+      "word": "Frunco",
+      "syllables": "frun-co",
+      "audio": "",
+      "means": ["Furúnculo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Boil on the skin"]
+    },
+    {
+      "word": "Lonango",
+      "syllables": "lo-nan-go",
+      "audio": "",
+      "means": ["Resto de cocô que fica na cueca/boxer/bikini"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Remnants of poop that stay in underwear/boxers"]
+    },
+    {
+      "word": "Bikini",
+      "syllables": "bi-ki-ni",
+      "audio": "",
+      "means": ["Cueca, boxer, roupa interior"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Underwear, boxers"]
+    },
+    {
+      "word": "Carrololo",
+      "syllables": "car-ro-lo-lo",
+      "audio": "",
+      "means": ["Parte queimada da comida que fica na panela"],
+      "description": "Muitas das vezes chamada de Corrololo",
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Burnt part of the food that sticks to the pan"]
+    },
+    {
+      "word": "Corrololo",
+      "syllables": "cor-ro-lo-lo",
+      "audio": "",
+      "means": ["Parte queimada da comida que fica na panela"],
+      "description": "Muitas das vezes chamada de Carrololo",
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Burnt part of the food that sticks to the pan"]
+    },
+    {
+      "word": "Guita",
+      "syllables": "gui-ta",
+      "audio": "",
+      "means": ["Dinheiro, jabá, lombongo, kizé, guito"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Money, cash"]
+    },
+    {
+      "word": "Paksi",
+      "syllables": "pa-ksi",
+      "audio": "",
+      "means": ["Passageiro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Passenger"]
+    },
+    {
+      "word": "Desenho",
+      "syllables": "de-se-nho",
+      "audio": "",
+      "means": ["Laminagem", "Alinhamento do cabelo após o cortar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Hair alignment after cutting"]
+    },
+    {
+      "word": "Tango",
+      "syllables": "tan-go",
+      "audio": "",
+      "means": ["Disparo, tiro, balazo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Shot, gunshot"]
+    },
+    {
+      "word": "Balazo",
+      "syllables": "ba-la-zo",
+      "audio": "",
+      "means": ["Disparo, tiro, tango", "Ignorar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Shot, gunshot", "To ignore"]
+    },
+    {
+      "word": "Tanga",
+      "syllables": "tan-ga",
+      "audio": "",
+      "means": ["Cueca, boxer, roupa interior, bikini"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Underwear, boxers"]
+    },
+    {
+      "word": "Brincar de papá e mamá",
+      "syllables": "brin-car de pa-pá e ma-má",
+      "audio": "",
+      "means": ["Fazer sexo, foder"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["To have sex, to fuck"]
+    },
+    {
+      "word": "Latona",
+      "syllables": "la-to-na",
+      "audio": "",
+      "means": ["Mulher de pele clara, mulata"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Light-skinned woman"]
+    },
+    {
+      "word": "Laton",
+      "syllables": "la-ton",
+      "audio": "",
+      "means": ["Homem de pele clara"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Light-skinned man"]
+    },
+    {
+      "word": "Mulata",
+      "syllables": "mu-la-ta",
+      "audio": "",
+      "means": ["Mulher de pele clara, lapapa"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Light-skinned woman"]
+    },
+    {
+      "word": "Mulato",
+      "syllables": "mu-la-to",
+      "audio": "",
+      "means": ["Homem de pele clara"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Light-skinned man"]
+    },
+    {
+      "word": "Mwá",
+      "syllables": "mwá",
+      "audio": "",
+      "means": ["Beijo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Kiss"]
+    },
+    {
+      "word": "Diboba",
+      "syllables": "di-bo-ba",
+      "audio": "",
+      "means": ["Homem mascarado"],
+      "author": "Alessandro de Almeida",
+      "description": "De origem do nome do cantor angolano Didoba, que sempre aparece mascarado em seus eventos",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Masked man"]
+    },
+    {
+      "word": "Ingomblock",
+      "syllables": "in-gom-block",
+      "audio": "",
+      "means": ["Distrito das Ingombotas"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Subastantivo",
+      "english-meanings": ["Ingombotas District (nicknamed Ingomblock)"]
+    },
+    {
+      "word": "Zengá",
+      "syllables": "zen-gá",
+      "audio": "",
+      "means": ["Bairro Cazenga"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Subastantivo",
+      "english-meanings": ["Cazenga neighborhood (nicknamed Zengá)"]
+    },
+    {
+      "word": "Galheta",
+      "syllables": "ga-lhe-ta",
+      "audio": "",
+      "means": ["Chapada, mbaia"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Slap"]
+    },
+    {
+      "word": "Furuto",
+      "syllables": "furuto",
+      "audio": "",
+      "means": ["Buraco, orifício"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Hole, orifice"]
+    },
+    {
+      "word": "Népias",
+      "syllables": "né-pi-as",
+      "audio": "",
+      "means": ["Nenhuma"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Advérbio",
+      "english-meanings": ["None"]
+    },
+    {
+      "word": "Rabão",
+      "syllables": "ra-bão",
+      "audio": "",
+      "means": ["Burro, buluzento"],
+      "author": "Albano Tomé",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Donkey, idiot"]
+    },
+    {
+      "word": "Tirar Rabão",
+      "syllables": "ti-rar ra-bão",
+      "audio": "",
+      "means": ["Roubar, assaltar, tramancar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["To rob, to steal"]
+    },
+    {
+      "word": "Guedelha",
+      "syllables": "gue-de-lha",
+      "audio": "",
+      "means": ["Cabelo"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Hair"]
+    },
+    {
+      "word": "Pentelho",
+      "syllables": "pen-te-lho",
+      "audio": "",
+      "means": ["Pelos íntimos"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Subastantivo",
+      "english-meanings": ["Pubic hair"]
+    },
+    {
+      "word": "Zaranza",
+      "syllables": "za-ran-za",
+      "audio": "",
+      "means": ["Maluco(a)", "Louco(a)", "Prostituta, puta"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Crazy", "Prostitute"]
+    },
+    {
+      "word": "Drone",
+      "syllables": "dro-ne",
+      "audio": "",
+      "means": ["Maluco(a)", "Louco(a)", "Bêbado"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo e adjetivo",
+      "english-meanings": ["Crazy", "Drunk"]
+    },
+    {
+      "word": "Kima",
+      "syllables": "ki-ma",
+      "audio": "",
+      "means": ["Pasta, mochila"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Backpack, bag"]
+    },
+    {
+      "word": "Yuki",
+      "syllables": "yu-ki",
+      "audio": "",
+      "means": ["Calça"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Pants"]
+    },
+    {
+      "word": "skinny",
+      "syllables": "skin-ny",
+      "audio": "",
+      "means": ["Calça apertada"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Skinny jeans"]
+    },
+    {
+      "word": "Apelido",
+      "syllables": "a-pe-li-do",
+      "audio": "",
+      "means": ["Alcunha, vulgo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Nickname"]
+    },
+    {
+      "word": "Pepsodente",
+      "syllables": "pe-pso-den-te",
+      "audio": "",
+      "means": ["Pasta de dente"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Toothpaste"]
+    },
+    {
+      "word": "Tambi",
+      "syllables": "tam-bi",
+      "audio": "",
+      "means": ["Óbito, funeral"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Funeral"]
+    },
+    {
+      "word": "Pambaleiro",
+      "syllables": "pam-ba-lei-ro",
+      "audio": "",
+      "means": ["Pessoa que vende algo", "Micro-empreendedor"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Street vendor", "Small entrepreneur"]
+    },
+    {
+      "word": "Tija",
+      "syllables": "ti-ja",
+      "audio": "",
+      "means": ["Botija, botijão de gás, coração de casa"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Gas cylinder"]
+    },
+    {
+      "word": "Coração de casa",
+      "syllables": "co-ra-ção de ca-sa",
+      "audio": "",
+      "means": ["Botija, botijão de gás, coração de casa"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Gas cylinder"]
+    },
+    {
+      "word": "Sapupu",
+      "syllables": "sa-pu-pu",
+      "audio": "",
+      "means": ["Caroço do milho"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Corn cob"]
+    },
+    {
+      "word": "Da fonte",
+      "syllables": "da fon-te",
+      "audio": "",
+      "means": ["Falso, não original, réplica"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Fake, counterfeit"]
+    },
+    {
+      "word": "Fatigado",
+      "syllables": "fa-ti-ga-do",
+      "audio": "",
+      "means": ["Talhado, fodido, alguém que lhe bateram", "Cansado"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Beaten up", "Tired"]
+    },
+    {
+      "word": "Bizante",
+      "syllables": "bi-zan-te",
+      "audio": "",
+      "means": ["Gatuno, ladrão, assaltante"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Thief, robber"]
+    },
+    {
+      "word": "Palé",
+      "syllables": "pa-lé",
+      "audio": "",
+      "means": ["Quarto, tucha, pakistão"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Room"]
+    },
+    {
+      "word": "Baba",
+      "syllables": "ba-ba",
+      "audio": "",
+      "means": ["Polícia", "Saliva"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Police", "Saliva"]
+    },
+    {
+      "word": "Biva",
+      "syllables": "bi-va",
+      "audio": "",
+      "means": ["Casa, apartamento, kubico, tchubi"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["House, apartment"]
+    },
+    {
+      "word": "Cassule",
+      "syllables": "cas-su-le",
+      "audio": "",
+      "means": ["Último filho(a)", "Puto, criança"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Youngest child", "Kid"]
+    },
+    {
+      "word": "Kule",
+      "syllables": "ku-le",
+      "audio": "",
+      "means": ["Cumprimentar com os punhos fechados"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Fist bump greeting"]
+    },
+    {
+      "word": "Reto",
+      "syllables": "re-to",
+      "audio": "",
+      "means": ["Soco do peito"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Chest punch"]
+    },
+    {
+      "word": "Boicote",
+      "syllables": "boi-co-te",
+      "audio": "",
+      "means": [
+        "Invesojo, odiador, que não presta, falso",
+        "Falar mal de algo",
+        "Não apoiar"
+      ],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Hater", "To boycott"]
+    },
+    {
+      "word": "Tapado",
+      "syllables": "ta-pa-do",
+      "audio": "",
+      "means": [
+        "Burro, buluzento, cawisso, dibengo, rabão, rato",
+        "Não atento"
+      ],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Stupid", "Unaware"]
+    },
+    {
+      "word": "Lamparina",
+      "syllables": "lam-pa-ri-na",
+      "audio": "",
+      "means": ["Chapada, galheta, mbaia, bofatada"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Slap"]
+    },
+    {
+      "word": "Bofatada",
+      "syllables": "bo-fa-ta-da",
+      "audio": "",
+      "means": ["Chapada, galheta, mbaia, lamparina"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Slap"]
+    },
+    {
+      "word": "Bofa",
+      "syllables": "bo-fa",
+      "audio": "",
+      "means": ["Chapada, galheta, mbaia, lamparina"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Bofatada.",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Slap"]
+    },
+    {
+      "word": "Mestre",
+      "syllables": "mes-tre",
+      "audio": "",
+      "means": [
+        "Técnico",
+        "Quem repara telefone",
+        "Quem dá aulas de artes marciais"
+      ],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": [
+        "Technician",
+        "Phone repairer",
+        "Martial arts instructor"
+      ]
+    },
+    {
+      "word": "Sosó",
+      "syllables": "so-só",
+      "audio": "",
+      "means": ["Sogro, sogra"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Father-in-law, mother-in-law"]
+    },
+    {
+      "word": "Panke",
+      "syllables": "pan-ke",
+      "audio": "",
+      "means": ["Corte de cabelo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Haircut"]
+    },
+    {
+      "word": "Rato",
+      "syllables": "ra-to",
+      "audio": "",
+      "means": ["Burro, buluzento, cawisso, dibengo, rabão, tapado"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Stupid"]
+    },
+    {
+      "word": "Pânico",
+      "syllables": "pâ-ni-co",
+      "audio": "",
+      "means": ["Luta, confusão, problema"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Fight, trouble"]
+    },
+    {
+      "word": "Vida de grupo",
+      "syllables": "vi-da de gru-po",
+      "audio": "",
+      "means": ["Vida de luta nas ruas, vida de assaltos, vida de gangues"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Gang life"]
+    },
+    {
+      "word": "Bibeira",
+      "syllables": "bi-bei-ra",
+      "audio": "",
+      "means": ["Camisola, camisa, t-shirt, bibi, mbila"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["T-shirt"]
+    },
+    {
+      "word": "Embroksitudiu",
+      "syllables": "em-bro-ksi-tu-diu",
+      "audio": "",
+      "means": ["Coisa, mambo, skidilson, kit, kibi"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Thing, stuff"]
+    },
+    {
+      "word": "Texas",
+      "syllables": "te-xas",
+      "audio": "",
+      "means": ["Bairro Cassenda"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Cassenda neighborhood (nicknamed Texas)"]
+    },
+    {
+      "word": "Murrão",
+      "syllables": "mur-rão",
+      "audio": "",
+      "means": ["Bairro Morro Bento"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Morro Bento neighborhood (nicknamed Murrão)"]
+    },
+    {
+      "word": "Soltura",
+      "syllables": "sol-tu-ra",
+      "audio": "",
+      "means": ["Liberdade após a cadeia/prisão"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Release from prison"]
+    },
+    {
+      "word": "Beksi",
+      "syllables": "be-ksi",
+      "audio": "",
+      "means": ["Cadeia, prisão, kuzú"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Jail, prison"]
+    },
+    {
+      "word": "Nganzado",
+      "syllables": "ngan-za-do",
+      "audio": "",
+      "means": ["Drogado, dado"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Drugged"]
+    },
+    {
+      "word": "Dado",
+      "syllables": "da-do",
+      "audio": "",
+      "means": ["Drogado, embriagado, nganzado, fumado"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Drugged, drunk, high"]
+    },
+    {
+      "word": "Fumado",
+      "syllables": "fu-ma-do",
+      "audio": "",
+      "means": ["Estado após fumar liamba/djamba/maconha"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["High (from smoking marijuana)"]
+    },
+    {
+      "word": "Lamento",
+      "syllables": "la-men-to",
+      "audio": "",
+      "means": ["Música em homenagem a quem faleceu"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Funeral song"]
+    },
+    {
+      "word": "Djoba",
+      "syllables": "djo-ba",
+      "audio": "",
+      "means": ["Fome"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Hunger"]
+    },
+    {
+      "word": "Djobado",
+      "syllables": "djo-ba-do",
+      "audio": "",
+      "means": ["Esfomeado, com fome, faminto"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Starving, hungry"]
+    },
+    {
+      "word": "Diogo",
+      "syllables": "di-o-go",
+      "audio": "",
+      "means": ["Vómito"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Vomit"]
+    },
+    {
+      "word": "Tala",
+      "syllables": "ta-la",
+      "audio": "",
+      "means": ["Mina tradicional", "Infeção grave na perna"],
+      "author": "Freddy Danilo",
+      "description": "Muitas das vezes apontada como feitiço",
+      "part-of-speech": "Substantivo",
+      "english-meanings": [
+        "Serious leg infection (often attributed to witchcraft)"
+      ]
+    },
+    {
+      "word": "Nhempá",
+      "syllables": "nhem-pá",
+      "audio": "",
+      "means": ["Quinhentos, 500"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Numeral",
+      "english-meanings": ["Five hundred"]
+    },
+    {
+      "word": "Kamabatela",
+      "syllables": "ka-ma-ba-te-la",
+      "audio": "",
+      "means": ["Gangue, kamabal, grupo perigoso, grupo, staff"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Gang", "Dangerous group", "Staff"]
+    },
+    {
+      "word": "irmão de luxo",
+      "syllables": "ir-mão de lu-xo",
+      "audio": "",
+      "means": ["Cunhado, cucu, cucsi, nhado"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Brother-in-law"]
+    },
+    {
+      "word": "Nhado",
+      "syllables": "nha-do",
+      "audio": "",
+      "means": ["Cunhado, cucu, cucsi, irmão de luxo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Brother-in-law"]
+    },
+    {
+      "word": "Ngapa",
+      "syllables": "nga-pa",
+      "audio": "",
+      "means": [
+        "Feitiçeiro",
+        "Invesojo, odiador, que não presta, falso, reira"
+      ],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Witcher, wizard", "Hater, envious person"]
+    },
+    {
+      "word": "Dibengo",
+      "syllables": "di-ben-go",
+      "audio": "",
+      "means": ["Burro, buluzento, cawisso", "Cocô, fezes"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Donkey, idiot", "Poop, feces"]
+    },
+    {
+      "word": "Garantia",
+      "syllables": "ga-ran-tia",
+      "audio": "",
+      "means": ["Jóias de ouro/prata falsas"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Fake gold/silver jewelry"]
+    },
+    {
+      "word": "Tentén",
+      "syllables": "ten-tén",
+      "audio": "",
+      "means": ["Movimento dos bebês ao tentarem ficar em pé"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Babies' movement when trying to stand up"]
+    },
+    {
+      "word": "Faite",
+      "syllables": "fai-te",
+      "audio": "",
+      "means": ["Luta"],
+      "author": "Freddy Danilo",
+      "description": "De origem da palavra Fight",
+      "part-of-speech": "substantivo",
+      "english-meanings": ["To fight"]
+    },
+    {
+      "word": "Leguado",
+      "syllables": "le-gua-do",
+      "audio": "",
+      "means": ["Drogado, dado"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Adjetivo",
+      "english-meanings": ["Drugged, drunk, high"]
+    },
+    {
+      "word": "Légua",
+      "syllables": "lé-gua",
+      "audio": "",
+      "means": ["Diazepam"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Diazepam"]
+    },
+    {
+      "word": "Boa noite cinderela",
+      "syllables": "boa noi-te",
+      "audio": "",
+      "means": ["Remédio/comprimido para fazer mulheres dormirem"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Drug/pill to make women sleep"]
+    },
+    {
+      "word": "Pau de Cabinda",
+      "syllables": "pau de ca-bin-da",
+      "audio": "",
+      "means": ["Estimulante sexual para homens, jolamiongo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Sexual stimulant for men"]
+    },
+    {
+      "word": "Mbeta",
+      "syllables": "mbe-ta",
+      "audio": "",
+      "means": ["Muito bom, bem, muito boa, levar ovo, pausado, numa, purial"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Advérbio",
+      "english-meanings": ["Very good, good, well, very well"]
+    },
+    {
+      "word": "Levar ovo",
+      "syllables": "le-var o-vo",
+      "audio": "",
+      "means": ["Muito bom, bem, muito boa, mbeta, pausado, numa, purial"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Advérbio",
+      "english-meanings": ["Very good, good, well, very well"]
     },
     {
       "word": "Kibiona",
@@ -3637,1431 +5715,6 @@
       "english-meanings": ["Money", "Cash"]
     },
     {
-      "word": "Scurimbwin",
-      "syllables": "scu-ri-mbwin",
-      "audio": "",
-      "means": ["Pessoa de tom de pele muito escura, kizaka preta, negro"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Very dark-skinned person", "Black person"]
-    },
-    {
-      "word": "Kizaka Preta",
-      "syllables": "ki-za-ka pre-ta",
-      "audio": "",
-      "means": ["Pessoa de tom de pele muito escura, scurimbwin, negro"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Very dark-skinned person", "Black person"]
-    },
-    {
-      "word": "Fodelhão",
-      "syllables": "fo-de-lhão",
-      "audio": "",
-      "means": ["Homem que fode muito/faz muito sexo, mulherengo"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Man who fucks a lot", "Womanizer", "Player"]
-    },
-    {
-      "word": "Vem às 14h",
-      "syllables": "vem às 14h",
-      "audio": "",
-      "means": ["Vamos fazer sexo, foder", "Bom clima para fazer sexo"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["Let's have sex", "Good atmosphere for sex"]
-    },
-    {
-      "word": "Do game",
-      "syllables": "do ga-me",
-      "audio": "",
-      "means": ["Prostituta, puta, garota de programa, yabará"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["Prostitute", "Whore", "Call girl"]
-    },
-    {
-      "word": "Game",
-      "syllables": "ga-me",
-      "audio": "",
-      "means": ["Prostituição", "Esquema de assalto"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Prostitution", "Robbery scheme"]
-    },
-    {
-      "word": "Franguité",
-      "syllables": "fran-gui-té",
-      "audio": "",
-      "means": ["Churrasco de frango"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Grilled chicken"]
-    },
-    {
-      "word": "Água do chefe",
-      "syllables": "á-gua do che-fe",
-      "audio": "",
-      "means": ["Bebida fermentada", "Água ardente"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Fermented drink", "Moonshine"]
-    },
-    {
-      "word": "Tumba",
-      "syllables": "tum-ba",
-      "audio": "",
-      "means": ["Coxa de frango"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Chicken thigh"]
-    },
-    {
-      "word": "Surumbado",
-      "syllables": "su-rum-ba-do",
-      "audio": "",
-      "means": ["Maluco(a)", "Delinquente", "Kwanhama"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Subastantivo",
-      "english-meanings": ["Crazy", "Delinquent", "Thug"]
-    },
-    {
-      "word": "Dibo",
-      "syllables": "di-bo",
-      "audio": "",
-      "means": ["Delinquente", "Kwanhama", "Kamabal", "Ciente"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Delinquent", "Thug", "Gangster"]
-    },
-    {
-      "word": "Kamabal",
-      "syllables": "ka-ma-bal",
-      "audio": "",
-      "means": ["Delinquente", "Kwanhama", "Dibo", "Ciente"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Delinquent", "Thug", "Gangster"]
-    },
-    {
-      "word": "Rula",
-      "syllables": "ru-la",
-      "audio": "",
-      "means": ["Relógio"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Watch"]
-    },
-    {
-      "word": "Nu Xtragó Nada",
-      "syllables": "nu xtra-gó na-da",
-      "audio": "",
-      "means": ["Está bem, ok, está fixe,  sem problemas"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["It's okay, no problem"]
-    },
-    {
-      "word": "Magoga",
-      "syllables": "ma-go-ga",
-      "audio": "",
-      "means": ["Pão com frango, chandula"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Bread with chicken"]
-    },
-    {
-      "word": "Vovoite",
-      "syllables": "vo-voi-te",
-      "audio": "",
-      "means": ["Avó, avô"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Grandmother, grandfather"]
-    },
-    {
-      "word": "Chuinga",
-      "syllables": "chu-in-ga",
-      "audio": "",
-      "means": ["Chiclete, pastilha elástica"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Chewing gum"]
-    },
-    {
-      "word": "Muzúbia",
-      "syllables": "mu-zú-bia",
-      "audio": "",
-      "means": ["Mulher"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Woman"]
-    },
-    {
-      "word": "Micha",
-      "syllables": "mi-cha",
-      "audio": "",
-      "means": ["Comissão"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Commission"]
-    },
-    {
-      "word": "Piso",
-      "syllables": "pi-so",
-      "audio": "",
-      "means": ["Andar de um prédio", "Sapato, ténis"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Floor (building)", "Shoes, sneakers"]
-    },
-    {
-      "word": "Pão",
-      "syllables": "pão",
-      "audio": "",
-      "means": ["Sapato feio"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Ugly shoes"]
-    },
-    {
-      "word": "Bolo",
-      "syllables": "bo-lo",
-      "audio": "",
-      "means": ["Sapato feio", "Pessoa muito calma"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Ugly shoes", "Very calm person"]
-    },
-    {
-      "word": "Bina",
-      "syllables": "bi-na",
-      "audio": "",
-      "means": ["Bicicleta"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Bicycle"]
-    },
-    {
-      "word": "Kubico",
-      "syllables": "ku-bi-co",
-      "audio": "",
-      "means": ["Casa, apartamento, tchubi"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["House, apartment, residence"]
-    },
-    {
-      "word": "Blaiya",
-      "syllables": "blai-ya",
-      "audio": "",
-      "means": ["Mboa, betinha, miúda"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Girl, young lady"]
-    },
-    {
-      "word": "Beta",
-      "syllables": "be-ta",
-      "audio": "",
-      "means": ["Filhinho(a) de papai e mamãe", "Menino(a) reservado(a)"],
-      "author": "Alessandro de Almeida",
-      "description": "De origem da palavra Betinha(o).",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Daddy's boy/girl", "Reserved boy/girl"]
-    },
-    {
-      "word": "Betinha",
-      "syllables": "be-ti-nha",
-      "audio": "",
-      "means": ["Filhinha(o) de papai e mamãe", "Menina(o) reservada(o)"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Daddy's boy/girl", "Reserved boy/girl"]
-    },
-    {
-      "word": "Tchubi",
-      "syllables": "tchu-bi",
-      "audio": "",
-      "means": ["Casa, apartamento, kubico, residência"],
-      "author": "Freddy Danilo, LK",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["House, apartment, residence"]
-    },
-    {
-      "word": "Panax",
-      "syllables": "pa-nax",
-      "audio": "",
-      "means": ["Bardeia", "Lento", "Bobo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Adjetivo",
-      "english-meanings": ["aimless"]
-    },
-    {
-      "word": "Bardeia",
-      "syllables": "bar-de-ia",
-      "audio": "",
-      "means": ["Panax", "Andar à toa"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["aimless"]
-    },
-    {
-      "word": "Pacotinho",
-      "syllables": "pa-co-ti-nho",
-      "audio": "",
-      "means": ["Bebida quente dos pacotes"],
-      "author": "Freddy Danilo",
-      "description": "Em geral é whisky",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Hot drink (usually whiskey)"]
-    },
-    {
-      "word": "Kinaile",
-      "syllables": "ki-nai-le",
-      "audio": "",
-      "means": ["Cueca, calcinha, boxer"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Underwear, panties, boxers"]
-    },
-    {
-      "word": "Wy",
-      "syllables": "wy",
-      "audio": "",
-      "means": ["Amigo, brada, bro"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Wey",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Friend"]
-    },
-    {
-      "word": "Wey",
-      "syllables": "wey",
-      "audio": "",
-      "means": ["Amigo, brada, bro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Friend"]
-    },
-    {
-      "word": "Bungle Bang",
-      "syllables": "bun-gle bang",
-      "audio": "",
-      "means": ["Mentira"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Lie"]
-    },
-    {
-      "word": "Colabacardi",
-      "syllables": "co-la-ba-car-di",
-      "audio": "",
-      "means": ["Alguém que segue muito outra pessoa por interesse"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Someone who follows others out of interest"]
-    },
-    {
-      "word": "Seguilhão",
-      "syllables": "se-gui-lhão",
-      "audio": "",
-      "means": ["Puto, kandengue", "Alguém mais novo"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Youngster", "Someone younger"]
-    },
-    {
-      "word": "Puto",
-      "syllables": "pu-to",
-      "audio": "",
-      "means": ["Seguilhão, kandengue", "Alguém mais novo"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Youngster", "Someone younger"]
-    },
-    {
-      "word": "Calção do Pelé",
-      "syllables": "cal-ção do pe-lé",
-      "audio": "",
-      "means": ["Calção desportivo"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Sports shorts"]
-    },
-    {
-      "word": "Pin puk",
-      "syllables": "pin puk",
-      "audio": "",
-      "means": ["Polícia", "Dois amigos que andam sempre juntos"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": [
-        "Police, cops",
-        "Two friends who are always together"
-      ]
-    },
-    {
-      "word": "Kikonda",
-      "syllables": "ki-kon-da",
-      "audio": "",
-      "means": ["Curva, bolacha, rotunda"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Curve, roundabout"]
-    },
-    {
-      "word": "Bolacha",
-      "syllables": "bo-la-cha",
-      "audio": "",
-      "means": ["Chapada", "Curva, kikonda, rotunda", "Biscoito"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Slap", "Curve, roundabout", "Cookies"]
-    },
-    {
-      "word": "Placa",
-      "syllables": "pla-ca",
-      "audio": "",
-      "means": ["Local para pausar, quebrada", "Prótese de implante dentário"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Place to hang out", "Dental implant"]
-    },
-    {
-      "word": "Maica",
-      "syllables": "mai-ca",
-      "audio": "",
-      "means": ["Local onde vendem/fumam liamba"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Place where marijuana is sold/smoked"]
-    },
-    {
-      "word": "Azimbora",
-      "syllables": "a-zim-bo-ra",
-      "audio": "",
-      "means": ["Vamos embora"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["Let's go"]
-    },
-    {
-      "word": "Kamone",
-      "syllables": "ka-mo-ne",
-      "audio": "",
-      "means": ["Irmão", "Amigo"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Brother", "Friend"]
-    },
-    {
-      "word": "Conscici",
-      "syllables": "cons-ci-ci",
-      "audio": "",
-      "means": ["Estar ciente de algo."],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["To be aware of something"]
-    },
-    {
-      "word": "Turanha",
-      "syllables": "tu-ra-nha",
-      "audio": "",
-      "means": ["Ter olhos", "Querer mais", "Agarrado"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "adjetivo",
-      "english-meanings": ["To want more", "miserly"]
-    },
-    {
-      "word": "Estalo",
-      "syllables": "es-ta-lo",
-      "audio": "",
-      "means": ["Comportamento", "Forma de agir em determinado momento"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Behavior", "Way of acting in a given moment"]
-    },
-    {
-      "word": "Numaia",
-      "syllables": "nu-ma-i-a",
-      "audio": "",
-      "means": ["Não vacila", "Faz mesmo"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["Doesn't hesitate", "Actually does it"]
-    },
-    {
-      "word": "Yha",
-      "syllables": "yha",
-      "audio": "",
-      "means": ["Sim"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Advérbio",
-      "english-meanings": ["Yes"]
-    },
-    {
-      "word": "Curú",
-      "syllables": "cu-rú",
-      "audio": "",
-      "means": ["Outras coisas, etc"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Other things, etc"]
-    },
-    {
-      "word": "Nguesso",
-      "syllables": "ngues-so",
-      "audio": "",
-      "means": ["50 kwanzas"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["50 kwanzas (Angolan currency)"]
-    },
-    {
-      "word": "Cawisso",
-      "syllables": "ca-wis-so",
-      "audio": "",
-      "means": ["Burro, buluzento, dibengo"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Donkey, idiot"]
-    },
-    {
-      "word": "Debandado",
-      "syllables": "de-ban-da-do",
-      "audio": "",
-      "means": ["Admirado"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Adjetivo",
-      "english-meanings": ["Amazed"]
-    },
-    {
-      "word": "Malaike",
-      "syllables": "ma-lai-ke",
-      "audio": "",
-      "means": ["Alguém que te deixa mal", "Ficar sem entender"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": [
-        "Someone who makes you feel bad",
-        "To not understand"
-      ]
-    },
-    {
-      "word": "Cazola",
-      "syllables": "ca-zo-la",
-      "audio": "",
-      "means": ["Sorte, fezada"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Luck"]
-    },
-    {
-      "word": "Pilhante",
-      "syllables": "pi-lhan-te",
-      "audio": "",
-      "means": ["Pessoa que tem coragem"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Adjetivo",
-      "english-meanings": ["Brave person"]
-    },
-    {
-      "word": "Ansudo",
-      "syllables": "an-su-do",
-      "audio": "",
-      "means": ["Atrevido", "Precipitado"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Adjetivo",
-      "english-meanings": ["Cheeky"]
-    },
-    {
-      "word": "Ngunga",
-      "syllables": "ngu-nga",
-      "audio": "",
-      "means": ["Igreja, nguelé"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Church"]
-    },
-    {
-      "word": "Vunga",
-      "syllables": "vun-ga",
-      "audio": "",
-      "means": ["Mãe", "Pai"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Mother", "Father"]
-    },
-    {
-      "word": "Yunguidi",
-      "syllables": "yun-ghi-di",
-      "audio": "",
-      "means": ["Sim"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Advérbio",
-      "english-meanings": ["Yes"]
-    },
-    {
-      "word": "Litana",
-      "syllables": "li-ta-na",
-      "audio": "",
-      "means": ["Catana", "Faca grande"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Machete", "Big knife", "sword"]
-    },
-    {
-      "word": "Ngwami",
-      "syllables": "ngwa-mi",
-      "audio": "",
-      "means": ["Pistola, arma, revolver"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["gun"]
-    },
-    {
-      "word": "Pis Pis",
-      "syllables": "pis pis",
-      "audio": "",
-      "means": ["Piscina"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Swimming pool"]
-    },
-    {
-      "word": "Monglas",
-      "syllables": "mon-glas",
-      "audio": "",
-      "means": ["Mongoloide"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Mongoloid"]
-    },
-    {
-      "word": "Bubuta",
-      "syllables": "bu-bu-ta",
-      "audio": "",
-      "means": ["Inflamação", "Caroço no corpo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Inflammation", "Lump on the body"]
-    },
-    {
-      "word": "Gasosa",
-      "syllables": "ga-so-sa",
-      "audio": "",
-      "means": ["Suborno", "Refrigerante"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Bribe", "Soda", "Drinks"]
-    },
-    {
-      "word": "Kiksi",
-      "syllables": "ki-ksi",
-      "audio": "",
-      "means": ["Dar arranque na moto", "Dar o tranco na moto"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": [
-        "Kickstart the motorcycle",
-        "Give a jolt to the motorcycle"
-      ]
-    },
-    {
-      "word": "Criminal",
-      "syllables": "cri-mi-nal",
-      "audio": "",
-      "means": ["Grupo de amigos, tropas"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Group of friends, crew"]
-    },
-    {
-      "word": "Quentinho",
-      "syllables": "quen-ti-nho",
-      "audio": "",
-      "means": ["Recém-chegado, novo, último grito"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Adjetivo",
-      "english-meanings": ["Recently arrived", "the latest trend", "new"]
-    },
-    {
-      "word": "Último grito",
-      "syllables": "úl-ti-mo gri-to",
-      "audio": "",
-      "means": ["Recém-chegado, novo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Recently arrived", "new"]
-    },
-    {
-      "word": "Lombongo",
-      "syllables": "lom-bon-go",
-      "audio": "",
-      "means": ["Dinheiro", "Guito"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Money", "Cash"]
-    },
-    {
-      "word": "Guito",
-      "syllables": "gui-to",
-      "audio": "",
-      "means": ["Dinheiro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Money", "Cash"]
-    },
-    {
-      "word": "Jabá",
-      "syllables": "ja-bá",
-      "audio": "",
-      "means": ["Dinheiro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Money", "Cash"]
-    },
-    {
-      "word": "Bedame",
-      "syllables": "be-da-me",
-      "audio": "",
-      "means": ["Faca"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Knife"]
-    },
-    {
-      "word": "Tanuma",
-      "syllables": "ta-nu-ma",
-      "audio": "",
-      "means": ["Está bem, ok, está fixe, sem problemas"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["It's fine, ok, no problem"]
-    },
-    {
-      "word": "Do babulo",
-      "syllables": "do ba-bu-lo",
-      "audio": "",
-      "means": ["Amigo próximo"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["Close friend"]
-    },
-    {
-      "word": "Babulo",
-      "syllables": "ba-bu-lo",
-      "audio": "",
-      "means": ["Luta, conflito"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Fight, conflict"]
-    },
-    {
-      "word": "Kumbú",
-      "syllables": "kum-bú",
-      "audio": "",
-      "means": ["Dinheiro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Money"]
-    },
-    {
-      "word": "Burlador",
-      "syllables": "bur-la-dor",
-      "audio": "",
-      "means": ["Mentiroso, aldrabão", "Quem dá golpe em pessoas"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Liar, fraudster", "Someone who scams people"]
-    },
-    {
-      "word": "Cena",
-      "syllables": "ce-na",
-      "audio": "",
-      "means": ["Coisa, mambo, skidilson, kit, kibi", "Seis"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Thing, stuff", "Six"]
-    },
-    {
-      "word": "Xcouma",
-      "syllables": "xcou-ma",
-      "audio": "",
-      "means": ["Coisa, mambo, skidilson, kit, kibi, cena"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Thing, stuff"]
-    },
-    {
-      "word": "Mambo",
-      "syllables": "mam-bo",
-      "audio": "",
-      "means": ["Cena, coisa, kit, skidilson, kibi"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["thing, stuff"]
-    },
-    {
-      "word": "Kibi",
-      "syllables": "ki-bi",
-      "audio": "",
-      "means": ["Cena, coisa, mambo, kit, skidilson, kizé"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["thing, stuff"]
-    },
-    {
-      "word": "Fliki",
-      "syllables": "fli-ki",
-      "audio": "",
-      "means": ["Salto mortal"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Backflip"]
-    },
-    {
-      "word": "Gatuno",
-      "syllables": "ga-tu-no",
-      "audio": "",
-      "means": ["Ladrão"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Thief"]
-    },
-    {
-      "word": "Batuqueiro",
-      "syllables": "ba-tu-quei-ro",
-      "audio": "",
-      "means": ["Ladrão de carros"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Car thief"]
-    },
-    {
-      "word": "Patada",
-      "syllables": "pa-ta-da",
-      "audio": "",
-      "means": ["Pista", "Conselho", "Dicas"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Tip", "Trick", "Advice", "Suggestion"]
-    },
-    {
-      "word": "Peladeiro",
-      "syllables": "pe-la-dei-ro",
-      "audio": "",
-      "means": ["Quem joga muito futebol"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Footballer, someone who plays football a lot"]
-    },
-    {
-      "word": "Guleiro",
-      "syllables": "gu-lei-ro",
-      "audio": "",
-      "means": ["Viciado"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Adjetivo",
-      "english-meanings": ["Addicted"]
-    },
-    {
-      "word": "Canoa",
-      "syllables": "ca-no-a",
-      "audio": "",
-      "means": ["Pão, ténis feio, ténis grande"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Ugly shoes", "Big shoes"]
-    },
-    {
-      "word": "Rala",
-      "syllables": "ra-la",
-      "audio": "",
-      "means": ["Cumprimento"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Greeting"]
-    },
-    {
-      "word": "Peke",
-      "syllables": "pe-ke",
-      "audio": "",
-      "means": ["Chapéu, loya"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Hat, loya"]
-    },
-    {
-      "word": "Toca",
-      "syllables": "to-ca",
-      "audio": "",
-      "means": ["Gorro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Hat"]
-    },
-    {
-      "word": "Loya",
-      "syllables": "lo-ya",
-      "audio": "",
-      "means": ["Chapéu, peke"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Hat, loya"]
-    },
-    {
-      "word": "Bufo",
-      "syllables": "bu-fo",
-      "audio": "",
-      "means": ["Peido, gases", "Fofoqueiro, xibu"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Fart, gas", "Gossiper"]
-    },
-    {
-      "word": "Angolino",
-      "syllables": "an-go-li-no",
-      "audio": "",
-      "means": ["Natural de angola, angolano, mangurra"],
-      "author": "Freddy Danilo",
-      "description": "Termo muito usado como zoeira para chamar um angolano",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["From Angola, Angolan"]
-    },
-    {
-      "word": "Mangurra",
-      "syllables": "man-gur-ra",
-      "audio": "",
-      "means": ["Natural de angola, angolano, angolino"],
-      "author": "Rubem Manuel",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["From Angola, Angolan"]
-    },
-    {
-      "word": "Nguelé",
-      "syllables": "ngue-lé",
-      "audio": "",
-      "means": ["Igreja"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Church"]
-    },
-    {
-      "word": "Nguelu",
-      "syllables": "ngue-lu",
-      "audio": "",
-      "means": ["Igreja"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Church"]
-    },
-    {
-      "word": "Xibú",
-      "syllables": "xi-bú",
-      "audio": "",
-      "means": ["Autocarro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Bus"]
-    },
-    {
-      "word": "Babete",
-      "syllables": "ba-be-te",
-      "audio": "",
-      "means": ["Mentira, bungle bang"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Lie"]
-    },
-    {
-      "word": "Movimento",
-      "syllables": "mo-vi-men-to",
-      "audio": "",
-      "means": ["Coisa por fazer", "Esquema de assalto", "Prostituição"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Something to do", "Robbery scheme", "Prostitution"]
-    },
-    {
-      "word": "Pica",
-      "syllables": "pi-ca",
-      "audio": "",
-      "means": ["Liamba, djamba, boy, marijuana, maconha, kuxi", "Injeção"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["marijuana, weed", "Injection"]
-    },
-    {
-      "word": "Fisga",
-      "syllables": "fis-ga",
-      "audio": "",
-      "means": ["Estilingue"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Wooden lingshot"]
-    },
-    {
-      "word": "Piri",
-      "syllables": "pi-ri",
-      "audio": "",
-      "means": ["Polícia"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Police"]
-    },
-    {
-      "word": "Mano",
-      "syllables": "ma-no",
-      "audio": "",
-      "means": ["Amigo", "Irmão"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Friend", "Brother"]
-    },
-    {
-      "word": "Caipirinha",
-      "syllables": "cai-pi-ri-nha",
-      "audio": "",
-      "means": ["Suco de fruta com álcool"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Fruit juice with alcohol"]
-    },
-    {
-      "word": "Xé",
-      "syllables": "xé",
-      "audio": "",
-      "means": ["Interjeição de surpresa ou espanto"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Interjeição",
-      "english-meanings": ["Interjection of surprise or astonishment"]
-    },
-    {
-      "word": "Breda",
-      "syllables": "bre-da",
-      "audio": "",
-      "means": ["Pão"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Bread",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Bread"]
-    },
-    {
-      "word": "Papucho",
-      "syllables": "pa-pu-cho",
-      "audio": "",
-      "means": ["Comida, kino"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Food"]
-    },
-    {
-      "word": "Makulo",
-      "syllables": "ma-ku-lo",
-      "audio": "",
-      "means": ["Oxiuros", "Infeção anal"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Pinworms", "Anal infection"]
-    },
-    {
-      "word": "Kwanhama",
-      "syllables": "kwa-nha-ma",
-      "audio": "",
-      "means": ["Matador", "Ciente", "Sem medo", "Delinquente"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Killer", "Fearless", "Delinquent", "Gangstar"]
-    },
-    {
-      "word": "Farinhento",
-      "syllables": "fa-ri-nhen-to",
-      "audio": "",
-      "means": ["Pobre, sem dinheiro"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Adjetivo",
-      "english-meanings": ["Poor, someone without money"]
-    },
-    {
-      "word": "Sambapito",
-      "syllables": "sam-ba-pi-to",
-      "audio": "",
-      "means": ["Chupa chupa, pirulito"],
-      "author": "Alessandro de Almeida",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["lollipop"]
-    },
-    {
-      "word": "Chandula",
-      "syllables": "chan-du-la",
-      "audio": "",
-      "means": ["Pão com frango, magoga"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Bread with chicken"]
-    },
-    {
-      "word": "Cucu",
-      "syllables": "cu-cu",
-      "audio": "",
-      "means": ["Cunhado, cunhada, cucsi, irmão de luxo, irmã de luxo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Brother-in-law, sister-in-law"]
-    },
-    {
-      "word": "Cucsi",
-      "syllables": "cu-csi",
-      "audio": "",
-      "means": ["Cunhado, cunhada, cucu, irmão de luxo, irmã de luxo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Brother-in-law, sister-in-law"]
-    },
-    {
-      "word": "irmã de luxo",
-      "syllables": "ir-mã de lu-xo",
-      "audio": "",
-      "means": ["Cunhada, cucu, cucsi"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Sister-in-law"]
-    },
-    {
-      "word": "Mulumbeiro",
-      "syllables": "mu-lum-bei-ro",
-      "audio": "",
-      "means": ["Corcunda, mukuna"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Hunchback"]
-    },
-    {
-      "word": "Mukuna",
-      "syllables": "mu-ku-na",
-      "audio": "",
-      "means": ["Corcunda, mulumbeiro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Hunchback"]
-    },
-    {
-      "word": "Pausado",
-      "syllables": "pau-sa-do",
-      "audio": "",
-      "means": ["Muito bom, bem, muito boa, mbeta, levar ovo, numa, purial"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Adjetivo",
-      "english-meanings": ["Very good, good"]
-    },
-    {
-      "word": "Xepa",
-      "syllables": "xe-pa",
-      "audio": "",
-      "means": ["Fofoqueira", "Irritante, biba"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Gossip", "Annoying"]
-    },
-    {
-      "word": "Funge",
-      "syllables": "fun-ge",
-      "audio": "",
-      "means": ["Comida feita com farinha/fuba de milho/madioca"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Food made with corn/cassava flour"]
-    },
-    {
-      "word": "Xocotona",
-      "syllables": "xo-co-to-na",
-      "audio": "",
-      "means": [
-        "Mulher que se sente superior",
-        "Nome pejorativo para mulheres"
-      ],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": [
-        "Woman who feels superior",
-        "Pejorative name for women"
-      ]
-    },
-    {
-      "word": "Xocoteiro",
-      "syllables": "xo-co-tei-ro",
-      "audio": "",
-      "means": ["Homem que se sente superior", "Mentiroso, aldrabão, intrujão"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Man who feels superior", "Liar, trickster"]
-    },
-    {
-      "word": "Achas achas",
-      "syllables": "a-chas a-chas",
-      "audio": "",
-      "means": ["Tens certeza?"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["Are you sure?"]
-    },
-    {
-      "word": "Milindroso",
-      "syllables": "mi-lin-dro-so",
-      "audio": "",
-      "means": ["Perigoso"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Adjetivo",
-      "english-meanings": ["Dangerous"]
-    },
-    {
-      "word": "Bade",
-      "syllables": "ba-de",
-      "audio": "",
-      "means": ["Kamabal, ciente, gangsta, sem medo, tropa", "militar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["gangsta, fearless", "military"]
-    },
-    {
-      "word": "De botão",
-      "syllables": "de bo-tão",
-      "audio": "",
-      "means": ["Telefone sem tela digital/touchscreen"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["Phone without a touchscreen"]
-    },
-    {
-      "word": "Metucha",
-      "syllables": "me-tu-cha",
-      "audio": "",
-      "means": ["Metade"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Half"]
-    },
-    {
-      "word": "Bumbado",
-      "syllables": "bum-ba-do",
-      "audio": "",
-      "means": ["Quem/que recebeu feitiço"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Adjetivo",
-      "english-meanings": ["Who/that received a spell"]
-    },
-    {
-      "word": "Maike",
-      "syllables": "mai-ke",
-      "audio": "",
-      "means": ["Microfone"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra em inglês Microphone(mic).",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Microphone"]
-    },
-    {
-      "word": "Caché",
-      "syllables": "ca-ché",
-      "audio": "",
-      "means": [
-        "Dinheiro recebido após uma atuação",
-        "Preço da atuação de um artista",
-        "Dinheiro, jabá, lombongo, kizé"
-      ],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": [
-        "Money received after a performance",
-        "Price of an artist's performance",
-        "Money, cash"
-      ]
-    },
-    {
-      "word": "Galo",
-      "syllables": "ga-lo",
-      "audio": "",
-      "means": ["Inflamação"],
-      "author": "Freddy Danilo",
-      "description": "Geralmente usada para se referir à inflamações na cabeça.",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Inflammation"]
-    },
-    {
-      "word": "Frunco",
-      "syllables": "frun-co",
-      "audio": "",
-      "means": ["Furúnculo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Boil on the skin"]
-    },
-    {
-      "word": "Lonango",
-      "syllables": "lo-nan-go",
-      "audio": "",
-      "means": ["Resto de cocô que fica na cueca/boxer/bikini"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Remnants of poop that stay in underwear/boxers"]
-    },
-    {
-      "word": "Bikini",
-      "syllables": "bi-ki-ni",
-      "audio": "",
-      "means": ["Cueca, boxer, roupa interior"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Underwear, boxers"]
-    },
-    {
-      "word": "Carrololo",
-      "syllables": "car-ro-lo-lo",
-      "audio": "",
-      "means": ["Parte queimada da comida que fica na panela"],
-      "description": "Muitas das vezes chamada de Corrololo",
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Burnt part of the food that sticks to the pan"]
-    },
-    {
-      "word": "Corrololo",
-      "syllables": "cor-ro-lo-lo",
-      "audio": "",
-      "means": ["Parte queimada da comida que fica na panela"],
-      "description": "Muitas das vezes chamada de Carrololo",
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Burnt part of the food that sticks to the pan"]
-    },
-    {
-      "word": "Guita",
-      "syllables": "gui-ta",
-      "audio": "",
-      "means": ["Dinheiro, jabá, lombongo, kizé, guito"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Money, cash"]
-    },
-    {
-      "word": "Paksi",
-      "syllables": "pa-ksi",
-      "audio": "",
-      "means": ["Passageiro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Passenger"]
-    },
-    {
-      "word": "Desenho",
-      "syllables": "de-se-nho",
-      "audio": "",
-      "means": ["Laminagem", "Alinhamento do cabelo após o cortar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Hair alignment after cutting"]
-    },
-    {
-      "word": "Tango",
-      "syllables": "tan-go",
-      "audio": "",
-      "means": ["Disparo, tiro, balazo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Shot, gunshot"]
-    },
-    {
-      "word": "Balazo",
-      "syllables": "ba-la-zo",
-      "audio": "",
-      "means": ["Disparo, tiro, tango", "Ignorar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Shot, gunshot", "To ignore"]
-    },
-    {
-      "word": "Tanga",
-      "syllables": "tan-ga",
-      "audio": "",
-      "means": ["Cueca, boxer, roupa interior, bikini"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Underwear, boxers"]
-    },
-    {
-      "word": "Brincar de papá e mamá",
-      "syllables": "brin-car de pa-pá e ma-má",
-      "audio": "",
-      "means": ["Fazer sexo, foder"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["To have sex, to fuck"]
-    },
-    {
-      "word": "Latona",
-      "syllables": "la-to-na",
-      "audio": "",
-      "means": ["Mulher de pele clara, mulata"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Light-skinned woman"]
-    },
-    {
-      "word": "Laton",
-      "syllables": "la-ton",
-      "audio": "",
-      "means": ["Homem de pele clara"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Light-skinned man"]
-    },
-    {
-      "word": "Mulata",
-      "syllables": "mu-la-ta",
-      "audio": "",
-      "means": ["Mulher de pele clara, lapapa"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Light-skinned woman"]
-    },
-    {
-      "word": "Mulato",
-      "syllables": "mu-la-to",
-      "audio": "",
-      "means": ["Homem de pele clara"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Light-skinned man"]
-    },
-    {
-      "word": "Mwá",
-      "syllables": "mwá",
-      "audio": "",
-      "means": ["Beijo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["Kiss"]
-    },
-    {
-      "word": "Diboba",
-      "syllables": "di-bo-ba",
-      "audio": "",
-      "means": ["Homem mascarado"],
-      "author": "Alessandro de Almeida",
-      "description": "De origem do nome do cantor angolano Didoba, que sempre aparece mascarado em seus eventos",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Masked man"]
-    },
-    {
       "word": "Matako",
       "syllables": "ma-ta-ko",
       "audio": "matako.mp3",
@@ -5185,577 +5838,6 @@
       ],
       "part-of-speech": "Expressão idiomática",
       "english-meanings": ["To come out as gay for the first time"]
-    },
-    {
-      "word": "Ingomblock",
-      "syllables": "in-gom-block",
-      "audio": "",
-      "means": ["Distrito das Ingombotas"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Subastantivo",
-      "english-meanings": ["Ingombotas District (nicknamed Ingomblock)"]
-    },
-    {
-      "word": "Zengá",
-      "syllables": "zen-gá",
-      "audio": "",
-      "means": ["Bairro Cazenga"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Subastantivo",
-      "english-meanings": ["Cazenga neighborhood (nicknamed Zengá)"]
-    },
-    {
-      "word": "Galheta",
-      "syllables": "ga-lhe-ta",
-      "audio": "",
-      "means": ["Chapada, mbaia"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Slap"]
-    },
-    {
-      "word": "Furuto",
-      "syllables": "furuto",
-      "audio": "",
-      "means": ["Buraco, orifício"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Hole, orifice"]
-    },
-    {
-      "word": "Népias",
-      "syllables": "né-pi-as",
-      "audio": "",
-      "means": ["Nenhuma"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Advérbio",
-      "english-meanings": ["None"]
-    },
-    {
-      "word": "Rabão",
-      "syllables": "ra-bão",
-      "audio": "",
-      "means": ["Burro, buluzento"],
-      "author": "Albano Tomé",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Donkey, idiot"]
-    },
-    {
-      "word": "Tirar Rabão",
-      "syllables": "ti-rar ra-bão",
-      "audio": "",
-      "means": ["Roubar, assaltar, tramancar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["To rob, to steal"]
-    },
-    {
-      "word": "Guedelha",
-      "syllables": "gue-de-lha",
-      "audio": "",
-      "means": ["Cabelo"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Hair"]
-    },
-    {
-      "word": "Pentelho",
-      "syllables": "pen-te-lho",
-      "audio": "",
-      "means": ["Pelos íntimos"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Subastantivo",
-      "english-meanings": ["Pubic hair"]
-    },
-    {
-      "word": "Zaranza",
-      "syllables": "za-ran-za",
-      "audio": "",
-      "means": ["Maluco(a)", "Louco(a)", "Prostituta, puta"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Crazy", "Prostitute"]
-    },
-    {
-      "word": "Drone",
-      "syllables": "dro-ne",
-      "audio": "",
-      "means": ["Maluco(a)", "Louco(a)", "Bêbado"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo e adjetivo",
-      "english-meanings": ["Crazy", "Drunk"]
-    },
-    {
-      "word": "Kima",
-      "syllables": "ki-ma",
-      "audio": "",
-      "means": ["Pasta, mochila"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Backpack, bag"]
-    },
-    {
-      "word": "Yuki",
-      "syllables": "yu-ki",
-      "audio": "",
-      "means": ["Calça"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Pants"]
-    },
-    {
-      "word": "skinny",
-      "syllables": "skin-ny",
-      "audio": "",
-      "means": ["Calça apertada"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Skinny jeans"]
-    },
-    {
-      "word": "Apelido",
-      "syllables": "a-pe-li-do",
-      "audio": "",
-      "means": ["Alcunha, vulgo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Nickname"]
-    },
-    {
-      "word": "Pepsodente",
-      "syllables": "pe-pso-den-te",
-      "audio": "",
-      "means": ["Pasta de dente"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Toothpaste"]
-    },
-    {
-      "word": "Tambi",
-      "syllables": "tam-bi",
-      "audio": "",
-      "means": ["Óbito, funeral"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Funeral"]
-    },
-    {
-      "word": "Pambaleiro",
-      "syllables": "pam-ba-lei-ro",
-      "audio": "",
-      "means": ["Pessoa que vende algo", "Micro-empreendedor"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Street vendor", "Small entrepreneur"]
-    },
-    {
-      "word": "Tija",
-      "syllables": "ti-ja",
-      "audio": "",
-      "means": ["Botija, botijão de gás, coração de casa"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Gas cylinder"]
-    },
-    {
-      "word": "Coração de casa",
-      "syllables": "co-ra-ção de ca-sa",
-      "audio": "",
-      "means": ["Botija, botijão de gás, coração de casa"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["Gas cylinder"]
-    },
-    {
-      "word": "Sapupu",
-      "syllables": "sa-pu-pu",
-      "audio": "",
-      "means": ["Caroço do milho"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Corn cob"]
-    },
-    {
-      "word": "Da fonte",
-      "syllables": "da fon-te",
-      "audio": "",
-      "means": ["Falso, não original, réplica"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["Fake, counterfeit"]
-    },
-    {
-      "word": "Fatigado",
-      "syllables": "fa-ti-ga-do",
-      "audio": "",
-      "means": ["Talhado, fodido, alguém que lhe bateram", "Cansado"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Adjetivo",
-      "english-meanings": ["Beaten up", "Tired"]
-    },
-    {
-      "word": "Bizante",
-      "syllables": "bi-zan-te",
-      "audio": "",
-      "means": ["Gatuno, ladrão, assaltante"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Thief, robber"]
-    },
-    {
-      "word": "Palé",
-      "syllables": "pa-lé",
-      "audio": "",
-      "means": ["Quarto, tucha, pakistão"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Room"]
-    },
-    {
-      "word": "Baba",
-      "syllables": "ba-ba",
-      "audio": "",
-      "means": ["Polícia", "Saliva"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Police", "Saliva"]
-    },
-    {
-      "word": "Biva",
-      "syllables": "bi-va",
-      "audio": "",
-      "means": ["Casa, apartamento, kubico, tchubi"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["House, apartment"]
-    },
-    {
-      "word": "Cassule",
-      "syllables": "cas-su-le",
-      "audio": "",
-      "means": ["Último filho(a)", "Puto, criança"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Youngest child", "Kid"]
-    },
-    {
-      "word": "Kule",
-      "syllables": "ku-le",
-      "audio": "",
-      "means": ["Cumprimentar com os punhos fechados"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["Fist bump greeting"]
-    },
-    {
-      "word": "Reto",
-      "syllables": "re-to",
-      "audio": "",
-      "means": ["Soco do peito"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Chest punch"]
-    },
-    {
-      "word": "Boicote",
-      "syllables": "boi-co-te",
-      "audio": "",
-      "means": [
-        "Invesojo, odiador, que não presta, falso",
-        "Falar mal de algo",
-        "Não apoiar"
-      ],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Hater", "To boycott"]
-    },
-    {
-      "word": "Tapado",
-      "syllables": "ta-pa-do",
-      "audio": "",
-      "means": [
-        "Burro, buluzento, cawisso, dibengo, rabão, rato",
-        "Não atento"
-      ],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Adjetivo",
-      "english-meanings": ["Stupid", "Unaware"]
-    },
-    {
-      "word": "Lamparina",
-      "syllables": "lam-pa-ri-na",
-      "audio": "",
-      "means": ["Chapada, galheta, mbaia, bofatada"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Slap"]
-    },
-    {
-      "word": "Bofatada",
-      "syllables": "bo-fa-ta-da",
-      "audio": "",
-      "means": ["Chapada, galheta, mbaia, lamparina"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Slap"]
-    },
-    {
-      "word": "Bofa",
-      "syllables": "bo-fa",
-      "audio": "",
-      "means": ["Chapada, galheta, mbaia, lamparina"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Bofatada.",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Slap"]
-    },
-    {
-      "word": "Mestre",
-      "syllables": "mes-tre",
-      "audio": "",
-      "means": [
-        "Técnico",
-        "Quem repara telefone",
-        "Quem dá aulas de artes marciais"
-      ],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": [
-        "Technician",
-        "Phone repairer",
-        "Martial arts instructor"
-      ]
-    },
-    {
-      "word": "Sosó",
-      "syllables": "so-só",
-      "audio": "",
-      "means": ["Sogro, sogra"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Father-in-law, mother-in-law"]
-    },
-    {
-      "word": "Panke",
-      "syllables": "pan-ke",
-      "audio": "",
-      "means": ["Corte de cabelo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Haircut"]
-    },
-    {
-      "word": "Rato",
-      "syllables": "ra-to",
-      "audio": "",
-      "means": ["Burro, buluzento, cawisso, dibengo, rabão, tapado"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Stupid"]
-    },
-    {
-      "word": "Pânico",
-      "syllables": "pâ-ni-co",
-      "audio": "",
-      "means": ["Luta, confusão, problema"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Fight, trouble"]
-    },
-    {
-      "word": "Vida de grupo",
-      "syllables": "vi-da de gru-po",
-      "audio": "",
-      "means": ["Vida de luta nas ruas, vida de assaltos, vida de gangues"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["Gang life"]
-    },
-    {
-      "word": "Bibeira",
-      "syllables": "bi-bei-ra",
-      "audio": "",
-      "means": ["Camisola, camisa, t-shirt, bibi, mbila"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["T-shirt"]
-    },
-    {
-      "word": "Embroksitudiu",
-      "syllables": "em-bro-ksi-tu-diu",
-      "audio": "",
-      "means": ["Coisa, mambo, skidilson, kit, kibi"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Thing, stuff"]
-    },
-    {
-      "word": "Texas",
-      "syllables": "te-xas",
-      "audio": "",
-      "means": ["Bairro Cassenda"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Cassenda neighborhood (nicknamed Texas)"]
-    },
-    {
-      "word": "Murrão",
-      "syllables": "mur-rão",
-      "audio": "",
-      "means": ["Bairro Morro Bento"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Morro Bento neighborhood (nicknamed Murrão)"]
-    },
-    {
-      "word": "Soltura",
-      "syllables": "sol-tu-ra",
-      "audio": "",
-      "means": ["Liberdade após a cadeia/prisão"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Release from prison"]
-    },
-    {
-      "word": "Beksi",
-      "syllables": "be-ksi",
-      "audio": "",
-      "means": ["Cadeia, prisão, kuzú"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Jail, prison"]
-    },
-    {
-      "word": "Nganzado",
-      "syllables": "ngan-za-do",
-      "audio": "",
-      "means": ["Drogado, dado"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Adjetivo",
-      "english-meanings": ["Drugged"]
-    },
-    {
-      "word": "Dado",
-      "syllables": "da-do",
-      "audio": "",
-      "means": ["Drogado, embriagado, nganzado, fumado"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Adjetivo",
-      "english-meanings": ["Drugged, drunk, high"]
-    },
-    {
-      "word": "Fumado",
-      "syllables": "fu-ma-do",
-      "audio": "",
-      "means": ["Estado após fumar liamba/djamba/maconha"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Adjetivo",
-      "english-meanings": ["High (from smoking marijuana)"]
-    },
-    {
-      "word": "Lamento",
-      "syllables": "la-men-to",
-      "audio": "",
-      "means": ["Música em homenagem a quem faleceu"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Funeral song"]
-    },
-    {
-      "word": "Djoba",
-      "syllables": "djo-ba",
-      "audio": "",
-      "means": ["Fome"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Hunger"]
-    },
-    {
-      "word": "Djobado",
-      "syllables": "djo-ba-do",
-      "audio": "",
-      "means": ["Esfomeado, com fome, faminto"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Adjetivo",
-      "english-meanings": ["Starving, hungry"]
-    },
-    {
-      "word": "Diogo",
-      "syllables": "di-o-go",
-      "audio": "",
-      "means": ["Vómito"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Vomit"]
-    },
-    {
-      "word": "Tala",
-      "syllables": "ta-la",
-      "audio": "",
-      "means": ["Mina tradicional", "Infeção grave na perna"],
-      "author": "Freddy Danilo",
-      "description": "Muitas das vezes apontada como feitiço",
-      "part-of-speech": "Substantivo",
-      "english-meanings": [
-        "Serious leg infection (often attributed to witchcraft)"
-      ]
-    },
-    {
-      "word": "Nhempá",
-      "syllables": "nhem-pá",
-      "audio": "",
-      "means": ["Quinhentos, 500"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Numeral",
-      "english-meanings": ["Five hundred"]
-    },
-    {
-      "word": "Kamabatela",
-      "syllables": "ka-ma-ba-te-la",
-      "audio": "",
-      "means": ["Gangue, kamabal, grupo perigoso, grupo, staff"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Gang", "Dangerous group", "Staff"]
-    },
-    {
-      "word": "irmão de luxo",
-      "syllables": "ir-mão de lu-xo",
-      "audio": "",
-      "means": ["Cunhado, cucu, cucsi, nhado"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Brother-in-law"]
-    },
-    {
-      "word": "Nhado",
-      "syllables": "nha-do",
-      "audio": "",
-      "means": ["Cunhado, cucu, cucsi, irmão de luxo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Brother-in-law"]
-    },
-    {
-      "word": "Ngapa",
-      "syllables": "nga-pa",
-      "audio": "",
-      "means": [
-        "Feitiçeiro",
-        "Invesojo, odiador, que não presta, falso, reira"
-      ],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Witcher, wizard", "Hater, envious person"]
-    },
-    {
-      "word": "Dibengo",
-      "syllables": "di-ben-go",
-      "audio": "",
-      "means": ["Burro, buluzento, cawisso", "Cocô, fezes"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Donkey, idiot", "Poop, feces"]
     },
     {
       "word": "Chulo",
@@ -6683,88 +6765,6 @@
       "english-meanings": [
         "Pigeon chest, deformation in the bones of the trunk"
       ]
-    },
-    {
-      "word": "Garantia",
-      "syllables": "ga-ran-tia",
-      "audio": "",
-      "means": ["Jóias de ouro/prata falsas"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Fake gold/silver jewelry"]
-    },
-    {
-      "word": "Tentén",
-      "syllables": "ten-tén",
-      "audio": "",
-      "means": ["Movimento dos bebês ao tentarem ficar em pé"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Babies' movement when trying to stand up"]
-    },
-    {
-      "word": "Faite",
-      "syllables": "fai-te",
-      "audio": "",
-      "means": ["Luta"],
-      "author": "Freddy Danilo",
-      "description": "De origem da palavra Fight",
-      "part-of-speech": "substantivo",
-      "english-meanings": ["To fight"]
-    },
-    {
-      "word": "Leguado",
-      "syllables": "le-gua-do",
-      "audio": "",
-      "means": ["Drogado, dado"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Adjetivo",
-      "english-meanings": ["Drugged, drunk, high"]
-    },
-    {
-      "word": "Légua",
-      "syllables": "lé-gua",
-      "audio": "",
-      "means": ["Diazepam"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Diazepam"]
-    },
-    {
-      "word": "Boa noite cinderela",
-      "syllables": "boa noi-te",
-      "audio": "",
-      "means": ["Remédio/comprimido para fazer mulheres dormirem"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["Drug/pill to make women sleep"]
-    },
-    {
-      "word": "Pau de Cabinda",
-      "syllables": "pau de ca-bin-da",
-      "audio": "",
-      "means": ["Estimulante sexual para homens, jolamiongo"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["Sexual stimulant for men"]
-    },
-    {
-      "word": "Mbeta",
-      "syllables": "mbe-ta",
-      "audio": "",
-      "means": ["Muito bom, bem, muito boa, levar ovo, pausado, numa, purial"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Advérbio",
-      "english-meanings": ["Very good, good, well, very well"]
-    },
-    {
-      "word": "Levar ovo",
-      "syllables": "le-var o-vo",
-      "audio": "",
-      "means": ["Muito bom, bem, muito boa, mbeta, pausado, numa, purial"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Advérbio",
-      "english-meanings": ["Very good, good, well, very well"]
     },
     {
       "word": "Pimpão",
