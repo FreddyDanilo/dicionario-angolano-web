@@ -8,7 +8,7 @@
       "author": "Alessandro de Almeida",
       "isSensitive": true,
       "part-of-speech": "Expressão idiomática",
-      "english-meanings": []
+      "english-meanings": ["Sex without a condom", "Bareback sex"]
     },
     {
       "word": "Trigueira",
@@ -18,7 +18,7 @@
       "author": "Alessandro de Almeida",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Sex without a condom", "Bareback sex"]
     },
     {
       "word": "Kilonga",
@@ -28,7 +28,7 @@
       "author": "Alessandro de Almeida",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Big cock"]
     },
     {
       "word": "Piçudo",
@@ -38,7 +38,7 @@
       "author": "Alessandro de Almeida",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Big cock", "Well-endowed"]
     },
     {
       "word": "Voadora",
@@ -48,7 +48,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Prostitute", "Whore"]
     },
     {
       "word": "Da via",
@@ -58,7 +58,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "Expressão idiomática",
-      "english-meanings": []
+      "english-meanings": ["Prostitute", "Whore", "Thief"]
     },
     {
       "word": "Pila doce",
@@ -68,7 +68,7 @@
       "author": "Alessandro de Almeida",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Short shorts"]
     },
     {
       "word": "Naina",
@@ -78,7 +78,7 @@
       "author": "Alessandro de Almeida",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Homosexual", "Gay"]
     },
     {
       "word": "Tchabu",
@@ -88,7 +88,7 @@
       "author": "Realdino Francisco",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Prostitute", "Whore"]
     },
     {
       "word": "Crecretché",
@@ -98,7 +98,7 @@
       "author": "Realdino Francisco",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Prostitute", "Whore"]
     },
     {
       "word": "Pilota",
@@ -108,7 +108,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Dick", "Cock"]
     },
     {
       "word": "Sucupira",
@@ -118,7 +118,7 @@
       "author": "Realdino Francisco",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Prostitute", "Whore", "Call girl"]
     },
     {
       "word": "Bulangiu",
@@ -129,7 +129,7 @@
       "isSensitive": true,
       "description": "De origem da palavra em romeno Bulangiu.",
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Idiot", "Stupid", "Dumb", "Cock sucker", "Clumsy"]
     },
     {
       "word": "Paneleiro",
@@ -139,7 +139,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Gay", "Homosexual"]
     },
     {
       "word": "Tezudo",
@@ -149,7 +149,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Sex addict", "Horny"]
     },
     {
       "word": "Dúnia",
@@ -159,7 +159,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Perfume of the dead"]
     },
     {
       "word": "Roleta",
@@ -169,7 +169,10 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": [
+        "Infection in the dick/cock",
+        "Movement in the foosball"
+      ]
     },
     {
       "word": "Matador",
@@ -179,7 +182,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Gangsta", "Thief"]
     },
     {
       "word": "Safoda",
@@ -189,7 +192,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Go fuck yourself", "I don't care"]
     },
     {
       "word": "Tarú",
@@ -199,17 +202,17 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Pervert", "Sex addict", "Horny person"]
     },
     {
       "word": "Mirlar",
       "syllables": "mir-lar",
       "audio": "",
-      "means": ["Maluco(a), louco(a)"],
+      "means": ["enlouquecer"],
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To go crazy", "To be mad"]
     },
     {
       "word": "Jolamiongo",
@@ -219,7 +222,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Sexual stimulant for men"]
     },
     {
       "word": "Tsitsa",
@@ -229,7 +232,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Cunt", "Pussy"]
     },
     {
       "word": "Yaba",
@@ -239,7 +242,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Cunt", "Pussy"]
     },
     {
       "word": "Cú",
@@ -249,7 +252,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Asshole"]
     },
     {
       "word": "Mele",
@@ -264,7 +267,14 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": [
+        "Molasses",
+        "Honey",
+        "Good",
+        "Well",
+        "That's good",
+        "Pussy discharge after orgasm"
+      ]
     },
     {
       "word": "D4",
@@ -274,7 +284,11 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": [
+        "Doggy style (sexual position)",
+        "4-wheel motorbike",
+        "Quad bike"
+      ]
     },
     {
       "word": "Pipito",
@@ -289,11 +303,11 @@
         {
           "withKey": "Me cortaram o pipito.",
           "withoutKey": "Me fizeram circuncisão.",
-          "translation": ""
+          "translation": "I had a circumcision."
         }
       ],
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Dick", "Cock"]
     },
     {
       "word": "Samerda",
@@ -303,7 +317,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Crap", "Shit", "Garbage"]
     },
     {
       "word": "Smirrar",
@@ -313,7 +327,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To ejaculate"]
     },
     {
       "word": "Gozeta",
@@ -323,7 +337,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Pussy discharge after orgasm", "Squirt"]
     },
     {
       "word": "Rata",
@@ -333,7 +347,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Cunt", "Pussy"]
     },
     {
       "word": "kinhunga",
@@ -343,7 +357,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Cock with foreskin", "Uncircumcised dick"]
     },
     {
       "word": "vampira",
@@ -353,7 +367,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Prostitute", "Whore"]
     },
     {
       "word": "Abater",
@@ -366,7 +380,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To have sex", "To fuck", "To eat"]
     },
     {
       "word": "Papar",
@@ -379,7 +393,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To have sex", "To fuck", "To eat"]
     },
     {
       "word": "Cunar",
@@ -389,7 +403,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To have sex", "To fuck"]
     },
     {
       "word": "Matotinar",
@@ -398,7 +412,7 @@
       "means": ["Andar a pé, abutar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To walk by foot"]
     },
     {
       "word": "Bubutar",
@@ -407,7 +421,7 @@
       "means": ["Bater alguém", "Inflamar alguém"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To hit someone"]
     },
     {
       "word": "Pacular",
@@ -416,7 +430,7 @@
       "means": ["Clarear a pele"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To lighten the skin"]
     },
     {
       "word": "Desenrascar",
@@ -425,7 +439,10 @@
       "means": ["Resolver uma situação difícil"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": [
+        "To get out of a difficult situation",
+        "To sort things out"
+      ]
     },
     {
       "word": "Desmontar",
@@ -434,7 +451,7 @@
       "means": ["Roubar, assaltar, tramancar, bizar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To steal", "To rob", "To mug"]
     },
     {
       "word": "Tapar",
@@ -443,7 +460,7 @@
       "means": ["Esconder", "Disfarçar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To hide", "To disguise"]
     },
     {
       "word": "Faz-me rir",
@@ -452,7 +469,7 @@
       "means": ["Dinheiro"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["Money", "Cash"]
     },
     {
       "word": "Vambazar",
@@ -462,7 +479,7 @@
       "author": "Realdino Francisco",
       "description": "De origem da palavra Bazar",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To go", "To leave"]
     },
     {
       "word": "Babular",
@@ -471,7 +488,7 @@
       "means": ["Fugir", "Escapar"],
       "author": "Realdino Francisco",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To flee", "To escape", "to run away"]
     },
     {
       "word": "Xcalar",
@@ -480,7 +497,7 @@
       "means": ["Escamar peixe"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To scale fish"]
     },
     {
       "word": "Boyar",
@@ -489,7 +506,11 @@
       "means": ["Flutuar na água", "Não servir"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": [
+        "To float in the water",
+        "To not work",
+        "To be useless"
+      ]
     },
     {
       "word": "Ralar",
@@ -498,7 +519,7 @@
       "means": ["Ir embora, ir", "Fugir, espacar, sabalar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To leave", "To flee", "To escape", "to run away"]
     },
     {
       "word": "Bufar",
@@ -507,7 +528,7 @@
       "means": ["Lançar gases, peidar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To fart"]
     },
     {
       "word": "Bazar",
@@ -516,7 +537,7 @@
       "means": ["Ir embora, ir"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To leave", "To go"]
     },
     {
       "word": "Sabalar",
@@ -525,7 +546,13 @@
       "means": ["Ir", "Ir embora", "Dançar", "Roubar, pinar, bizar"],
       "author": "Realdino Francisco",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": [
+        "To go",
+        "To go away",
+        "To dance",
+        "To steal",
+        "To rob"
+      ]
     },
     {
       "word": "Pausar",
@@ -534,7 +561,7 @@
       "means": ["Mamelar", "Ficar calmo", "Relaxar", "Banzelar"],
       "author": "Realdino Francisco",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To calm down", "To relax"]
     },
     {
       "word": "Scarrar",
@@ -543,7 +570,7 @@
       "means": ["Fumar, mafar"],
       "author": "Realdino Francisco",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To smoke"]
     },
     {
       "word": "Mafar",
@@ -552,7 +579,7 @@
       "means": ["Fumar, scarrar"],
       "author": "Realdino Francisco",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To smoke"]
     },
     {
       "word": "Tchimpar",
@@ -561,7 +588,7 @@
       "means": ["Fumar, scarrar, mafar"],
       "author": "Realdino Francisco",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To smoke"]
     },
     {
       "word": "Pilhar",
@@ -570,7 +597,7 @@
       "means": ["Ajudar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To help"]
     },
     {
       "word": "Pinar",
@@ -579,7 +606,12 @@
       "means": ["Roubar, assaltar, tramancar", "Saltar na piscina"],
       "author": "Realdino Francisco",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": [
+        "To steal",
+        "To rob",
+        "To mug",
+        "To jump in the pool"
+      ]
     },
     {
       "word": "Disparatar",
@@ -588,7 +620,7 @@
       "means": ["Ofender"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To offend"]
     },
     {
       "word": "Campar",
@@ -597,7 +629,7 @@
       "means": ["Dormir"],
       "author": "Realdino Francisco",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To sleep"]
     },
     {
       "word": "Quadrar",
@@ -606,7 +638,7 @@
       "means": ["Morrer"],
       "author": "Realdino Francisco",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To die"]
     },
     {
       "word": "Bizar",
@@ -615,7 +647,7 @@
       "means": ["Roubar, assaltar, tramancar", "Dar com força"],
       "author": "Realdino Francisco",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To steal", "To rob", "To mug", "To hit hard"]
     },
     {
       "word": "Fofar",
@@ -624,7 +656,7 @@
       "means": ["Faltar respeito"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To disrespect"]
     },
     {
       "word": "Txobolar",
@@ -633,7 +665,7 @@
       "means": ["Aleijar, fatigar", "Cair"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["Cripple someone", "Cut someone", "Mutilate someone"]
     },
     {
       "word": "Fatigar",
@@ -642,7 +674,7 @@
       "means": ["Aleijar, txobolar, talhar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["Cripple someone", "Cut someone", "Mutilate someone"]
     },
     {
       "word": "Pipocar",
@@ -651,7 +683,7 @@
       "means": ["Fazer sucesso, ir muito bem"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To be successful", "To do very well", "To pop off"]
     },
     {
       "word": "Boicotar",
@@ -660,7 +692,7 @@
       "means": ["Reirar, falar mal de algo, invejar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To hate", "To speak badly of something", "To envy"]
     },
     {
       "word": "Panicar",
@@ -669,7 +701,7 @@
       "means": ["Lutar, fazer confusão"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To fight", "To cause trouble"]
     },
     {
       "word": "Disflizar",
@@ -678,7 +710,7 @@
       "means": ["Desfrisar, fazer pemanente no cabelo"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To relax hair", "To perm hair"]
     },
     {
       "word": "Facar",
@@ -687,7 +719,7 @@
       "means": ["Roubar, assaltar, tramancar, bizar", "Burlar, dar golpe"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To steal", "To rob", "To mug", "To scam"]
     },
     {
       "word": "Ferrar",
@@ -696,7 +728,7 @@
       "means": ["Dormir, campar", "Servir pouca comida para alguém"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To sleep", "To serve little food to someone"]
     },
     {
       "word": "Soltar",
@@ -705,7 +737,7 @@
       "means": ["Sair da cadeia/prisão"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To get out of jail/prison", "To be released"]
     },
     {
       "word": "Diogar",
@@ -714,7 +746,7 @@
       "means": ["Vomitar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To vomit"]
     },
     {
       "word": "Banhar",
@@ -723,7 +755,7 @@
       "means": ["Tomar banho"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To take a bath", "To shower"]
     },
     {
       "word": "Biznar",
@@ -732,7 +764,7 @@
       "means": ["Roubar, assaltar, tramancar, bizar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To steal", "To rob", "To mug"]
     },
     {
       "word": "Cossar",
@@ -741,7 +773,7 @@
       "means": ["Fazer sucesso"],
       "author": "Bonifácio Tchivole",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To be successful", "To make it"]
     },
     {
       "word": "Pregar",
@@ -750,7 +782,7 @@
       "means": ["Evangelizar, falar da palavra de Deus"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To evangelize", "To preach the word of God"]
     },
     {
       "word": "Rapar",
@@ -759,7 +791,7 @@
       "means": ["Cortar cabelo/pelos", "Cantar", "Fazer freestyle"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To cut hair/fur", "To sing", "To freestyle"]
     },
     {
       "word": "Kibiona",
@@ -769,7 +801,10 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": [
+        "To finger someone",
+        "To stick a finger in the pussy"
+      ]
     },
     {
       "word": "Cona",
@@ -779,7 +814,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Pussy, cunt"]
     },
     {
       "word": "Pila",
@@ -789,7 +824,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Dick, cock"]
     },
     {
       "word": "Piça",
@@ -799,7 +834,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Dick, cock"]
     },
     {
       "word": "Piloló",
@@ -811,7 +846,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Dick, cock"]
     },
     {
       "word": "Xtrubulho",
@@ -821,7 +856,7 @@
       "means": ["Testículos"],
       "author": "Freddy Danilo",
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Testicles, nuts"]
     },
     {
       "word": "Xbolas",
@@ -831,7 +866,7 @@
       "means": ["Testículos"],
       "author": "Freddy Danilo",
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Testicles, nuts"]
     },
     {
       "word": "Tirar água do joelho",
@@ -842,7 +877,7 @@
       "author": "Freddy Danilo",
       "description": "Em alguns casos é usada para se referenciar ao acto de fazer xixi.",
       "part-of-speech": "Expressão idiomática",
-      "english-meanings": []
+      "english-meanings": ["To have sex", "To fuck"]
     },
     {
       "word": "Gestora",
@@ -855,7 +890,12 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": [
+        "Call girl",
+        "Prostitute",
+        "Whore",
+        "Woman with more than one boyfriend"
+      ]
     },
     {
       "word": "Panina",
@@ -865,7 +905,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Homosexual", "Gay"]
     },
     {
       "word": "Maria rapaz",
@@ -875,7 +915,7 @@
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Lesbian"]
     },
     {
       "word": "Toloba",
@@ -888,11 +928,11 @@
         {
           "withKey": "Ela é a toloba mais famosa do bairro.",
           "withoutKey": "Ela é a mina do job mais famosa do bairro.",
-          "translation": ""
+          "translation": "She is the most famous call girl in the neighborhood."
         }
       ],
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Prostitute", "Whore", "Call girl"]
     },
     {
       "word": "Catorze Quinze",
@@ -905,11 +945,11 @@
         {
           "withKey": "Nunca chame catorze quinze a ninguém.",
           "withoutKey": "Nunca chame deficiente a ninguém",
-          "translation": ""
+          "translation": "Never call anyone disabled."
         }
       ],
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Disabled"]
     },
     {
       "word": "Aleijada",
@@ -926,7 +966,7 @@
         }
       ],
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Disabled"]
     },
     {
       "word": "Jacaré",
@@ -939,11 +979,11 @@
         {
           "withKey": "Ele é um jacaré, sempre com uma mulher diferente.",
           "withoutKey": "Ele é um mulherengo, sempre com uma mulher diferente.",
-          "translation": ""
+          "translation": "He's a womanizer, always with a different woman."
         }
       ],
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Womanizer", "Player", "Promiscuous man"]
     },
     {
       "word": "Kit",
@@ -961,11 +1001,16 @@
         {
           "withKey": "Eu tenho 3 kit no meu bairro.",
           "withoutKey": "Eu tenho 3 minas do job no meu bairro.",
-          "translation": ""
+          "translation": "I have 3 girls from the job in my neighborhood."
         }
       ],
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": [
+        "Woman who sleeps with anyone",
+        "Unofficial girlfriend",
+        "Easy woman",
+        "Thing, stuff"
+      ]
     },
     {
       "word": "Cair de mota",
@@ -978,11 +1023,11 @@
         {
           "withKey": "Ele caiu de mota e agora está bem doente.",
           "withoutKey": "Ele contraiu VIH e agora está bem doente.",
-          "translation": ""
+          "translation": "He contracted HIV and is now very sick."
         }
       ],
       "part-of-speech": "Expressão idiomática",
-      "english-meanings": []
+      "english-meanings": ["To get HIV"]
     },
     {
       "word": "Panó",
@@ -995,11 +1040,11 @@
         {
           "withKey": "Ele estava assistindo panó no computador.",
           "withoutKey": "Ele estava assistindo pornografia no computador.",
-          "translation": ""
+          "translation": "He was watching pornography on the computer."
         }
       ],
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Pornography", "Porn"]
     },
     {
       "word": "Makuku",
@@ -1012,11 +1057,11 @@
         {
           "withKey": "Ele estava vendo makuku no telefone e a mãe dele lhe apanhou em flagrante.",
           "withoutKey": "Ele estava vendo pornografia no telefone e a mãe dele lhe apanhou em flagrante.",
-          "translation": ""
+          "translation": "He was watching pornography on his phone and his mother caught him in the act."
         }
       ],
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Pornography", "Porn"]
     },
     {
       "word": "Pocoyo",
@@ -1029,11 +1074,11 @@
         {
           "withKey": "Ele estava assistindo pocoyo no quarto.",
           "withoutKey": "Ele estava assistindo pornografia no quarto.",
-          "translation": ""
+          "translation": "He was watching pornography in the room."
         }
       ],
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Pornography", "Porn"]
     },
     {
       "word": "Sereia",
@@ -1046,11 +1091,11 @@
         {
           "withKey": "Ele é sereia.",
           "withoutKey": "Ele tem cabeça grande.",
-          "translation": ""
+          "translation": "He has a big head."
         }
       ],
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Bighead"]
     },
     {
       "word": "Kwarra",
@@ -1063,11 +1108,11 @@
         {
           "withKey": "Aquela kwarra trabalha naquela esquina.",
           "withoutKey": "Aquela mulher trabalha naquela esquina.",
-          "translation": ""
+          "translation": "That woman works on that corner."
         }
       ],
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Prostitute", "Whore", "Call girl"]
     },
     {
       "word": "Kenga",
@@ -1080,11 +1125,11 @@
         {
           "withKey": "Aquela kenga está sempre na rua.",
           "withoutKey": "Aquela mulher está sempre na rua.",
-          "translation": ""
+          "translation": "That woman is always on the street."
         }
       ],
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Prostitute", "Whore", "Call girl"]
     },
     {
       "word": "Xobota",
@@ -1097,11 +1142,11 @@
         {
           "withKey": "Ela está com dor na xobota.",
           "withoutKey": "Ela está com dor na região íntima.",
-          "translation": ""
+          "translation": "She has pain in her intimate area."
         }
       ],
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Pussy", "Cunt"]
     },
     {
       "word": "Choco",
@@ -1118,11 +1163,17 @@
         {
           "withKey": "Aquele choco é muito gostosa.",
           "withoutKey": "Aquela mulher é muito bonita.",
-          "translation": ""
+          "translation": "That woman is very beautiful."
         }
       ],
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": [
+        "Pussy",
+        "Cunt",
+        "Woman with a big ass",
+        "Hot woman",
+        "Woman"
+      ]
     },
     {
       "word": "Xobotice",
@@ -1135,11 +1186,15 @@
         {
           "withKey": "Aquela dama ficou a me falar um monte de xobotice.",
           "withoutKey": "Aquela dama ficou a me falar um monte de respeito.",
-          "translation": ""
+          "translation": "That lady kept saying a lot of disrespectful things to me."
         }
       ],
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": [
+        "Lack of respect",
+        "Audacity",
+        "Disrespectful behavior"
+      ]
     },
     {
       "word": "Xuxuado",
@@ -1152,11 +1207,14 @@
         {
           "withKey": "Ela estava xuxuada naquela calça.",
           "withoutKey": "Ela estava com a roupa marcando o corpo.",
-          "translation": ""
+          "translation": "Her clothes were showing off her body."
         }
       ],
       "part-of-speech": "Adjetivo",
-      "english-meanings": []
+      "english-meanings": [
+        "Leggings that show the pussy",
+        "Cameltoe (for the cunt)"
+      ]
     },
     {
       "word": "Pula pula",
@@ -1171,11 +1229,11 @@
         {
           "withKey": "Essa dama senta bem no pula pula.",
           "withoutKey": "Essa dama senta bem no pénis.",
-          "translation": ""
+          "translation": "This lady sits well on the cock."
         }
       ],
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Dick, cock"]
     },
     {
       "word": "Tutu",
@@ -1191,11 +1249,11 @@
         {
           "withKey": "Ele é tutu, mas tem um bom coração.",
           "withoutKey": "Ele é feio, mas tem um bom coração.",
-          "translation": ""
+          "translation": "He is ugly, but has a good heart."
         }
       ],
       "part-of-speech": "Adjetivo",
-      "english-meanings": []
+      "english-meanings": ["Dick, cock", "ugly"]
     },
     {
       "word": "Tuji",
@@ -1208,11 +1266,11 @@
         {
           "withKey": "Vai a tuji.",
           "withoutKey": "Vai à merda.",
-          "translation": ""
+          "translation": "Go to hell."
         }
       ],
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Shit", "Crap", "hell"]
     },
     {
       "word": "Fogosa",
@@ -1225,28 +1283,33 @@
         {
           "withKey": "Ela é uma fogosa, todos a querem.",
           "withoutKey": "Ela é uma mulher gostosa, todos a querem.",
-          "translation": ""
+          "translation": "She is a hot woman, everyone wants her."
         }
       ],
       "part-of-speech": "Adjetivo",
-      "english-meanings": []
+      "english-meanings": [
+        "Sex addict",
+        "Hot woman",
+        "Well-endowed woman",
+        "Woman with a big ass"
+      ]
     },
     {
       "word": "Muniki",
       "syllables": "mu-ni-ki",
       "audio": "muniki.mp3",
-      "means": ["Casa de prostituição"],
+      "means": ["Casa de prostituição, bordel"],
       "author": "Freddy Danilo",
       "isSensitive": true,
       "examples": [
         {
           "withKey": "A muniki foi fechada pela polícia.",
           "withoutKey": "A casa de prostituição foi fechada pela polícia.",
-          "translation": ""
+          "translation": "The brothel was closed by the police."
         }
       ],
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Brothel", "Whorehouse"]
     },
     {
       "word": "Kadiapata",
@@ -1259,11 +1322,11 @@
         {
           "withKey": "Ele é kadiapata.",
           "withoutKey": "Ele é deficiente.",
-          "translation": ""
+          "translation": "He is disabled."
         }
       ],
       "part-of-speech": "Substantivo",
-      "english-meanings": []
+      "english-meanings": ["Disabled"]
     },
     {
       "word": "Gota",
@@ -1276,11 +1339,11 @@
         {
           "withKey": "Ele sofre de gota desde criança.",
           "withoutKey": "Ele sofre de epilepsia desde criança.",
-          "translation": ""
+          "translation": "He has suffered from epilepsy since childhood."
         }
       ],
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Epilepsy"]
     },
     {
       "word": "Tundimbo",
@@ -1293,11 +1356,11 @@
         {
           "withKey": "Dei um tundimbo de manhã.",
           "withoutKey": "Fiz sexo de manhã.",
-          "translation": ""
+          "translation": "I had sex in the morning."
         }
       ],
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Sex"]
     },
     {
       "word": "Cuno",
@@ -1309,12 +1372,12 @@
         {
           "withKey": "Falta de cuno causa estresse.",
           "withoutKey": "Falta de sexo causa estresse.",
-          "translation": ""
+          "translation": "Lack of sex causes stress."
         }
       ],
       "author": "Freddy Danilo",
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Sex"]
     },
     {
       "word": "Cú doce",
@@ -1326,17 +1389,21 @@
         {
           "withKey": "A minha vizinha faz muito cú doce.",
           "withoutKey": "A minha vizinha se acha muito.",
-          "translation": ""
+          "translation": "My neighbor thinks she is all that."
         },
         {
           "withKey": "Fui tratar o meu BI, o atendente estava a fazer muito cú doce.",
           "withoutKey": "Fui tratar o meu BI o atendente estava a se sentir muito superior.",
-          "translation": ""
+          "translation": "I went to sort out my ID, the attendant was acting very superior."
         }
       ],
       "isSensitive": true,
       "part-of-speech": "Expressão idiomática",
-      "english-meanings": []
+      "english-meanings": [
+        "To think highly of oneself",
+        "To consider oneself superior",
+        "To be stuck-up"
+      ]
     },
     {
       "word": "Pocopoco",
@@ -1347,13 +1414,13 @@
         {
           "withKey": "No final de ano em geral tem muito pocopoco.",
           "withoutKey": "No final de ano em geral fazem muito sexo.",
-          "translation": ""
+          "translation": "At the end of the year there is usually a lot of sex."
         }
       ],
       "author": "Freddy Danilo",
       "isSensitive": true,
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Sex"]
     },
     {
       "word": "Arraso",
@@ -1365,17 +1432,17 @@
         {
           "withKey": "Esse é o meu papoite do arraso.",
           "withoutKey": "Esse é o meu kota que me pera/kota que me paga as contas.",
-          "translation": ""
+          "translation": "This is my elder who I have sex with/elder who pays my bills."
         },
         {
           "withKey": "Tenho duas damas do arraso.",
           "withoutKey": "Tenho duas damas apenas para perar.",
-          "translation": ""
+          "translation": "I have two ladies just for sex."
         }
       ],
       "isSensitive": true,
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Woman/man used for sex", "Sugar daddy/mommy"]
     },
     {
       "word": "Fodido",
@@ -1387,22 +1454,26 @@
         {
           "withKey": "Esse kota é fodido, comprou todas as casas deste bairro.",
           "withoutKey": "Esse kota é rico/duro/alguém inspirador, comprou todas as casas deste bairro.",
-          "translation": ""
+          "translation": "This elder is rich/cool/inspiring, he bought all the houses in this neighborhood."
         },
         {
           "withKey": "Fiz acidente com o carro da empresa, agora estou fodido.",
           "withoutKey": "Fiz acidente com o carro da empresa, agora terei problemas com a empresa.",
-          "translation": ""
+          "translation": "I had an accident with the company car, now I'm in trouble with the company."
         },
         {
           "withKey": "Fodido, o Kota bem mal no bairro, que manda em todas placas.",
-          "withoutKey": "Rico/Mais velho/, o Kota bem mal no bairro, que manda em todas placas.",
-          "translation": ""
+          "withoutKey": "Rico/Mais velho bem mal no bairro, que manda em todas placas.",
+          "translation": "Rich/Older, the elder is very influential in the neighborhood, he controls everything."
         }
       ],
       "isSensitive": true,
       "part-of-speech": "adjetivo",
-      "english-meanings": []
+      "english-meanings": [
+        "Admirable person",
+        "Someone in trouble",
+        "Someone screwed"
+      ]
     },
     {
       "word": "Lixado",
@@ -1414,12 +1485,12 @@
         {
           "withKey": "Reprovei, estou lixado.",
           "withoutKey": "Reprovei, estou em maus lençóis.",
-          "translation": ""
+          "translation": "I failed, I'm in trouble."
         }
       ],
       "isSensitive": true,
       "part-of-speech": "adjetivo",
-      "english-meanings": []
+      "english-meanings": ["Someone in trouble", "someone screwed"]
     },
     {
       "word": "fruta",
@@ -1432,11 +1503,11 @@
         {
           "withKey": "O bairro Cassenda agora está cheio de frutas.",
           "withoutKey": "O bairro Cassenda agora está cheio de homesexuais.",
-          "translation": ""
+          "translation": "The Cassenda neighborhood is now full of homosexuals."
         }
       ],
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Gay", "Homosexual"]
     },
     {
       "word": "apupu",
@@ -1450,11 +1521,11 @@
         {
           "withKey": "O maior apupu do ano será no dia 31 de dezembro.",
           "withoutKey": "A maior festa do ano será no dia 31 de dezembro.",
-          "translation": ""
+          "translation": "The biggest party of the year will be on December 31st."
         }
       ],
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Party", "Fun", "Entertainment"]
     },
     {
       "word": "Aputaro",
@@ -1467,11 +1538,11 @@
         {
           "withKey": "Bro, tem um aputaro no Cazenga amanhã às 22h.",
           "withoutKey": "Bro, tem uma festa no Cazenga amanhã às 22h.",
-          "translation": ""
+          "translation": "Bro, there's a party in Cazenga tomorrow at 10pm."
         }
       ],
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Party", "Fun", "Entertainment"]
     },
     {
       "word": "Aputarado",
@@ -1484,11 +1555,15 @@
         {
           "withKey": "O Alessandão ultimamente está muito aputarado.",
           "withoutKey": "O Alessandão ultimamente está muito extrovertido.",
-          "translation": ""
+          "translation": "Alessandão has been very outgoing lately."
         }
       ],
       "part-of-speech": "adjetivo",
-      "english-meanings": []
+      "english-meanings": [
+        "Someone who loves parties",
+        "Extroverted",
+        "Crazy guy"
+      ]
     },
     {
       "word": "Raspagem",
@@ -1501,11 +1576,11 @@
         {
           "withKey": "Ela teve que fazer uma raspagem por motivos de saúde.",
           "withoutKey": "Ela teve que remover a gravidez por motivos de saúde.",
-          "translation": ""
+          "translation": "She had to terminate the pregnancy for health reasons."
         }
       ],
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["To terminate a pregnancy", "Abortion"]
     },
     {
       "word": "Pungo",
@@ -1518,11 +1593,11 @@
         {
           "withKey": "O pessoal da turma pegou ele no pungo.",
           "withoutKey": "O pessoal da turma pegou ele se masturbando.",
-          "translation": ""
+          "translation": "The guys in the group caught him masturbating."
         }
       ],
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["masturbation, wank, jerk off"]
     },
     {
       "word": "Rafeiro",
@@ -1538,17 +1613,21 @@
         {
           "withKey": "O rafeiro não parava de ladrar.",
           "withoutKey": "O cão de rua não parava de ladrar.",
-          "translation": ""
+          "translation": "The stray dog wouldn't stop barking."
         },
         {
           "withKey": "Esse rafeiro arranja confusão com todo mundo.",
           "withoutKey": "Essa arruaceiro arranja confusão com todo mundo.",
-          "translation": ""
+          "translation": "This troublemaker picks fights with everyone."
         }
       ],
       "isSensitive": true,
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": [
+        "Stray dog",
+        "Troublemaker",
+        "Someone who is always scruffy"
+      ]
     },
     {
       "word": "Remar",
@@ -1561,11 +1640,11 @@
         {
           "withKey": "Ontem remei muito a minha dama.",
           "withoutKey": "Ontem fiz muito sexo com a minha dama.",
-          "translation": ""
+          "translation": "Yesterday I had a lot of sex with my girl."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["Movement made during sex"]
     },
     {
       "word": "aputarar",
@@ -1578,12 +1657,12 @@
         {
           "withKey": "Ontem me aputarei muito na festa do Bonifácio.",
           "withoutKey": "Ontem me diverti muito na festa do Bonifácio.",
-          "translation": ""
+          "translation": "Yesterday I had a lot of fun at Bonifácio's party."
         }
       ],
       "description": "Verbo usado geralmente pela população mais jovem.",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To have fun", "To party"]
     },
     {
       "word": "Perar",
@@ -1595,12 +1674,12 @@
         {
           "withKey": "A Halona Vog pera muito bem.",
           "withoutKey": "A Halona Vog faz sexo muito bem.",
-          "translation": ""
+          "translation": "Halona Vog has sex very well."
         }
       ],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To have sex", "To fuck"]
     },
     {
       "word": "Ngombelar",
@@ -1612,12 +1691,12 @@
         {
           "withKey": "Não ande de madrugada para não correr o risco de ser ngombelada.",
           "withoutKey": "Não ande de madrugada para não correr o risco de ser estuprada.",
-          "translation": ""
+          "translation": "Don't walk at dawn to avoid the risk of being raped."
         }
       ],
       "isSensitive": true,
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To violate", "To rape"]
     },
     {
       "word": "Arrebentar",
@@ -1639,11 +1718,19 @@
         {
           "withKey": "Ele arrebentou o carro sem querer.",
           "withoutKey": "Ele estragou o carro sem querer.",
-          "translation": ""
+          "translation": "He broke the car unintentionally."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": [
+        "To burst",
+        "To break",
+        "To damage",
+        "To fuck",
+        "To slaughter",
+        "To ejaculate",
+        "To have sex"
+      ]
     },
     {
       "word": "Jolar",
@@ -1660,11 +1747,17 @@
         {
           "withKey": "Jolei com elástico nas costas do meu primo.",
           "withoutKey": "Atirei com elástico nas costas do meu primo.",
-          "translation": ""
+          "translation": "I shot a rubber band at my cousin's back."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": [
+        "To shoot with a rubber band",
+        "To have sex",
+        "To fuck",
+        "To ejaculate",
+        "To hit"
+      ]
     },
     {
       "word": "Fununar",
@@ -1677,11 +1770,11 @@
         {
           "withKey": "Ele ficou a fununar enquanto esperava a dama entrar.",
           "withoutKey": "Ele ficou a brincar com o prepúcio enquanto esperava a dama entrar.",
-          "translation": ""
+          "translation": "He played with his foreskin while waiting for the lady to enter."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["Joke with the foreskin"]
     },
     {
       "word": "Abutar",
@@ -1690,7 +1783,7 @@
       "means": ["Andar a pé, matotinar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To walk by foot"]
     },
     {
       "word": "Torrar",
@@ -1699,7 +1792,7 @@
       "means": ["Beber álcool, gelar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To drink alcohol", "To chill out (with drinks)"]
     },
     {
       "word": "Bakobar",
@@ -1708,7 +1801,7 @@
       "means": ["Preparar a liamba para pôr no cobele"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To prepare marijuana to put in a rolling paper"]
     },
     {
       "word": "Fotar",
@@ -1717,7 +1810,7 @@
       "means": ["Tirar foto, fotografar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To take a photo", "To photograph"]
     },
     {
       "word": "Rabuda",
@@ -1726,7 +1819,7 @@
       "means": ["Mulher com bunda grande, gostosa, vitaminada"],
       "author": "Freddy Danilo",
       "part-of-speech": "adjetivo",
-      "english-meanings": []
+      "english-meanings": ["Woman with a big butt", "Hot", "bootylicious"]
     },
     {
       "word": "Rabo",
@@ -1735,7 +1828,7 @@
       "means": ["Bunda, bumbum, nádegas"],
       "author": "Freddy Danilo",
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Butt", "Bottom", "Buttocks", "ass"]
     },
     {
       "word": "Desbuenenar",
@@ -1744,7 +1837,7 @@
       "means": ["Defecar, cagar, tirar o Ti Mingo da cadeia"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To defecate", "To shit, to poop"]
     },
     {
       "word": "Ti",
@@ -1753,7 +1846,7 @@
       "means": ["Tio, txu"],
       "author": "Freddy Danilo",
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Uncle"]
     },
     {
       "word": "Txu",
@@ -1762,7 +1855,7 @@
       "means": ["Tio, ti"],
       "author": "Freddy Danilo",
       "part-of-speech": "substantivo",
-      "english-meanings": []
+      "english-meanings": ["Uncle"]
     },
     {
       "word": "Bukar",
@@ -1774,11 +1867,11 @@
         {
           "withKey": "Meu primo foi bukar na Romênia.",
           "withoutKey": "Meu primo foi estudar na Romênia.",
-          "translation": ""
+          "translation": "My cousin went to study in Romania."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To study"]
     },
     {
       "word": "Ngutar",
@@ -1790,11 +1883,11 @@
         {
           "withKey": "Isto está a ngutar, abre a janela!",
           "withoutKey": "Isto está a cheirar mal, abre a janela!",
-          "translation": ""
+          "translation": "This smells bad, open the window!"
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To smell bad", "To stink"]
     },
     {
       "word": "Aprumar",
@@ -1806,11 +1899,11 @@
         {
           "withKey": "Ele aprumou-se para a festa.",
           "withoutKey": "Ele vestiu-se bem para a festa.",
-          "translation": ""
+          "translation": "He dressed well for the party."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To dress well"]
     },
     {
       "word": "Catanar",
@@ -1822,11 +1915,11 @@
         {
           "withKey": "Ele tentou catanar a idade para entrar na academia de futebol.",
           "withoutKey": "Ele tentou diminuir a idade para entrar na academia de futebol.",
-          "translation": ""
+          "translation": "He tried to lower his age to enter the football academy."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To lower one's age", "To miss a kick on the ball"]
     },
     {
       "word": "Xinguilar",
@@ -1835,7 +1928,7 @@
       "means": ["Entrar em transe", "Ser atingido pelos espíritos"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To go into a trance", "To be struck by spirits"]
     },
     {
       "word": "Bifar",
@@ -1847,11 +1940,11 @@
         {
           "withKey": "O 12 Furos bifou todo o monopólio.",
           "withoutKey": "O 12 Furos mandou uma disstrack para todo o monopólio.",
-          "translation": ""
+          "translation": "O 12 Furos sent a disstrack to the entire monopoly."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To abuse", "To diss", "Disstrack"]
     },
     {
       "word": "Bondar",
@@ -1863,11 +1956,11 @@
         {
           "withKey": "Ele bondou o inimigo.",
           "withoutKey": "Ele matou o inimigo.",
-          "translation": ""
+          "translation": "He killed the enemy."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To kill"]
     },
     {
       "word": "Balar",
@@ -1879,11 +1972,11 @@
         {
           "withKey": "Eles foram balar na rua.",
           "withoutKey": "Eles foram lutar na rua.",
-          "translation": ""
+          "translation": "They went to fight in the street."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To fight"]
     },
     {
       "word": "Draivar",
@@ -1896,11 +1989,11 @@
         {
           "withKey": "Ele aprendeu a draivar com o pai dele.",
           "withoutKey": "Ele aprendeu a dirigir com o pai dele.",
-          "translation": ""
+          "translation": "He learned to drive with his father."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To drive"]
     },
     {
       "word": "Guiar",
@@ -1912,11 +2005,11 @@
         {
           "withKey": "Ele foi guiar no parque.",
           "withoutKey": "Ele foi andar de bicicleta no parque.",
-          "translation": ""
+          "translation": "He went cycling in the park."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To ride a bicycle", "To cycle"]
     },
     {
       "word": "Salaboatar",
@@ -1928,11 +2021,11 @@
         {
           "withKey": "Ele só sabe salaboatar.",
           "withoutKey": "Ele só sabe falar à toa.",
-          "translation": ""
+          "translation": "He only knows how to talk nonsense."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To talk nonsense", "To talk a lot"]
     },
     {
       "word": "Kubar",
@@ -1944,11 +2037,11 @@
         {
           "withKey": "O meu tio kubou ontem.",
           "withoutKey": "O meu tio faleceu ontem.",
-          "translation": ""
+          "translation": "My uncle passed away yesterday."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To die", "To pass away"]
     },
     {
       "word": "Entregar",
@@ -1960,11 +2053,11 @@
         {
           "withKey": "Ele entregou depois de uma longa doença.",
           "withoutKey": "Ele faleceu depois de uma longa doença.",
-          "translation": ""
+          "translation": "He passed away after a long illness."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To die", "To pass away"]
     },
     {
       "word": "Jibar",
@@ -1976,11 +2069,11 @@
         {
           "withKey": "Ele jibou a porta e quebrou.",
           "withoutKey": "Ele bateu com força na porta e quebrou.",
-          "translation": ""
+          "translation": "He hit the door hard and it broke."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To hit hard", "To strike forcefully"]
     },
     {
       "word": "cagar",
@@ -1992,11 +2085,11 @@
         {
           "withKey": "Ele foi cagar e demorou muito.",
           "withoutKey": "Ele foi ao banheiro e demorou muito.",
-          "translation": ""
+          "translation": "He went to the bathroom and took a long time."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To defecate", "To shit, to poop"]
     },
     {
       "word": "Bumbar",
@@ -2008,11 +2101,11 @@
         {
           "withKey": "Ele bumbou o dia todo.",
           "withoutKey": "Ele trabalhou o dia todo.",
-          "translation": ""
+          "translation": "He worked all day."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To work"]
     },
     {
       "word": "Rabar",
@@ -2024,11 +2117,11 @@
         {
           "withKey": "Minha começou a rabar o emu irmão porque ele não alvou a louça.",
           "withoutKey": "Minha começou a ralhar o emu irmão porque ele não alvou a louça.",
-          "translation": ""
+          "translation": "My mom started scolding my brother because he didn't wash the dishes."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To scold", "To complain"]
     },
     {
       "word": "Mayar",
@@ -2040,11 +2133,11 @@
         {
           "withKey": "Ele mayou na hora de falar com ela.",
           "withoutKey": "Ele vacilou na hora de falar com ela.",
-          "translation": ""
+          "translation": "He hesitated when it was time to talk to her."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To hesitate"]
     },
     {
       "word": "Espumar",
@@ -2056,11 +2149,11 @@
         {
           "withKey": "Ele decidiu espumar com a namorada depois da discussão.",
           "withoutKey": "Ele decidiu terminar a relação com a namorada depois da discussão.",
-          "translation": ""
+          "translation": "He decided to end the relationship with his girlfriend after the argument."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To end a relationship", "To break up"]
     },
     {
       "word": "Mafiar",
@@ -2072,11 +2165,11 @@
         {
           "withKey": "Ele passou o dia a mafiar a moto para o evento.",
           "withoutKey": "Ele passou o dia a decorar a moto para o evento.",
-          "translation": ""
+          "translation": "He spent the day decorating his motorbike for the event."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To decorate/customize a motorbike", "To falsify"]
     },
     {
       "word": "Artilhar",
@@ -2088,11 +2181,11 @@
         {
           "withKey": "Ela adora artilhar a casa para as festas de família.",
           "withoutKey": "Ela adora decorar a casa para as festas de família.",
-          "translation": ""
+          "translation": "She loves to decorate the house for family parties."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To decorate"]
     },
     {
       "word": "Descomprimir",
@@ -2104,11 +2197,11 @@
         {
           "withKey": "Ele foi descomprimir para a festa.",
           "withoutKey": "Ele foi vestir bem para a festa.",
-          "translation": ""
+          "translation": "He dressed well for the party."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To dress well"]
     },
     {
       "word": "Bokuar",
@@ -2120,16 +2213,16 @@
         {
           "withKey": "A polícia ontem bokuou o Marcelo.",
           "withoutKey": "A polícia ontem apanhou o Marcelo.",
-          "translation": ""
+          "translation": "The police caught Marcelo yesterday."
         },
         {
           "withKey": "Minha mãe me bokuou bem mal.",
           "withoutKey": "Minha mãe me bateu muito.",
-          "translation": ""
+          "translation": "My mother hit me very hard."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To catch", "To hit", "To beat"]
     },
     {
       "word": "Banzelar",
@@ -2141,11 +2234,17 @@
         {
           "withKey": "Estás muito alterado wy, banzela ainda um pouco.",
           "withoutKey": "Estás muito alterado wy, fica um pouco calmo.",
-          "translation": ""
+          "translation": "You are very agitated, wy, calm down a bit."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": [
+        "To stop",
+        "To calm down",
+        "To relax",
+        "To enjoy",
+        "To chill out"
+      ]
     },
     {
       "word": "Mamelar",
@@ -2157,11 +2256,11 @@
         {
           "withKey": "Estás muito nervoso, mamela.",
           "withoutKey": "Estás muito nervoso, fica calmo",
-          "translation": ""
+          "translation": "You are very nervous, calm down."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To calm down"]
     },
     {
       "word": "Gamar",
@@ -2173,11 +2272,11 @@
         {
           "withKey": "O Marcelo gosta muito de gamar lojas grandes.",
           "withoutKey": "O Marcelo gosta muito de assaltar lojas grandes.",
-          "translation": ""
+          "translation": "Marcelo really likes to rob big stores."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To steal", "To rob", "To mug"]
     },
     {
       "word": "Catar",
@@ -2189,11 +2288,11 @@
         {
           "withKey": "Ela passou a tarde a catar piolho da irmã.",
           "withoutKey": "Ela passou a tarde a remover piolho da irmã.",
-          "translation": ""
+          "translation": "She spent the afternoon removing lice from her sister's hair."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To remove lice", "To delouse"]
     },
     {
       "word": "pelar",
@@ -2205,11 +2304,11 @@
         {
           "withKey": "Ontem pelamos contra a equipa do Gibelé.",
           "withoutKey": "Ontem jogamos contra a equipa do Gibelé.",
-          "translation": ""
+          "translation": "Yesterday we played against the Gibelé team."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To play football", "To play"]
     },
     {
       "word": "Esculachar",
@@ -2228,16 +2327,21 @@
         {
           "withKey": "A tua mãe ainda te esculacha assim.",
           "withoutKey": "A tua mãe ainda te ralha assim.",
-          "translation": ""
+          "translation": "Your mother still scolds you like that."
         },
         {
           "withKey": "Aquela dama me esculhachou muito.",
           "withoutKey": "Aquela dama me rebaixou muito.",
-          "translation": ""
+          "translation": "That lady really put me down."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": [
+        "To put someone in an inferior position",
+        "To denigrate, To lower someone",
+        "To disrespect",
+        "To scold"
+      ]
     },
     {
       "word": "Entalar",
@@ -2249,11 +2353,11 @@
         {
           "withKey": "Durante a véspera de ano novo muitas mulheres são entaladas.",
           "withoutKey": "Durante a vépsera de ano novo muitas mulheres são engravidadas.",
-          "translation": ""
+          "translation": "During New Year's Eve many women get pregnant."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To get pregnant"]
     },
     {
       "word": "Bajular",
@@ -2265,11 +2369,11 @@
         {
           "withKey": "Bajular não é algo bom.",
           "withoutKey": "Mentir não é algo bom.",
-          "translation": ""
+          "translation": "Lying is not a good thing."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To lie"]
     },
     {
       "word": "Talhar",
@@ -2281,11 +2385,11 @@
         {
           "withKey": "Me talhei ao preparar o frango.",
           "withoutKey": "Me cortei ao preparar o frango.",
-          "translation": ""
+          "translation": "I cut myself while preparing the chicken."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To injure/maim someone", "To cut oneself"]
     },
     {
       "word": "kukinar",
@@ -2297,11 +2401,11 @@
         {
           "withKey": "Desde os meus 11 anos de idade que kukino fixe.",
           "withoutKey": "Desde os meus 11 anos de idade que danço muito bem.",
-          "translation": ""
+          "translation": "Since I was 11 years old, I've been dancing really well."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To dance"]
     },
     {
       "word": "kinar",
@@ -2313,11 +2417,11 @@
         {
           "withKey": "Todas as manhãs eu kino chandula.",
           "withoutKey": "Todas as manhãs eu como chandula.",
-          "translation": ""
+          "translation": "Every morning I eat chandula."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To eat"]
     },
     {
       "word": "Bobolar",
@@ -2329,11 +2433,11 @@
         {
           "withKey": "Minha namorada apenas gosta de bobolar no Belas Shopping.",
           "withoutKey": "Minha namorada apenas gosta de comer no Belas Shopping.",
-          "translation": ""
+          "translation": "My girlfriend only likes to eat at Belas Shopping."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To eat"]
     },
     {
       "word": "Cabular",
@@ -2345,11 +2449,11 @@
         {
           "withKey": "Ele foi apanhado a cabular na prova.",
           "withoutKey": "Ele foi apanhado a copiar na prova.",
-          "translation": ""
+          "translation": "He was caught cheating on the test."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To copy", "To cheat on a test"]
     },
     {
       "word": "Xuxar",
@@ -2361,11 +2465,11 @@
         {
           "withKey": "Eles me xuxaram do grupo sem avisar.",
           "withoutKey": "Eles me excluíram do grupo sem avisar.",
-          "translation": ""
+          "translation": "They excluded me from the group without warning."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To exclude someone"]
     },
     {
       "word": "Chumbar",
@@ -2377,16 +2481,16 @@
         {
           "withKey": "Ele chumbou na prova de matemática.",
           "withoutKey": "Ele reprovou na prova de matemática.",
-          "translation": ""
+          "translation": "He failed the math test."
         },
         {
           "withKey": "Fui ao dentista para chumbar os meus dentes.",
           "withoutKey": "Fui ao dentista para tratar das minhas cáries.",
-          "translation": ""
+          "translation": "I went to the dentist to treat my cavities."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To fail", "To weld", "To treat cavities"]
     },
     {
       "word": "Manguitar",
@@ -2398,11 +2502,11 @@
         {
           "withKey": "Hoje vou manguitar na academia.",
           "withoutKey": "Hoje vou malhar na academia.",
-          "translation": ""
+          "translation": "Today I'm going to work out at the gym."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To work out"]
     },
     {
       "word": "Pesar",
@@ -2414,11 +2518,11 @@
         {
           "withKey": "Vamos pesar um pouco de pão antes do treino.",
           "withoutKey": "Vamos comer um pouco de pão antes do treino.",
-          "translation": ""
+          "translation": "Let's eat some bread before training."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To eat"]
     },
     {
       "word": "Bagar",
@@ -2430,11 +2534,11 @@
         {
           "withKey": "Ele foi bagar os livros na estante.",
           "withoutKey": "Ele foi colocar os livros na estante.",
-          "translation": ""
+          "translation": "He went to put the books on the shelf."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To put", "To place"]
     },
     {
       "word": "Amarelar",
@@ -2446,11 +2550,11 @@
         {
           "withKey": "Ele amarelou na hora de falar a verdade.",
           "withoutKey": "Ele vacilou na hora de falar a verdade.",
-          "translation": ""
+          "translation": "He hesitated when it was time to tell the truth."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To hesitate"]
     },
     {
       "word": "Descascar",
@@ -2462,11 +2566,11 @@
         {
           "withKey": "Ela vai descascar as batatas para o jantar.",
           "withoutKey": "Ela vai cascar as batatas para o jantar.",
-          "translation": ""
+          "translation": "She is going to peel the potatoes for dinner."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To peel"]
     },
     {
       "word": "Desgastar",
@@ -2478,11 +2582,11 @@
         {
           "withKey": "A chuva desgastou o muro ao longo dos anos.",
           "withoutKey": "A chuva lixou o muro ao longo dos anos.",
-          "translation": ""
+          "translation": "The rain wore down the wall over the years."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To wear down", "To erode", "To shabby"]
     },
     {
       "word": "Descair",
@@ -2494,11 +2598,11 @@
         {
           "withKey": "Para chegar à praia, deves descair a Samba.",
           "withoutKey": "Para chegar à praia, deves descer a Samba.",
-          "translation": ""
+          "translation": "To get to the beach, you must go down Samba street."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To go down", "To descend"]
     },
     {
       "word": "Sapar",
@@ -2510,11 +2614,11 @@
         {
           "withKey": "Ela decidiu sapar para não se envolver mais na discussão.",
           "withoutKey": "Ela decidiu ir embora para não se envolver mais na discussão.",
-          "translation": ""
+          "translation": "She decided to leave so as not to get further involved in the discussion."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To go away", "To leave"]
     },
     {
       "word": "Calhar",
@@ -2526,11 +2630,11 @@
         {
           "withKey": "Tudo pode calhar, não sabemos o que esperar.",
           "withoutKey": "Tudo pode acontecer ao acaso, não sabemos o que esperar.",
-          "translation": ""
+          "translation": "Anything can happen by chance, we don't know what to expect."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To happen by chance", "To turn out"]
     },
     {
       "word": "Gelar",
@@ -2542,11 +2646,11 @@
         {
           "withKey": "Eles foram gelar no bar ontem à noite.",
           "withoutKey": "Eles foram beber no bar ontem à noite.",
-          "translation": ""
+          "translation": "They went drinking at the bar last night."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To drink (alcohol)"]
     },
     {
       "word": "Mangonhar",
@@ -2558,11 +2662,11 @@
         {
           "withKey": "Ele só sabe mangonhar o dia todo.",
           "withoutKey": "Ele só sabe ser preguiçoso o dia todo.",
-          "translation": ""
+          "translation": "He only knows how to be lazy all day."
         }
       ],
       "part-of-speech": "verbo",
-      "english-meanings": []
+      "english-meanings": ["To be lazy", "To loaf"]
     },
     {
       "word": "Promaika",
