@@ -8,6 +8,7 @@ import { WordPartOfSpeech } from "./word-part-of-speech";
 import { WordEnglishMeanings } from "./word-english-meanings";
 import { WordHeader } from "./word-header";
 import { WordSensitive } from "./word-sensitive";
+import { WordMeanings } from "./word-meanings";
 
 interface Props {
   word: Word;
@@ -29,7 +30,7 @@ export function WordDetails({ word }: Props) {
 
       <WordSensitive isSensitive={word.isSensitive} />
 
-      <WordEnglishMeanings meanings={meanings} />
+      <WordMeanings meanings={meanings} />
 
       <WordEnglishMeanings meanings={englishMeanings} />
 
