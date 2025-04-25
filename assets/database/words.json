@@ -1,375 +1,6 @@
 {
   "words": [
     {
-      "word": "Trigo limpo",
-      "syllables": "tri-go lim-po",
-      "audio": "trigo-limpo.mp3",
-      "means": ["Sexo sem preservativo"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["Sex without a condom", "Bareback sex"]
-    },
-    {
-      "word": "Trigueira",
-      "syllables": "tri-guei-ra",
-      "audio": "trigueira.mp3",
-      "means": ["Sexo sem preservativo"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Sex without a condom", "Bareback sex"]
-    },
-    {
-      "word": "Kilonga",
-      "syllables": "ki-lon-ga",
-      "audio": "kilonga.mp3",
-      "means": ["Pénis grande"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Big cock"]
-    },
-    {
-      "word": "Piçudo",
-      "syllables": "pi-çu-do",
-      "audio": "piçudo.mp3",
-      "means": ["Alguém com pênis grande"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Someone with a big cock", "Well-endowed"]
-    },
-    {
-      "word": "Voadora",
-      "syllables": "voa-do-ra",
-      "audio": "voadora.mp3",
-      "means": ["Prostituta, puta"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Prostitute", "Whore"]
-    },
-    {
-      "word": "Da via",
-      "syllables": "da vi-a",
-      "audio": "da-via.mp3",
-      "means": ["Prostituta, puta", "Ladrão"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["Prostitute", "Whore", "Thief"]
-    },
-    {
-      "word": "Pila doce",
-      "syllables": "pi-la do-ce",
-      "audio": "pila-doce.mp3",
-      "means": ["Calção curto"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["Short shorts"]
-    },
-    {
-      "word": "Naina",
-      "syllables": "nai-na",
-      "audio": "naina.mp3",
-      "means": ["Homosexual, gay, panina"],
-      "author": "Alessandro de Almeida",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Homosexual", "Gay"]
-    },
-    {
-      "word": "Tchabu",
-      "syllables": "tcha-bu",
-      "audio": "tchabu.mp3",
-      "means": ["Prostituta, puta"],
-      "author": "Realdino Francisco",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Prostitute", "Whore"]
-    },
-    {
-      "word": "Crecretché",
-      "syllables": "cre-cre-tché",
-      "audio": "crecrecthé.mp3",
-      "means": ["Prostituta, puta"],
-      "author": "Realdino Francisco",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Prostitute", "Whore"]
-    },
-    {
-      "word": "Pilota",
-      "syllables": "pi-lo-ta",
-      "audio": "pilota.mp3",
-      "means": ["Pénis, orgão sexual masculino, piloló, pila, piça"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Dick", "Cock"]
-    },
-    {
-      "word": "Sucupira",
-      "syllables": "su-cu-pi-ra",
-      "audio": "sucupira.mp3",
-      "means": ["Prostituta, puta, garota de programa, yabará"],
-      "author": "Realdino Francisco",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Prostitute", "Whore", "Call girl"]
-    },
-    {
-      "word": "Bulangiu",
-      "syllables": "bu-lan-giu",
-      "audio": "",
-      "means": ["Idiota, estúpido, burro", "Chupador de pau", "Buluzento"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "description": "De origem da palavra em romeno Bulangiu.",
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Idiot", "Stupid", "Dumb", "Cock sucker", "Clumsy"]
-    },
-    {
-      "word": "Paneleiro",
-      "syllables": "pa-ne-lei-ro",
-      "audio": "",
-      "means": ["Panax, panina, gay, homosexual"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Gay", "Homosexual"]
-    },
-    {
-      "word": "Tezudo",
-      "syllables": "te-zu-do",
-      "audio": "",
-      "means": ["Viciado em sexo"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Sex addict", "Horny"]
-    },
-    {
-      "word": "Dúnia",
-      "syllables": "dú-nia",
-      "audio": "",
-      "means": ["Perfume dos mortos"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Perfume of the dead"]
-    },
-    {
-      "word": "Roleta",
-      "syllables": "ro-le-ta",
-      "audio": "",
-      "means": ["Infeção no pénis/pila/pipito", "Movimento no matraquilho"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": [
-        "Infection in the dick/cock",
-        "Movement in the foosball"
-      ]
-    },
-    {
-      "word": "Matador",
-      "syllables": "ma-ta-dor",
-      "audio": "",
-      "means": ["Kamabal, ciente, gangsta"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Gangsta", "Thief"]
-    },
-    {
-      "word": "Safoda",
-      "syllables": "sa-fo-da",
-      "audio": "",
-      "means": ["Manda lixar, estou nem aí"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Go fuck yourself", "I don't care"]
-    },
-    {
-      "word": "Tarú",
-      "syllables": "ta-rú",
-      "audio": "",
-      "means": ["Tarado, viciado em sexo, tezudo"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Pervert", "Sex addict", "Horny person"]
-    },
-    {
-      "word": "Mirlar",
-      "syllables": "mir-lar",
-      "audio": "",
-      "means": ["enlouquecer"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "verbo",
-      "english-meanings": ["To go crazy", "To be mad"]
-    },
-    {
-      "word": "Jolamiongo",
-      "syllables": "jo-la-mi-on-go",
-      "audio": "",
-      "means": ["Estimulante sexual para homens, pau de Cabinda"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Sexual stimulant for men"]
-    },
-    {
-      "word": "Tsitsa",
-      "syllables": "tsi-tsa",
-      "audio": "",
-      "means": ["Vagina, yaba, buceta, xobota, xuxuta, cona, matako, choco"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Cunt", "Pussy"]
-    },
-    {
-      "word": "Yaba",
-      "syllables": "ya-ba",
-      "audio": "",
-      "means": ["Vagina, tsitsa, buceta, xobota, xuxuta, cona, matako, choco"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Cunt", "Pussy"]
-    },
-    {
-      "word": "Cú",
-      "syllables": "cú",
-      "audio": "",
-      "means": ["Anus, chana, buraco do cu"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "Substantivo",
-      "english-meanings": ["Asshole"]
-    },
-    {
-      "word": "Mele",
-      "syllables": "me-le",
-      "audio": "",
-      "means": [
-        "Melaço, mel",
-        "Bom, bem, boa",
-        "Que cuia, que faz bem",
-        "Gozeta"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "substantivo",
-      "english-meanings": [
-        "Molasses",
-        "Honey",
-        "Good",
-        "Well",
-        "That's good",
-        "Pussy discharge after orgasm"
-      ]
-    },
-    {
-      "word": "D4",
-      "syllables": "d4",
-      "audio": "",
-      "means": ["Posição sexual DoggyStyle", "Moto de 4 rodas"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "substantivo",
-      "english-meanings": [
-        "Doggy style (sexual position)",
-        "4-wheel motorbike",
-        "Quad bike"
-      ]
-    },
-    {
-      "word": "Pipito",
-      "syllables": "pi-pi-to",
-      "audio": "",
-      "means": [
-        "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "examples": [
-        {
-          "withKey": "Me cortaram o pipito.",
-          "withoutKey": "Me fizeram circuncisão.",
-          "translation": "I had a circumcision."
-        }
-      ],
-      "part-of-speech": "substantivo",
-      "english-meanings": ["Dick", "Cock"]
-    },
-    {
-      "word": "Samerda",
-      "syllables": "sa-mer-da",
-      "audio": "",
-      "means": ["Porcaria", "Merda", "Lixo"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "substantivo",
-      "english-meanings": ["Crap", "Shit", "Garbage"]
-    },
-    {
-      "word": "Smirrar",
-      "syllables": "smir-rar",
-      "audio": "",
-      "means": ["Ejacular"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "verbo",
-      "english-meanings": ["To ejaculate"]
-    },
-    {
-      "word": "Gozeta",
-      "syllables": "go-ze-ta",
-      "audio": "",
-      "means": ["Secreção vaginal após o orgasmo"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "substantivo",
-      "english-meanings": ["Pussy discharge after orgasm", "Squirt"]
-    },
-    {
-      "word": "Rata",
-      "syllables": "ra-ta",
-      "audio": "",
-      "means": ["Vagina, buceta, xobota, xuxuta, cona, matako, choco"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "substantivo",
-      "english-meanings": ["Cunt", "Pussy"]
-    },
-    {
-      "word": "kinhunga",
-      "syllables": "ki-nhun-ga",
-      "audio": "",
-      "means": ["Pénis com prepúcio"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "substantivo",
-      "english-meanings": ["Cock with foreskin", "Uncircumcised dick"]
-    },
-    {
-      "word": "vampira",
-      "syllables": "vam-pi-ra",
-      "audio": "",
-      "means": ["Prostituta, puta"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "substantivo",
-      "english-meanings": ["Prostitute", "Whore"]
-    },
-    {
       "word": "Abater",
       "syllables": "a-ba-ter",
       "audio": "",
@@ -2870,6 +2501,375 @@
       "author": "Freddy Danilo",
       "part-of-speech": "Advérbio",
       "english-meanings": ["Very good, good, well, very well"]
+    },
+    {
+      "word": "Bulangiu",
+      "syllables": "bu-lan-giu",
+      "audio": "bulangiu.mp3",
+      "means": ["Idiota, estúpido, burro", "Chupador de pau", "Buluzento"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "description": "De origem da palavra em romeno Bulangiu.",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Idiot", "Stupid", "Dumb", "Cock sucker", "Clumsy"]
+    },
+    {
+      "word": "Paneleiro",
+      "syllables": "pa-ne-lei-ro",
+      "audio": "paneleiro.mp3",
+      "means": ["Panax, panina, gay, homosexual"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Gay", "Homosexual"]
+    },
+    {
+      "word": "Tezudo",
+      "syllables": "te-zu-do",
+      "audio": "tezudo.mp3",
+      "means": ["Viciado em sexo"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Sex addict", "Horny"]
+    },
+    {
+      "word": "Dúnia",
+      "syllables": "dú-nia",
+      "audio": "dúnia.mp3",
+      "means": ["Perfume dos mortos"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Perfume of the dead"]
+    },
+    {
+      "word": "Roleta",
+      "syllables": "ro-le-ta",
+      "audio": "roleta.mp3",
+      "means": ["Infeção no pénis/pila/pipito", "Movimento no matraquilho"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": [
+        "Infection in the dick/cock",
+        "Movement in the foosball"
+      ]
+    },
+    {
+      "word": "Matador",
+      "syllables": "ma-ta-dor",
+      "audio": "matador.mp3",
+      "means": ["Kamabal, ciente, gangsta"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Gangsta", "Thief"]
+    },
+    {
+      "word": "Safoda",
+      "syllables": "sa-fo-da",
+      "audio": "safoda.mp3",
+      "means": ["Manda lixar, estou nem aí"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Go fuck yourself", "I don't care"]
+    },
+    {
+      "word": "Tarú",
+      "syllables": "ta-rú",
+      "audio": "tarú.mp3",
+      "means": ["Tarado, viciado em sexo, tezudo"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Pervert", "Sex addict", "Horny person"]
+    },
+    {
+      "word": "Mirlar",
+      "syllables": "mir-lar",
+      "audio": "mirlar.mp3",
+      "means": ["enlouquecer"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "verbo",
+      "english-meanings": ["To go crazy", "To be mad"]
+    },
+    {
+      "word": "Jolamiongo",
+      "syllables": "jo-la-mi-on-go",
+      "audio": "jolamiongo.mp3",
+      "means": ["Estimulante sexual para homens, pau de Cabinda"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Sexual stimulant for men"]
+    },
+    {
+      "word": "Tsitsa",
+      "syllables": "tsi-tsa",
+      "audio": "tsitsa.mp3",
+      "means": ["Vagina, yaba, buceta, xobota, xuxuta, cona, matako, choco"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Cunt", "Pussy"]
+    },
+    {
+      "word": "Yaba",
+      "syllables": "ya-ba",
+      "audio": "yaba.mp3",
+      "means": ["Vagina, tsitsa, buceta, xobota, xuxuta, cona, matako, choco"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Cunt", "Pussy"]
+    },
+    {
+      "word": "Cú",
+      "syllables": "cú",
+      "audio": "cu.mp3",
+      "means": ["Anus, chana, buraco do cu"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Asshole"]
+    },
+    {
+      "word": "Mele",
+      "syllables": "me-le",
+      "audio": "mele.mp3",
+      "means": [
+        "Melaço, mel",
+        "Bom, bem, boa",
+        "Que cuia, que faz bem",
+        "Gozeta"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "substantivo",
+      "english-meanings": [
+        "Molasses",
+        "Honey",
+        "Good",
+        "Well",
+        "That's good",
+        "Pussy discharge after orgasm"
+      ]
+    },
+    {
+      "word": "D4",
+      "syllables": "d4",
+      "audio": "d4.mp3",
+      "means": ["Posição sexual DoggyStyle", "Moto de 4 rodas"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "substantivo",
+      "english-meanings": [
+        "Doggy style (sexual position)",
+        "4-wheel motorbike",
+        "Quad bike"
+      ]
+    },
+    {
+      "word": "Pipito",
+      "syllables": "pi-pi-to",
+      "audio": "pipito.mp3",
+      "means": [
+        "Pénis, orgão sexual masculino, buja, kilonga, piloló, pila, piça"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "examples": [
+        {
+          "withKey": "Me cortaram o pipito.",
+          "withoutKey": "Me fizeram circuncisão.",
+          "translation": "I had a circumcision."
+        }
+      ],
+      "part-of-speech": "substantivo",
+      "english-meanings": ["Dick", "Cock"]
+    },
+    {
+      "word": "Samerda",
+      "syllables": "sa-mer-da",
+      "audio": "samerda.mp3",
+      "means": ["Porcaria", "Merda", "Lixo"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "substantivo",
+      "english-meanings": ["Crap", "Shit", "Garbage"]
+    },
+    {
+      "word": "Smirrar",
+      "syllables": "smir-rar",
+      "audio": "smirrar.mp3",
+      "means": ["Ejacular"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "verbo",
+      "english-meanings": ["To ejaculate"]
+    },
+    {
+      "word": "Gozeta",
+      "syllables": "go-ze-ta",
+      "audio": "gozeta.mp3",
+      "means": ["Secreção vaginal após o orgasmo"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "substantivo",
+      "english-meanings": ["Pussy discharge after orgasm", "Squirt"]
+    },
+    {
+      "word": "Rata",
+      "syllables": "ra-ta",
+      "audio": "rata.mp3",
+      "means": ["Vagina, buceta, xobota, xuxuta, cona, matako, choco"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "substantivo",
+      "english-meanings": ["Cunt", "Pussy"]
+    },
+    {
+      "word": "kinhunga",
+      "syllables": "ki-nhun-ga",
+      "audio": "kinhunga.mp3",
+      "means": ["Pénis com prepúcio"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "substantivo",
+      "english-meanings": ["Cock with foreskin", "Uncircumcised dick"]
+    },
+    {
+      "word": "vampira",
+      "syllables": "vam-pi-ra",
+      "audio": "vampira.mp3",
+      "means": ["Prostituta, puta"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "substantivo",
+      "english-meanings": ["Prostitute", "Whore"]
+    },
+    {
+      "word": "Trigo limpo",
+      "syllables": "tri-go lim-po",
+      "audio": "trigo-limpo.mp3",
+      "means": ["Sexo sem preservativo"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Sex without a condom", "Bareback sex"]
+    },
+    {
+      "word": "Trigueira",
+      "syllables": "tri-guei-ra",
+      "audio": "trigueira.mp3",
+      "means": ["Sexo sem preservativo"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Sex without a condom", "Bareback sex"]
+    },
+    {
+      "word": "Kilonga",
+      "syllables": "ki-lon-ga",
+      "audio": "kilonga.mp3",
+      "means": ["Pénis grande"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Big cock"]
+    },
+    {
+      "word": "Piçudo",
+      "syllables": "pi-çu-do",
+      "audio": "piçudo.mp3",
+      "means": ["Alguém com pênis grande"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Someone with a big cock", "Well-endowed"]
+    },
+    {
+      "word": "Voadora",
+      "syllables": "voa-do-ra",
+      "audio": "voadora.mp3",
+      "means": ["Prostituta, puta"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Prostitute", "Whore"]
+    },
+    {
+      "word": "Da via",
+      "syllables": "da vi-a",
+      "audio": "da-via.mp3",
+      "means": ["Prostituta, puta", "Ladrão"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Prostitute", "Whore", "Thief"]
+    },
+    {
+      "word": "Pila doce",
+      "syllables": "pi-la do-ce",
+      "audio": "pila-doce.mp3",
+      "means": ["Calção curto"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Short shorts"]
+    },
+    {
+      "word": "Naina",
+      "syllables": "nai-na",
+      "audio": "naina.mp3",
+      "means": ["Homosexual, gay, panina"],
+      "author": "Alessandro de Almeida",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Homosexual", "Gay"]
+    },
+    {
+      "word": "Tchabu",
+      "syllables": "tcha-bu",
+      "audio": "tchabu.mp3",
+      "means": ["Prostituta, puta"],
+      "author": "Realdino Francisco",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Prostitute", "Whore"]
+    },
+    {
+      "word": "Crecretché",
+      "syllables": "cre-cre-tché",
+      "audio": "crecrecthé.mp3",
+      "means": ["Prostituta, puta"],
+      "author": "Realdino Francisco",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Prostitute", "Whore"]
+    },
+    {
+      "word": "Pilota",
+      "syllables": "pi-lo-ta",
+      "audio": "pilota.mp3",
+      "means": ["Pénis, orgão sexual masculino, piloló, pila, piça"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Dick", "Cock"]
+    },
+    {
+      "word": "Sucupira",
+      "syllables": "su-cu-pi-ra",
+      "audio": "sucupira.mp3",
+      "means": ["Prostituta, puta, garota de programa, yabará"],
+      "author": "Realdino Francisco",
+      "isSensitive": true,
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Prostitute", "Whore", "Call girl"]
     },
     {
       "word": "Kibiona",

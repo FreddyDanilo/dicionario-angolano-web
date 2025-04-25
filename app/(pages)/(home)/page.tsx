@@ -81,7 +81,7 @@ export default function HomePage() {
       <Newsletter />
 
       <div className="bg-[url('/wallpaper.png')] bg-cover bg-center">
-        <div className="mx-auto grid w-full max-w-[1080px] p-4">
+        <div className="mx-auto grid w-full max-w-[1080px] p-4 md:py-8">
           <div className="grid gap-4 rounded-md bg-white p-8">
             <div className="grid gap-2">
               <h2 className="text-xl font-bold text-gray-700">
