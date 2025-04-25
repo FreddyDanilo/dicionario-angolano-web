@@ -1,304 +1,6 @@
 {
   "words": [
     {
-      "word": "Abater",
-      "syllables": "a-ba-ter",
-      "audio": "",
-      "means": [
-        "Fazer sexo, foder, cunar, perar, tirar água do joelho",
-        "Comer, kinar"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "verbo",
-      "english-meanings": ["To have sex", "To fuck", "To eat"]
-    },
-    {
-      "word": "Papar",
-      "syllables": "pa-par",
-      "audio": "",
-      "means": [
-        "Fazer sexo, foder, cunar, perar, tirar água do joelho",
-        "Comer, kinar, pitar"
-      ],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "verbo",
-      "english-meanings": ["To have sex", "To fuck", "To eat"]
-    },
-    {
-      "word": "Cunar",
-      "syllables": "cu-nar",
-      "audio": "",
-      "means": ["Fazer sexo, foder, abater, perar, tirar água do joelho"],
-      "author": "Freddy Danilo",
-      "isSensitive": true,
-      "part-of-speech": "verbo",
-      "english-meanings": ["To have sex", "To fuck"]
-    },
-    {
-      "word": "Matotinar",
-      "syllables": "ma-to-ti-nar",
-      "audio": "",
-      "means": ["Andar a pé, abutar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To walk by foot"]
-    },
-    {
-      "word": "Bubutar",
-      "syllables": "bu-bu-tar",
-      "audio": "",
-      "means": ["Bater alguém", "Inflamar alguém"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To hit someone"]
-    },
-    {
-      "word": "Pacular",
-      "syllables": "pa-cu-lar",
-      "audio": "",
-      "means": ["Clarear a pele"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To lighten the skin"]
-    },
-    {
-      "word": "Desenrascar",
-      "syllables": "de-sen-ras-car",
-      "audio": "",
-      "means": ["Resolver uma situação difícil"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
-      "english-meanings": [
-        "To get out of a difficult situation",
-        "To sort things out"
-      ]
-    },
-    {
-      "word": "Desmontar",
-      "syllables": "des-mon-tar",
-      "audio": "",
-      "means": ["Roubar, assaltar, tramancar, bizar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To steal", "To rob", "To mug"]
-    },
-    {
-      "word": "Tapar",
-      "syllables": "ta-par",
-      "audio": "",
-      "means": ["Esconder", "Disfarçar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To hide", "To disguise"]
-    },
-    {
-      "word": "Faz-me rir",
-      "syllables": "faz-me rir",
-      "audio": "",
-      "means": ["Dinheiro"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
-      "english-meanings": ["Money", "Cash"]
-    },
-    {
-      "word": "Vambazar",
-      "syllables": "vam-ba-zar",
-      "audio": "",
-      "means": ["Ir embora, ir"],
-      "author": "Realdino Francisco",
-      "description": "De origem da palavra Bazar",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To go", "To leave"]
-    },
-    {
-      "word": "Babular",
-      "syllables": "ba-bu-lar",
-      "audio": "",
-      "means": ["Fugir", "Escapar"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To flee", "To escape", "to run away"]
-    },
-    {
-      "word": "Xcalar",
-      "syllables": "xca-lar",
-      "audio": "",
-      "means": ["Escamar peixe"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To scale fish"]
-    },
-    {
-      "word": "Boyar",
-      "syllables": "bo-yar",
-      "audio": "",
-      "means": ["Flutuar na água", "Não servir"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
-      "english-meanings": [
-        "To float in the water",
-        "To not work",
-        "To be useless"
-      ]
-    },
-    {
-      "word": "Ralar",
-      "syllables": "ra-lar",
-      "audio": "",
-      "means": ["Ir embora, ir", "Fugir, espacar, sabalar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To leave", "To flee", "To escape", "to run away"]
-    },
-    {
-      "word": "Bufar",
-      "syllables": "bu-far",
-      "audio": "",
-      "means": ["Lançar gases, peidar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To fart"]
-    },
-    {
-      "word": "Bazar",
-      "syllables": "ba-zar",
-      "audio": "",
-      "means": ["Ir embora, ir"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To leave", "To go"]
-    },
-    {
-      "word": "Sabalar",
-      "syllables": "sa-ba-lar",
-      "audio": "",
-      "means": ["Ir", "Ir embora", "Dançar", "Roubar, pinar, bizar"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
-      "english-meanings": [
-        "To go",
-        "To go away",
-        "To dance",
-        "To steal",
-        "To rob"
-      ]
-    },
-    {
-      "word": "Pausar",
-      "syllables": "pau-sar",
-      "audio": "",
-      "means": ["Mamelar", "Ficar calmo", "Relaxar", "Banzelar"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To calm down", "To relax"]
-    },
-    {
-      "word": "Scarrar",
-      "syllables": "scar-rar",
-      "audio": "",
-      "means": ["Fumar, mafar"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To smoke"]
-    },
-    {
-      "word": "Mafar",
-      "syllables": "ma-far",
-      "audio": "",
-      "means": ["Fumar, scarrar"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To smoke"]
-    },
-    {
-      "word": "Tchimpar",
-      "syllables": "tchim-par",
-      "audio": "",
-      "means": ["Fumar, scarrar, mafar"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To smoke"]
-    },
-    {
-      "word": "Pilhar",
-      "syllables": "pi-lhar",
-      "audio": "",
-      "means": ["Ajudar"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To help"]
-    },
-    {
-      "word": "Pinar",
-      "syllables": "pi-nar",
-      "audio": "",
-      "means": ["Roubar, assaltar, tramancar", "Saltar na piscina"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
-      "english-meanings": [
-        "To steal",
-        "To rob",
-        "To mug",
-        "To jump in the pool"
-      ]
-    },
-    {
-      "word": "Disparatar",
-      "syllables": "dis-pa-ra-tar",
-      "audio": "",
-      "means": ["Ofender"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To offend"]
-    },
-    {
-      "word": "Campar",
-      "syllables": "cam-par",
-      "audio": "",
-      "means": ["Dormir"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To sleep"]
-    },
-    {
-      "word": "Quadrar",
-      "syllables": "qua-drar",
-      "audio": "",
-      "means": ["Morrer"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To die"]
-    },
-    {
-      "word": "Bizar",
-      "syllables": "bi-zar",
-      "audio": "",
-      "means": ["Roubar, assaltar, tramancar", "Dar com força"],
-      "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To steal", "To rob", "To mug", "To hit hard"]
-    },
-    {
-      "word": "Fofar",
-      "syllables": "fo-far",
-      "audio": "",
-      "means": ["Faltar respeito"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
-      "english-meanings": ["To disrespect"]
-    },
-    {
-      "word": "Txobolar",
-      "syllables": "txo-bo-lar",
-      "audio": "",
-      "means": ["Aleijar, fatigar", "Cair"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
-      "english-meanings": ["Cripple someone", "Cut someone", "Mutilate someone"]
-    },
-    {
       "word": "Fatigar",
       "syllables": "fa-ti-gar",
       "audio": "",
@@ -2501,6 +2203,304 @@
       "author": "Freddy Danilo",
       "part-of-speech": "Advérbio",
       "english-meanings": ["Very good, good, well, very well"]
+    },
+    {
+      "word": "Abater",
+      "syllables": "a-ba-ter",
+      "audio": "abater.mp3",
+      "means": [
+        "Fazer sexo, foder, cunar, perar, tirar água do joelho",
+        "Comer, kinar"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "verbo",
+      "english-meanings": ["To have sex", "To fuck", "To eat"]
+    },
+    {
+      "word": "Papar",
+      "syllables": "pa-par",
+      "audio": "papar.mp3",
+      "means": [
+        "Fazer sexo, foder, cunar, perar, tirar água do joelho",
+        "Comer, kinar, pitar"
+      ],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "verbo",
+      "english-meanings": ["To have sex", "To fuck", "To eat"]
+    },
+    {
+      "word": "Cunar",
+      "syllables": "cu-nar",
+      "audio": "cunar.mp3",
+      "means": ["Fazer sexo, foder, abater, perar, tirar água do joelho"],
+      "author": "Freddy Danilo",
+      "isSensitive": true,
+      "part-of-speech": "verbo",
+      "english-meanings": ["To have sex", "To fuck"]
+    },
+    {
+      "word": "Matotinar",
+      "syllables": "ma-to-ti-nar",
+      "audio": "matotinar.mp3",
+      "means": ["Andar a pé, abutar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To walk by foot"]
+    },
+    {
+      "word": "Bubutar",
+      "syllables": "bu-bu-tar",
+      "audio": "bubutar.mp3",
+      "means": ["Bater alguém", "Inflamar alguém"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To hit someone"]
+    },
+    {
+      "word": "Pacular",
+      "syllables": "pa-cu-lar",
+      "audio": "pacular.mp3",
+      "means": ["Clarear a pele"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To lighten the skin"]
+    },
+    {
+      "word": "Desenrascar",
+      "syllables": "de-sen-ras-car",
+      "audio": "desenrascar.mp3",
+      "means": ["Resolver uma situação difícil"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo",
+      "english-meanings": [
+        "To get out of a difficult situation",
+        "To sort things out"
+      ]
+    },
+    {
+      "word": "Desmontar",
+      "syllables": "des-mon-tar",
+      "audio": "desmontar.mp3",
+      "means": ["Roubar, assaltar, tramancar, bizar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To steal", "To rob", "To mug"]
+    },
+    {
+      "word": "Tapar",
+      "syllables": "ta-par",
+      "audio": "tapar.mp3",
+      "means": ["Esconder", "Disfarçar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To hide", "To disguise"]
+    },
+    {
+      "word": "Faz-me rir",
+      "syllables": "faz-me rir",
+      "audio": "faz-me-rir.mp3",
+      "means": ["Dinheiro"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["Money", "Cash"]
+    },
+    {
+      "word": "Vambazar",
+      "syllables": "vam-ba-zar",
+      "audio": "vambazar.mp3",
+      "means": ["Ir embora, ir"],
+      "author": "Realdino Francisco",
+      "description": "De origem da palavra Bazar",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["To go", "To leave"]
+    },
+    {
+      "word": "Babular",
+      "syllables": "ba-bu-lar",
+      "audio": "babular.mp3",
+      "means": ["Fugir", "Escapar"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To flee", "To escape", "to run away"]
+    },
+    {
+      "word": "Xcalar",
+      "syllables": "xca-lar",
+      "audio": "xcalar.mp3",
+      "means": ["Escamar peixe"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To scale fish"]
+    },
+    {
+      "word": "Boyar",
+      "syllables": "bo-yar",
+      "audio": "boyar.mp3",
+      "means": ["Flutuar na água", "Não servir"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo",
+      "english-meanings": [
+        "To float in the water",
+        "To not work",
+        "To be useless"
+      ]
+    },
+    {
+      "word": "Ralar",
+      "syllables": "ra-lar",
+      "audio": "ralar.mp3",
+      "means": ["Ir embora, ir", "Fugir, espacar, sabalar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To leave", "To flee", "To escape", "to run away"]
+    },
+    {
+      "word": "Bufar",
+      "syllables": "bu-far",
+      "audio": "bufar.mp3",
+      "means": ["Lançar gases, peidar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To fart"]
+    },
+    {
+      "word": "Bazar",
+      "syllables": "ba-zar",
+      "audio": "bazar.mp3",
+      "means": ["Ir embora, ir"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To leave", "To go"]
+    },
+    {
+      "word": "Sabalar",
+      "syllables": "sa-ba-lar",
+      "audio": "sabalar.mp3",
+      "means": ["Ir", "Ir embora", "Dançar", "Roubar, pinar, bizar"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo",
+      "english-meanings": [
+        "To go",
+        "To go away",
+        "To dance",
+        "To steal",
+        "To rob"
+      ]
+    },
+    {
+      "word": "Pausar",
+      "syllables": "pau-sar",
+      "audio": "pausar.mp3",
+      "means": ["Mamelar", "Ficar calmo", "Relaxar", "Banzelar"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To calm down", "To relax"]
+    },
+    {
+      "word": "Scarrar",
+      "syllables": "scar-rar",
+      "audio": "scarrar.mp3",
+      "means": ["Fumar, mafar"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To smoke"]
+    },
+    {
+      "word": "Mafar",
+      "syllables": "ma-far",
+      "audio": "mafar.mp3",
+      "means": ["Fumar, scarrar"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To smoke"]
+    },
+    {
+      "word": "Tchimpar",
+      "syllables": "tchim-par",
+      "audio": "tchimpar.mp3",
+      "means": ["Fumar, scarrar, mafar"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To smoke"]
+    },
+    {
+      "word": "Pilhar",
+      "syllables": "pi-lhar",
+      "audio": "pilhar.mp3",
+      "means": ["Ajudar"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To help"]
+    },
+    {
+      "word": "Pinar",
+      "syllables": "pi-nar",
+      "audio": "pinar.mp3",
+      "means": ["Roubar, assaltar, tramancar", "Saltar na piscina"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo",
+      "english-meanings": [
+        "To steal",
+        "To rob",
+        "To mug",
+        "To jump in the pool"
+      ]
+    },
+    {
+      "word": "Disparatar",
+      "syllables": "dis-pa-ra-tar",
+      "audio": "disparatar.mp3",
+      "means": ["Ofender"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To offend"]
+    },
+    {
+      "word": "Campar",
+      "syllables": "cam-par",
+      "audio": "campar.mp3",
+      "means": ["Dormir"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To sleep"]
+    },
+    {
+      "word": "Quadrar",
+      "syllables": "qua-drar",
+      "audio": "quadrar.mp3",
+      "means": ["Morrer"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To die"]
+    },
+    {
+      "word": "Bizar",
+      "syllables": "bi-zar",
+      "audio": "bizar.mp3",
+      "means": ["Roubar, assaltar, tramancar", "Dar com força"],
+      "author": "Realdino Francisco",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To steal", "To rob", "To mug", "To hit hard"]
+    },
+    {
+      "word": "Fofar",
+      "syllables": "fo-far",
+      "audio": "fofar.mp3",
+      "means": ["Faltar respeito"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo",
+      "english-meanings": ["To disrespect"]
+    },
+    {
+      "word": "Txobolar",
+      "syllables": "txo-bo-lar",
+      "audio": "txobolar.mp3",
+      "means": ["Aleijar, fatigar", "Cair"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "verbo",
+      "english-meanings": ["Cripple someone", "Cut someone", "Mutilate someone"]
     },
     {
       "word": "Bulangiu",
