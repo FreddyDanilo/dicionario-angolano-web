@@ -1,10 +1,17 @@
 {
-  "version": "3.0.8",
+  "version": "4.0.0",
+  "date": "30.04.2025",
   "news": [
-    "+80 áudios adicionados",
+    "+150 áudios adicionados",
+    "Sistema de busca melhorado",
+    "Busca em inglês adicionada",
     "+1 palavra adicionada",
-    "+1 significado adicionado",
-    "+250 classes gramaticais adicionadas",
-    "+100 significados em inglês"
+    "+3 significados adicionados",
+    "+650 classes gramaticais adicionadas",
+    "+750 significados em inglês adicionados",
+    "+1 exemplo adicionado",
+    "+20 descrições adicionadas",
+    "Gerador de palavra aleatória melhorado",
+    "Sessão ver também adicionada"
   ]
 }
