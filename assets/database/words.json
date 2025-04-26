@@ -7003,13 +7003,13 @@
       "author": "Freddy Danilo",
       "examples": [
         {
-          "withKey": "Aquela dama é vitaminada.",
-          "withoutKey": "Aquela dama é gostosa.",
-          "translation": "That lady is attractive."
+          "withKey": "A Tucayana é vitaminada.",
+          "withoutKey": "A Tucayana é gostosa.",
+          "translation": "Tucayana is hot."
         }
       ],
       "part-of-speech": "Adjetivo",
-      "english-meanings": ["Attractive woman,bombshell, hot", "Slender"]
+      "english-meanings": ["Attractive woman, hot", "Slender"]
     },
     {
       "word": "Né",
