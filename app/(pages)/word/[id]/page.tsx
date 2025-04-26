@@ -48,7 +48,24 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
       images: `${process.env.NEXT_PUBLIC_URL!}words/${word.word}.png`,
     },
     keywords: [
-      ...word.means.map((m) => m.toLowerCase()),
+      ...word.means.map((m) =>
+        `${m.toLowerCase()} em português de angola`.replace(
+          ",",
+          " em português de angola,",
+        ),
+      ),
+      ...word.means.map((m) =>
+        `${m.toLowerCase()} em angolano`.replace(",", " em angolano,"),
+      ),
+      ...word["english-meanings"].map((m) =>
+        `${m.toLowerCase()} in portuguese`.replace(",", " in portuguese,"),
+      ),
+      ...word["english-meanings"].map((m) =>
+        `${m.toLowerCase()} in angolan`.replace(",", " in angolan,"),
+      ),
+      ...word["english-meanings"].map((m) =>
+        `meaning of ${m.toLowerCase()}`.replace(",", ", meaning of "),
+      ),
       `significado da palavra ${word.word.toLowerCase()}`,
       `${word.word.toLowerCase()} significado`,
       "dicionário angolano",
@@ -61,6 +78,9 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
       `${word.word} em angolano`,
       `${word.word} significado`,
       `${word.word} significado angola`,
+      `meaning of ${word.word}`,
+      `meaning of ${word.word} in angola`,
+      `meaning of ${word.word} in angolan`,
     ].join(", "),
     alternates: {
       canonical: `${process.env.NEXT_PUBLIC_URL!}word/${word.word}`,
