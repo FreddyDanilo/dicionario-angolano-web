@@ -11,9 +11,9 @@ interface Props {
   latestPosts: PostCategory[];
 }
 
-export function BlogLatestPosts({ latestPosts }: Props) {
-  const [last, penultimate, antepenultimate] = latestPosts;
-
+export function BlogLatestPosts({
+  latestPosts: [last, penultimate, antepenultimate],
+}: Props) {
   return (
     <div className="grid gap-4 md:aspect-video md:grid-cols-[1fr_360px]">
       <div className="group relative aspect-square h-full overflow-hidden rounded-md md:aspect-auto">
