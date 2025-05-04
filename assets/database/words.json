@@ -1,15 +1,6 @@
 {
   "words": [
     {
-      "word": "Bardeia",
-      "syllables": "bar-de-ia",
-      "audio": "",
-      "means": ["Panax", "Andar à toa"],
-      "author": "Freddy Danilo",
-      "part-of-speech": "Expressão idiomática",
-      "english-meanings": ["aimless"]
-    },
-    {
       "word": "Pacotinho",
       "syllables": "pa-co-ti-nho",
       "audio": "",
@@ -1809,6 +1800,15 @@
       "author": "Freddy Danilo",
       "part-of-speech": "Advérbio",
       "english-meanings": ["Very good, good, well, very well"]
+    },
+    {
+      "word": "Bardeia",
+      "syllables": "bar-de-ia",
+      "audio": "panax.mp3",
+      "means": ["Panax", "Andar à toa"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["aimless"]
     },
     {
       "word": "Fatigar",
