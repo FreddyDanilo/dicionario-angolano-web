@@ -9,6 +9,7 @@ import { WordEnglishMeanings } from "./word-english-meanings";
 import { WordHeader } from "./word-header";
 import { WordSensitive } from "./word-sensitive";
 import { WordMeanings } from "./word-meanings";
+import { WordRelated } from "./word-related";
 
 interface Props {
   word: Word;
@@ -45,9 +46,11 @@ export function WordDetails({ word }: Props) {
 
       <WordPartOfSpeech pos={word["part-of-speech"]} />
 
+      <WordSuggestionForm word={word.word} />
+
       <WordRhymes word={word.word} />
 
-      <WordSuggestionForm word={word.word} />
+      <WordRelated word={word.word} />
 
       <WordAuthors authors={authors} />
     </Fragment>
