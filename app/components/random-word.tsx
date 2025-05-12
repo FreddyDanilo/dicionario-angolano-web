@@ -27,7 +27,7 @@ export function RandomWord() {
   return (
     <Link
       href={`/word/${word}`}
-      className="relative flex flex-col gap-2 rounded-md border border-gray-300 p-4 transition hover:border-gray-500"
+      className="relative flex flex-col gap-2 overflow-hidden rounded-md border border-gray-300 p-4 transition hover:border-gray-500"
     >
       {word && (
         <Fragment>
