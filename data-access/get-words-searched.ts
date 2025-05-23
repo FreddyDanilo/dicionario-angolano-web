@@ -19,6 +19,8 @@ const replaceVariants = (query: string): string[] => {
     { from: "u", to: "w" },
     { from: "u", to: "ú" },
     { from: "ú", to: "u" },
+    { from: "lu", to: "lú" },
+    { from: "lú", to: "lu" },
     { from: "u", to: "o" },
     { from: "o", to: "u" },
     { from: "ó", to: "o" },
