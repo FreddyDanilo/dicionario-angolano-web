@@ -56,9 +56,7 @@ export default function HomePage() {
             <RandomWords />
 
             <Suspense>
-              <div className="md:row-start-1">
-                <BlogHighlightsPosts />
-              </div>
+              <BlogHighlightsPosts />
             </Suspense>
 
             <Suspense>
