@@ -3870,7 +3870,14 @@
       "means": ["Andar a pé, matotinar"],
       "author": "Freddy Danilo",
       "part-of-speech": "verbo",
-      "english-meanings": ["To walk by foot"]
+      "english-meanings": ["To walk by foot"],
+      "examples": [
+        {
+          "withKey": "Eu abutava muito com o meu colega Afonso.",
+          "withoutKey": "Eu andava muito a pé com o meu colega Afonso.",
+          "translation": "I walked a lot by foot with my classmate Afonso."
+        }
+      ]
     },
     {
       "word": "Torrar",
