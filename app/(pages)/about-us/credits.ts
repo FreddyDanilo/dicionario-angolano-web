@@ -14,4 +14,9 @@ export const CREDITS = [
     link: "https://www.facebook.com/dinooquase.famoso.9/",
     role: "Contribuidor",
   },
+  {
+    name: "Bonifácio Tchivole",
+    link: "#",
+    role: "Contribuidor",
+  },
 ];

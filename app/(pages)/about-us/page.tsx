@@ -112,7 +112,7 @@ export default function AboutUsPage() {
               className="text-decoration-none flex items-center justify-between gap-2 rounded-md border border-gray-300 p-4"
               href={user.link}
               key={index}
-              target="_blank"
+              target={user.link !== "#" ? "_blank" : "_self"}
             >
               <div className="flex flex-col">
                 <p className="font-bold">{user.name}</p>
@@ -121,9 +121,11 @@ export default function AboutUsPage() {
                 </p>
               </div>
 
-              <p className="rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold transition hover:bg-gray-300">
-                Seguir
-              </p>
+              {user.link !== "#" && (
+                <p className="rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold transition hover:bg-gray-300">
+                  Seguir
+                </p>
+              )}
             </Link>
           ))}
         </div>
