@@ -1,6 +1,5 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Profile } from "./profile";
 import { URL, ROUTES } from "@/constants/urls";
 
 export function Footer() {
@@ -36,8 +35,6 @@ export function Footer() {
               Surpreenda-se ao descobrir o verdadeiro significado por trás das
               palavras que dão vida à cultura de Angola.
             </p>
-
-            <Profile />
           </div>
 
           <div className="flex flex-1 flex-col gap-2 md:items-end md:text-right">
