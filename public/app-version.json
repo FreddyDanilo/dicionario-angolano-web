@@ -1,16 +1,5 @@
 {
-  "version": "4.0.3",
-  "date": "05.05.2025",
-  "news": [
-    "Ilustrações adicionadas",
-    "Abertura do aplicativo mais rápida",
-    "Erro do aplicativo funcionar apenas online em alguns dispositivos corrigido",
-    "+10 áudios adicionados",
-    "5 divisões silábicas corrigidas",
-    "Assinaturas adicionadas",
-    "Animações adicionadas",
-    "Bug ao clicar nas notificações resolvido",
-    "Tela de carregamento adicionada",
-    "Histórico de palavras acessadas recentemente adicionado (premium)"
-  ]
+  "version": "5.0.0",
+  "date": "06.07.2025",
+  "news": ["+5 palavras adicionadas adicionadas"]
 }
