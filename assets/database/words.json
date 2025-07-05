@@ -11642,6 +11642,80 @@
       ],
       "part-of-speech": "verbo",
       "english-meanings": ["To drink alcohol"]
+    },
+    {
+      "word": "Xtan",
+      "syllables": "x-tan",
+      "audio": "",
+      "means": ["Brilho", "Surpresa"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ela tem muito xtan!",
+          "withoutKey": "Ela tem muito brilho!",
+          "translation": "She has a lot of shine!"
+        }
+      ],
+      "part-of-speech": "substantivo",
+      "english-meanings": ["Shine", "Surprise"]
+    },
+    {
+      "word": "Pacheco",
+      "syllables": "pa-che-co",
+      "audio": "",
+      "means": [
+        "Chulo",
+        "Homem que não faz nada",
+        "Kunanga",
+        "Depende da mulher",
+        "Princeso"
+      ],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Aquele é um pacheco assumido.",
+          "withoutKey": "Aquele é um homem que depende totalmente da mulher.",
+          "translation": "That’s a man who totally depends on the woman."
+        }
+      ],
+      "part-of-speech": "substantivo",
+      "english-meanings": [
+        "Lazy man",
+        "Freeloader",
+        "Man who lives off a woman"
+      ]
+    },
+    {
+      "word": "Pataqueiro",
+      "syllables": "pa-ta-quei-ro",
+      "audio": "",
+      "means": ["Aparecidor", "Bajulador", "Lambe bota"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "Ele virou um pataqueiro.",
+          "withoutKey": "Ele virou um bajulador.",
+          "translation": "He became a bootlicker."
+        }
+      ],
+      "part-of-speech": "substantivo",
+      "english-meanings": ["Bootlicker", "Show-off", "Sycophant"]
+    },
+    {
+      "word": "Wangizuba",
+      "syllables": "wan-gi-zu-ba",
+      "audio": "",
+      "means": ["Droga", "Drogadinho", "Local do crime"],
+      "author": "Alessandro de Almeida",
+      "examples": [
+        {
+          "withKey": "A polícia cercou o wangizuba ontem à noite.",
+          "withoutKey": "A polícia cercou o local do crime ontem à noite.",
+          "translation": "The police surrounded the crime spot last night."
+        }
+      ],
+      "part-of-speech": "substantivo",
+      "english-meanings": ["Drugs", "Junkie", "Crime scene"]
     }
   ]
 }
