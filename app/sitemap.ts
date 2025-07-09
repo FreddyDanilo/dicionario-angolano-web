@@ -2,6 +2,7 @@
 
 import { getCategories } from "@/data-access/get-categories";
 import { getWords } from "@/data-access/get-words";
+import { getQuizzes } from "@/data-access/get-quizzes";
 import { prisma } from "@/prisma/db";
 import type { MetadataRoute } from "next";
 
@@ -127,7 +128,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       }),
     );
 
-    const [wordsData, categoriesData, posts, blogCategories] =
+    const [wordsData, categoriesData, posts, blogCategories, quizzes] =
       await Promise.all([
         getWords(),
         getCategories(),
@@ -136,6 +137,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           orderBy: { updatedAt: "desc" },
         }),
         prisma.category.findMany({ select: { slug: true } }),
+        Promise.resolve(getQuizzes()),
       ]);
 
     const wordPages: SitemapEntry[] = wordsData.words.map(({ word }) => ({
@@ -170,12 +172,20 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       }),
     );
 
+    const quizPages: SitemapEntry[] = quizzes.quizzes.map((quiz) => ({
+      url: `${baseUrl}quiz/${quiz.slug}`,
+      lastModified: quiz.createdAt,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    }));
+
     const allPages: SitemapEntry[] = [
       ...staticPages,
       ...wordPages,
       ...blogPostPages,
       ...blogCategoryPages,
       ...wordCategoryPages,
+      ...quizPages,
     ].sort((a, b) => (b.priority || 0) - (a.priority || 0));
 
     return allPages;
