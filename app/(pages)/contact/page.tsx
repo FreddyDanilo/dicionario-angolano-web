@@ -63,7 +63,7 @@ export default function ContactPage() {
 
           <div className="rounded-md border border-gray-300 p-4">
             <h3 className="mb-2 font-semibold text-gray-700">Redes Sociais</h3>
-            <div className="flex flex-col gap-2 text-sm">
+            <div className="flex flex-col gap-2">
               <a
                 href="https://www.instagram.com/freddy_danilo"
                 target="_blank"
@@ -87,7 +87,7 @@ export default function ContactPage() {
 
       <div className="grid gap-2">
         <h2 className="font-bold text-gray-700">Tempo de Resposta</h2>
-        <p className="text-sm text-gray-600">
+        <p>
           Respondemos normalmente em até 5 dias úteis. Para questões urgentes,
           utilize nossas redes sociais para um contato mais rápido.
         </p>

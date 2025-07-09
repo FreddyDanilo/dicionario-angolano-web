@@ -4,6 +4,14 @@ import { SchemaOrg } from "@/app/components/schema-org";
 import { Metadata } from "next";
 import { getTotalWords } from "@/data-access/get-total-words";
 import Link from "next/link";
+import data from "@/public/app-version.json";
+const app = data as AppVersion;
+
+type AppVersion = {
+  version: string;
+  news: string[];
+  date?: string;
+};
 
 export const metadata: Metadata = {
   title: "Sobre - Dicionário angolano",
@@ -57,7 +65,7 @@ export default function AboutUsPage() {
       <div className="grid gap-4 md:grid-cols-2">
         <div className="rounded-md border border-gray-300 p-4">
           <h2 className="mb-2 font-bold text-gray-700">Estatísticas</h2>
-          <div className="grid gap-2 text-sm">
+          <div className="grid gap-2">
             <p>
               <strong>Total de palavras:</strong> {totalWords}
             </p>
@@ -65,15 +73,14 @@ export default function AboutUsPage() {
               <strong>Idiomas suportados:</strong> Português, Inglês
             </p>
             <p>
-              <strong>Última atualização:</strong>{" "}
-              {new Date().toLocaleDateString("pt-AO")}
+              <strong>Última atualização:</strong> {app?.date && `${app.date}`}
             </p>
           </div>
         </div>
 
         <div className="rounded-md border border-gray-300 p-4">
           <h2 className="mb-2 font-bold text-gray-700">Missão</h2>
-          <p className="text-sm text-gray-600">
+          <p>
             Preservar e promover o português angolano, tornando-o acessível para
             estudantes, professores, pesquisadores e entusiastas da cultura
             angolana em todo o mundo.

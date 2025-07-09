@@ -1,15 +1,22 @@
-import type { Metadata } from "next";
-import { RandomWord } from "@/app/components/random-word";
-import { Dudopost } from "@/app/components/dudopost";
-import { getTotalWords } from "@/data-access/get-total-words";
-import { RandomWords } from "./components/random-words";
-import { BlogHighlightsPosts } from "@/app/components/blog-highlights-posts";
 import { BlogCategories } from "@/app/components/blog-categories";
-import { Suspense } from "react";
-import { QuizHighlights } from "@/app/components/quiz-highlights";
-import { MegaphoneIcon } from "lucide-react";
-import data from "@/public/app-version.json";
+import { BlogHighlightsPosts } from "@/app/components/blog-highlights-posts";
+import { Breadcrumbs } from "@/app/components/breadcrumbs";
+import { Dudopost } from "@/app/components/dudopost";
 import { Newsletter } from "@/app/components/newsletter";
+import { QuizHighlights } from "@/app/components/quiz-highlights";
+import { RandomWord } from "@/app/components/random-word";
+import { SchemaOrg } from "@/app/components/schema-org";
+import { getTotalWords } from "@/data-access/get-total-words";
+import data from "@/public/app-version.json";
+import { MegaphoneIcon } from "lucide-react";
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Suspense } from "react";
+import { FeaturesSection } from "./components/features-section";
+import { RandomWords } from "./components/random-words";
+import { ReviewsCarousel } from "./components/reviews-carousel";
+import { UsefulLinksSection } from "./components/useful-links-section";
+import { REVIEWS } from "./reviews";
 
 const app = data as AppVersion;
 
@@ -49,6 +56,12 @@ export default function HomePage() {
   return (
     <div className="">
       <div className="mx-auto grid w-full max-w-[1080px]">
+        <div className="flex flex-col gap-4 p-4 pb-0">
+          <Breadcrumbs
+            items={[{ label: "Um pouco do nosso dicionário", href: "/words" }]}
+          />
+        </div>
+
         <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
           <div className="grid gap-4">
             <RandomWords />
@@ -76,13 +89,17 @@ export default function HomePage() {
 
       <Newsletter />
 
+      <FeaturesSection />
+
+      <UsefulLinksSection />
+
       <div className="bg-[url('/wallpaper.png')] bg-cover bg-center">
         <div className="mx-auto grid w-full max-w-[1080px] p-4 md:mt-4 md:py-8">
           <div className="grid gap-4 rounded-md bg-white p-8">
             <div className="grid gap-2">
-              <h2 className="text-xl font-bold text-gray-700">
+              <h1 className="text-2xl font-bold text-gray-700">
                 O que é o Dicionário angolano?
-              </h2>
+              </h1>
 
               <p>
                 O Dicionário angolano é um projeto dedicado à preservação e
@@ -142,10 +159,109 @@ export default function HomePage() {
             </div>
 
             <div className="grid gap-2">
+              <h2 className="text-lg font-bold text-gray-700">Nossa Missão</h2>
+
+              <p>
+                Preservar, promover e democratizar o acesso ao conhecimento da
+                língua portuguesa de Angola. Acreditamos que a linguagem é parte
+                fundamental da identidade cultural e deve ser valorizada e
+                compartilhada com o mundo.
+              </p>
+
+              <div className="mt-4 space-y-2">
+                <h3 className="font-semibold text-gray-700">Nossos Valores:</h3>
+                <ul className="ml-4 space-y-1 text-gray-600">
+                  <li>
+                    • <strong>Preservação Cultural:</strong> Mantemos viva a
+                    riqueza linguística angolana
+                  </li>
+                  <li>
+                    • <strong>Educação Gratuita:</strong> Conhecimento acessível
+                    para todos
+                  </li>
+                  <li>
+                    • <strong>Qualidade:</strong> Conteúdo verificado e
+                    confiável
+                  </li>
+                  <li>
+                    • <strong>Inclusão:</strong> Respeitamos todas as variações
+                    linguísticas
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div className="grid gap-2">
+              <h2 className="text-lg font-bold text-gray-700">
+                Perguntas Frequentes
+              </h2>
+
+              <div className="space-y-4">
+                <div>
+                  <h3 className="font-semibold text-gray-700">
+                    O dicionário é gratuito?
+                  </h3>
+                  <p className="text-gray-600">
+                    Sim, o Dicionário angolano é completamente gratuito e sempre
+                    será. Nosso objetivo é democratizar o acesso ao conhecimento
+                    da língua portuguesa de Angola.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="font-semibold text-gray-700">
+                    Como posso contribuir com novas palavras?
+                  </h3>
+                  <p className="text-gray-600">
+                    Você pode sugerir novas palavras através da nossa página de
+                    contato. Todas as sugestões são analisadas pela nossa equipe
+                    antes de serem publicadas.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="font-semibold text-gray-700">
+                    O dicionário funciona offline?
+                  </h3>
+                  <p className="text-gray-600">
+                    Sim, temos a versão para android que funciona inteiramente
+                    offline.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="grid gap-2">
+              <h2 className="text-lg font-bold text-gray-700">
+                O que dizem sobre nós
+              </h2>
+
+              <ReviewsCarousel reviews={REVIEWS} />
+            </div>
+
+            <div className="rounded-lg bg-blue-50 p-6 text-center">
+              <h2 className="mb-2 text-lg font-bold text-gray-700">
+                Contribua para o Crescimento do Dicionário
+              </h2>
+              <p className="mb-4 text-gray-600">
+                Ajude-nos a expandir nosso dicionário enviando sugestões de
+                palavras, correções ou feedback sobre o projeto.
+              </p>
+              <div className="flex flex-wrap justify-center gap-2">
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center rounded-md bg-blue-600 px-4 py-2 text-sm text-white transition-colors hover:bg-blue-700"
+                >
+                  Enviar Sugestão
+                </Link>
+              </div>
+            </div>
+
+            <div className="grid gap-2">
               <div className="flex items-center space-x-2">
                 <MegaphoneIcon size={16} className="text-gray-600" />
 
-                <span className="text-sm font-semibold text-gray-600">
+                <span className="font-semibold text-gray-600">
                   Última atualização {app?.date && `aos ${app.date}`}
                 </span>
               </div>
@@ -155,6 +271,13 @@ export default function HomePage() {
           </div>
         </div>
       </div>
+
+      <SchemaOrg
+        type="website"
+        title="Dicionário de Português de Angola"
+        description="Mergulhe nas expressões vibrantes e únicas do português angolano com o nosso dicionário exclusivo."
+        url="https://dicionarioangolano.com"
+      />
     </div>
   );
 }
