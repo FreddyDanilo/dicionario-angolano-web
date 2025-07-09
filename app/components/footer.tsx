@@ -35,16 +35,21 @@ export function Footer() {
               Surpreenda-se ao descobrir o verdadeiro significado por trás das
               palavras que dão vida à cultura de Angola.
             </p>
+
+            <div className="flex gap-2 text-xs text-gray-600">
+              <span>📱 Disponível na Google Play</span>
+              <span>•</span>
+              <span>🌍 Feito em Angola</span>
+            </div>
           </div>
 
           <div className="flex flex-1 flex-col gap-2 md:items-end md:text-right">
-            <p className="text-sm font-semibold text-gray-900">Recomendações</p>
+            <p className="text-sm font-semibold text-gray-900">Links úteis</p>
             <Link
-              href={URL.google_play_dudopost}
+              href={ROUTES.words}
               className="text-xs font-semibold text-gray-700 no-underline hover:underline"
-              target="_blank"
             >
-              Dudopost
+              Palavras
             </Link>
 
             <Link
@@ -60,6 +65,14 @@ export function Footer() {
             >
               Quizzes
             </Link>
+
+            <Link
+              href={URL.google_play_dudopost}
+              className="text-xs font-semibold text-gray-700 no-underline hover:underline"
+              target="_blank"
+            >
+              Dudopost
+            </Link>
           </div>
         </div>
       </div>
@@ -71,6 +84,13 @@ export function Footer() {
             className="text-xs font-semibold text-gray-700 hover:underline"
           >
             Política de Privacidade
+          </Link>
+          <span className="text-xs text-gray-700">•</span>
+          <Link
+            href={ROUTES.cookie_policy}
+            className="text-xs font-semibold text-gray-700 hover:underline"
+          >
+            Política de Cookies
           </Link>
           <span className="text-xs text-gray-700">•</span>
           <Link
@@ -111,13 +131,21 @@ export function Footer() {
       </div>
 
       <div className="mx-auto grid w-full max-w-[1080px] p-4 md:py-8">
-        <p className="text-center text-xs font-semibold text-gray-700">
-          &copy; 2024 - {currentYear}{" "}
-          <Link href={ROUTES.about_us} className="font-semibold">
-            Dicionário angolano
-          </Link>{" "}
-          - Todos os direitos reservados
-        </p>
+        <div className="space-y-2 text-center">
+          <p className="text-xs font-semibold text-gray-700">
+            &copy; 2024 - {currentYear}{" "}
+            <Link
+              href={ROUTES.about_us}
+              className="font-semibold hover:underline"
+            >
+              Dicionário angolano
+            </Link>{" "}
+            - Todos os direitos reservados
+          </p>
+          <p className="text-xs text-gray-600">
+            Preservando e promovendo o português angolano
+          </p>
+        </div>
       </div>
     </footer>
   );
