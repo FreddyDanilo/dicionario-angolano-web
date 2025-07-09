@@ -21,8 +21,10 @@ export const ROUTES = {
   terms_of_use: "/terms-of-use",
   transparency: "/transparency",
   privacy_policy: "/privacy-policy",
+  cookie_policy: "/cookie-policy",
   blog: "/blog",
   blog_categories: "/blog/categories",
   quiz: "/quiz",
   disclaimer: "/disclaimer",
+  dashboard: "/dashboard",
 };
