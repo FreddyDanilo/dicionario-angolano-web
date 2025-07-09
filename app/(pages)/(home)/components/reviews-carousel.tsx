@@ -63,7 +63,7 @@ export function ReviewsCarousel({ reviews }: Props) {
 
   return (
     <div className="relative">
-      <div className="relative rounded-xl border border-blue-100 bg-gradient-to-br from-blue-50 to-indigo-50 p-8">
+      <div className="relative rounded-md border border-blue-100 bg-gradient-to-br from-blue-50 to-indigo-50 p-8">
         <div className="absolute top-4 right-4 text-blue-200">
           <Quote size={32} />
         </div>
