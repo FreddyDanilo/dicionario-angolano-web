@@ -117,7 +117,7 @@ export function MenuMobileItem() {
           onClick={handleToggleMenu}
           className="fixed top-0 left-0 z-50 h-[100vh] w-[min(300px,80vw)] max-w-[300px] border-l border-gray-200 bg-white shadow-xl"
         >
-          <div className="sidebar-scroll h-full space-y-1 overflow-y-auto p-3 sm:p-4">
+          <div className="h-full space-y-1 overflow-y-auto p-3 pb-30 sm:p-4">
             {menuItems.map((item, index) => {
               const Icon = item.icon;
               const prevSection =
