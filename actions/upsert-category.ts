@@ -1,4 +1,17 @@
+"use server";
 import { z } from "zod";
+
+import { prisma } from "@/prisma/db";
+
+export async function upsertCategory(data: UpsertCategory) {
+  UpsertCategorySchema.parse(data);
+
+  await prisma.category.upsert({
+    where: { id: data.id ?? 0 },
+    update: { name: data.name, slug: data.slug },
+    create: { name: data.name, slug: data.slug },
+  });
+}
 
 export const UpsertCategorySchema = z.object({
   id: z.number().optional(),
