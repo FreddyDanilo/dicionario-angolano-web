@@ -1,4 +1,6 @@
 import { Download } from "@/app/components/download";
+import { Breadcrumbs } from "@/app/components/breadcrumbs";
+import { SchemaOrg } from "@/app/components/schema-org";
 import { Metadata } from "next";
 import { Dudopost } from "@/app/components/dudopost";
 import { RandomWord } from "@/app/components/random-word";
@@ -61,6 +63,10 @@ export default async function QuizPage({ params }: Props) {
   return (
     <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
       <div className="flex flex-col gap-4 md:min-h-[70vh]">
+        <Breadcrumbs
+          items={[{ label: "Quiz", href: "/quiz" }, { label: quiz.title }]}
+        />
+
         <QuizGame quiz={quiz} />
 
         <MistakeFound />
@@ -75,6 +81,14 @@ export default async function QuizPage({ params }: Props) {
 
         <Dudopost />
       </div>
+
+      <SchemaOrg
+        type="quiz"
+        title={`${quiz.title} - Quiz`}
+        description={quiz.description}
+        url={`https://dicionarioangolano.com/quiz/${quiz.slug}`}
+        image={`https://dicionarioangolano.com${quiz.coverUrl.replace("/uploads/", "/uploads/small.")}`}
+      />
     </div>
   );
 }

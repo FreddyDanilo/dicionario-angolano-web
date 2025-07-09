@@ -1,6 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Download } from "@/app/components/download";
+import { Breadcrumbs } from "@/app/components/breadcrumbs";
+import { SchemaOrg } from "@/app/components/schema-org";
 import { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { ROUTES } from "@/constants/urls";
@@ -91,23 +93,24 @@ export default async function PostPage({ params, searchParams }: Props) {
   return (
     <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
       <div className="flex flex-col gap-4 md:min-h-[70vh]">
-        <div className="flex gap-1 text-sm font-semibold text-gray-700">
-          <Link href={ROUTES.blog} className="hover:underline">
-            Blog
-          </Link>
+        <Breadcrumbs
+          items={[
+            { label: "Blog", href: "/blog" },
+            {
+              label: `Categoria: ${category}`,
+              href: `/blog/categories/${slug}`,
+            },
+            { label: `Página ${page}` },
+          ]}
+        />
 
-          <span>&gt;</span>
-
-          <Link
-            href={`${ROUTES.blog_categories}/${slug}`}
-            className="hover:underline"
-          >
-            {category}
-          </Link>
-
-          <span>&gt;</span>
-
-          <span>Página {page}</span>
+        <div className="grid gap-2">
+          <h1 className="text-xl font-bold text-gray-700">
+            Postagens da categoria: {category}
+          </h1>
+          <p className="text-sm text-gray-600">
+            Página {page} de {totalPages}
+          </p>
         </div>
 
         <div className="flex flex-col gap-4">
@@ -164,6 +167,13 @@ export default async function PostPage({ params, searchParams }: Props) {
 
         <Dudopost />
       </div>
+
+      <SchemaOrg
+        type="collection"
+        title={`Postagens na categoria: ${category} - Dicionário angolano`}
+        description={`Explore postagens na categoria ${category} no Dicionário angolano. Página ${page} de ${totalPages}.`}
+        url={`https://dicionarioangolano.com/blog/categories/${slug}${page > 1 ? `?page=${page}` : ""}`}
+      />
     </div>
   );
 }

@@ -1,5 +1,7 @@
 import Image from "next/image";
 import { Download } from "@/app/components/download";
+import { Breadcrumbs } from "@/app/components/breadcrumbs";
+import { SchemaOrg } from "@/app/components/schema-org";
 import { Metadata } from "next";
 import { Dudopost } from "@/app/components/dudopost";
 import { getBlogPost } from "@/data-access/get-blog-post";
@@ -64,6 +66,10 @@ export default async function PostPage({ params }: Props) {
   return (
     <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
       <div className="flex flex-col gap-4 md:min-h-[70vh]">
+        <Breadcrumbs
+          items={[{ label: "Blog", href: "/blog" }, { label: post.title }]}
+        />
+
         <h1 className="text-xl font-bold text-gray-700">{post.title}</h1>
 
         <PostCategories categories={post.categories} />
@@ -107,6 +113,16 @@ export default async function PostPage({ params }: Props) {
 
         <Dudopost />
       </div>
+
+      <SchemaOrg
+        type="article"
+        title={`${post.title} - Dicionário angolano`}
+        description={post.resume}
+        url={`https://dicionarioangolano.com/blog/${post.slug}`}
+        image={`https://dicionarioangolano.com${post.smallCoverUrl}`}
+        author={post.author}
+        datePublished={post.createdAt.toISOString()}
+      />
     </div>
   );
 }

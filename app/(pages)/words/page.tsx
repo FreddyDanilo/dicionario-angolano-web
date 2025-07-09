@@ -3,6 +3,8 @@ import { RandomWord } from "@/app/components/random-word";
 import { Categories } from "@/app/components/categories";
 import { Dudopost } from "@/app/components/dudopost";
 import { WordItem } from "@/app/components/word-item";
+import { Breadcrumbs } from "@/app/components/breadcrumbs";
+import { SchemaOrg } from "@/app/components/schema-org";
 import { getWords } from "@/data-access/get-words";
 
 export const metadata: Metadata = {
@@ -26,6 +28,10 @@ export default function WordsPage() {
 
   return (
     <div className="mx-auto grid w-full max-w-[1080px]">
+      <div className="flex flex-col gap-4 p-4 pb-0">
+        <Breadcrumbs items={[{ label: "Palavras" }]} />
+      </div>
+
       <Categories />
 
       <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
@@ -40,6 +46,13 @@ export default function WordsPage() {
           <Dudopost />
         </div>
       </div>
+
+      <SchemaOrg
+        type="dictionary"
+        title="Dicionário de Português de Angola"
+        description="Mergulhe nas expressões vibrantes e únicas do português angolano com o nosso dicionário exclusivo."
+        url="https://dicionarioangolano.com/words"
+      />
     </div>
   );
 }

@@ -1,7 +1,7 @@
 import Script from "next/script";
 
 interface SchemaOrgProps {
-  type: "website" | "article" | "dictionary" | "quiz";
+  type: "website" | "article" | "dictionary" | "quiz" | "collection";
   title: string;
   description: string;
   url: string;
@@ -121,6 +121,51 @@ export function SchemaOrg({
         },
         datePublished,
         dateModified,
+      };
+      break;
+
+    case "collection":
+      schemaData = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        name: title,
+        description,
+        url,
+        mainEntity: {
+          "@type": "ItemList",
+          name: title,
+          description,
+        },
+        breadcrumb: {
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            {
+              "@type": "ListItem",
+              position: 1,
+              name: "Blog",
+              item: "https://dicionarioangolano.com/blog",
+            },
+            {
+              "@type": "ListItem",
+              position: 2,
+              name: title,
+              item: url,
+            },
+          ],
+        },
+        author: {
+          "@type": "Person",
+          name: author,
+          url: "https://freddydanilo.com",
+        },
+        publisher: {
+          "@type": "Organization",
+          name: "Dicionário Angolano",
+          logo: {
+            "@type": "ImageObject",
+            url: "https://dicionarioangolano.com/logo.png",
+          },
+        },
       };
       break;
   }

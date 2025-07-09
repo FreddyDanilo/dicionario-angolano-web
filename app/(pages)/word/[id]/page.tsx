@@ -1,5 +1,7 @@
 import { RandomWord } from "@/app/components/random-word";
 import { Download } from "@/app/components/download";
+import { Breadcrumbs } from "@/app/components/breadcrumbs";
+import { SchemaOrg } from "@/app/components/schema-org";
 import { Metadata } from "next";
 import { Dudopost } from "@/app/components/dudopost";
 import { getWord } from "@/data-access/get-word";
@@ -98,6 +100,17 @@ export default async function WordPage(props: Props) {
     <>
       <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
         <div className="flex flex-col gap-4 md:min-h-[70vh]">
+          <Breadcrumbs
+            items={[
+              { label: "Palavras", href: "/words" },
+              {
+                label: `Categoria ${word.word.charAt(0).toUpperCase()}`,
+                href: `/category/${word.word.charAt(0).toLowerCase()}`,
+              },
+              { label: word.word },
+            ]}
+          />
+
           <WordDetails word={word} />
 
           <MistakeFound />
@@ -120,6 +133,14 @@ export default async function WordPage(props: Props) {
           <Dudopost />
         </div>
       </div>
+
+      <SchemaOrg
+        type="article"
+        title={`${word.word} - Dicionário de Português de Angola`}
+        description={`A palavra ${word.word} significa: ${word.means.slice(0, 3).join(", ")}.`}
+        url={`https://dicionarioangolano.com/word/${word.word}`}
+        image={`https://dicionarioangolano.com/words/${word.word}.png`}
+      />
 
       <Newsletter />
     </>

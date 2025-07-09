@@ -1,5 +1,7 @@
 import { RandomWord } from "@/app/components/random-word";
 import { Download } from "@/app/components/download";
+import { Breadcrumbs } from "@/app/components/breadcrumbs";
+import { SchemaOrg } from "@/app/components/schema-org";
 import { Metadata } from "next";
 import { Dudopost } from "@/app/components/dudopost";
 import { getCategories } from "@/data-access/get-categories";
@@ -52,13 +54,28 @@ export default async function CategoryPage(props: Props) {
     <div className="mx-auto grid w-full max-w-[1080px]">
       <Categories current={category} />
 
-      <div className="grid grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
-        <div className="grid gap-4">
-          {category && (
-            <h1 className="flex items-center justify-between gap-2 rounded-md border border-gray-300 p-4 font-bold text-gray-700">
-              Categoria {category.toLocaleUpperCase()}
+      <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
+        <div className="flex flex-col gap-4 md:min-h-[70vh]">
+          <Breadcrumbs
+            items={[
+              { label: "Palavras", href: "/words" },
+              { label: `Categoria ${category?.toUpperCase()}` },
+            ]}
+          />
+
+          <div className="grid gap-2">
+            <h1 className="text-xl font-bold text-gray-700">
+              Categoria {category?.toUpperCase()}
             </h1>
-          )}
+            <p className="font-bold">
+              {filteredWords.length}{" "}
+              {filteredWords.length === 1
+                ? "palavra encontrada"
+                : "palavras encontradas"}{" "}
+              que {filteredWords.length === 1 ? "inicia" : "iniciam"} com{" "}
+              <span className="text-gray-700">{category?.toUpperCase()}</span>
+            </p>
+          </div>
 
           <div className="flex flex-col gap-4 md:min-h-[70vh]">
             {words.length > 1 && (
@@ -78,6 +95,13 @@ export default async function CategoryPage(props: Props) {
           <Dudopost />
         </div>
       </div>
+
+      <SchemaOrg
+        type="website"
+        title={`Categoria ${category?.toUpperCase()} - Dicionário angolano`}
+        description={`Palavras que iniciam com a letra ${category?.toUpperCase()} no Dicionário angolano`}
+        url={`https://dicionarioangolano.com/category/${category}`}
+      />
     </div>
   );
 }
