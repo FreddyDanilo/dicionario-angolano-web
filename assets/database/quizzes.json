@@ -105,6 +105,677 @@
           "answer": ["Petróleo"]
         }
       ]
+    },
+    {
+      "slug": "musica-angolana-semba-e-kuduro",
+      "title": "Música Angolana: Semba e Kuduro",
+      "coverUrl": "/uploads/music-angola.png",
+      "author": "Freddy Danilo",
+      "createdAt": "2025-03-24T17:00:00.000Z",
+      "description": "Teste seus conhecimentos sobre a rica música angolana, desde o semba tradicional ao kuduro moderno.",
+      "questions": [
+        {
+          "question": "Qual é o ritmo musical considerado o pai do semba?",
+          "options": ["Massemba", "Rebita", "Kilapanga", "Kazukuta"],
+          "answer": ["Rebita"]
+        },
+        {
+          "question": "Quem é conhecido como o 'Rei do Kuduro'?",
+          "options": ["Puto Português", "Nagrelha", "Os Lambas", "Preto Show"],
+          "answer": ["Puto Português"]
+        },
+        {
+          "question": "Qual instrumento é fundamental na música semba?",
+          "options": ["Dikanza", "Marimba", "Hungu", "Kissanje"],
+          "answer": ["Dikanza"]
+        },
+        {
+          "question": "Em que década surgiu o kuduro?",
+          "options": ["1980", "1990", "2000", "1970"],
+          "answer": ["1990"]
+        },
+        {
+          "question": "Qual é o nome da dança típica do semba?",
+          "options": ["Rebita", "Massemba", "Semba", "Kilapanga"],
+          "answer": ["Semba"]
+        }
+      ]
+    },
+    {
+      "slug": "etnias-e-linguas-de-angola",
+      "title": "Etnias e Línguas de Angola",
+      "coverUrl": "/uploads/ethnics-angola.png",
+      "author": "Freddy Danilo",
+      "createdAt": "2025-03-24T17:15:00.000Z",
+      "description": "Descubra a diversidade étnica e linguística de Angola através deste quiz desafiador.",
+      "questions": [
+        {
+          "question": "Quais são as principais etnias de Angola?",
+          "options": ["Ovimbundu", "Kimbundu", "Bakongo", "Tchokwe"],
+          "answer": ["Ovimbundu", "Kimbundu", "Bakongo"],
+          "multipleChoice": true
+        },
+        {
+          "question": "Qual é a língua mais falada em Angola depois do português?",
+          "options": ["Kimbundu", "Umbundu", "Kikongo", "Tchokwe"],
+          "answer": ["Umbundu"]
+        },
+        {
+          "question": "A etnia Ovimbundu é predominante em qual região?",
+          "options": ["Planalto Central", "Norte", "Sul", "Leste"],
+          "answer": ["Planalto Central"]
+        },
+        {
+          "question": "Quantas línguas nacionais Angola reconhece oficialmente?",
+          "options": ["6", "8", "10", "12"],
+          "answer": ["6"]
+        },
+        {
+          "question": "Qual etnia é conhecida pela sua arte em madeira?",
+          "options": ["Tchokwe", "Ovimbundu", "Kimbundu", "Bakongo"],
+          "answer": ["Tchokwe"]
+        }
+      ]
+    },
+    {
+      "slug": "literatura-angolana-classica",
+      "title": "Literatura Angolana Clássica",
+      "coverUrl": "/uploads/literature-angola.png",
+      "author": "Freddy Danilo",
+      "createdAt": "2025-03-24T17:30:00.000Z",
+      "description": "Explore os grandes nomes da literatura angolana e suas obras mais importantes.",
+      "questions": [
+        {
+          "question": "Quem escreveu 'Sagrada Esperança'?",
+          "options": [
+            "Agostinho Neto",
+            "Luandino Vieira",
+            "Pepetela",
+            "Artur Pestana"
+          ],
+          "answer": ["Agostinho Neto"]
+        },
+        {
+          "question": "Qual é o verdadeiro nome de Pepetela?",
+          "options": [
+            "Artur Carlos Maurício Pestana",
+            "José Eduardo Agualusa",
+            "Luandino Vieira",
+            "Ruy Duarte de Carvalho"
+          ],
+          "answer": ["Artur Carlos Maurício Pestana"]
+        },
+        {
+          "question": "Que livro de Pepetela ganhou o Prémio Camões?",
+          "options": ["Mayombe", "A Gloriosa Família", "Yaka", "Lueji"],
+          "answer": ["A Gloriosa Família"]
+        },
+        {
+          "question": "Luandino Vieira é conhecido por qual obra?",
+          "options": [
+            "Luuanda",
+            "Mayombe",
+            "A Vida Verdadeira",
+            "O Cão e os Caluandas"
+          ],
+          "answer": ["Luuanda"]
+        },
+        {
+          "question": "Qual escritor angolano também foi presidente do país?",
+          "options": [
+            "Agostinho Neto",
+            "Pepetela",
+            "Luandino Vieira",
+            "José Eduardo Agualusa"
+          ],
+          "answer": ["Agostinho Neto"]
+        }
+      ]
+    },
+    {
+      "slug": "flora-e-fauna-de-angola",
+      "title": "Flora e Fauna de Angola",
+      "coverUrl": "/uploads/nature-angola.png",
+      "author": "Freddy Danilo",
+      "createdAt": "2025-03-24T17:45:00.000Z",
+      "description": "Conheça a rica biodiversidade de Angola através deste quiz sobre animais e plantas.",
+      "questions": [
+        {
+          "question": "Qual é o maior parque nacional de Angola?",
+          "options": [
+            "Parque Nacional da Quiçama",
+            "Parque Nacional do Iona",
+            "Parque Nacional da Cangandala",
+            "Parque Nacional do Bicuar"
+          ],
+          "answer": ["Parque Nacional do Iona"]
+        },
+        {
+          "question": "Que animal é símbolo do Parque Nacional da Cangandala?",
+          "options": ["Palanca Negra", "Elefante", "Leão", "Hipopótamo"],
+          "answer": ["Palanca Negra"]
+        },
+        {
+          "question": "Qual é a árvore nacional de Angola?",
+          "options": ["Imbondeiro", "Pau-ferro", "Eucalipto", "Acácia"],
+          "answer": ["Imbondeiro"]
+        },
+        {
+          "question": "Selecione os animais que podem ser encontrados em Angola:",
+          "options": ["Elefante", "Rinoceronte", "Chita", "Girafa"],
+          "answer": ["Elefante", "Chita", "Girafa"],
+          "multipleChoice": true
+        },
+        {
+          "question": "Qual rio é importante para a vida selvagem no sul de Angola?",
+          "options": ["Rio Kunene", "Rio Kwanza", "Rio Cubango", "Rio Kassai"],
+          "answer": ["Rio Kunene"]
+        }
+      ]
+    },
+    {
+      "slug": "gastronomia-angolana-tradicional",
+      "title": "Gastronomia Angolana Tradicional",
+      "coverUrl": "/uploads/food-angola.png",
+      "author": "Freddy Danilo",
+      "createdAt": "2025-03-24T18:00:00.000Z",
+      "description": "Descubra os sabores únicos da culinária angolana neste quiz delicioso.",
+      "questions": [
+        {
+          "question": "Qual é o ingrediente principal do funge?",
+          "options": [
+            "Farinha de mandioca",
+            "Farinha de milho",
+            "Farinha de trigo",
+            "Farinha de massambala"
+          ],
+          "answer": ["Farinha de mandioca"]
+        },
+        {
+          "question": "O que é 'óleo de palma' na culinária angolana?",
+          "options": ["Dendê", "Azeite", "Óleo de girassol", "Óleo de coco"],
+          "answer": ["Dendê"]
+        },
+        {
+          "question": "Selecione os pratos típicos angolanos:",
+          "options": [
+            "Muamba de galinha",
+            "Calulu",
+            "Kissaca",
+            "Pastéis de nata"
+          ],
+          "answer": ["Muamba de galinha", "Calulu", "Kissaca"],
+          "multipleChoice": true
+        },
+        {
+          "question": "Qual peixe é muito usado na culinária angolana?",
+          "options": ["Cacusso", "Bacalhau", "Salmão", "Atum"],
+          "answer": ["Cacusso"]
+        },
+        {
+          "question": "O que é 'ginguba' na culinária angolana?",
+          "options": ["Amendoim", "Gergelim", "Castanha", "Noz"],
+          "answer": ["Amendoim"]
+        }
+      ]
+    },
+    {
+      "slug": "desporto-angolano-historia",
+      "title": "Desporto Angolano: História e Conquistas",
+      "coverUrl": "/uploads/sports-angola.png",
+      "author": "Freddy Danilo",
+      "createdAt": "2025-03-24T18:15:00.000Z",
+      "description": "Teste seus conhecimentos sobre o desporto angolano e suas conquistas internacionais.",
+      "questions": [
+        {
+          "question": "Qual é o clube de futebol mais titulado de Angola?",
+          "options": [
+            "Petro de Luanda",
+            "Primeiro de Agosto",
+            "Sagrada Esperança",
+            "Recreativo do Libolo"
+          ],
+          "answer": ["Petro de Luanda"]
+        },
+        {
+          "question": "Em que modalidade Angola mais se destaca internacionalmente?",
+          "options": ["Andebol", "Basquetebol", "Futebol", "Atletismo"],
+          "answer": ["Andebol"]
+        },
+        {
+          "question": "Quantas vezes Angola participou no Mundial de Futebol?",
+          "options": ["1", "2", "3", "0"],
+          "answer": ["1"]
+        },
+        {
+          "question": "Qual foi o melhor resultado de Angola no CAN (Taça das Nações Africanas)?",
+          "options": [
+            "Quartos-de-final",
+            "Meias-finais",
+            "Final",
+            "Fase de grupos"
+          ],
+          "answer": ["Quartos-de-final"]
+        },
+        {
+          "question": "Que desportista angolano é conhecido internacionalmente no basquetebol?",
+          "options": [
+            "Bruno Fernando",
+            "Carlos Morais",
+            "Joaquim Gomes",
+            "Armando Costa"
+          ],
+          "answer": ["Bruno Fernando"]
+        }
+      ]
+    },
+    {
+      "slug": "economia-angolana-recursos",
+      "title": "Economia Angolana e Recursos Naturais",
+      "coverUrl": "/uploads/economy-angola.png",
+      "author": "Freddy Danilo",
+      "createdAt": "2025-03-24T18:30:00.000Z",
+      "description": "Conheça os principais recursos e setores da economia angolana.",
+      "questions": [
+        {
+          "question": "Qual é o principal produto de exportação de Angola?",
+          "options": ["Petróleo", "Diamantes", "Café", "Ferro"],
+          "answer": ["Petróleo"]
+        },
+        {
+          "question": "Selecione os recursos naturais abundantes em Angola:",
+          "options": ["Petróleo", "Diamantes", "Ferro", "Ouro"],
+          "answer": ["Petróleo", "Diamantes", "Ferro"],
+          "multipleChoice": true
+        },
+        {
+          "question": "Qual província é conhecida pela produção de diamantes?",
+          "options": ["Lunda Norte", "Cabinda", "Benguela", "Huíla"],
+          "answer": ["Lunda Norte"]
+        },
+        {
+          "question": "Qual é o principal porto de Angola?",
+          "options": [
+            "Porto de Luanda",
+            "Porto de Benguela",
+            "Porto de Lobito",
+            "Porto de Soyo"
+          ],
+          "answer": ["Porto de Luanda"]
+        },
+        {
+          "question": "Que cultivo era importante na economia colonial?",
+          "options": ["Café", "Algodão", "Cana-de-açúcar", "Tabaco"],
+          "answer": ["Café"]
+        }
+      ]
+    },
+    {
+      "slug": "personalidades-historicas-angola",
+      "title": "Personalidades Históricas de Angola",
+      "coverUrl": "/uploads/personalities-angola.png",
+      "author": "Freddy Danilo",
+      "createdAt": "2025-03-24T18:45:00.000Z",
+      "description": "Conheça as figuras mais importantes da história angolana.",
+      "questions": [
+        {
+          "question": "Quem foi Rainha Nzinga?",
+          "options": [
+            "Rainha de Ndongo e Matamba",
+            "Rainha de Kongo",
+            "Rainha dos Ovimbundu",
+            "Rainha de Benguela"
+          ],
+          "answer": ["Rainha de Ndongo e Matamba"]
+        },
+        {
+          "question": "Qual foi o papel de Holden Roberto na independência?",
+          "options": [
+            "Líder da FNLA",
+            "Líder do MPLA",
+            "Líder da UNITA",
+            "Governador colonial"
+          ],
+          "answer": ["Líder da FNLA"]
+        },
+        {
+          "question": "Selecione os presidentes de Angola:",
+          "options": [
+            "Agostinho Neto",
+            "José Eduardo dos Santos",
+            "João Lourenço",
+            "Jonas Savimbi"
+          ],
+          "answer": [
+            "Agostinho Neto",
+            "José Eduardo dos Santos",
+            "João Lourenço"
+          ],
+          "multipleChoice": true
+        },
+        {
+          "question": "Quem foi Paulo Dias de Novais?",
+          "options": [
+            "Fundador de Luanda",
+            "Primeiro governador",
+            "Explorador português",
+            "Comerciante"
+          ],
+          "answer": ["Fundador de Luanda"]
+        },
+        {
+          "question": "Qual movimento político fundou Agostinho Neto?",
+          "options": ["MPLA", "FNLA", "UNITA", "PCP"],
+          "answer": ["MPLA"]
+        }
+      ]
+    },
+    {
+      "slug": "tradicoes-e-costumes-angolanos",
+      "title": "Tradições e Costumes Angolanos",
+      "coverUrl": "/uploads/traditions-angola.png",
+      "author": "Freddy Danilo",
+      "createdAt": "2025-03-24T19:00:00.000Z",
+      "description": "Explore as ricas tradições e costumes do povo angolano.",
+      "questions": [
+        {
+          "question": "O que é 'alambamento' na cultura angolana?",
+          "options": [
+            "Cerimónia de casamento",
+            "Ritual de iniciação",
+            "Festa de colheita",
+            "Celebração religiosa"
+          ],
+          "answer": ["Cerimónia de casamento"]
+        },
+        {
+          "question": "Qual é o significado da cor vermelha na bandeira angolana?",
+          "options": [
+            "Sangue derramado",
+            "Terra fértil",
+            "Riqueza mineral",
+            "Coragem"
+          ],
+          "answer": ["Sangue derramado"]
+        },
+        {
+          "question": "Selecione os elementos tradicionais da cultura angolana:",
+          "options": [
+            "Máscaras tchokwe",
+            "Provérbios",
+            "Cantos tradicionais",
+            "Tatuagens"
+          ],
+          "answer": ["Máscaras tchokwe", "Provérbios", "Cantos tradicionais"],
+          "multipleChoice": true
+        },
+        {
+          "question": "O que representa a engrenagem na bandeira angolana?",
+          "options": ["Trabalho industrial", "Progresso", "Unidade", "Força"],
+          "answer": ["Trabalho industrial"]
+        },
+        {
+          "question": "Qual é o cumprimento tradicional kimbundu?",
+          "options": ["Uala po", "Bom dia", "Olá", "Salve"],
+          "answer": ["Uala po"]
+        }
+      ]
+    },
+    {
+      "slug": "geografia-fisica-angola",
+      "title": "Geografia Física de Angola",
+      "coverUrl": "/uploads/geography-angola.png",
+      "author": "Freddy Danilo",
+      "createdAt": "2025-03-24T19:15:00.000Z",
+      "description": "Teste seus conhecimentos sobre a geografia física de Angola.",
+      "questions": [
+        {
+          "question": "Qual é o ponto mais alto de Angola?",
+          "options": [
+            "Morro de Moco",
+            "Serra da Leba",
+            "Morro de Binga",
+            "Planalto da Huíla"
+          ],
+          "answer": ["Morro de Moco"]
+        },
+        {
+          "question": "Quantos quilómetros tem a costa angolana?",
+          "options": ["1650 km", "1200 km", "2000 km", "1800 km"],
+          "answer": ["1650 km"]
+        },
+        {
+          "question": "Selecione os climas presentes em Angola:",
+          "options": ["Tropical", "Semiárido", "Temperado", "Equatorial"],
+          "answer": ["Tropical", "Semiárido"],
+          "multipleChoice": true
+        },
+        {
+          "question": "Qual é a principal cadeia montanhosa de Angola?",
+          "options": [
+            "Planalto Central",
+            "Serra da Chela",
+            "Cordilheira Marginal",
+            "Montes de Cristal"
+          ],
+          "answer": ["Planalto Central"]
+        },
+        {
+          "question": "Em que oceano Angola tem costa?",
+          "options": ["Atlântico", "Índico", "Pacífico", "Ártico"],
+          "answer": ["Atlântico"]
+        }
+      ]
+    },
+    {
+      "slug": "cidades-e-provincias-angola",
+      "title": "Cidades e Províncias de Angola",
+      "coverUrl": "/uploads/cities-angola.png",
+      "author": "Freddy Danilo",
+      "createdAt": "2025-03-24T19:30:00.000Z",
+      "description": "Conheça as principais cidades e províncias de Angola.",
+      "questions": [
+        {
+          "question": "Quantas províncias tem Angola?",
+          "options": ["18", "16", "20", "15"],
+          "answer": ["18"]
+        },
+        {
+          "question": "Qual é a capital da província de Benguela?",
+          "options": ["Benguela", "Lobito", "Catumbela", "Ganda"],
+          "answer": ["Benguela"]
+        },
+        {
+          "question": "Selecione as províncias fronteiriças com a Zâmbia:",
+          "options": ["Moxico", "Lunda Norte", "Lunda Sul", "Quando Cubango"],
+          "answer": ["Moxico", "Lunda Norte"],
+          "multipleChoice": true
+        },
+        {
+          "question": "Qual província é conhecida como 'Suíça angolana'?",
+          "options": ["Huíla", "Bié", "Huambo", "Malanje"],
+          "answer": ["Huíla"]
+        },
+        {
+          "question": "Qual é a segunda maior cidade de Angola?",
+          "options": ["Huambo", "Benguela", "Lobito", "Lubango"],
+          "answer": ["Huambo"]
+        }
+      ]
+    },
+    {
+      "slug": "arte-e-artesanato-angolano",
+      "title": "Arte e Artesanato Angolano",
+      "coverUrl": "/uploads/art-angola.png",
+      "author": "Freddy Danilo",
+      "createdAt": "2025-03-24T19:45:00.000Z",
+      "description": "Descubra a rica tradição artística e artesanal de Angola.",
+      "questions": [
+        {
+          "question": "Qual etnia é famosa pelas suas esculturas em madeira?",
+          "options": ["Tchokwe", "Ovimbundu", "Kimbundu", "Bakongo"],
+          "answer": ["Tchokwe"]
+        },
+        {
+          "question": "O que são 'pensadores' na arte tchokwe?",
+          "options": ["Esculturas", "Pinturas", "Cerâmicas", "Tecidos"],
+          "answer": ["Esculturas"]
+        },
+        {
+          "question": "Selecione os materiais usados no artesanato angolano:",
+          "options": ["Madeira", "Ferro", "Palha", "Barro"],
+          "answer": ["Madeira", "Ferro", "Palha", "Barro"],
+          "multipleChoice": true
+        },
+        {
+          "question": "Qual é o significado das máscaras tchokwe?",
+          "options": ["Rituais e cerimónias", "Decoração", "Guerra", "Caça"],
+          "answer": ["Rituais e cerimónias"]
+        },
+        {
+          "question": "Que tipo de arte é típica da região de Benguela?",
+          "options": ["Cerâmica", "Escultura", "Pintura", "Tecelagem"],
+          "answer": ["Cerâmica"]
+        }
+      ]
+    },
+    {
+      "slug": "religiao-e-espiritualidade-angola",
+      "title": "Religião e Espiritualidade em Angola",
+      "coverUrl": "/uploads/religion-angola.png",
+      "author": "Freddy Danilo",
+      "createdAt": "2025-03-24T20:00:00.000Z",
+      "description": "Explore as diferentes manifestações religiosas e espirituais em Angola.",
+      "questions": [
+        {
+          "question": "Qual é a religião majoritária em Angola?",
+          "options": [
+            "Cristianismo",
+            "Religiões tradicionais",
+            "Islamismo",
+            "Budismo"
+          ],
+          "answer": ["Cristianismo"]
+        },
+        {
+          "question": "Que denominação cristã tem mais fiéis em Angola?",
+          "options": ["Católica", "Protestante", "Ortodoxa", "Evangélica"],
+          "answer": ["Católica"]
+        },
+        {
+          "question": "Selecione as religiões tradicionais angolanas:",
+          "options": [
+            "Culto aos ancestrais",
+            "Animismo",
+            "Fetichismo",
+            "Totemismo"
+          ],
+          "answer": ["Culto aos ancestrais", "Animismo", "Fetichismo"],
+          "multipleChoice": true
+        },
+        {
+          "question": "O que é 'quimbanda' na cultura angolana?",
+          "options": [
+            "Curandeiro tradicional",
+            "Padre católico",
+            "Pastor protestante",
+            "Sábio"
+          ],
+          "answer": ["Curandeiro tradicional"]
+        },
+        {
+          "question": "Qual é o papel dos ancestrais na espiritualidade angolana?",
+          "options": ["Guias espirituais", "Deuses", "Demónios", "Santos"],
+          "answer": ["Guias espirituais"]
+        }
+      ]
+    },
+    {
+      "slug": "educacao-em-angola",
+      "title": "Educação em Angola",
+      "coverUrl": "/uploads/education-angola.png",
+      "author": "Freddy Danilo",
+      "createdAt": "2025-03-24T20:15:00.000Z",
+      "description": "Conheça o sistema educativo angolano e seus desafios.",
+      "questions": [
+        {
+          "question": "Quantos anos tem o ensino primário em Angola?",
+          "options": ["6 anos", "4 anos", "8 anos", "5 anos"],
+          "answer": ["6 anos"]
+        },
+        {
+          "question": "Qual é a universidade mais antiga de Angola?",
+          "options": [
+            "Universidade Agostinho Neto",
+            "Universidade Católica",
+            "Universidade Jean Piaget",
+            "Universidade Lusíada"
+          ],
+          "answer": ["Universidade Agostinho Neto"]
+        },
+        {
+          "question": "Selecione os níveis de ensino em Angola:",
+          "options": ["Pré-escolar", "Primário", "Secundário", "Superior"],
+          "answer": ["Pré-escolar", "Primário", "Secundário", "Superior"],
+          "multipleChoice": true
+        },
+        {
+          "question": "Qual é a taxa de alfabetização em Angola?",
+          "options": [
+            "Cerca de 70%",
+            "Cerca de 50%",
+            "Cerca de 90%",
+            "Cerca de 30%"
+          ],
+          "answer": ["Cerca de 70%"]
+        },
+        {
+          "question": "Em que cidade fica a Universidade Agostinho Neto?",
+          "options": ["Luanda", "Huambo", "Benguela", "Lubango"],
+          "answer": ["Luanda"]
+        }
+      ]
+    },
+    {
+      "slug": "cultura-geral-angola",
+      "title": "Cultura Geral sobre Angola",
+      "coverUrl": "/uploads/general-angola.png",
+      "author": "Freddy Danilo",
+      "createdAt": "2025-03-24T20:30:00.000Z",
+      "description": "Um quiz abrangente sobre diversos aspectos da cultura e sociedade angolana.",
+      "questions": [
+        {
+          "question": "Qual é o fuso horário de Angola?",
+          "options": ["UTC+1", "UTC+0", "UTC+2", "UTC-1"],
+          "answer": ["UTC+1"]
+        },
+        {
+          "question": "Quantos países fazem fronteira com Angola?",
+          "options": ["4", "3", "5", "2"],
+          "answer": ["4"]
+        },
+        {
+          "question": "Selecione os países que fazem fronteira com Angola:",
+          "options": [
+            "República Democrática do Congo",
+            "Zâmbia",
+            "Namíbia",
+            "Tanzânia"
+          ],
+          "answer": ["República Democrática do Congo", "Zâmbia", "Namíbia"],
+          "multipleChoice": true
+        },
+        {
+          "question": "Qual é o código de país de Angola?",
+          "options": ["AO", "AN", "AG", "AL"],
+          "answer": ["AO"]
+        },
+        {
+          "question": "Qual é a população aproximada de Angola?",
+          "options": ["32 milhões", "25 milhões", "40 milhões", "20 milhões"],
+          "answer": ["32 milhões"]
+        }
+      ]
     }
   ]
 }
