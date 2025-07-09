@@ -3,126 +3,171 @@
 import { getCategories } from "@/data-access/get-categories";
 import { getWords } from "@/data-access/get-words";
 import { prisma } from "@/prisma/db";
+import type { MetadataRoute } from "next";
 
-const URL = process.env.NEXT_PUBLIC_URL;
-const URL_NAKED = process.env.NEXT_PUBLIC_URL_NAKED;
-const date = new Date(2025, 3, 19);
+type SitemapEntry = {
+  url: string;
+  lastModified?: Date;
+  changeFrequency?:
+    | "always"
+    | "hourly"
+    | "daily"
+    | "weekly"
+    | "monthly"
+    | "yearly"
+    | "never";
+  priority?: number;
+};
 
-export default async function sitemap() {
-  const { words } = getWords();
-  const { categories } = getCategories();
+type StaticPageConfig = {
+  path: string;
+  priority: number;
+  changeFrequency: SitemapEntry["changeFrequency"];
+  lastModified?: Date;
+};
 
+const BASE_URL = "https://dicionarioangolano.com/";
+const NAKED_URL = "https://dicionarioangolano.com";
+
+const normalizeUrl = (url: string): string => {
+  return url.endsWith("/") ? url : `${url}/`;
+};
+
+const baseUrl = normalizeUrl(BASE_URL);
+
+const staticPagesConfig: StaticPageConfig[] = [
+  {
+    path: "",
+    priority: 1.0,
+    changeFrequency: "daily",
+    lastModified: new Date(),
+  },
+  {
+    path: "words",
+    priority: 0.9,
+    changeFrequency: "daily",
+  },
+  {
+    path: "blog",
+    priority: 0.9,
+    changeFrequency: "daily",
+  },
+  {
+    path: "quiz",
+    priority: 0.8,
+    changeFrequency: "weekly",
+  },
+  {
+    path: "about-us",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "contact",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "privacy-policy",
+    priority: 0.5,
+    changeFrequency: "yearly",
+  },
+  {
+    path: "terms-of-use",
+    priority: 0.5,
+    changeFrequency: "yearly",
+  },
+  {
+    path: "disclaimer",
+    priority: 0.5,
+    changeFrequency: "yearly",
+  },
+  {
+    path: "transparency",
+    priority: 0.6,
+    changeFrequency: "monthly",
+  },
+];
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   try {
-    const staticPages = [
-      {
-        url: URL_NAKED,
-        lastModified: date,
-        changeFrequency: "weekly",
-        priority: 1,
-      },
-      {
-        url: URL + "privacy-policy",
-        lastModified: date,
-        changeFrequency: "weekly",
-        priority: 0.8,
-      },
-      {
-        url: URL + "words",
-        lastModified: date,
-        changeFrequency: "weekly",
-        priority: 0.8,
-      },
-      {
-        url: URL + "terms-of-use",
-        lastModified: date,
-        changeFrequency: "weekly",
-        priority: 0.8,
-      },
-      {
-        url: URL + "contact",
-        lastModified: date,
-        changeFrequency: "weekly",
-        priority: 0.8,
-      },
-      {
-        url: URL + "transparency",
-        lastModified: date,
-        changeFrequency: "weekly",
-        priority: 0.8,
-      },
-      {
-        url: URL + "about-us",
-        lastModified: date,
-        changeFrequency: "weekly",
-        priority: 0.8,
-      },
-      {
-        url: URL + "disclaimer",
-        lastModified: date,
-        changeFrequency: "weekly",
-        priority: 0.8,
-      },
-      {
-        url: URL + "blog",
-        lastModified: date,
-        changeFrequency: "weekly",
-        priority: 0.8,
-      },
-      {
-        url: URL + "quiz",
-        lastModified: date,
-        changeFrequency: "weekly",
-        priority: 0.8,
-      },
-      {
-        url: URL + "word",
-        lastModified: date,
-        changeFrequency: "weekly",
-        priority: 0.8,
-      },
-    ];
+    const currentDate = new Date();
 
-    const allWords = words.map(({ word }) => ({
-      url: URL + "word/" + word,
-      lastModified: date,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    }));
-
-    const allPosts = (await prisma.post.findMany()).map((post) => ({
-      url: URL + "blog/" + post.slug,
-      lastModified: date,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    }));
-
-    const allPostsCategories = (await prisma.category.findMany()).map(
-      (category) => ({
-        url: URL + "blog/categories/" + category.slug,
-        lastModified: date,
-        changeFrequency: "weekly",
-        priority: 0.8,
+    const staticPages: SitemapEntry[] = staticPagesConfig.map(
+      ({ path, priority, changeFrequency, lastModified }) => ({
+        url: path === "" ? NAKED_URL : `${baseUrl}${path}`,
+        lastModified: lastModified || currentDate,
+        changeFrequency,
+        priority,
       }),
     );
 
-    const allCategories = categories.map((category) => ({
-      url: URL + "category/" + category,
-      lastModified: date,
-      changeFrequency: "weekly",
-      priority: 0.8,
+    const [wordsData, categoriesData, posts, blogCategories] =
+      await Promise.all([
+        getWords(),
+        getCategories(),
+        prisma.post.findMany({
+          select: { slug: true, updatedAt: true, createdAt: true },
+          orderBy: { updatedAt: "desc" },
+        }),
+        prisma.category.findMany({ select: { slug: true } }),
+      ]);
+
+    const wordPages: SitemapEntry[] = wordsData.words.map(({ word }) => ({
+      url: `${baseUrl}word/${encodeURIComponent(word)}`,
+      lastModified: currentDate,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
     }));
 
-    const allpages = [
-      ...staticPages,
-      ...allWords,
-      ...allCategories,
-      ...allPosts,
-      ...allPostsCategories,
-    ];
+    const blogPostPages: SitemapEntry[] = posts.map((post) => ({
+      url: `${baseUrl}blog/${post.slug}`,
+      lastModified: post.updatedAt || post.createdAt,
+      changeFrequency: "weekly" as const,
+      priority: 0.9,
+    }));
 
-    return allpages;
+    const blogCategoryPages: SitemapEntry[] = blogCategories.map(
+      (category) => ({
+        url: `${baseUrl}blog/categories/${category.slug}`,
+        lastModified: currentDate,
+        changeFrequency: "weekly" as const,
+        priority: 0.9,
+      }),
+    );
+
+    const wordCategoryPages: SitemapEntry[] = categoriesData.categories.map(
+      (category) => ({
+        url: `${baseUrl}category/${encodeURIComponent(category)}`,
+        lastModified: currentDate,
+        changeFrequency: "weekly" as const,
+        priority: 0.9,
+      }),
+    );
+
+    const allPages: SitemapEntry[] = [
+      ...staticPages,
+      ...wordPages,
+      ...blogPostPages,
+      ...blogCategoryPages,
+      ...wordCategoryPages,
+    ].sort((a, b) => (b.priority || 0) - (a.priority || 0));
+
+    return allPages;
   } catch (error) {
-    console.log(error);
-    return [];
+    console.error("Error generating sitemap:", {
+      error: error instanceof Error ? error.message : "Unknown error",
+      stack: error instanceof Error ? error.stack : undefined,
+      timestamp: new Date().toISOString(),
+    });
+
+    return [
+      {
+        url: NAKED_URL,
+        lastModified: new Date(),
+        changeFrequency: "daily" as const,
+        priority: 1.0,
+      },
+    ];
   }
 }
