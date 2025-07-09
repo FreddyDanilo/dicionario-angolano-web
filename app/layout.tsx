@@ -3,6 +3,7 @@ import { Navbar } from "@/app/components/navbar";
 import { GoogleAnalytics } from "@/app/components/google-analytics";
 import { Footer } from "@/app/components/footer";
 import { CookieConsent } from "@/app/components/cookie-conset";
+import { SchemaOrg } from "@/app/components/schema-org";
 import { Space_Grotesk } from "next/font/google";
 
 const space_grotesk = Space_Grotesk({
@@ -29,6 +30,19 @@ export default function RootLayout({
           name="facebook-domain-verification"
           content="419iyw08o9il0mqkz3wrm2wz93m6wg"
         />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#ffffff" />
+        <meta name="msapplication-TileColor" content="#ffffff" />
+        <meta name="robots" content="index, follow" />
+        <meta
+          name="googlebot"
+          content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+        />
+        <meta
+          name="bingbot"
+          content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+        />
+        <link rel="canonical" href="https://dicionarioangolano.com" />
       </head>
       <body className={space_grotesk.className}>
         <div>
@@ -37,6 +51,13 @@ export default function RootLayout({
           <CookieConsent />
           <Footer />
           <GoogleAnalytics />
+          <SchemaOrg
+            type="website"
+            title="Dicionário de Português de Angola"
+            description="Dicionário exclusivo do português angolano com palavras, significados e expressões culturais de Angola"
+            url="https://dicionarioangolano.com"
+            image="https://dicionarioangolano.com/banner.png"
+          />
         </div>
       </body>
     </html>

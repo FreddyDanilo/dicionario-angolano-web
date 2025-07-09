@@ -25,9 +25,7 @@ export const metadata: Metadata = {
     "blog",
   ],
   alternates: { canonical: process.env.NEXT_PUBLIC_URL_NAKED! },
-  authors: [
-    { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
-  ],
+  authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 
 export default async function BlogPage() {

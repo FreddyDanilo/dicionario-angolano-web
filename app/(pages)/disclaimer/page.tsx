@@ -25,9 +25,7 @@ export const metadata: Metadata = {
     "termos de uso",
   ],
   alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}disclaimer` },
-  authors: [
-    { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
-  ],
+  authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 
 export default function DisclaimerPage() {

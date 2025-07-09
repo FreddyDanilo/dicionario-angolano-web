@@ -17,9 +17,7 @@ export const metadata: Metadata = {
   },
   keywords: ["angolino", "termos de uso", "dicionário", "angolano", "angola"],
   alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}terms-of-use` },
-  authors: [
-    { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
-  ],
+  authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 
 export default function TermsOfUsePage() {

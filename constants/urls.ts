@@ -8,7 +8,7 @@ export const URL = {
   my_facebook: "https://www.facebook.com/freddudo.danilo",
   my_linkedin: "https://www.linkedin.com/in/freddy-danilo-840b12213/",
   my_youtube: "https://www.youtube.com/@FREDDYDANILO",
-  my_portfolio: "https://portfolio.freddydanilo.com/",
+  my_portfolio: "https://freddydanilo.com/",
 };
 
 export const ROUTES = {

@@ -73,6 +73,11 @@ const staticPagesConfig: StaticPageConfig[] = [
     changeFrequency: "yearly",
   },
   {
+    path: "cookie-policy",
+    priority: 0.5,
+    changeFrequency: "yearly",
+  },
+  {
     path: "terms-of-use",
     priority: 0.5,
     changeFrequency: "yearly",

@@ -26,9 +26,7 @@ export const metadata: Metadata = {
     "língua portuguesa",
   ],
   alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}about-us` },
-  authors: [
-    { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
-  ],
+  authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 
 export default function AboutUsPage() {

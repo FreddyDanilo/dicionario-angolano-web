@@ -17,9 +17,7 @@ export const metadata: Metadata = {
   },
   keywords: ["cookies", "política", "privacidade", "dicionário angolano"],
   alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}cookie-policy` },
-  authors: [
-    { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
-  ],
+  authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 
 export default function CookiePolicyPage() {

@@ -62,9 +62,7 @@ export async function generateMetadata({
     alternates: {
       canonical: `${process.env.NEXT_PUBLIC_URL!}blog/categories/${slug}`,
     },
-    authors: [
-      { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
-    ],
+    authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
   };
 }
 

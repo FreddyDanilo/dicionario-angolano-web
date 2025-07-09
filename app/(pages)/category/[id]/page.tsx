@@ -34,9 +34,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     alternates: {
       canonical: `${process.env.NEXT_PUBLIC_URL!}category/${category}`,
     },
-    authors: [
-      { name: "Freddy Danilo", url: "https://portfolio.freddydanilo.com" },
-    ],
+    authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
   };
 }
 
