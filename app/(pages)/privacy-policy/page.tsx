@@ -1,5 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
+import { Breadcrumbs } from "@/app/components/breadcrumbs";
+import { SchemaOrg } from "@/app/components/schema-org";
 
 export const metadata: Metadata = {
   title: "Política de Privacidade - Dicionário angolano",
@@ -22,10 +24,15 @@ export const metadata: Metadata = {
 export default function PrivacyPolicyPage() {
   return (
     <div className="mx-auto grid w-full max-w-[1080px] gap-4 p-4">
+      <Breadcrumbs items={[{ label: "Política de Privacidade" }]} />
+
       <div className="grid gap-2">
         <h1 className="text-xl font-bold text-gray-700">
           Política de Privacidade
         </h1>
+        <p className="text-sm text-gray-600">
+          Última atualização: {new Date().toLocaleDateString("pt-AO")}
+        </p>
         <p>
           O Dicionário angolano valoriza a privacidade de seus usuários e se
           compromete a proteger as informações pessoais coletadas através de
@@ -179,6 +186,13 @@ export default function PrivacyPolicyPage() {
           21 de dezembro de 2024
         </p>
       </div>
+
+      <SchemaOrg
+        type="website"
+        title="Política de Privacidade - Dicionário angolano"
+        description="Política de privacidade do Dicionário angolano sobre coleta, uso e proteção de dados pessoais"
+        url="https://dicionarioangolano.com/privacy-policy"
+      />
     </div>
   );
 }

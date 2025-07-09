@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { ROUTES } from "@/constants/urls";
+import { Breadcrumbs } from "@/app/components/breadcrumbs";
+import { SchemaOrg } from "@/app/components/schema-org";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -31,8 +33,13 @@ export const metadata: Metadata = {
 export default function DisclaimerPage() {
   return (
     <div className="mx-auto grid w-full max-w-[1080px] gap-4 p-4">
+      <Breadcrumbs items={[{ label: "Disclaimer" }]} />
+
       <div className="grid gap-2">
         <h1 className="text-xl font-bold text-gray-700">Disclaimer</h1>
+        <p className="text-sm text-gray-600">
+          Última atualização: {new Date().toLocaleDateString("pt-AO")}
+        </p>
 
         <p>
           O Dicionário Angolano é uma plataforma dedicada à preservação e
@@ -105,6 +112,13 @@ export default function DisclaimerPage() {
           periodicamente para se manterem informados sobre as alterações.
         </p>
       </div>
+
+      <SchemaOrg
+        type="website"
+        title="Disclaimer - Dicionário Angolano"
+        description="Disclaimer e limitação de responsabilidade do Dicionário Angolano"
+        url="https://dicionarioangolano.com/disclaimer"
+      />
     </div>
   );
 }

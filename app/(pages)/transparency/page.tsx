@@ -1,5 +1,7 @@
 import { Metadata } from "next";
 import { ROUTES } from "@/constants/urls";
+import { Breadcrumbs } from "@/app/components/breadcrumbs";
+import { SchemaOrg } from "@/app/components/schema-org";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -30,8 +32,13 @@ export const metadata: Metadata = {
 export default function TransparencyPage() {
   return (
     <div className="mx-auto grid w-full max-w-[1080px] gap-4 p-4">
+      <Breadcrumbs items={[{ label: "Transparência" }]} />
+
       <div className="grid gap-2">
         <h1 className="text-xl font-bold text-gray-700">Transparência</h1>
+        <p className="text-sm text-gray-600">
+          Última atualização: {new Date().toLocaleDateString("pt-AO")}
+        </p>
         <p>
           No Dicionário angolano, acreditamos que a confiança é fundamental para
           o relacionamento com nossos usuários. Por isso, nos esforçamos para
@@ -153,6 +160,13 @@ export default function TransparencyPage() {
           21 de dezembro de 2024
         </p>
       </div>
+
+      <SchemaOrg
+        type="website"
+        title="Transparência - Dicionário angolano"
+        description="Informações sobre transparência, operações e práticas do Dicionário angolano"
+        url="https://dicionarioangolano.com/transparency"
+      />
     </div>
   );
 }

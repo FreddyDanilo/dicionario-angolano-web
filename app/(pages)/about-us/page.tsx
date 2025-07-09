@@ -1,7 +1,9 @@
-import Link from "next/link";
 import { CREDITS } from "./credits";
+import { Breadcrumbs } from "@/app/components/breadcrumbs";
+import { SchemaOrg } from "@/app/components/schema-org";
 import { Metadata } from "next";
 import { getTotalWords } from "@/data-access/get-total-words";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Sobre - Dicionário angolano",
@@ -34,6 +36,8 @@ export default function AboutUsPage() {
 
   return (
     <div className="mx-auto grid w-full max-w-[1080px] gap-4 p-4">
+      <Breadcrumbs items={[{ label: "Sobre" }]} />
+
       <div className="grid gap-2">
         <h1 className="text-xl font-bold text-gray-700">Sobre</h1>
 
@@ -48,30 +52,42 @@ export default function AboutUsPage() {
           Não se trata de gírias, mas de palavras autênticas do nosso português,
           muitas das quais têm origem nas línguas nacionais de Angola. É
           importante ressaltar que estas palavras fazem parte da identidade e
-          cultura de nosso povo, e não devem ser tratadas como gírias.
-        </p>
-
-        <p>
-          Atualmente, contamos com aproximadamente {totalWords} palavras
-          registradas em nossa plataforma, e estamos constantemente trabalhando
-          para expandir nosso conteúdo e trazer mais riqueza para a nossa
-          língua.
+          herança cultural do povo angolano.
         </p>
       </div>
 
+      <div className="grid gap-4 md:grid-cols-2">
+        <div className="rounded-md border border-gray-300 p-4">
+          <h2 className="mb-2 font-bold text-gray-700">Estatísticas</h2>
+          <div className="grid gap-2 text-sm">
+            <p>
+              <strong>Total de palavras:</strong> {totalWords}
+            </p>
+            <p>
+              <strong>Idiomas suportados:</strong> Português, Inglês
+            </p>
+            <p>
+              <strong>Última atualização:</strong>{" "}
+              {new Date().toLocaleDateString("pt-AO")}
+            </p>
+          </div>
+        </div>
+
+        <div className="rounded-md border border-gray-300 p-4">
+          <h2 className="mb-2 font-bold text-gray-700">Missão</h2>
+          <p className="text-sm text-gray-600">
+            Preservar e promover o português angolano, tornando-o acessível para
+            estudantes, professores, pesquisadores e entusiastas da cultura
+            angolana em todo o mundo.
+          </p>
+        </div>
+      </div>
+
       <div className="grid gap-2">
-        <h2 className="text-lg font-bold text-gray-700">
-          Como consultar no Dicionário angolano?
-        </h2>
+        <h2 className="font-bold text-gray-700">Como Funciona a Busca</h2>
 
         <p>
-          Para obter os melhores resultados ao buscar palavras no Dicionário
-          angolano, prefira pesquisar por termos no masculino singular ou por
-          verbos no infinitivo.
-        </p>
-
-        <p>
-          Por se tratar de um dicionário em constante crescimento e que inclui
+          Como muitas das palavras no Dicionário angolano são frequentemente
           palavras com origens nas línguas nacionais ou regionais, algumas
           palavras podem estar escritas de formas diferentes.
         </p>
@@ -93,18 +109,6 @@ export default function AboutUsPage() {
 
       <div className="grid gap-2">
         <h2 className="font-bold text-gray-700">Créditos</h2>
-
-        <p>
-          O Dicionário angolano não seria possível sem a colaboração de várias
-          pessoas que contribuíram com seu tempo e conhecimento.
-        </p>
-
-        <p>
-          Agradecemos imensamente a todos os envolvidos na construção deste
-          projeto.
-        </p>
-
-        <p className="font-bold">Aqui estão alguns dos nossos colaboradores:</p>
 
         <div className="grid gap-4 md:grid-cols-3">
           {CREDITS.map((user, index) => (
@@ -130,6 +134,13 @@ export default function AboutUsPage() {
           ))}
         </div>
       </div>
+
+      <SchemaOrg
+        type="website"
+        title="Sobre - Dicionário angolano"
+        description="Conheça a missão, equipe e história do Dicionário angolano"
+        url="https://dicionarioangolano.com/about-us"
+      />
     </div>
   );
 }
