@@ -2,13 +2,8 @@ import Link from "next/link";
 import { ChevronRightIcon, HomeIcon } from "lucide-react";
 import { Fragment } from "react";
 
-interface BreadcrumbItem {
-  label: string;
-  href?: string;
-}
-
-interface BreadcrumbsProps {
-  items: BreadcrumbItem[];
+interface Props {
+  items: { label: string; href?: string }[];
 }
 
 function truncateText(text: string, maxLength: number = 50): string {
@@ -16,7 +11,7 @@ function truncateText(text: string, maxLength: number = 50): string {
   return text.substring(0, maxLength) + "...";
 }
 
-export function Breadcrumbs({ items }: BreadcrumbsProps) {
+export function Breadcrumbs({ items }: Props) {
   return (
     <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm">
       <Link
