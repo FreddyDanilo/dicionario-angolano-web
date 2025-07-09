@@ -120,10 +120,10 @@ export default function StatisticsPage() {
   ];
 
   return (
-    <div className="mx-auto grid w-full max-w-[1080px] gap-6 p-4">
+    <div className="mx-auto grid w-full max-w-[1080px] gap-4 p-4">
       <Breadcrumbs items={[{ label: "Estatísticas" }]} />
 
-      <div className="grid gap-6">
+      <div className="grid gap-4">
         <div className="grid gap-2">
           <h1 className="text-2xl font-bold text-gray-700">
             Estatísticas do Dicionário
@@ -135,7 +135,7 @@ export default function StatisticsPage() {
 
         <StatisticsCards stats={quickStats} />
 
-        <div className="grid gap-6 lg:grid-cols-2">
+        <div className="grid gap-4 lg:grid-cols-2">
           <div className="rounded-lg border border-gray-200 bg-white p-6">
             <h3 className="mb-4 text-lg font-semibold text-gray-700">
               Distribuição por Categoria
