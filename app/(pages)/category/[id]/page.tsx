@@ -52,17 +52,19 @@ export default async function CategoryPage(props: Props) {
 
   return (
     <div className="mx-auto grid w-full max-w-[1080px]">
+      <div className="p-4 pb-0">
+        <Breadcrumbs
+          items={[
+            { label: "Palavras", href: "/words" },
+            { label: `Categoria ${category?.toUpperCase()}` },
+          ]}
+        />
+      </div>
+
       <Categories current={category} />
 
       <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
         <div className="flex flex-col gap-4 md:min-h-[70vh]">
-          <Breadcrumbs
-            items={[
-              { label: "Palavras", href: "/words" },
-              { label: `Categoria ${category?.toUpperCase()}` },
-            ]}
-          />
-
           <div className="grid gap-2">
             <h1 className="text-xl font-bold text-gray-700">
               Categoria {category?.toUpperCase()}
