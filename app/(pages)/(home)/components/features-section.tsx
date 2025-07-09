@@ -54,7 +54,7 @@ export function FeaturesSection() {
           {features.map((feature) => (
             <div
               key={feature.title}
-              className="rounded-lg border border-gray-200 p-6 text-center transition-shadow hover:shadow-lg"
+              className="rounded-md border border-gray-200 p-6 text-center transition-shadow hover:shadow-lg"
             >
               <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-full bg-blue-100">
                 <feature.icon className="h-6 w-6 text-blue-600" />

@@ -1,10 +1,13 @@
-import type { Metadata } from "next";
-import { RandomWord } from "@/app/components/random-word";
-import { Dudopost } from "@/app/components/dudopost";
-import { BlogHighlightsPosts } from "@/app/components/blog-highlights-posts";
 import { BlogCategories } from "@/app/components/blog-categories";
 import { Breadcrumbs } from "@/app/components/breadcrumbs";
+import { Dudopost } from "@/app/components/dudopost";
+import { FeaturedQuizzes } from "@/app/components/featured-quizzes";
+import { QuizSearch } from "@/app/components/quiz-search";
+import { QuizStats } from "@/app/components/quiz-stats";
+import { RandomWord } from "@/app/components/random-word";
 import { SchemaOrg } from "@/app/components/schema-org";
+import { getQuizzes } from "@/data-access/get-quizzes";
+import type { Metadata } from "next";
 import { Suspense } from "react";
 
 export const metadata: Metadata = {
@@ -33,6 +36,8 @@ export const metadata: Metadata = {
 };
 
 export default function QuizPage() {
+  const { quizzes } = getQuizzes();
+
   return (
     <div className="mx-auto grid w-full max-w-[1080px]">
       <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
@@ -40,20 +45,20 @@ export default function QuizPage() {
           <Breadcrumbs items={[{ label: "Quiz" }]} />
 
           <div className="grid gap-2">
-            <h1 className="text-xl font-bold text-gray-700">
+            <h1 className="text-2xl font-bold text-gray-700">
               Quiz - Teste os seus conhecimentos
             </h1>
-            <p className="text-sm text-gray-600">
+            <p className="text-gray-600">
               Desafie seus conhecimentos com nossos quizzes interativos sobre o
-              português angolano
+              português angolano, cultura, história, geografia e muito mais.
             </p>
           </div>
 
-          <Suspense>
-            <div className="md:row-start-1">
-              <BlogHighlightsPosts />
-            </div>
-          </Suspense>
+          <QuizStats quizzes={quizzes} />
+
+          <FeaturedQuizzes quizzes={quizzes} />
+
+          <QuizSearch quizzes={quizzes} />
         </div>
 
         <div className="grid gap-4 md:sticky md:top-[96px]">

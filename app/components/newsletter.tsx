@@ -16,7 +16,7 @@ export function Newsletter() {
 
   return (
     <div className="mx-auto max-w-[1080px] p-4">
-      <div className="relative grid gap-4 rounded-lg border border-gray-300 p-8">
+      <div className="relative grid gap-4 rounded-md border border-gray-300 p-8">
         <div className="absolute top-[-20px] left-1/2 -translate-x-1/2 transform rounded-full bg-indigo-500 p-3 shadow-md">
           <MailIcon className="text-white" size={22} />
         </div>

@@ -70,9 +70,7 @@ export default function HomePage() {
               <BlogHighlightsPosts />
             </Suspense>
 
-            <Suspense>
-              <QuizHighlights />
-            </Suspense>
+            <QuizHighlights />
           </div>
 
           <div className="grid gap-4 md:sticky md:top-[96px]">
@@ -239,7 +237,7 @@ export default function HomePage() {
               <ReviewsCarousel reviews={REVIEWS} />
             </div>
 
-            <div className="rounded-lg bg-blue-50 p-6 text-center">
+            <div className="rounded-md bg-blue-50 p-6 text-center">
               <h2 className="mb-2 text-lg font-bold text-gray-700">
                 Contribua para o Crescimento do Dicionário
               </h2>

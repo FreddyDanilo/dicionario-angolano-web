@@ -62,7 +62,7 @@ export default function FAQPage() {
                   .map((faq, index) => (
                     <details
                       key={index}
-                      className="group rounded-lg border border-gray-200"
+                      className="group rounded-md border border-gray-200"
                     >
                       <summary className="flex cursor-pointer items-center justify-between p-4 hover:bg-gray-50">
                         <span className="font-medium text-gray-700">
@@ -83,7 +83,7 @@ export default function FAQPage() {
           ))}
         </div>
 
-        <div className="rounded-lg border border-blue-200 bg-blue-50 p-6">
+        <div className="rounded-md border border-blue-200 bg-blue-50 p-6">
           <h3 className="mb-2 text-lg font-semibold text-blue-900">
             Não encontrou sua resposta?
           </h3>

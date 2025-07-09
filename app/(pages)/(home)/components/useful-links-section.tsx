@@ -87,7 +87,7 @@ export function UsefulLinksSection() {
 
         <div className="grid gap-8 md:grid-cols-2">
           {links.map((section) => (
-            <div key={section.category} className="rounded-lg bg-white p-6">
+            <div key={section.category} className="rounded-md bg-white p-6">
               <h3 className="mb-4 text-lg font-semibold text-gray-700">
                 {section.category}
               </h3>

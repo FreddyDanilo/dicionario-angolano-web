@@ -98,7 +98,7 @@ export function AdvancedSearchForm() {
 
   return (
     <div className="grid gap-4">
-      <div className="rounded-lg border border-gray-200 bg-white p-6">
+      <div className="rounded-md border border-gray-200 bg-white p-6">
         <h2 className="mb-4 flex items-center gap-2 text-lg font-semibold text-gray-700">
           <FilterIcon size={20} />
           Filtros de Busca
@@ -210,7 +210,7 @@ export function AdvancedSearchForm() {
       </div>
 
       {hasSearched && (
-        <div className="rounded-lg border border-gray-200 bg-white p-6">
+        <div className="rounded-md border border-gray-200 bg-white p-6">
           <h3 className="mb-4 text-lg font-semibold text-gray-700">
             Resultados da Busca
           </h3>
