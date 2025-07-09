@@ -174,25 +174,25 @@ export default function ContributePage() {
                   <span className="text-sm text-blue-800">
                     Contribuições recebidas
                   </span>
-                  <span className="font-semibold text-blue-900">2.847</span>
+                  <span className="font-semibold text-blue-900">+100</span>
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="text-sm text-blue-800">
                     Palavras adicionadas
                   </span>
-                  <span className="font-semibold text-blue-900">1.423</span>
+                  <span className="font-semibold text-blue-900">+300</span>
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="text-sm text-blue-800">
                     Correções aplicadas
                   </span>
-                  <span className="font-semibold text-blue-900">892</span>
+                  <span className="font-semibold text-blue-900">+100</span>
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="text-sm text-blue-800">
                     Contribuidores ativos
                   </span>
-                  <span className="font-semibold text-blue-900">156</span>
+                  <span className="font-semibold text-blue-900">+50</span>
                 </div>
               </div>
             </div>
