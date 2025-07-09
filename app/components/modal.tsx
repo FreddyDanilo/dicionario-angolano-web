@@ -1,4 +1,3 @@
-import styles from "./styles.module.css";
 import { createPortal } from "react-dom";
 import { MouseEvent, ReactNode } from "react";
 
@@ -13,7 +12,10 @@ export function Modal({ children, onCloseModal }: Props) {
   };
 
   return createPortal(
-    <div className={styles.area} onClick={onCloseModal}>
+    <div
+      className="animate-fade-in fixed inset-0 z-[999] flex items-center justify-center bg-black/70 p-4 opacity-0"
+      onClick={onCloseModal}
+    >
       <div onClick={handleInsideModalClick}>{children}</div>
     </div>,
     document.body,
