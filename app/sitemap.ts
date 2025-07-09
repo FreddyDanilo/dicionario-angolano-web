@@ -92,6 +92,26 @@ const staticPagesConfig: StaticPageConfig[] = [
     priority: 0.6,
     changeFrequency: "monthly",
   },
+  {
+    path: "faq",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "search",
+    priority: 0.8,
+    changeFrequency: "weekly",
+  },
+  {
+    path: "statistics",
+    priority: 0.6,
+    changeFrequency: "weekly",
+  },
+  {
+    path: "contribute",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

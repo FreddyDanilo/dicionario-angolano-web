@@ -27,4 +27,8 @@ export const ROUTES = {
   quiz: "/quiz",
   disclaimer: "/disclaimer",
   dashboard: "/dashboard",
+  faq: "/faq",
+  search: "/search",
+  statistics: "/statistics",
+  contribute: "/contribute",
 };

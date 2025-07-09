@@ -51,6 +51,30 @@ export function MenuMobileItem() {
             Quizzes
           </Link>
           <Link
+            href={ROUTES.search}
+            className="px-4 py-2 font-semibold hover:bg-gray-100"
+          >
+            Busca Avançada
+          </Link>
+          <Link
+            href={ROUTES.statistics}
+            className="px-4 py-2 font-semibold hover:bg-gray-100"
+          >
+            Estatísticas
+          </Link>
+          <Link
+            href={ROUTES.contribute}
+            className="px-4 py-2 font-semibold hover:bg-gray-100"
+          >
+            Contribuir
+          </Link>
+          <Link
+            href={ROUTES.faq}
+            className="px-4 py-2 font-semibold hover:bg-gray-100"
+          >
+            FAQ
+          </Link>
+          <Link
             href={URL.google_play}
             target="_blank"
             className="px-4 py-2 font-semibold hover:bg-gray-100"

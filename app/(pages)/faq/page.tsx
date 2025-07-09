@@ -49,7 +49,7 @@ export default function FAQPage() {
           </p>
         </div>
 
-        <div className="grid gap-6">
+        <div className="grid gap-4">
           {categories.map((category) => (
             <div key={category} className="grid gap-4">
               <h2 className="border-b border-gray-200 pb-2 text-lg font-semibold text-gray-700">

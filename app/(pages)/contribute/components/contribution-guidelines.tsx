@@ -76,7 +76,7 @@ export function ContributionGuidelines() {
         Diretrizes para Contribuições
       </h2>
 
-      <div className="grid gap-6 md:grid-cols-1 lg:grid-cols-3">
+      <div className="grid gap-4 md:grid-cols-1 lg:grid-cols-3">
         {guidelines.map((guideline, index) => {
           const colors = getColorClasses(guideline.color);
 

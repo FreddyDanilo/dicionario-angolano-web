@@ -26,6 +26,11 @@ export function UsefulLinksSection() {
           href: "/quiz",
           description: "Teste seus conhecimentos",
         },
+        {
+          title: "Busca Avançada",
+          href: "/search",
+          description: "Pesquise com filtros específicos",
+        },
       ],
     },
     {
@@ -40,6 +45,21 @@ export function UsefulLinksSection() {
           title: "Contato",
           href: "/contact",
           description: "Entre em contato conosco",
+        },
+        {
+          title: "FAQ",
+          href: "/faq",
+          description: "Perguntas frequentes",
+        },
+        {
+          title: "Estatísticas",
+          href: "/statistics",
+          description: "Dados do dicionário",
+        },
+        {
+          title: "Como Contribuir",
+          href: "/contribute",
+          description: "Ajude a expandir o dicionário",
         },
         {
           title: "Transparência",
