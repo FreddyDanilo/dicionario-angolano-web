@@ -4,8 +4,8 @@ import {
   SuggestionFormData,
   suggestionSchema,
 } from "@/schemas/suggestion-schema";
-import { useTransition } from "react";
 import { sendSuggestion } from "@/actions/send-suggestion";
+import { useState } from "react";
 
 export function useSuggestionForm(defaultWord: string) {
   const form = useForm<SuggestionFormData>({
@@ -13,23 +13,21 @@ export function useSuggestionForm(defaultWord: string) {
     defaultValues: { word: defaultWord },
   });
 
-  const [isPending, startTransition] = useTransition();
+  const [isPending, setIsPending] = useState(false);
 
-  const handleSuggestionSubmit = (data: SuggestionFormData) => {
-    startTransition(async () => {
-      try {
-        await sendSuggestion(data);
-        form.reset({ word: defaultWord });
-        console.log("Sugestão enviada com sucesso");
-      } catch (error) {
-        console.error("Erro ao enviar sugestão:", error);
-      }
-    });
+  const handleSuggestionSubmit = async (data: SuggestionFormData) => {
+    setIsPending(true);
+    try {
+      await sendSuggestion(data);
+      form.reset({ word: defaultWord, email: "", name: "", suggestion: "" });
+      console.log("Sugestão enviada com sucesso");
+    } catch (error) {
+      console.error("Erro ao enviar sugestão:", error);
+      throw error;
+    } finally {
+      setIsPending(false);
+    }
   };
 
-  return {
-    ...form,
-    handleSuggestionSubmit,
-    isPending,
-  };
+  return { ...form, handleSuggestionSubmit, isPending };
 }
