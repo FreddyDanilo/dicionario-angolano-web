@@ -1,10 +1,104 @@
 "use client";
 
-import Link from "next/link";
 import { ROUTES, URL } from "@/constants/urls";
-import { CgMenuRightAlt } from "react-icons/cg";
+import {
+  ArrowUpRightIcon,
+  BarChart3Icon,
+  BookOpenIcon,
+  ContactIcon,
+  EyeIcon,
+  FileTextIcon,
+  GavelIcon,
+  HelpCircleIcon,
+  HomeIcon,
+  MessageSquareIcon,
+  PenToolIcon,
+  PlayIcon,
+  SearchIcon,
+  ShieldIcon,
+  SmartphoneIcon,
+  UsersIcon,
+  XIcon,
+} from "lucide-react";
+import Link from "next/link";
 import { useState } from "react";
-import { XIcon } from "lucide-react";
+import { CgMenuRightAlt } from "react-icons/cg";
+
+const menuItems = [
+  // Seção principal
+  { href: "/", label: "Início", icon: HomeIcon, section: "main" },
+  { href: ROUTES.about_us, label: "Sobre", icon: UsersIcon, section: "main" },
+  {
+    href: ROUTES.words,
+    label: "Palavras",
+    icon: BookOpenIcon,
+    section: "main",
+  },
+  { href: ROUTES.blog, label: "Blog", icon: PenToolIcon, section: "main" },
+  { href: ROUTES.quiz, label: "Quizzes", icon: PlayIcon, section: "main" },
+
+  // Seção de ferramentas
+  {
+    href: ROUTES.search,
+    label: "Busca Avançada",
+    icon: SearchIcon,
+    section: "tools",
+  },
+  {
+    href: ROUTES.statistics,
+    label: "Estatísticas",
+    icon: BarChart3Icon,
+    section: "tools",
+  },
+  {
+    href: ROUTES.contribute,
+    label: "Contribuir",
+    icon: MessageSquareIcon,
+    section: "tools",
+  },
+  { href: ROUTES.faq, label: "FAQ", icon: HelpCircleIcon, section: "tools" },
+
+  // Seção externa
+  {
+    href: URL.google_play,
+    label: "App Google Play",
+    icon: SmartphoneIcon,
+    external: true,
+    section: "external",
+  },
+  {
+    href: ROUTES.contact,
+    label: "Contato",
+    icon: ContactIcon,
+    section: "external",
+  },
+
+  // Seção legal
+  {
+    href: ROUTES.disclaimer,
+    label: "Disclaimer",
+    icon: FileTextIcon,
+    section: "legal",
+  },
+  {
+    href: ROUTES.transparency,
+    label: "Transparência",
+    icon: EyeIcon,
+    section: "legal",
+  },
+  {
+    href: ROUTES.terms_of_use,
+    label: "Termos de Uso",
+    icon: GavelIcon,
+    section: "legal",
+  },
+  {
+    href: ROUTES.privacy_policy,
+    label: "Política de Privacidade",
+    icon: ShieldIcon,
+    section: "legal",
+  },
+];
 
 export function MenuMobileItem() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -19,98 +113,54 @@ export function MenuMobileItem() {
       {isMenuOpen && <XIcon size={22} color="#202020" />}
 
       {isMenuOpen && (
-        <div className="absolute top-[100%] right-0 grid min-w-60 rounded-md border border-gray-300 bg-white text-left">
-          <Link
-            href={"/"}
-            className="px-4 py-2 font-semibold hover:bg-gray-100"
-          >
-            Início
-          </Link>
-          <Link
-            href={ROUTES.about_us}
-            className="px-4 py-2 font-semibold hover:bg-gray-100"
-          >
-            Sobre
-          </Link>
-          <Link
-            href={ROUTES.words}
-            className="px-4 py-2 font-semibold hover:bg-gray-100"
-          >
-            Palavras
-          </Link>
-          <Link
-            href={ROUTES.blog}
-            className="px-4 py-2 font-semibold hover:bg-gray-100"
-          >
-            Blog
-          </Link>
-          <Link
-            href={ROUTES.quiz}
-            className="px-4 py-2 font-semibold hover:bg-gray-100"
-          >
-            Quizzes
-          </Link>
-          <Link
-            href={ROUTES.search}
-            className="px-4 py-2 font-semibold hover:bg-gray-100"
-          >
-            Busca Avançada
-          </Link>
-          <Link
-            href={ROUTES.statistics}
-            className="px-4 py-2 font-semibold hover:bg-gray-100"
-          >
-            Estatísticas
-          </Link>
-          <Link
-            href={ROUTES.contribute}
-            className="px-4 py-2 font-semibold hover:bg-gray-100"
-          >
-            Contribuir
-          </Link>
-          <Link
-            href={ROUTES.faq}
-            className="px-4 py-2 font-semibold hover:bg-gray-100"
-          >
-            FAQ
-          </Link>
-          <Link
-            href={URL.google_play}
-            target="_blank"
-            className="px-4 py-2 font-semibold hover:bg-gray-100"
-          >
-            Aplicativo na Google Play
-          </Link>
-          <Link
-            href={ROUTES.contact}
-            className="px-4 py-2 font-semibold hover:bg-gray-100"
-          >
-            Contato
-          </Link>
-          <Link
-            href={ROUTES.disclaimer}
-            className="px-4 py-2 font-semibold hover:bg-gray-100"
-          >
-            Disclaimer
-          </Link>
-          <Link
-            href={ROUTES.transparency}
-            className="px-4 py-2 font-semibold hover:bg-gray-100"
-          >
-            Transparência
-          </Link>
-          <Link
-            href={ROUTES.terms_of_use}
-            className="px-4 py-2 font-semibold hover:bg-gray-100"
-          >
-            Termos de Uso
-          </Link>
-          <Link
-            href={ROUTES.privacy_policy}
-            className="px-4 py-2 font-semibold hover:bg-gray-100"
-          >
-            Política de Privacidade
-          </Link>
+        <div
+          onClick={handleToggleMenu}
+          className="fixed top-0 left-0 z-50 h-[100vh] w-[min(300px,80vw)] max-w-[300px] border-l border-gray-200 bg-white shadow-xl"
+        >
+          <div className="sidebar-scroll h-full space-y-1 overflow-y-auto p-3 sm:p-4">
+            {menuItems.map((item, index) => {
+              const Icon = item.icon;
+              const prevSection =
+                index > 0 ? menuItems[index - 1].section : null;
+              const showSeparator = prevSection && prevSection !== item.section;
+
+              return (
+                <div key={item.href}>
+                  {showSeparator && (
+                    <div className="py-2">
+                      <div className="h-px bg-gray-200"></div>
+                    </div>
+                  )}
+                  <Link
+                    href={item.href}
+                    target={item.external ? "_blank" : undefined}
+                    onClick={handleToggleMenu}
+                    className="group flex items-center gap-2 rounded-xl p-2 text-gray-700 transition-all duration-200 hover:bg-gray-50 hover:text-gray-900 active:bg-gray-100 sm:gap-3 sm:p-3"
+                  >
+                    <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-gray-100 transition-colors group-hover:bg-gray-200 sm:h-10 sm:w-10">
+                      <Icon size={18} className="sm:h-5 sm:w-5" />
+                    </div>
+                    <span className="truncate text-sm font-medium sm:text-base">
+                      {item.label}
+                    </span>
+                    {item.external && (
+                      <div className="ml-auto flex-shrink-0">
+                        <ArrowUpRightIcon size={16} />
+                      </div>
+                    )}
+                  </Link>
+                </div>
+              );
+            })}
+          </div>
+
+          <div className="absolute right-0 bottom-0 left-0 border-t border-gray-200 bg-gray-50 p-4 sm:p-6">
+            <div className="text-center">
+              <p className="text-xs font-medium text-gray-800 sm:text-sm">
+                Dicionário Angolano
+              </p>
+            </div>
+          </div>
         </div>
       )}
     </div>
