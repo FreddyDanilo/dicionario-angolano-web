@@ -16,7 +16,7 @@ export const CREDITS = [
   },
   {
     name: "Bonifácio Tchivole",
-    link: "#",
+    link: "https://www.facebook.com/diegolutcho.lutcho",
     role: "Contribuidor",
   },
 ];
