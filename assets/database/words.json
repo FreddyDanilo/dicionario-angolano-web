@@ -173,7 +173,7 @@
       "audio": "",
       "means": ["Ter olhos", "Querer mais", "Agarrado"],
       "author": "Realdino Francisco",
-      "part-of-speech": "adjetivo",
+      "part-of-speech": "Adjetivo",
       "english-meanings": ["To want more", "miserly"]
     },
     {
@@ -1753,7 +1753,7 @@
       "means": ["Luta"],
       "author": "Freddy Danilo",
       "description": "De origem da palavra Fight",
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["To fight"]
     },
     {
@@ -1825,7 +1825,7 @@
       "audio": "fatigar.mp3",
       "means": ["Aleijar, txobolar, talhar"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["Cripple someone", "Cut someone", "Mutilate someone"]
     },
     {
@@ -1834,7 +1834,7 @@
       "audio": "pipocar.mp3",
       "means": ["Fazer sucesso, ir muito bem"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To be successful", "To do very well", "To pop off"]
     },
     {
@@ -1843,7 +1843,7 @@
       "audio": "boicotar.mp3",
       "means": ["Reirar, falar mal de algo, invejar"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To hate", "To speak badly of something", "To envy"]
     },
     {
@@ -1852,7 +1852,7 @@
       "audio": "panicar.mp3",
       "means": ["Lutar, fazer confusão"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To fight", "To cause trouble"]
     },
     {
@@ -1861,7 +1861,7 @@
       "audio": "disflizar.mp3",
       "means": ["Desfrisar, fazer pemanente no cabelo"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To relax hair", "To perm hair"]
     },
     {
@@ -1870,7 +1870,7 @@
       "audio": "facar.mp3",
       "means": ["Roubar, assaltar, tramancar, bizar", "Burlar, dar golpe"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To steal", "To rob", "To mug", "To scam"]
     },
     {
@@ -1879,7 +1879,7 @@
       "audio": "ferrar.mp3",
       "means": ["Dormir", "Servir pouca comida para alguém"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To sleep", "To serve little food to someone"]
     },
     {
@@ -1888,7 +1888,7 @@
       "audio": "soltar.mp3",
       "means": ["Sair da cadeia/prisão"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To get out of jail/prison", "To be released"]
     },
     {
@@ -1897,7 +1897,7 @@
       "audio": "diogar.mp3",
       "means": ["Vomitar"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To vomit"]
     },
     {
@@ -1906,7 +1906,7 @@
       "audio": "banhar.mp3",
       "means": ["Tomar banho"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To take a bath", "To shower"]
     },
     {
@@ -1915,7 +1915,7 @@
       "audio": "biznar.mp3",
       "means": ["Roubar, assaltar, tramancar, bizar"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To steal", "To rob", "To mug"]
     },
     {
@@ -1924,7 +1924,7 @@
       "audio": "cossar.mp3",
       "means": ["Fazer sucesso"],
       "author": "Bonifácio Tchivole",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To be successful", "To make it"]
     },
     {
@@ -1933,7 +1933,7 @@
       "audio": "pregar.mp3",
       "means": ["Evangelizar, falar da palavra de Deus"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To evangelize", "To preach the word of God"]
     },
     {
@@ -1942,7 +1942,7 @@
       "audio": "rapar.mp3",
       "means": ["Cortar cabelo/pelos", "Cantar", "Fazer freestyle"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To cut hair/fur", "To sing", "To freestyle"]
     },
     {
@@ -2223,7 +2223,7 @@
       ],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To have sex", "To fuck", "To eat"]
     },
     {
@@ -2236,7 +2236,7 @@
       ],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To have sex", "To fuck", "To eat"]
     },
     {
@@ -2246,7 +2246,7 @@
       "means": ["Fazer sexo, foder, abater, perar, tirar água do joelho"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To have sex", "To fuck"]
     },
     {
@@ -2255,7 +2255,7 @@
       "audio": "matotinar.mp3",
       "means": ["Andar a pé, abutar"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To walk by foot"]
     },
     {
@@ -2264,7 +2264,7 @@
       "audio": "bubutar.mp3",
       "means": ["Bater alguém", "Inflamar alguém"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To hit someone"]
     },
     {
@@ -2273,7 +2273,7 @@
       "audio": "pacular.mp3",
       "means": ["Clarear a pele"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To lighten the skin"]
     },
     {
@@ -2282,7 +2282,7 @@
       "audio": "desenrascar.mp3",
       "means": ["Resolver uma situação difícil"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": [
         "To get out of a difficult situation",
         "To sort things out"
@@ -2294,7 +2294,7 @@
       "audio": "desmontar.mp3",
       "means": ["Roubar, assaltar, tramancar, bizar"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To steal", "To rob", "To mug"]
     },
     {
@@ -2303,7 +2303,7 @@
       "audio": "tapar.mp3",
       "means": ["Esconder", "Disfarçar"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To hide", "To disguise"]
     },
     {
@@ -2331,7 +2331,7 @@
       "audio": "babular.mp3",
       "means": ["Fugir", "Escapar"],
       "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To flee", "To escape", "to run away"]
     },
     {
@@ -2340,7 +2340,7 @@
       "audio": "xcalar.mp3",
       "means": ["Escamar peixe"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To scale fish"]
     },
     {
@@ -2349,7 +2349,7 @@
       "audio": "boyar.mp3",
       "means": ["Flutuar na água", "Não servir"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": [
         "To float in the water",
         "To not work",
@@ -2362,7 +2362,7 @@
       "audio": "ralar.mp3",
       "means": ["Ir embora, ir", "Fugir, espacar, sabalar"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To leave", "To flee", "To escape", "to run away"]
     },
     {
@@ -2371,7 +2371,7 @@
       "audio": "bufar.mp3",
       "means": ["Lançar gases, peidar"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To fart"]
     },
     {
@@ -2380,7 +2380,7 @@
       "audio": "bazar.mp3",
       "means": ["Ir embora, ir"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To leave", "To go"]
     },
     {
@@ -2389,7 +2389,7 @@
       "audio": "sabalar.mp3",
       "means": ["Ir", "Ir embora", "Dançar", "Roubar, pinar, bizar"],
       "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": [
         "To go",
         "To go away",
@@ -2404,7 +2404,7 @@
       "audio": "pausar.mp3",
       "means": ["Mamelar", "Ficar calmo", "Relaxar", "Banzelar"],
       "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To calm down", "To relax"]
     },
     {
@@ -2413,7 +2413,7 @@
       "audio": "scarrar.mp3",
       "means": ["Fumar, mafar"],
       "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To smoke"]
     },
     {
@@ -2422,7 +2422,7 @@
       "audio": "mafar.mp3",
       "means": ["Fumar, scarrar"],
       "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To smoke"]
     },
     {
@@ -2431,7 +2431,7 @@
       "audio": "tchimpar.mp3",
       "means": ["Fumar, scarrar, mafar"],
       "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To smoke"]
     },
     {
@@ -2440,7 +2440,7 @@
       "audio": "pilhar.mp3",
       "means": ["Ajudar"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To help"]
     },
     {
@@ -2449,7 +2449,7 @@
       "audio": "pinar.mp3",
       "means": ["Roubar, assaltar, tramancar", "Saltar na piscina"],
       "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": [
         "To steal",
         "To rob",
@@ -2463,7 +2463,7 @@
       "audio": "disparatar.mp3",
       "means": ["Ofender"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To offend"]
     },
     {
@@ -2472,7 +2472,7 @@
       "audio": "campar.mp3",
       "means": ["Dormir"],
       "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To sleep"]
     },
     {
@@ -2481,7 +2481,7 @@
       "audio": "quadrar.mp3",
       "means": ["Morrer"],
       "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To die"]
     },
     {
@@ -2490,7 +2490,7 @@
       "audio": "bizar.mp3",
       "means": ["Roubar, assaltar, tramancar", "Dar com força"],
       "author": "Realdino Francisco",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To steal", "To rob", "To mug", "To hit hard"]
     },
     {
@@ -2499,7 +2499,7 @@
       "audio": "fofar.mp3",
       "means": ["Faltar respeito"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To disrespect"]
     },
     {
@@ -2508,7 +2508,7 @@
       "audio": "txobolar.mp3",
       "means": ["Aleijar, fatigar", "Cair"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["Cripple someone", "Cut someone", "Mutilate someone"]
     },
     {
@@ -2602,7 +2602,7 @@
       "means": ["enlouquecer"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To go crazy", "To be mad"]
     },
     {
@@ -2657,7 +2657,7 @@
       ],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": [
         "Molasses",
         "Honey",
@@ -2674,7 +2674,7 @@
       "means": ["Posição sexual DoggyStyle", "Moto de 4 rodas"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": [
         "Doggy style (sexual position)",
         "4-wheel motorbike",
@@ -2697,7 +2697,7 @@
           "translation": "I had a circumcision."
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Dick", "Cock"]
     },
     {
@@ -2707,7 +2707,7 @@
       "means": ["Porcaria", "Merda", "Lixo"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Crap", "Shit", "Garbage"]
     },
     {
@@ -2717,7 +2717,7 @@
       "means": ["Ejacular"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To ejaculate"]
     },
     {
@@ -2727,7 +2727,7 @@
       "means": ["Secreção vaginal após o orgasmo"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Pussy discharge after orgasm", "Squirt"]
     },
     {
@@ -2737,7 +2737,7 @@
       "means": ["Vagina, buceta, xobota, xuxuta, cona, matako, choco"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Cunt", "Pussy"]
     },
     {
@@ -2747,7 +2747,7 @@
       "means": ["Pénis com prepúcio"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Cock with foreskin", "Uncircumcised dick"]
     },
     {
@@ -2757,7 +2757,7 @@
       "means": ["Prostituta, puta"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Prostitute", "Whore"]
     },
     {
@@ -2887,7 +2887,7 @@
       "means": ["Picar dedo na vagina"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": [
         "To finger someone",
         "To stick a finger in the pussy"
@@ -2900,7 +2900,7 @@
       "means": ["Vagina, buceta, xobota, xuxuta"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Pussy, cunt"]
     },
     {
@@ -2910,7 +2910,7 @@
       "means": ["Pénis, buja, kilonga, bodogan, pipito, piça"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Dick, cock"]
     },
     {
@@ -2920,7 +2920,7 @@
       "means": ["Pénis, buja, kilonga, bodogan, pipito, pila"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Dick, cock"]
     },
     {
@@ -2932,7 +2932,7 @@
       ],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Dick, cock"]
     },
     {
@@ -2942,7 +2942,7 @@
       "audio": "xtrubulho.mp3",
       "means": ["Testículos"],
       "author": "Freddy Danilo",
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Testicles, nuts"]
     },
     {
@@ -2952,7 +2952,7 @@
       "audio": "xbolas.mp3",
       "means": ["Testículos"],
       "author": "Freddy Danilo",
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Testicles, nuts"]
     },
     {
@@ -2976,7 +2976,7 @@
       ],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": [
         "Call girl",
         "Prostitute",
@@ -2991,7 +2991,7 @@
       "means": ["Homosexual"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Homosexual", "Gay"]
     },
     {
@@ -3001,7 +3001,7 @@
       "means": ["Lésbica"],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Lesbian"]
     },
     {
@@ -3018,7 +3018,7 @@
           "translation": "She is the most famous call girl in the neighborhood."
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Prostitute", "Whore", "Call girl"]
     },
     {
@@ -3035,7 +3035,7 @@
           "translation": "Never call anyone disabled."
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Disabled"]
     },
     {
@@ -3052,7 +3052,7 @@
           "translation": "He called her disabled and she was hurt."
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Disabled"]
     },
     {
@@ -3069,7 +3069,7 @@
           "translation": "He's a womanizer, always with a different woman."
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Womanizer", "Player", "Promiscuous man"]
     },
     {
@@ -3429,7 +3429,7 @@
           "translation": "He has suffered from epilepsy since childhood."
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Epilepsy"]
     },
     {
@@ -3446,7 +3446,7 @@
           "translation": "I had sex in the morning."
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Sex"]
     },
     {
@@ -3463,7 +3463,7 @@
         }
       ],
       "author": "Freddy Danilo",
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Sex"]
     },
     {
@@ -3506,7 +3506,7 @@
       ],
       "author": "Freddy Danilo",
       "isSensitive": true,
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Sex"]
     },
     {
@@ -3528,7 +3528,7 @@
         }
       ],
       "isSensitive": true,
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Woman/man used for sex", "Sugar daddy/mommy"]
     },
     {
@@ -3555,7 +3555,7 @@
         }
       ],
       "isSensitive": true,
-      "part-of-speech": "adjetivo",
+      "part-of-speech": "Adjetivo",
       "english-meanings": [
         "Admirable person",
         "Someone in trouble",
@@ -3576,7 +3576,7 @@
         }
       ],
       "isSensitive": true,
-      "part-of-speech": "adjetivo",
+      "part-of-speech": "Adjetivo",
       "english-meanings": ["Someone in trouble", "someone screwed"]
     },
     {
@@ -3593,7 +3593,7 @@
           "translation": "The Cassenda neighborhood is now full of homosexuals."
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Gay", "Homosexual"]
     },
     {
@@ -3611,7 +3611,7 @@
           "translation": "The biggest party of the year will be on December 31st."
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Party", "Fun", "Entertainment"]
     },
     {
@@ -3628,7 +3628,7 @@
           "translation": "Bro, there's a party in Cazenga tomorrow at 10pm."
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Party", "Fun", "Entertainment"]
     },
     {
@@ -3645,7 +3645,7 @@
           "translation": "Alessandão has been very outgoing lately."
         }
       ],
-      "part-of-speech": "adjetivo",
+      "part-of-speech": "Adjetivo",
       "english-meanings": [
         "Someone who loves parties",
         "Extroverted",
@@ -3666,7 +3666,7 @@
           "translation": "She had to terminate the pregnancy for health reasons."
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["To terminate a pregnancy", "Abortion"]
     },
     {
@@ -3683,7 +3683,7 @@
           "translation": "The guys in the group caught him masturbating."
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["masturbation, wank, jerk off"]
     },
     {
@@ -3709,7 +3709,7 @@
         }
       ],
       "isSensitive": true,
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": [
         "Stray dog",
         "Troublemaker",
@@ -3730,7 +3730,7 @@
           "translation": "Yesterday I had a lot of sex with my girl."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["Movement made during sex"]
     },
     {
@@ -3748,7 +3748,7 @@
         }
       ],
       "description": "Verbo usado geralmente pela população mais jovem.",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To have fun", "To party"]
     },
     {
@@ -3765,7 +3765,7 @@
         }
       ],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To have sex", "To fuck"]
     },
     {
@@ -3782,7 +3782,7 @@
         }
       ],
       "isSensitive": true,
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To violate", "To rape"]
     },
     {
@@ -3808,7 +3808,7 @@
           "translation": "He broke the car unintentionally."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": [
         "To burst",
         "To break",
@@ -3837,7 +3837,7 @@
           "translation": "I shot a rubber band at my cousin's back."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": [
         "To shoot with a rubber band",
         "To have sex",
@@ -3860,7 +3860,7 @@
           "translation": "He played with his foreskin while waiting for the lady to enter."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["Joke with the foreskin"]
     },
     {
@@ -3869,7 +3869,7 @@
       "audio": "abutar.mp3",
       "means": ["Andar a pé, matotinar"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To walk by foot"],
       "examples": [
         {
@@ -3885,7 +3885,7 @@
       "audio": "torrar.mp3",
       "means": ["Beber álcool, gelar"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To drink alcohol", "To chill out (with drinks)"]
     },
     {
@@ -3894,7 +3894,7 @@
       "audio": "bakobar.mp3",
       "means": ["Preparar a liamba para pôr no cobele"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To prepare marijuana to put in a rolling paper"]
     },
     {
@@ -3903,7 +3903,7 @@
       "audio": "fotar.mp3",
       "means": ["Tirar foto, fotografar"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To take a photo", "To photograph"]
     },
     {
@@ -3912,7 +3912,7 @@
       "audio": "rabuda.mp3",
       "means": ["Mulher com bunda grande, gostosa, vitaminada"],
       "author": "Freddy Danilo",
-      "part-of-speech": "adjetivo",
+      "part-of-speech": "Adjetivo",
       "english-meanings": ["Woman with a big butt", "Hot", "bootylicious"]
     },
     {
@@ -3921,7 +3921,7 @@
       "audio": "rabo.mp3",
       "means": ["Bunda, bumbum, nádegas"],
       "author": "Freddy Danilo",
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Butt", "Bottom", "Buttocks", "ass"]
     },
     {
@@ -3930,7 +3930,7 @@
       "audio": "desbuenenar.mp3",
       "means": ["Defecar, cagar, tirar o Ti Mingo da cadeia"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To defecate", "To shit, to poop"]
     },
     {
@@ -3939,7 +3939,7 @@
       "audio": "ti.mp3",
       "means": ["Tio, txu"],
       "author": "Freddy Danilo",
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Uncle"]
     },
     {
@@ -3948,7 +3948,7 @@
       "audio": "txu.mp3",
       "means": ["Tio, ti"],
       "author": "Freddy Danilo",
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Uncle"]
     },
     {
@@ -3964,7 +3964,7 @@
           "translation": "My cousin went to study in Romania."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To study"]
     },
     {
@@ -3980,7 +3980,7 @@
           "translation": "This smells bad, open the window!"
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To smell bad", "To stink"]
     },
     {
@@ -3996,7 +3996,7 @@
           "translation": "He dressed well for the party."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To dress well"]
     },
     {
@@ -4012,7 +4012,7 @@
           "translation": "He tried to lower his age to enter the football academy."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To lower one's age", "To miss a kick on the ball"]
     },
     {
@@ -4021,7 +4021,7 @@
       "audio": "xinguilar.mp3",
       "means": ["Entrar em transe", "Ser atingido pelos espíritos"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To go into a trance", "To be struck by spirits"]
     },
     {
@@ -4037,7 +4037,7 @@
           "translation": "O 12 Furos sent a disstrack to the entire monopoly."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To abuse", "To diss", "Disstrack"]
     },
     {
@@ -4053,7 +4053,7 @@
           "translation": "He killed the enemy."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To kill"]
     },
     {
@@ -4069,7 +4069,7 @@
           "translation": "They went to fight in the street."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To fight"]
     },
     {
@@ -4086,7 +4086,7 @@
           "translation": "He learned to drive with his father."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To drive"]
     },
     {
@@ -4102,7 +4102,7 @@
           "translation": "He went cycling in the park."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To ride a bicycle", "To cycle"]
     },
     {
@@ -4118,7 +4118,7 @@
           "translation": "He only knows how to talk nonsense."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To talk nonsense", "To talk a lot"]
     },
     {
@@ -4134,7 +4134,7 @@
           "translation": "My uncle passed away yesterday."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To die", "To pass away"]
     },
     {
@@ -4150,7 +4150,7 @@
           "translation": "He passed away after a long illness."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To die", "To pass away"]
     },
     {
@@ -4166,7 +4166,7 @@
           "translation": "He hit the door hard and it broke."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To hit hard", "To strike forcefully"]
     },
     {
@@ -4182,7 +4182,7 @@
           "translation": "He went to the bathroom and took a long time."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To defecate", "To shit, to poop"]
     },
     {
@@ -4198,7 +4198,7 @@
           "translation": "He worked all day."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To work"]
     },
     {
@@ -4214,7 +4214,7 @@
           "translation": "My mom started scolding my brother because he didn't wash the dishes."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To scold", "To complain"]
     },
     {
@@ -4230,7 +4230,7 @@
           "translation": "He hesitated when it was time to talk to her."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To hesitate"]
     },
     {
@@ -4246,7 +4246,7 @@
           "translation": "He decided to end the relationship with his girlfriend after the argument."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To end a relationship", "To break up"]
     },
     {
@@ -4262,7 +4262,7 @@
           "translation": "He spent the day decorating his motorbike for the event."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To decorate/customize a motorbike", "To falsify"]
     },
     {
@@ -4278,7 +4278,7 @@
           "translation": "She loves to decorate the house for family parties."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To decorate"]
     },
     {
@@ -4294,7 +4294,7 @@
           "translation": "He dressed well for the party."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To dress well"]
     },
     {
@@ -4315,7 +4315,7 @@
           "translation": "My mother hit me very hard."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To catch", "To hit", "To beat"]
     },
     {
@@ -4331,7 +4331,7 @@
           "translation": "You are very agitated, wy, calm down a bit."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": [
         "To stop",
         "To calm down",
@@ -4353,7 +4353,7 @@
           "translation": "You are very nervous, calm down."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To calm down"]
     },
     {
@@ -4369,7 +4369,7 @@
           "translation": "Marcelo really likes to rob big stores."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To steal", "To rob", "To mug"]
     },
     {
@@ -4385,7 +4385,7 @@
           "translation": "She spent the afternoon removing lice from her sister's hair."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To remove lice", "To delouse"]
     },
     {
@@ -4401,7 +4401,7 @@
           "translation": "Yesterday we played against the Gibelé team."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To play football", "To play"]
     },
     {
@@ -4429,7 +4429,7 @@
           "translation": "That lady really put me down."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": [
         "To put someone in an inferior position",
         "To denigrate, To lower someone",
@@ -4450,7 +4450,7 @@
           "translation": "During New Year's Eve many women get pregnant."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To get pregnant"]
     },
     {
@@ -4466,7 +4466,7 @@
           "translation": "Lying is not a good thing."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To lie"]
     },
     {
@@ -4482,7 +4482,7 @@
           "translation": "I cut myself while preparing the chicken."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To injure/maim someone", "To cut oneself"]
     },
     {
@@ -4498,7 +4498,7 @@
           "translation": "Since I was 11 years old, I've been dancing really well."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To dance"]
     },
     {
@@ -4514,7 +4514,7 @@
           "translation": "Every morning I eat chandula."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To eat"]
     },
     {
@@ -4530,7 +4530,7 @@
           "translation": "My girlfriend only likes to eat at Belas Shopping."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To eat"]
     },
     {
@@ -4546,7 +4546,7 @@
           "translation": "He was caught cheating on the test."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To copy", "To cheat on a test"]
     },
     {
@@ -4562,7 +4562,7 @@
           "translation": "They excluded me from the group without warning."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To exclude someone"]
     },
     {
@@ -4583,7 +4583,7 @@
           "translation": "I went to the dentist to treat my cavities."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To fail", "To weld", "To treat cavities"]
     },
     {
@@ -4599,7 +4599,7 @@
           "translation": "Today I'm going to work out at the gym."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To work out"]
     },
     {
@@ -4615,7 +4615,7 @@
           "translation": "Let's eat some bread before training."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To eat"]
     },
     {
@@ -4631,7 +4631,7 @@
           "translation": "He went to put the books on the shelf."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To put", "To place"]
     },
     {
@@ -4647,7 +4647,7 @@
           "translation": "He hesitated when it was time to tell the truth."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To hesitate"]
     },
     {
@@ -4663,7 +4663,7 @@
           "translation": "She is going to peel the potatoes for dinner."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To peel"]
     },
     {
@@ -4679,7 +4679,7 @@
           "translation": "The rain wore down the wall over the years."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To wear down", "To erode", "To shabby"]
     },
     {
@@ -4695,7 +4695,7 @@
           "translation": "To get to the beach, you must go down Samba street."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To go down", "To descend"]
     },
     {
@@ -4711,7 +4711,7 @@
           "translation": "She decided to leave so as not to get further involved in the discussion."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To go away", "To leave"]
     },
     {
@@ -4727,7 +4727,7 @@
           "translation": "Anything can happen by chance, we don't know what to expect."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To happen by chance", "To turn out"]
     },
     {
@@ -4743,7 +4743,7 @@
           "translation": "They went drinking at the bar last night."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To drink (alcohol)"]
     },
     {
@@ -4759,7 +4759,7 @@
           "translation": "He only knows how to be lazy all day."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To be lazy", "To loaf"]
     },
     {
@@ -4892,7 +4892,7 @@
           "translation": "He kept watch while the others slept."
         }
       ],
-      "part-of-speech": "adjetivo",
+      "part-of-speech": "Adjetivo",
       "english-meanings": ["To control", "To be attentive", "To stand"]
     },
     {
@@ -7917,7 +7917,7 @@
           "translation": "That woman caught everyone's attention."
         }
       ],
-      "part-of-speech": "adjetivo",
+      "part-of-speech": "Adjetivo",
       "english-meanings": ["Hot woman, woman with big ass"]
     },
     {
@@ -8213,7 +8213,7 @@
           "translation": "That woman with big ass catches everyone's attention."
         }
       ],
-      "part-of-speech": "adjetivo",
+      "part-of-speech": "Adjetivo",
       "english-meanings": [
         "Woman with big ass, obtained with aesthetic procedures"
       ]
@@ -8391,7 +8391,7 @@
           "translation": "He went to study in Lisbon."
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Lisbon (nicknamed Lisa)"]
     },
     {
@@ -9928,7 +9928,7 @@
           "translation": "He needs to be attentive so he doesn't get fooled."
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Be attentive, attention"]
     },
     {
@@ -11295,7 +11295,7 @@
       "audio": "birutar.mp3",
       "means": ["Se chatear"],
       "author": "Freddy Danilo",
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To get upset"]
     },
     {
@@ -11311,7 +11311,7 @@
           "translation": "He always tries to take advantage of others."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["to extort", "to take advantage of"]
     },
     {
@@ -11327,7 +11327,7 @@
           "translation": "He tried to deceive his friend."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["to deceive", "to cheat", "to fool"]
     },
     {
@@ -11343,7 +11343,7 @@
           "translation": "He crushed the can with his foot."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["to crush", "to smash"]
     },
     {
@@ -11359,7 +11359,7 @@
           "translation": "The shirt became tight on me."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["to fit tight", "to become tight"]
     },
     {
@@ -11375,7 +11375,7 @@
           "translation": "I had a little bit of grilled chicken."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["to nibble", "to snack"]
     },
     {
@@ -11391,7 +11391,7 @@
           "translation": "He was flirting with the girl."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["to flirt", "to conquer"]
     },
     {
@@ -11407,7 +11407,7 @@
           "translation": "He rushed the work to leave earlier."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["to rush", "to hurry"]
     },
     {
@@ -11423,7 +11423,7 @@
           "translation": "He kept making fun of his friend."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["to mock", "to tease", "to make fun"]
     },
     {
@@ -11439,7 +11439,7 @@
           "translation": "He was caught robbing the store."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["to rob", "to steal"]
     },
     {
@@ -11455,7 +11455,7 @@
           "translation": "He got his finger caught in the door hinge."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["to get one's finger caught in the door"]
     },
     {
@@ -11476,7 +11476,7 @@
           "translation": "He froze when he saw the police."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["to freeze in fear", "to freeze up", "to panic"]
     },
     {
@@ -11492,7 +11492,7 @@
           "translation": "He kept all the money to himself and didn't share with anyone."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["to hoard", "to keep to oneself"]
     },
     {
@@ -11508,7 +11508,7 @@
           "translation": "He hit his friend after the argument."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["to hit", "to beat up"]
     },
     {
@@ -11524,7 +11524,7 @@
           "translation": "They went to rob in the city center."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["to rob", "to scam", "to hustle"]
     },
     {
@@ -11540,7 +11540,7 @@
           "translation": "He left before the party ended."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["to leave", "to go"]
     },
     {
@@ -11556,7 +11556,7 @@
           "translation": "He started to shiver from the cold."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["to shiver", "to tremble"]
     },
     {
@@ -11572,7 +11572,7 @@
           "translation": "He failed at his last show."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["to fail", "to flop", "to mess up"]
     },
     {
@@ -11588,7 +11588,7 @@
           "translation": "He went to eat at Mamá Bená's restaurant."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To eat"]
     },
     {
@@ -11605,7 +11605,7 @@
           "translation": "He tried to crash the party, but got stopped."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": [
         "To crash a (party/event)",
         "To enter (without authorization/uninvited)"
@@ -11624,7 +11624,7 @@
           "translation": "He went to sell the products in the market."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To sell"]
     },
     {
@@ -11640,7 +11640,7 @@
           "translation": "He went to drink alcohol with his friends."
         }
       ],
-      "part-of-speech": "verbo",
+      "part-of-speech": "Verbo",
       "english-meanings": ["To drink alcohol"]
     },
     {
@@ -11656,7 +11656,7 @@
           "translation": "She has a lot of shine!"
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Shine", "Surprise"]
     },
     {
@@ -11678,7 +11678,7 @@
           "translation": "That’s a man who totally depends on the woman."
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": [
         "Lazy man",
         "Freeloader",
@@ -11698,7 +11698,7 @@
           "translation": "He became a bootlicker."
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Bootlicker", "Show-off", "Sycophant"]
     },
     {
@@ -11714,7 +11714,7 @@
           "translation": "The police surrounded the crime spot last night."
         }
       ],
-      "part-of-speech": "substantivo",
+      "part-of-speech": "Substantivo",
       "english-meanings": ["Drugs", "Junkie", "Crime scene"]
     }
   ]
