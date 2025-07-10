@@ -41,6 +41,11 @@ export function UsefulLinksSection() {
           href: "/statistics",
           description: "Dados do dicionário",
         },
+        {
+          title: "História da Língua",
+          href: "/language-history",
+          description: "Evolução do português angolano",
+        },
       ],
     },
     {

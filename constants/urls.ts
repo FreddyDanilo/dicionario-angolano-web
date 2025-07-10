@@ -37,4 +37,5 @@ export const ROUTES = {
   study_guides: "/study-guides",
   exercises: "/exercises",
   teacher_resources: "/teacher-resources",
+  language_history: "/language-history",
 };

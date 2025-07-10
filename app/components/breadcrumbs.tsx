@@ -11,38 +11,61 @@ function truncateText(text: string, maxLength: number = 50): string {
   return text.substring(0, maxLength) + "...";
 }
 
+function getResponsiveText(text: string): { mobile: string; desktop: string } {
+  return {
+    mobile: truncateText(text, 20),
+    desktop: truncateText(text, 50),
+  };
+}
+
 export function Breadcrumbs({ items }: Props) {
   return (
-    <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm">
+    <nav
+      aria-label="Breadcrumb"
+      className="flex items-center gap-2 overflow-hidden text-sm"
+    >
       <Link
         href="/"
         className="flex flex-shrink-0 items-center gap-1 text-gray-600 transition-colors hover:text-gray-900"
       >
         <HomeIcon size={16} />
-        Início
+        <span className="hidden sm:inline">Início</span>
       </Link>
 
-      {items.map((item, index) => (
-        <Fragment key={index}>
-          <ChevronRightIcon size={16} className="flex-shrink-0 text-gray-400" />
-          {item.href ? (
-            <Link
-              href={item.href}
-              className="truncate text-gray-600 transition-colors hover:text-gray-900"
-              title={item.label}
-            >
-              {truncateText(item.label)}
-            </Link>
-          ) : (
-            <span
-              className="truncate font-medium text-gray-900"
-              title={item.label}
-            >
-              {truncateText(item.label)}
-            </span>
-          )}
-        </Fragment>
-      ))}
+      {items.map((item, index) => {
+        const responsiveText = getResponsiveText(item.label);
+        return (
+          <Fragment key={index}>
+            <ChevronRightIcon
+              size={16}
+              className="flex-shrink-0 text-gray-400"
+            />
+            {item.href ? (
+              <Link
+                href={item.href}
+                className="text-gray-600 transition-colors hover:text-gray-900"
+                title={item.label}
+              >
+                <span className="inline sm:hidden">
+                  {responsiveText.mobile}
+                </span>
+                <span className="hidden sm:inline">
+                  {responsiveText.desktop}
+                </span>
+              </Link>
+            ) : (
+              <span className="font-medium text-gray-900" title={item.label}>
+                <span className="inline sm:hidden">
+                  {responsiveText.mobile}
+                </span>
+                <span className="hidden sm:inline">
+                  {responsiveText.desktop}
+                </span>
+              </span>
+            )}
+          </Fragment>
+        );
+      })}
     </nav>
   );
 }

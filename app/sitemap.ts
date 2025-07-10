@@ -148,6 +148,11 @@ const staticPagesConfig: StaticPageConfig[] = [
     priority: 0.7,
     changeFrequency: "monthly",
   },
+  {
+    path: "language-history",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
