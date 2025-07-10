@@ -109,7 +109,7 @@
     {
       "slug": "musica-angolana-semba-e-kuduro",
       "title": "Música Angolana: Semba e Kuduro",
-      "coverUrl": "/uploads/music-angola.png",
+      "coverUrl": "/uploads/logo.png",
       "author": "Freddy Danilo",
       "createdAt": "2025-03-24T17:00:00.000Z",
       "description": "Teste seus conhecimentos sobre a rica música angolana, desde o semba tradicional ao kuduro moderno.",
@@ -144,7 +144,7 @@
     {
       "slug": "etnias-e-linguas-de-angola",
       "title": "Etnias e Línguas de Angola",
-      "coverUrl": "/uploads/ethnics-angola.png",
+      "coverUrl": "/uploads/logo.png",
       "author": "Freddy Danilo",
       "createdAt": "2025-03-24T17:15:00.000Z",
       "description": "Descubra a diversidade étnica e linguística de Angola através deste quiz desafiador.",
@@ -180,7 +180,7 @@
     {
       "slug": "literatura-angolana-classica",
       "title": "Literatura Angolana Clássica",
-      "coverUrl": "/uploads/literature-angola.png",
+      "coverUrl": "/uploads/logo.png",
       "author": "Freddy Danilo",
       "createdAt": "2025-03-24T17:30:00.000Z",
       "description": "Explore os grandes nomes da literatura angolana e suas obras mais importantes.",
@@ -235,7 +235,7 @@
     {
       "slug": "flora-e-fauna-de-angola",
       "title": "Flora e Fauna de Angola",
-      "coverUrl": "/uploads/nature-angola.png",
+      "coverUrl": "/uploads/logo.png",
       "author": "Freddy Danilo",
       "createdAt": "2025-03-24T17:45:00.000Z",
       "description": "Conheça a rica biodiversidade de Angola através deste quiz sobre animais e plantas.",
@@ -276,7 +276,7 @@
     {
       "slug": "gastronomia-angolana-tradicional",
       "title": "Gastronomia Angolana Tradicional",
-      "coverUrl": "/uploads/food-angola.png",
+      "coverUrl": "/uploads/logo.png",
       "author": "Freddy Danilo",
       "createdAt": "2025-03-24T18:00:00.000Z",
       "description": "Descubra os sabores únicos da culinária angolana neste quiz delicioso.",
@@ -322,7 +322,7 @@
     {
       "slug": "desporto-angolano-historia",
       "title": "Desporto Angolano: História e Conquistas",
-      "coverUrl": "/uploads/sports-angola.png",
+      "coverUrl": "/uploads/logo.png",
       "author": "Freddy Danilo",
       "createdAt": "2025-03-24T18:15:00.000Z",
       "description": "Teste seus conhecimentos sobre o desporto angolano e suas conquistas internacionais.",
@@ -372,7 +372,7 @@
     {
       "slug": "economia-angolana-recursos",
       "title": "Economia Angolana e Recursos Naturais",
-      "coverUrl": "/uploads/economy-angola.png",
+      "coverUrl": "/uploads/logo.png",
       "author": "Freddy Danilo",
       "createdAt": "2025-03-24T18:30:00.000Z",
       "description": "Conheça os principais recursos e setores da economia angolana.",
@@ -413,7 +413,7 @@
     {
       "slug": "personalidades-historicas-angola",
       "title": "Personalidades Históricas de Angola",
-      "coverUrl": "/uploads/personalities-angola.png",
+      "coverUrl": "/uploads/logo.png",
       "author": "Freddy Danilo",
       "createdAt": "2025-03-24T18:45:00.000Z",
       "description": "Conheça as figuras mais importantes da história angolana.",
@@ -473,7 +473,7 @@
     {
       "slug": "tradicoes-e-costumes-angolanos",
       "title": "Tradições e Costumes Angolanos",
-      "coverUrl": "/uploads/traditions-angola.png",
+      "coverUrl": "/uploads/logo.png",
       "author": "Freddy Danilo",
       "createdAt": "2025-03-24T19:00:00.000Z",
       "description": "Explore as ricas tradições e costumes do povo angolano.",
@@ -524,7 +524,7 @@
     {
       "slug": "geografia-fisica-angola",
       "title": "Geografia Física de Angola",
-      "coverUrl": "/uploads/geography-angola.png",
+      "coverUrl": "/uploads/logo.png",
       "author": "Freddy Danilo",
       "createdAt": "2025-03-24T19:15:00.000Z",
       "description": "Teste seus conhecimentos sobre a geografia física de Angola.",
@@ -570,7 +570,7 @@
     {
       "slug": "cidades-e-provincias-angola",
       "title": "Cidades e Províncias de Angola",
-      "coverUrl": "/uploads/cities-angola.png",
+      "coverUrl": "/uploads/logo.png",
       "author": "Freddy Danilo",
       "createdAt": "2025-03-24T19:30:00.000Z",
       "description": "Conheça as principais cidades e províncias de Angola.",
@@ -606,7 +606,7 @@
     {
       "slug": "arte-e-artesanato-angolano",
       "title": "Arte e Artesanato Angolano",
-      "coverUrl": "/uploads/art-angola.png",
+      "coverUrl": "/uploads/logo.png",
       "author": "Freddy Danilo",
       "createdAt": "2025-03-24T19:45:00.000Z",
       "description": "Descubra a rica tradição artística e artesanal de Angola.",
@@ -642,7 +642,7 @@
     {
       "slug": "religiao-e-espiritualidade-angola",
       "title": "Religião e Espiritualidade em Angola",
-      "coverUrl": "/uploads/religion-angola.png",
+      "coverUrl": "/uploads/logo.png",
       "author": "Freddy Danilo",
       "createdAt": "2025-03-24T20:00:00.000Z",
       "description": "Explore as diferentes manifestações religiosas e espirituais em Angola.",
@@ -693,7 +693,7 @@
     {
       "slug": "educacao-em-angola",
       "title": "Educação em Angola",
-      "coverUrl": "/uploads/education-angola.png",
+      "coverUrl": "/uploads/logo.png",
       "author": "Freddy Danilo",
       "createdAt": "2025-03-24T20:15:00.000Z",
       "description": "Conheça o sistema educativo angolano e seus desafios.",
@@ -739,7 +739,7 @@
     {
       "slug": "cultura-geral-angola",
       "title": "Cultura Geral sobre Angola",
-      "coverUrl": "/uploads/general-angola.png",
+      "coverUrl": "/uploads/logo.png",
       "author": "Freddy Danilo",
       "createdAt": "2025-03-24T20:30:00.000Z",
       "description": "Um quiz abrangente sobre diversos aspectos da cultura e sociedade angolana.",

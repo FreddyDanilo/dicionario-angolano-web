@@ -1,7 +1,6 @@
 import { BlogCategories } from "@/app/components/blog-categories";
 import { Breadcrumbs } from "@/app/components/breadcrumbs";
 import { Dudopost } from "@/app/components/dudopost";
-import { FeaturedQuizzes } from "@/app/components/featured-quizzes";
 import { QuizSearch } from "@/app/components/quiz-search";
 import { QuizStats } from "@/app/components/quiz-stats";
 import { RandomWord } from "@/app/components/random-word";
@@ -55,8 +54,6 @@ export default function QuizPage() {
           </div>
 
           <QuizStats quizzes={quizzes} />
-
-          <FeaturedQuizzes quizzes={quizzes} />
 
           <QuizSearch quizzes={quizzes} />
         </div>
