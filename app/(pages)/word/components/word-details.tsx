@@ -1,5 +1,4 @@
 import { Word } from "@/interfaces/word";
-import { Fragment } from "react";
 import { WordRhymes } from "./word-rhymes";
 import { WordExamples } from "./word-examples";
 import { WordAuthors } from "./word-authors";
@@ -22,37 +21,52 @@ export function WordDetails({ word }: Props) {
   const examples = word.examples;
 
   return (
-    <Fragment>
-      <WordHeader
-        word={word.word}
-        audio={word.audio}
-        syllables={word.syllables}
-      />
+    <article className="grid gap-4">
+      <header>
+        <WordHeader
+          word={word.word}
+          audio={word.audio}
+          syllables={word.syllables}
+        />
+      </header>
 
       <WordSensitive isSensitive={word.isSensitive} />
 
-      <WordMeanings meanings={meanings} />
+      <section>
+        <WordMeanings meanings={meanings} />
+      </section>
 
-      <WordEnglishMeanings meanings={englishMeanings} />
+      {englishMeanings.length > 0 && (
+        <section>
+          <WordEnglishMeanings meanings={englishMeanings} />
+        </section>
+      )}
 
-      <WordExamples examples={examples} />
+      {examples && examples.length > 0 && (
+        <section>
+          <WordExamples examples={examples} />
+        </section>
+      )}
 
       {word.description && (
-        <div className="grid gap-2">
-          <h2 className="text-lg font-bold text-gray-700">Descrição</h2>
-          <p className="font-bold">{word.description}</p>
-        </div>
+        <section className="rounded-lg border border-gray-200 bg-gray-50 p-4">
+          <h2 className="mb-3 flex items-center gap-2 text-lg font-bold text-gray-700">
+            <span className="text-blue-600">📝</span>
+            Descrição
+          </h2>
+          <p className="leading-relaxed text-gray-700">{word.description}</p>
+        </section>
       )}
 
       <WordPartOfSpeech pos={word["part-of-speech"]} />
-
-      <WordSuggestionForm word={word.word} />
 
       <WordRhymes word={word.word} />
 
       <WordRelated word={word.word} />
 
+      <WordSuggestionForm word={word.word} />
+
       <WordAuthors authors={authors} />
-    </Fragment>
+    </article>
   );
 }

@@ -1,6 +1,5 @@
 import { Word } from "@/interfaces/word";
 
-// SEO Configuration for AdSense Optimization
 export const SEO_CONFIG = {
   defaultTitle:
     "Dicionário de Português de Angola - Vocabulário Angolano Autêntico",
@@ -128,7 +127,6 @@ export const SEO_CONFIG = {
   ],
 };
 
-// Helper function to generate word-specific structured data
 export function generateWordStructuredData(word: Word) {
   return {
     "@context": "https://schema.org",
