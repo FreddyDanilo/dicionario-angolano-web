@@ -13,7 +13,7 @@ export function WordHeader({ word, audio, syllables }: Props) {
   return (
     <div>
       <div className="flex items-center gap-2">
-        <h1 className="text-2xl font-bold capitalize">
+        <h1 className="text-xl font-bold capitalize md:text-2xl">
           <Link href={ROUTES.word + `/${word}`} className="hover:underline">
             {word}
           </Link>

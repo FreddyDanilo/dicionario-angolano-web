@@ -1,4 +1,5 @@
 import { Word } from "@/interfaces/word";
+import { Fragment } from "react";
 import { WordRhymes } from "./word-rhymes";
 import { WordExamples } from "./word-examples";
 import { WordAuthors } from "./word-authors";
@@ -21,62 +22,37 @@ export function WordDetails({ word }: Props) {
   const examples = word.examples;
 
   return (
-    <article className="grid gap-4">
-      <header>
-        <WordHeader
-          word={word.word}
-          audio={word.audio}
-          syllables={word.syllables}
-        />
-      </header>
+    <Fragment>
+      <WordHeader
+        word={word.word}
+        audio={word.audio}
+        syllables={word.syllables}
+      />
 
       <WordSensitive isSensitive={word.isSensitive} />
 
-      <section>
-        <WordMeanings meanings={meanings} />
-      </section>
+      <WordMeanings meanings={meanings} />
 
-      {englishMeanings.length > 0 && (
-        <section>
-          <WordEnglishMeanings meanings={englishMeanings} />
-        </section>
-      )}
+      <WordEnglishMeanings meanings={englishMeanings} />
 
-      {examples && examples.length > 0 && (
-        <section>
-          <WordExamples examples={examples} />
-        </section>
-      )}
+      <WordExamples examples={examples} />
 
       {word.description && (
-        <section className="rounded-lg border border-gray-200 bg-gray-50 p-4">
-          <h2 className="mb-3 flex items-center gap-2 text-lg font-bold text-gray-700">
-            <span className="text-blue-600">📝</span>
-            Descrição
-          </h2>
-          <p className="leading-relaxed text-gray-700">{word.description}</p>
-        </section>
+        <div className="grid gap-2">
+          <h2 className="text-lg font-bold text-gray-700">Descrição</h2>
+          <p className="font-bold">{word.description}</p>
+        </div>
       )}
 
-      <section>
-        <WordPartOfSpeech pos={word["part-of-speech"]} />
-      </section>
+      <WordPartOfSpeech pos={word["part-of-speech"]} />
 
-      <section>
-        <WordRhymes word={word.word} />
-      </section>
+      <WordSuggestionForm word={word.word} />
 
-      <section>
-        <WordRelated word={word.word} />
-      </section>
+      <WordRhymes word={word.word} />
 
-      <section className="border-t border-gray-200 pt-6">
-        <WordSuggestionForm word={word.word} />
-      </section>
+      <WordRelated word={word.word} />
 
-      <footer className="border-t border-gray-200 pt-4">
-        <WordAuthors authors={authors} />
-      </footer>
-    </article>
+      <WordAuthors authors={authors} />
+    </Fragment>
   );
 }
