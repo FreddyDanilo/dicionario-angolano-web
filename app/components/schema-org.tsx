@@ -56,7 +56,7 @@ export function SchemaOrg({
     case "article":
       schemaData = {
         "@context": "https://schema.org",
-        "@type": "BlogPosting",
+        "@type": "NewsArticle",
         headline: title,
         description,
         url,
@@ -90,6 +90,15 @@ export function SchemaOrg({
         articleSection: "Cultura e Linguística",
         wordCount: description ? description.split(" ").length : 0,
         inLanguage: "pt-AO",
+        about: {
+          "@type": "Thing",
+          name: "Português de Angola",
+          description: "Linguística e cultura angolana",
+        },
+        isAccessibleForFree: true,
+        genre: "Educação",
+        keywords:
+          "português de angola, cultura angolana, linguística, educação",
       };
       break;
 

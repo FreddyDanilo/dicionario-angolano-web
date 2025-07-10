@@ -2,6 +2,7 @@ import Image from "next/image";
 import { Download } from "@/app/components/download";
 import { Breadcrumbs } from "@/app/components/breadcrumbs";
 import { SchemaOrg } from "@/app/components/schema-org";
+import { NewsMetaTags } from "@/app/components/news-meta-tags";
 import { Metadata } from "next";
 import { Dudopost } from "@/app/components/dudopost";
 import { getBlogPost } from "@/data-access/get-blog-post";
@@ -38,10 +39,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: post.resume,
     openGraph: {
       url: `${process.env.NEXT_PUBLIC_URL!}blog/${slug}`,
-      type: "website",
+      type: "article",
       title: post.title,
       siteName: "Dicionário angolano",
       images: [`${process.env.NEXT_PUBLIC_URL_NAKED!}${post.smallCoverUrl}`],
+      publishedTime: post.createdAt.toISOString(),
+      modifiedTime:
+        post.updatedAt?.toISOString() || post.createdAt.toISOString(),
+      authors: [post.author],
+      section: "Cultura e Linguística",
+      tags: post.categories.map((cat) => cat.name),
     },
     twitter: {
       card: "summary_large_image",
@@ -53,7 +60,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: {
       canonical: `${process.env.NEXT_PUBLIC_URL!}blog/${post.slug}`,
     },
-    authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
+    authors: [{ name: post.author, url: "https://freddydanilo.com" }],
+    category: "Education",
+    other: {
+      "article:published_time": post.createdAt.toISOString(),
+      "article:modified_time":
+        post.updatedAt?.toISOString() || post.createdAt.toISOString(),
+      "article:author": post.author,
+      "article:section": "Cultura e Linguística",
+      "article:tag": post.categories.map((cat) => cat.name).join(", "),
+      news_keywords:
+        post.categories.map((cat) => cat.name).join(", ") +
+        ", português de angola, cultura angolana",
+    },
   };
 }
 
@@ -65,6 +84,17 @@ export default async function PostPage({ params }: Props) {
 
   return (
     <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
+      <NewsMetaTags
+        title={post.title}
+        description={post.resume}
+        publishedTime={post.createdAt.toISOString()}
+        modifiedTime={post.updatedAt?.toISOString()}
+        author={post.author}
+        section="Cultura e Linguística"
+        tags={post.categories.map((cat) => cat.name)}
+        image={`https://dicionarioangolano.com${post.smallCoverUrl}`}
+      />
+
       <div className="flex flex-col gap-4 md:min-h-[70vh]">
         <Breadcrumbs
           items={[{ label: "Blog", href: "/blog" }, { label: post.title }]}

@@ -1,0 +1,22 @@
+{
+  "name": "Dicionário Angolano",
+  "description": "Portal educativo dedicado ao português de Angola, oferecendo conteúdo sobre linguística, cultura angolana e educação",
+  "url": "https://dicionarioangolano.com",
+  "category": "Education",
+  "language": "pt-AO",
+  "contact": {
+    "email": "freddydanilo2001@gmail.com",
+    "name": "Freddy Danilo"
+  },
+  "social": {
+    "website": "https://dicionarioangolano.com",
+    "linkedin": "https://www.linkedin.com/in/freddy-danilo-840b12213/"
+  },
+  "publisher_verification": {
+    "google_site_verification": "n4QHlQDTt-rq85WoVIZ2pz2zW1PSHnbAHirCK_qJBss"
+  },
+  "content_policy": "https://dicionarioangolano.com/content-policy",
+  "editorial_guidelines": "https://dicionarioangolano.com/editorial-guidelines",
+  "rss_feed": "https://dicionarioangolano.com/rss.xml",
+  "news_sitemap": "https://dicionarioangolano.com/news-sitemap.xml"
+}

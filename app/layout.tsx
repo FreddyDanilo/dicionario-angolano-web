@@ -43,6 +43,18 @@ export default function RootLayout({
           content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
         />
         <link rel="canonical" href="https://dicionarioangolano.com" />
+        <link
+          rel="alternate"
+          type="application/rss+xml"
+          title="Dicionário Angolano RSS Feed"
+          href="https://dicionarioangolano.com/rss.xml"
+        />
+        <link
+          rel="alternate"
+          type="application/atom+xml"
+          title="Dicionário Angolano Atom Feed"
+          href="https://dicionarioangolano.com/rss.xml"
+        />
       </head>
       <body className={space_grotesk.className}>
         <div>

@@ -12,7 +12,10 @@
     "prepare": "husky",
     "postinstall": "prisma generate",
     "test": "jest",
-    "test:watch": "jest --watch"
+    "test:watch": "jest --watch",
+    "test:google-news": "powershell -ExecutionPolicy Bypass -File scripts/test-google-news.ps1",
+    "validate:rss": "curl -s https://validator.w3.org/feed/check.cgi?url=https://dicionarioangolano.com/rss.xml",
+    "validate:structured-data": "echo 'Acesse: https://search.google.com/test/rich-results?url=https://dicionarioangolano.com/blog/'"
   },
   "dependencies": {
     "@hookform/resolvers": "^4.1.0",
