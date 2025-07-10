@@ -9,7 +9,9 @@ import {
   EyeIcon,
   FileTextIcon,
   GavelIcon,
+  GraduationCapIcon,
   HelpCircleIcon,
+  HistoryIcon,
   HomeIcon,
   MessageSquareIcon,
   PenToolIcon,
@@ -36,6 +38,38 @@ const menuItems = [
   },
   { href: ROUTES.blog, label: "Blog", icon: PenToolIcon, section: "main" },
   { href: ROUTES.quiz, label: "Quizzes", icon: PlayIcon, section: "main" },
+
+  // Seção educacional
+  {
+    href: ROUTES.educational_resources,
+    label: "Recursos Educacionais",
+    icon: GraduationCapIcon,
+    section: "educational",
+  },
+  {
+    href: ROUTES.study_guides,
+    label: "Guias de Estudo",
+    icon: BookOpenIcon,
+    section: "educational",
+  },
+  {
+    href: ROUTES.exercises,
+    label: "Exercícios",
+    icon: PenToolIcon,
+    section: "educational",
+  },
+  {
+    href: ROUTES.teacher_resources,
+    label: "Recursos para Professores",
+    icon: UsersIcon,
+    section: "educational",
+  },
+  {
+    href: ROUTES.language_history,
+    label: "História da Língua",
+    icon: HistoryIcon,
+    section: "educational",
+  },
 
   // Seção de ferramentas
   {
@@ -87,6 +121,18 @@ const menuItems = [
     section: "legal",
   },
   {
+    href: ROUTES.content_policy,
+    label: "Política de Conteúdo",
+    icon: FileTextIcon,
+    section: "legal",
+  },
+  {
+    href: ROUTES.editorial_guidelines,
+    label: "Diretrizes Editoriais",
+    icon: FileTextIcon,
+    section: "legal",
+  },
+  {
     href: ROUTES.terms_of_use,
     label: "Termos de Uso",
     icon: GavelIcon,
@@ -95,6 +141,12 @@ const menuItems = [
   {
     href: ROUTES.privacy_policy,
     label: "Política de Privacidade",
+    icon: ShieldIcon,
+    section: "legal",
+  },
+  {
+    href: ROUTES.cookie_policy,
+    label: "Política de Cookies",
     icon: ShieldIcon,
     section: "legal",
   },
