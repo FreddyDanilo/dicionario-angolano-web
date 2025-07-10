@@ -11702,14 +11702,14 @@
       "english-meanings": ["Bootlicker", "Show-off", "Sycophant"]
     },
     {
-      "word": "Wangizuba",
-      "syllables": "wan-gi-zu-ba",
+      "word": "Wanguizuba",
+      "syllables": "wan-gui-zu-ba",
       "audio": "",
       "means": ["Droga", "Drogadinho", "Local do crime"],
       "author": "Alessandro de Almeida",
       "examples": [
         {
-          "withKey": "A polícia cercou o wangizuba ontem à noite.",
+          "withKey": "A polícia cercou o wanguizuba ontem à noite.",
           "withoutKey": "A polícia cercou o local do crime ontem à noite.",
           "translation": "The police surrounded the crime spot last night."
         }
