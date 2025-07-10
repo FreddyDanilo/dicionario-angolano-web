@@ -118,7 +118,7 @@ export default function LanguageHistoryPage() {
   ];
 
   return (
-    <div className="mx-auto grid w-full max-w-[1080px] gap-6 p-4">
+    <div className="mx-auto grid w-full max-w-[1080px] gap-4 p-4">
       <Breadcrumbs
         items={[
           { label: "Recursos Educacionais", href: "/educational-resources" },

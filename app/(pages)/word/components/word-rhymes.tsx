@@ -13,24 +13,32 @@ export function WordRhymes({ word }: Props) {
   if (totalRhymes === 0) return null;
 
   return (
-    <div className="grid gap-2">
-      <h2 className="flex items-center gap-2 text-lg font-bold text-gray-700">
-        <MusicIcon size={18} />
+    <div className="rounded-lg border border-gray-200 bg-gradient-to-r from-rose-50 to-pink-50 p-4">
+      <h2 className="mb-4 flex items-center gap-2 text-lg font-bold text-gray-700">
+        <MusicIcon size={18} className="text-rose-600" />
         Rimas com {word}
       </h2>
 
-      <div
-        className={`grid ${totalRhymes === 2 && "grid-cols-2"} ${totalRhymes === 3 && "grid-cols-2 gap-4 md:grid-cols-3"} ${totalRhymes > 3 && "grid-cols-2 gap-4 md:grid-cols-4"}`}
-      >
-        {rhymes.map((item) => (
-          <Link
-            href={`${ROUTES.word}/${item}`}
-            className="cursor-pointer text-center font-bold capitalize hover:underline"
-            key={item}
-          >
-            {item}
-          </Link>
-        ))}
+      <div className="rounded-lg border border-rose-100 bg-white p-3">
+        <div
+          className={`grid gap-2 ${
+            totalRhymes === 2
+              ? "grid-cols-2"
+              : totalRhymes === 3
+                ? "grid-cols-2 md:grid-cols-3"
+                : "grid-cols-2 md:grid-cols-3 lg:grid-cols-4"
+          }`}
+        >
+          {rhymes.map((item) => (
+            <Link
+              href={`${ROUTES.word}/${item}`}
+              className="flex items-center justify-center rounded-lg bg-rose-50 p-2 text-center font-semibold text-rose-700 transition-colors hover:bg-rose-100 hover:text-rose-800 hover:shadow-sm"
+              key={item}
+            >
+              {item}
+            </Link>
+          ))}
+        </div>
       </div>
     </div>
   );

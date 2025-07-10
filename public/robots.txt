@@ -7,14 +7,18 @@ Sitemap: https://dicionarioangolano.com/sitemap.xml
 # Disallow admin/dashboard pages
 Disallow: /dashboard/
 Disallow: /admin/
-
-# Disallow API endpoints
 Disallow: /api/
+Disallow: /private/
+Disallow: /_next/
+Disallow: /uploads/temp/
 
-# Allow important pages
+# Allow important pages for crawling
 Allow: /
 Allow: /words
+Allow: /word/
+Allow: /category/
 Allow: /blog
+Allow: /blog/
 Allow: /quiz
 Allow: /about-us
 Allow: /contact
@@ -28,16 +32,48 @@ Allow: /educational-resources
 Allow: /privacy-policy
 Allow: /terms-of-use
 Allow: /disclaimer
+Allow: /transparency
+Allow: /cookie-policy
+Allow: /study-guides
+Allow: /exercises
+Allow: /teacher-resources
+Allow: /language-history
 
 # Crawl-delay for respectful crawling
 Crawl-delay: 1
 
 # Host specification
 Host: https://dicionarioangolano.com
-Allow: /privacy-policy
-Allow: /terms-of-use
-Allow: /disclaimer
-Allow: /transparency
-Allow: /category/
-Allow: /word/
-Allow: /blog/categories/
+
+# Allow search engines to crawl images
+Allow: /words/*.png
+Allow: /images/
+Allow: /uploads/
+Allow: /*.jpg
+Allow: /*.png
+Allow: /*.jpeg
+Allow: /*.gif
+Allow: /*.webp
+
+# Specific rules for different user agents
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 2
+
+# Block unwanted bots
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /

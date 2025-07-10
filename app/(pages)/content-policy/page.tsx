@@ -35,7 +35,7 @@ export default function ContentPolicyPage() {
           Política de Conteúdo
         </h1>
 
-        <div className="grid gap-6 text-gray-700">
+        <div className="grid gap-4 text-gray-700">
           <section>
             <h2 className="mb-4 text-xl font-semibold">
               1. Compromisso com a Qualidade
