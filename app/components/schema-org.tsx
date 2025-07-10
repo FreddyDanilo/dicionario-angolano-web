@@ -56,11 +56,16 @@ export function SchemaOrg({
     case "article":
       schemaData = {
         "@context": "https://schema.org",
-        "@type": "Article",
+        "@type": "BlogPosting",
         headline: title,
         description,
         url,
-        image,
+        image: {
+          "@type": "ImageObject",
+          url: image,
+          width: 1200,
+          height: 630,
+        },
         author: {
           "@type": "Person",
           name: author,
@@ -72,10 +77,19 @@ export function SchemaOrg({
           logo: {
             "@type": "ImageObject",
             url: "https://dicionarioangolano.com/logo.png",
+            width: 200,
+            height: 60,
           },
         },
         datePublished,
         dateModified,
+        mainEntityOfPage: {
+          "@type": "WebPage",
+          "@id": url,
+        },
+        articleSection: "Cultura e Linguística",
+        wordCount: description ? description.split(" ").length : 0,
+        inLanguage: "pt-AO",
       };
       break;
 
@@ -84,16 +98,38 @@ export function SchemaOrg({
         "@context": "https://schema.org",
         "@type": "DefinedTermSet",
         name: "Dicionário de Português de Angola",
-        description: "Dicionário exclusivo do português angolano",
+        description:
+          "Dicionário exclusivo do português angolano com definições detalhadas, exemplos de uso e contexto cultural",
         url: "https://dicionarioangolano.com",
         inDefinedTermSet: {
           "@type": "DefinedTermSet",
           name: "Português Angolano",
+          description: "Variante do português falado em Angola",
         },
         author: {
           "@type": "Person",
           name: author,
           url: "https://freddydanilo.com",
+        },
+        publisher: {
+          "@type": "Organization",
+          name: "Dicionário Angolano",
+          logo: {
+            "@type": "ImageObject",
+            url: "https://dicionarioangolano.com/logo.png",
+            width: 200,
+            height: 60,
+          },
+        },
+        inLanguage: "pt-AO",
+        about: {
+          "@type": "Language",
+          name: "Português Angolano",
+          alternateName: "Português de Angola",
+        },
+        audience: {
+          "@type": "Audience",
+          audienceType: "Estudantes, Professores, Pesquisadores, Linguistas",
         },
       };
       break;

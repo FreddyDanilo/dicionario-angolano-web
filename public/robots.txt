@@ -18,6 +18,22 @@ Allow: /blog
 Allow: /quiz
 Allow: /about-us
 Allow: /contact
+Allow: /faq
+Allow: /search
+Allow: /statistics
+Allow: /contribute
+Allow: /content-policy
+Allow: /editorial-guidelines
+Allow: /educational-resources
+Allow: /privacy-policy
+Allow: /terms-of-use
+Allow: /disclaimer
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
+# Host specification
+Host: https://dicionarioangolano.com
 Allow: /privacy-policy
 Allow: /terms-of-use
 Allow: /disclaimer

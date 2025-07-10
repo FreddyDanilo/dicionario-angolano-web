@@ -31,4 +31,10 @@ export const ROUTES = {
   search: "/search",
   statistics: "/statistics",
   contribute: "/contribute",
+  content_policy: "/content-policy",
+  editorial_guidelines: "/editorial-guidelines",
+  educational_resources: "/educational-resources",
+  study_guides: "/study-guides",
+  exercises: "/exercises",
+  teacher_resources: "/teacher-resources",
 };

@@ -31,6 +31,16 @@ export function UsefulLinksSection() {
           href: "/search",
           description: "Pesquise com filtros específicos",
         },
+        {
+          title: "Recursos Educacionais",
+          href: "/educational-resources",
+          description: "Materiais didáticos e guias",
+        },
+        {
+          title: "Estatísticas",
+          href: "/statistics",
+          description: "Dados do dicionário",
+        },
       ],
     },
     {
@@ -51,11 +61,7 @@ export function UsefulLinksSection() {
           href: "/faq",
           description: "Perguntas frequentes",
         },
-        {
-          title: "Estatísticas",
-          href: "/statistics",
-          description: "Dados do dicionário",
-        },
+
         {
           title: "Como Contribuir",
           href: "/contribute",
@@ -70,6 +76,16 @@ export function UsefulLinksSection() {
           title: "Política de Privacidade",
           href: "/privacy-policy",
           description: "Como protegemos seus dados",
+        },
+        {
+          title: "Política de Conteúdo",
+          href: "/content-policy",
+          description: "Nossas diretrizes de conteúdo",
+        },
+        {
+          title: "Diretrizes Editoriais",
+          href: "/editorial-guidelines",
+          description: "Nossos padrões de qualidade",
         },
       ],
     },

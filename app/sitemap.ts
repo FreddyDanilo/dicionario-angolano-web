@@ -113,6 +113,41 @@ const staticPagesConfig: StaticPageConfig[] = [
     priority: 0.7,
     changeFrequency: "monthly",
   },
+  {
+    path: "content-policy",
+    priority: 0.6,
+    changeFrequency: "yearly",
+  },
+  {
+    path: "editorial-guidelines",
+    priority: 0.6,
+    changeFrequency: "yearly",
+  },
+  {
+    path: "educational-resources",
+    priority: 0.8,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "study-guides",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "exercises",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "teacher-resources",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "contribute",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

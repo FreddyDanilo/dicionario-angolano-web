@@ -109,6 +109,12 @@ export function Footer() {
               >
                 Sobre
               </Link>
+              <Link
+                href={ROUTES.educational_resources}
+                className="block text-sm text-gray-600 transition-colors hover:text-gray-900"
+              >
+                Recursos Educacionais
+              </Link>
             </div>
           </div>
         </div>
@@ -134,6 +140,18 @@ export function Footer() {
               className="text-gray-600 transition-colors hover:text-gray-900"
             >
               Termos de Uso
+            </Link>
+            <Link
+              href={ROUTES.content_policy}
+              className="text-gray-600 transition-colors hover:text-gray-900"
+            >
+              Política de Conteúdo
+            </Link>
+            <Link
+              href={ROUTES.editorial_guidelines}
+              className="text-gray-600 transition-colors hover:text-gray-900"
+            >
+              Diretrizes Editoriais
             </Link>
             <Link
               href={ROUTES.transparency}
