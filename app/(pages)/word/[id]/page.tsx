@@ -154,7 +154,6 @@ export default async function WordPage(props: Props) {
         <div className="flex flex-col gap-4 md:min-h-[70vh]">
           <Breadcrumbs
             items={[
-              { label: "Início", href: "/" },
               { label: "Palavras", href: "/words" },
               {
                 label: `Categoria ${word.word.charAt(0).toUpperCase()}`,
