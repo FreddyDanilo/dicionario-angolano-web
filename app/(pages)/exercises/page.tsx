@@ -65,7 +65,7 @@ export default function ExercisesPage() {
             {dailyExercises.map((day, index) => (
               <div
                 key={index}
-                className="rounded-lg border border-gray-200 p-6"
+                className="rounded-md border border-gray-200 p-6"
               >
                 <div className="mb-4 flex items-center justify-between">
                   <div>
@@ -105,7 +105,7 @@ export default function ExercisesPage() {
             {progressLevels.map((level, index) => (
               <div
                 key={index}
-                className="rounded-lg border border-gray-200 p-6"
+                className="rounded-md border border-gray-200 p-6"
               >
                 <div className="mb-4 flex items-center gap-3">
                   <TrendingUpIcon className="h-5 w-5 text-blue-600" />
@@ -169,7 +169,7 @@ export default function ExercisesPage() {
           <div className="grid gap-4 md:grid-cols-2">
             <Link
               href="/quiz"
-              className="rounded-lg border border-gray-200 p-6 transition-shadow hover:shadow-lg"
+              className="rounded-md border border-gray-200 p-6 transition-shadow hover:shadow-lg"
             >
               <div className="mb-3 flex items-center gap-3">
                 <PlayIcon className="h-5 w-5 text-blue-600" />
@@ -186,7 +186,7 @@ export default function ExercisesPage() {
 
             <Link
               href="/words"
-              className="rounded-lg border border-gray-200 p-6 transition-shadow hover:shadow-lg"
+              className="rounded-md border border-gray-200 p-6 transition-shadow hover:shadow-lg"
             >
               <div className="mb-3 flex items-center gap-3">
                 <BookOpenIcon className="h-5 w-5 text-green-600" />

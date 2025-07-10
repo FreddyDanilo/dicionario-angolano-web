@@ -65,7 +65,7 @@ export default function TeacherResourcesPage() {
             {lessonPlans.map((plan, index) => (
               <div
                 key={index}
-                className="rounded-lg border border-gray-200 p-6"
+                className="rounded-md border border-gray-200 p-6"
               >
                 <div className="mb-4 flex items-start justify-between">
                   <div className="flex-1">
@@ -159,7 +159,7 @@ export default function TeacherResourcesPage() {
             {activities.map((activity, index) => (
               <div
                 key={index}
-                className="rounded-lg border border-gray-200 p-6"
+                className="rounded-md border border-gray-200 p-6"
               >
                 <div className="mb-4 flex items-start justify-between">
                   <div className="flex-1">
@@ -224,7 +224,7 @@ export default function TeacherResourcesPage() {
             {assessmentTools.map((tool, index) => (
               <div
                 key={index}
-                className="rounded-lg border border-gray-200 p-6"
+                className="rounded-md border border-gray-200 p-6"
               >
                 <h3 className="mb-2 text-lg font-semibold text-gray-700">
                   {tool.type}

@@ -23,7 +23,7 @@ export function WordEducationalContent({ word }: WordEducationalContentProps) {
         </p>
       </section>
 
-      <section className="rounded-lg bg-gray-50 p-4">
+      <section className="rounded-md bg-gray-50 p-4">
         <h3 className="mb-2 font-semibold text-gray-800">🎯 Uso Educativo</h3>
         <ul className="space-y-2 text-gray-700">
           <li>
@@ -55,7 +55,7 @@ export function WordEducationalContent({ word }: WordEducationalContentProps) {
         </p>
       </section>
 
-      <section className="rounded-lg bg-blue-50 p-4">
+      <section className="rounded-md bg-blue-50 p-4">
         <h3 className="mb-2 font-semibold text-blue-800">
           💡 Dica de Aprendizagem
         </h3>
@@ -102,7 +102,7 @@ export function WordEducationalContent({ word }: WordEducationalContentProps) {
         </div>
       </section>
 
-      <section className="rounded-lg bg-yellow-50 p-4">
+      <section className="rounded-md bg-yellow-50 p-4">
         <h3 className="mb-2 font-semibold text-yellow-800">
           🎓 Valor Educacional
         </h3>

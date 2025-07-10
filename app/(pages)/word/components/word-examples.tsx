@@ -10,7 +10,7 @@ export function WordExamples({ examples }: Props) {
   if (!examples || examples.length === 0) return null;
 
   return (
-    <div className="rounded-lg border border-gray-200 bg-gradient-to-r from-teal-50 to-cyan-50 p-4">
+    <div className="rounded-md border border-gray-200 bg-gradient-to-r from-teal-50 to-cyan-50 p-4">
       <h2 className="mb-4 flex items-center gap-2 text-lg font-bold text-gray-700">
         <MessageSquareIcon size={18} className="text-teal-600" />
         {pluralize({ value: "Exemplo", size: examples.length })}
@@ -20,7 +20,7 @@ export function WordExamples({ examples }: Props) {
         {examples.map((example, index) => (
           <div
             key={index}
-            className="rounded-lg border border-teal-100 bg-white p-4"
+            className="rounded-md border border-teal-100 bg-white p-4"
           >
             <div className="space-y-2">
               <div className="border-l-4 border-teal-400 pl-3">

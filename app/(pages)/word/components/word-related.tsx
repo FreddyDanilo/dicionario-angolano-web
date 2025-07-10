@@ -13,13 +13,13 @@ export function WordRelated({ word }: Props) {
   if (totalRelated === 0) return null;
 
   return (
-    <div className="rounded-lg border border-gray-200 bg-gradient-to-r from-indigo-50 to-purple-50 p-4">
+    <div className="rounded-md border border-gray-200 bg-gradient-to-r from-indigo-50 to-purple-50 p-4">
       <h2 className="mb-4 flex items-center gap-2 text-lg font-bold text-gray-700">
         <LinkIcon size={18} className="text-indigo-600" />
         Ver também
       </h2>
 
-      <div className="rounded-lg border border-indigo-100 bg-white p-3">
+      <div className="rounded-md border border-indigo-100 bg-white p-3">
         <div
           className={`grid gap-2 ${
             totalRelated === 2
@@ -32,7 +32,7 @@ export function WordRelated({ word }: Props) {
           {related.map((item) => (
             <Link
               href={`${ROUTES.word}/${item}`}
-              className="flex items-center justify-center rounded-lg bg-indigo-50 p-2 text-center font-semibold text-indigo-700 transition-colors hover:bg-indigo-100 hover:text-indigo-800 hover:shadow-sm"
+              className="flex items-center justify-center rounded-md bg-indigo-50 p-2 text-center font-semibold text-indigo-700 transition-colors hover:bg-indigo-100 hover:text-indigo-800 hover:shadow-sm"
               key={item}
             >
               {item}

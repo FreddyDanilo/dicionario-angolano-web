@@ -49,7 +49,7 @@ export function WordDetails({ word }: Props) {
       )}
 
       {word.description && (
-        <section className="rounded-lg border border-gray-200 bg-gray-50 p-4">
+        <section className="rounded-md border border-gray-200 bg-gray-50 p-4">
           <h2 className="mb-3 flex items-center gap-2 text-lg font-bold text-gray-700">
             <span className="text-blue-600">📝</span>
             Descrição
