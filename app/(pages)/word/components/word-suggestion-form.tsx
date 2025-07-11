@@ -1,9 +1,9 @@
 "use client";
 
-import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import { Loader2Icon, MessageSquarePlus } from "lucide-react";
 import { useSuggestionForm } from "@/hooks/use-suggestion-form";
+import { AnimatePresence, motion } from "framer-motion";
+import { Loader2Icon, MessageSquarePlus } from "lucide-react";
+import { useState } from "react";
 
 interface Props {
   word: string;
@@ -39,8 +39,7 @@ export function WordSuggestionForm({ word }: Props) {
       reset();
 
       setIsSuccess(true);
-    } catch (error) {
-      console.log({ error });
+    } catch {
       setIsError(true);
     } finally {
       setIsLoading(false);
@@ -54,7 +53,7 @@ export function WordSuggestionForm({ word }: Props) {
     <div className="grid gap-4">
       <button
         onClick={() => setShowForm((prev) => !prev)}
-        className="flex cursor-pointer items-center justify-center gap-2 self-end rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold transition hover:bg-gray-300"
+        className="flex cursor-pointer items-center justify-center gap-2 rounded-md border border-gray-200 bg-gray-100 p-2 text-sm font-semibold transition hover:bg-gray-200"
       >
         <MessageSquarePlus className="h-4 w-4" />
         {showForm ? "Cancelar sugestão" : "Fazer sugestão"}
@@ -69,12 +68,9 @@ export function WordSuggestionForm({ word }: Props) {
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.3 }}
             onSubmit={handleSubmit(onSubmit)}
-            className="grid gap-3 rounded-md border border-gray-300 p-4"
+            className="grid gap-4 rounded-md border border-gray-300 p-4"
           >
             <div className="hidden">
-              <label htmlFor="word" className="font-bold">
-                Palavra:
-              </label>
               <input
                 {...register("word")}
                 id="word"
@@ -89,14 +85,17 @@ export function WordSuggestionForm({ word }: Props) {
             </div>
 
             <div className="grid gap-1">
-              <label htmlFor="name" className="font-bold">
-                Nome:
+              <label
+                htmlFor="name"
+                className="block text-sm font-medium text-gray-700"
+              >
+                Seu nome *
               </label>
               <input
                 {...register("name")}
                 id="name"
-                className="rounded-md border border-gray-300 p-2"
-                placeholder="Digite seu nome"
+                className="w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
+                placeholder="Seu nome completo"
               />
               {errors.name && (
                 <span className="text-sm text-red-500">
@@ -106,14 +105,18 @@ export function WordSuggestionForm({ word }: Props) {
             </div>
 
             <div className="grid gap-1">
-              <label htmlFor="email" className="font-bold">
-                E-mail:
+              <label
+                htmlFor="email"
+                className="block text-sm font-medium text-gray-700"
+              >
+                Seu email *
               </label>
               <input
                 {...register("email")}
                 id="email"
-                className="rounded-md border border-gray-300 p-2"
-                placeholder="Digite seu e-mail"
+                type="email"
+                className="w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
+                placeholder="seu@email.com"
               />
               {errors.email && (
                 <span className="text-sm text-red-500">
@@ -123,14 +126,17 @@ export function WordSuggestionForm({ word }: Props) {
             </div>
 
             <div className="grid gap-1">
-              <label htmlFor="suggestion" className="font-bold">
-                Sugestão:
+              <label
+                htmlFor="suggestion"
+                className="block text-sm font-medium text-gray-700"
+              >
+                Sugestão *
               </label>
               <textarea
                 {...register("suggestion")}
                 id="suggestion"
-                className="rounded-md border border-gray-300 p-2"
-                placeholder="Escreva sua sugestão ou correção"
+                className="w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
+                placeholder="Escreva sua sugestão ou correção para melhorar a definição"
                 rows={4}
               />
               {errors.suggestion && (
@@ -138,28 +144,54 @@ export function WordSuggestionForm({ word }: Props) {
                   {errors.suggestion.message}
                 </span>
               )}
+              <p className="mt-1 text-xs text-gray-500">
+                Ajude-nos a melhorar a definição ou adicione informações
+                relevantes
+              </p>
             </div>
 
-            {isSuccess && (
-              <div className="text-center text-sm text-green-500">
-                Sugestão enviada com sucesso!
-              </div>
-            )}
+            <AnimatePresence>
+              {isSuccess && (
+                <motion.div
+                  initial={{ opacity: 0, scale: 0.9 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0, scale: 0.9 }}
+                  transition={{ duration: 0.2 }}
+                  className="rounded-md border border-green-200 bg-green-50 p-3 text-center text-sm text-green-600"
+                >
+                  Sugestão enviada com sucesso! Obrigado por nos ajudar a
+                  melhorar.
+                </motion.div>
+              )}
 
-            {isError && (
-              <div className="text-center text-sm text-red-500">
-                Ocorreu um erro ao enviar a sugestão.
-              </div>
-            )}
+              {isError && (
+                <motion.div
+                  initial={{ opacity: 0, scale: 0.9 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0, scale: 0.9 }}
+                  transition={{ duration: 0.2 }}
+                  className="rounded-md border border-red-200 bg-red-50 p-3 text-center text-sm text-red-600"
+                >
+                  Erro ao enviar sugestão. Tente novamente.
+                </motion.div>
+              )}
+            </AnimatePresence>
 
             <button
               type="submit"
               disabled={isLoading}
-              className="cursor-pointer justify-self-end rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold transition hover:bg-gray-300"
+              className="flex w-full items-center justify-center gap-2 rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700 disabled:bg-blue-400"
             >
-              {!isLoading && "Enviar sugestão"}
-              {isLoading && <Loader2Icon size={16} className="animate-spin" />}
+              {isLoading ? (
+                <Loader2Icon size={16} className="animate-spin" />
+              ) : (
+                "Enviar Sugestão"
+              )}
             </button>
+
+            <p className="text-center text-xs text-gray-500">
+              * Campos obrigatórios
+            </p>
           </motion.form>
         )}
       </AnimatePresence>
