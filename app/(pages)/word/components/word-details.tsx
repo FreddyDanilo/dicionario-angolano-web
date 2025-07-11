@@ -22,6 +22,8 @@ export function WordDetails({ word }: Props) {
 
   return (
     <article className="grid gap-4">
+      <WordSensitive isSensitive={word.isSensitive} />
+
       <header>
         <WordHeader
           word={word.word}
@@ -29,8 +31,6 @@ export function WordDetails({ word }: Props) {
           syllables={word.syllables}
         />
       </header>
-
-      <WordSensitive isSensitive={word.isSensitive} />
 
       <section>
         <WordMeanings meanings={meanings} />
