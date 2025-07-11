@@ -32,7 +32,7 @@ export function WordRelated({ word }: Props) {
           {related.map((item) => (
             <Link
               href={`${ROUTES.word}/${item}`}
-              className="flex items-center justify-center rounded-md bg-indigo-50 p-2 text-center font-semibold text-indigo-700 transition-colors hover:bg-indigo-100 hover:text-indigo-800 hover:shadow-sm"
+              className="flex items-center justify-center rounded-md bg-indigo-50 p-2 text-center font-semibold text-indigo-700 transition-colors hover:bg-indigo-100 hover:text-indigo-800"
               key={item}
             >
               {item}
