@@ -78,7 +78,7 @@ const teamMembersData: Partial<
     bio: "",
     joinDate: "2024",
     dedication:
-      "Grato demais pelas ideias dadas para adicionar ao projeto. Muitas delas se tornaram as mais amadas pela comunidade, digo que és a minha boca porque consegues explicar melhor o que eu estou a sentir hahaha, neste mundo tão grande a teoria cisne se realizou mais uma vez, encontrei um amigo perfeito, rumo ao nosso primeiro milhão.",
+      "Grato demais pelas ideias dadas para adicionar ao projeto. Muitas delas se tornaram as mais amadas pela comunidade, digo que és a minha boca porque consegues explicar melhor o que eu estou a sentir hahaha, neste mundo tão grande a teoria cisne negro se realizou mais uma vez, encontrei um amigo perfeito, rumo ao nosso primeiro milhão.",
   },
 };
 const hierarchyOrder = ["founder", "honorary", "contributor", "volunteer"];
