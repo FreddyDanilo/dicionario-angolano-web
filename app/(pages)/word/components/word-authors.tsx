@@ -6,24 +6,28 @@ interface Props {
 
 export function WordAuthors({ authors }: Props) {
   return (
-    <div className="rounded-md border border-gray-200 bg-gradient-to-r from-green-50 to-emerald-50 p-4">
-      <h2 className="mb-3 flex items-center gap-2 text-lg font-bold text-gray-700">
-        <UsersIcon size={18} className="text-green-600" />
-        Créditos
+    <div className="rounded-md border border-gray-300 p-4">
+      <h2 className="mb-4 flex items-center gap-2 text-sm font-semibold tracking-wide text-gray-600">
+        <UsersIcon size={18} className="text-gray-500" />
+        {authors.length > 1 ? "Contribuidores" : "Contribuidor"}
       </h2>
 
-      <div className="space-y-2">
+      <div className="space-y-3">
         {authors.map((author, index) => (
-          <div key={index + author} className="flex items-center gap-2">
-            <span className="text-green-600">👤</span>
-            <p className="font-semibold text-gray-700">{author.trim()}</p>
+          <div key={index + author} className="flex items-center gap-3">
+            <div className="flex h-8 w-8 items-center justify-center rounded-full bg-gray-100 text-xs font-medium text-gray-600">
+              {author.trim().charAt(0).toUpperCase()}
+            </div>
+            <p className="text-sm font-medium text-gray-800">{author.trim()}</p>
           </div>
         ))}
       </div>
 
-      <p className="mt-3 text-xs text-gray-600">
-        Contribuição para o Dicionário de Português de Angola
-      </p>
+      <div className="mt-4 border-t border-gray-200 pt-3">
+        <p className="text-xs text-gray-500">
+          Agradecemos as contribuições para o Dicionário Angolano
+        </p>
+      </div>
     </div>
   );
 }
