@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import data from "@/assets/database/words.json";
-import { LoaderCircleIcon } from "lucide-react";
+import { LoaderCircleIcon, ShuffleIcon } from "lucide-react";
 import { Fragment, useEffect, useState } from "react";
 import { capitalizeFirst } from "@/helpers/capitalize-first";
 import Image from "next/image";
@@ -27,28 +27,27 @@ export function RandomWord() {
   return (
     <Link
       href={`/word/${word}`}
-      className="relative flex flex-col gap-2 overflow-hidden rounded-md border border-gray-300 p-4 transition hover:border-gray-500"
+      className="relative flex flex-col gap-2 overflow-hidden rounded-md border border-gray-300 p-4 transition hover:bg-gray-50"
     >
       {word && (
         <Fragment>
           <div className="flex flex-col">
-            <div className="flex justify-between">
+            <div className="mb-2 flex items-center gap-2">
+              <ShuffleIcon size={18} className="text-green-600" />
               <p className="text-sm font-semibold text-gray-700">
                 Palavra aleatória
               </p>
-
-              {/* <div className="z-10 flex h-[24px] w-[24px] items-center justify-center rounded-md bg-white/75">
-                <ArrowRight size={16} color="black" />
-              </div> */}
             </div>
 
             <p className="font-bold">{capitalizeFirst(word)}</p>
           </div>
 
           <div>
-            <p className="text-sm font-semibold text-gray-700">Significados</p>
+            <p className="text-xs text-gray-700">Significados</p>
 
-            <p className="mr-[80px] font-bold">{capitalizeFirst(means[0])}</p>
+            <p className="mr-[80px] font-medium text-shadow-gray-700">
+              {capitalizeFirst(means[0])}
+            </p>
           </div>
 
           <Image
