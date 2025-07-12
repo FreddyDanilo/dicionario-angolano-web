@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ROUTES } from "@/constants/urls";
 import { getWordRelated } from "@/data-access/get-word-related";
 import { LinkIcon } from "lucide-react";
+import { capitalizeFirst } from "@/helpers/capitalize-first";
 
 interface Props {
   word: string;
@@ -35,7 +36,7 @@ export function WordRelated({ word }: Props) {
               className="flex items-center justify-center rounded-md bg-indigo-50 p-2 text-center font-semibold text-indigo-700 transition-colors hover:bg-indigo-100 hover:text-indigo-800"
               key={item}
             >
-              {item}
+              {capitalizeFirst(item)}
             </Link>
           ))}
         </div>

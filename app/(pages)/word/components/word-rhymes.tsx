@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ROUTES } from "@/constants/urls";
 import { getWordRhymes } from "@/data-access/get-word-rhymes";
 import { MusicIcon } from "lucide-react";
+import { capitalizeFirst } from "@/helpers/capitalize-first";
 
 interface Props {
   word: string;
@@ -35,7 +36,7 @@ export function WordRhymes({ word }: Props) {
               className="flex items-center justify-center rounded-md bg-rose-50 p-2 text-center font-semibold text-rose-700 transition-colors hover:bg-rose-100 hover:text-rose-800"
               key={item}
             >
-              {item}
+              {capitalizeFirst(item)}
             </Link>
           ))}
         </div>
