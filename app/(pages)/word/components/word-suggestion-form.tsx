@@ -53,7 +53,7 @@ export function WordSuggestionForm({ word }: Props) {
     <div className="grid gap-4">
       <button
         onClick={() => setShowForm((prev) => !prev)}
-        className="flex cursor-pointer items-center justify-center gap-2 rounded-md border border-gray-200 bg-gray-100 p-2 text-sm font-semibold transition hover:bg-gray-200"
+        className="flex cursor-pointer items-center justify-center gap-2 rounded-md border border-gray-200 bg-gray-50 p-2 text-sm font-semibold transition hover:bg-gray-100"
       >
         <MessageSquarePlus className="h-4 w-4" />
         {showForm ? "Cancelar sugestão" : "Fazer sugestão"}
