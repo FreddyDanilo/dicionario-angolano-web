@@ -18,6 +18,7 @@ export const ROUTES = {
   words: "/words",
   about_us: "/about-us",
   contact: "/contact",
+  team: "/team",
   terms_of_use: "/terms-of-use",
   transparency: "/transparency",
   privacy_policy: "/privacy-policy",

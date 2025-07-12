@@ -1,17 +1,7 @@
-import { CREDITS } from "./credits";
 import { Breadcrumbs } from "@/app/components/breadcrumbs";
 import { SchemaOrg } from "@/app/components/schema-org";
 import { Metadata } from "next";
-import { getTotalWords } from "@/data-access/get-total-words";
-import Link from "next/link";
-import data from "@/public/app-version.json";
-const app = data as AppVersion;
-
-type AppVersion = {
-  version: string;
-  news: string[];
-  date?: string;
-};
+import { TeamGrid } from "./components/team-grid";
 
 export const metadata: Metadata = {
   title: "Sobre - Dicionário angolano",
@@ -38,8 +28,6 @@ export const metadata: Metadata = {
 };
 
 export default function AboutUsPage() {
-  const { totalWords } = getTotalWords();
-
   return (
     <div className="mx-auto grid w-full max-w-[1080px] gap-4 p-4">
       <Breadcrumbs items={[{ label: "Sobre" }]} />
@@ -62,82 +50,32 @@ export default function AboutUsPage() {
         </p>
       </div>
 
-      <div className="grid gap-4 md:grid-cols-2">
-        <div className="rounded-md border border-gray-300 p-4">
-          <h2 className="mb-2 font-bold text-gray-700">Estatísticas</h2>
-          <div className="grid gap-2">
-            <p>
-              <strong>Total de palavras:</strong> {totalWords}
-            </p>
-            <p>
-              <strong>Idiomas suportados:</strong> Português, Inglês
-            </p>
-            <p>
-              <strong>Última atualização:</strong> {app?.date && `${app.date}`}
-            </p>
-          </div>
-        </div>
-
-        <div className="rounded-md border border-gray-300 p-4">
-          <h2 className="mb-2 font-bold text-gray-700">Missão</h2>
-          <p>
-            Preservar e promover o português angolano, tornando-o acessível para
-            estudantes, professores, pesquisadores e entusiastas da cultura
-            angolana em todo o mundo.
-          </p>
-        </div>
-      </div>
-
       <div className="grid gap-2">
-        <h2 className="font-bold text-gray-700">Como Funciona a Busca</h2>
-
+        <h1 className="text-xl font-bold text-gray-700">Nossa Equipa</h1>
         <p>
-          Como muitas das palavras no Dicionário angolano são frequentemente
-          palavras com origens nas línguas nacionais ou regionais, algumas
-          palavras podem estar escritas de formas diferentes.
-        </p>
-
-        <p>
-          Para facilitar, o Dicionário angolano possui um algoritmo de busca
-          inteligente que permite encontrar palavras mesmo que sejam digitadas
-          conforme sua pronúncia.
-        </p>
-        <p>
-          Por exemplo, para encontrar a palavra{" "}
-          <span className="font-bold">&quot;kwanza&quot;</span>, você pode
-          digitar{" "}
-          <span className="font-bold">&quot;cuanza ou quanza&quot;</span>.
-          Assim, enquanto a pronúncia for a mesma, o sistema ajudará você a
-          localizar a palavra desejada.
+          Conheça as pessoas que dão vida ao projeto Dicionário Angolano, que
+          dedicam tempo, talento e carinho para valorizar e preservar a língua
+          portuguesa de Angola. Juntos, construímos um espaço de partilha,
+          aprendizagem e orgulho para todos.
         </p>
       </div>
 
+      <TeamGrid />
+
       <div className="grid gap-2">
-        <h2 className="font-bold text-gray-700">Créditos</h2>
-
-        <div className="grid gap-4 md:grid-cols-3">
-          {CREDITS.map((user, index) => (
-            <Link
-              className="text-decoration-none flex items-center justify-between gap-2 rounded-md border border-gray-300 p-4"
-              href={user.link}
-              key={index}
-              target={user.link !== "#" ? "_blank" : "_self"}
-            >
-              <div className="flex flex-col">
-                <p className="font-bold">{user.name}</p>
-                <p className="text-sm font-semibold text-gray-700">
-                  {user.role}
-                </p>
-              </div>
-
-              {user.link !== "#" && (
-                <p className="rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold transition hover:bg-gray-300">
-                  Seguir
-                </p>
-              )}
-            </Link>
-          ))}
-        </div>
+        <h2 className="font-bold text-gray-700">Junte-se à Nossa Missão</h2>
+        <p>
+          Interessado em contribuir para o Dicionário angolano? Estamos sempre à
+          procura de linguistas, pesquisadores, contribuidores e entusiastas da
+          língua portuguesa de Angola.
+        </p>
+        <p>
+          Entre em contacto connosco através da nossa{" "}
+          <a href="/contact" className="text-blue-600 hover:underline">
+            página de contacto
+          </a>{" "}
+          para saber mais sobre como pode fazer parte da nossa equipa.
+        </p>
       </div>
 
       <SchemaOrg
