@@ -56,6 +56,7 @@ const teamMembersData: Partial<
   },
   "Alessandro de Almeida": {
     role: "Contribuidor Especial",
+    photo: "/team/alessandro-de-almeida.jpg",
     hierarchy: "honorary",
     bio: "",
     joinDate: "2024",
