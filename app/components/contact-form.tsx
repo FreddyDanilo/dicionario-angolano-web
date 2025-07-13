@@ -1,9 +1,9 @@
 "use client";
 
 import { useContactForm } from "@/hooks/use-contact-form";
-import { useForm } from "react-hook-form";
+import { ContactFormData, contactSchema } from "@/schemas/contact-schema";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { contactSchema, ContactFormData } from "@/schemas/contact-schema";
+import { useForm } from "react-hook-form";
 
 export function ContactForm() {
   const { handleContactFormSubmit } = useContactForm();
@@ -18,66 +18,89 @@ export function ContactForm() {
 
   return (
     <form
+      key="suggestion-form"
       onSubmit={handleSubmit(onSubmit)}
-      className="grid gap-2 rounded-md border border-gray-300 p-4"
+      className="grid gap-4 rounded-md border border-gray-300 p-4"
     >
-      <div className="grid gap-2">
-        <label htmlFor="name" className="font-bold">
-          Nome:
-        </label>
-
+      <div className="hidden">
         <input
           {...register("name")}
-          id="name"
-          className="rounded-md border border-gray-300 p-2"
-          placeholder="Digite seu nome"
+          id="word"
+          disabled
+          className="rounded-md border border-gray-300 bg-gray-100 p-2 text-gray-600"
         />
-
         {errors.name && (
           <span className="text-sm text-red-500">{errors.name.message}</span>
         )}
       </div>
 
-      <div className="grid gap-2">
-        <label htmlFor="email" className="font-bold">
-          E-mail:
+      <div className="grid gap-1">
+        <label
+          htmlFor="name"
+          className="block text-sm font-medium text-gray-700"
+        >
+          Seu nome *
         </label>
+        <input
+          {...register("name")}
+          id="name"
+          className="w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
+          placeholder="Seu nome completo"
+        />
+        {errors.name && (
+          <span className="text-sm text-red-500">{errors.name.message}</span>
+        )}
+      </div>
 
+      <div className="grid gap-1">
+        <label
+          htmlFor="email"
+          className="block text-sm font-medium text-gray-700"
+        >
+          Seu email *
+        </label>
         <input
           {...register("email")}
           id="email"
-          className="rounded-md border border-gray-300 p-2"
-          placeholder="Digite seu e-mail"
+          type="email"
+          className="w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
+          placeholder="seu@email.com"
         />
-
         {errors.email && (
           <span className="text-sm text-red-500">{errors.email.message}</span>
         )}
       </div>
 
-      <div className="grid gap-2">
-        <label htmlFor="message" className="font-bold">
-          Mensagem:
+      <div className="grid gap-1">
+        <label
+          htmlFor="suggestion"
+          className="block text-sm font-medium text-gray-700"
+        >
+          Mensagem *
         </label>
-
         <textarea
           {...register("message")}
-          id="message"
-          className="rounded-md border border-gray-300 p-2"
-          placeholder="Digite sua mensagem"
+          id="suggestion"
+          className="w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
+          placeholder="Escreva sua sugestão ou correção para melhorar a definição"
+          rows={4}
         />
-
         {errors.message && (
           <span className="text-sm text-red-500">{errors.message.message}</span>
         )}
+        <p className="mt-1 text-xs text-gray-500">
+          Ajude-nos a melhorar a definição ou adicione informações relevantes
+        </p>
       </div>
 
       <button
         type="submit"
-        className="cursor-pointer justify-self-end rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold transition hover:bg-gray-300"
+        className="flex w-full items-center justify-center gap-2 rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700 disabled:bg-blue-400"
       >
-        Enviar
+        Enviar Sugestão
       </button>
+
+      <p className="text-center text-xs text-gray-500">* Campos obrigatórios</p>
     </form>
   );
 }
