@@ -1,13 +1,13 @@
 "use client";
 
-import Link from "next/link";
-import Image from "next/image";
-import { useQuizGame } from "../hooks/use-quiz-game";
-import { Gamepad2Icon } from "lucide-react";
-import { ROUTES } from "@/constants/urls";
 import { PostAuthor } from "@/app/(pages)/blog/components/post-author";
-import { Quiz } from "@/data-access/get-quiz";
 import { SharePage } from "@/app/components/share-page";
+import { ROUTES } from "@/constants/urls";
+import { Quiz } from "@/data-access/get-quiz";
+import { Gamepad2Icon } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
+import { useQuizGame } from "../hooks/use-quiz-game";
 
 interface Props {
   quiz: Quiz;
@@ -99,8 +99,9 @@ export function QuizGame({ quiz }: Props) {
           </div>
 
           <button
+            type="submit"
             onClick={handleNextQuestionClick}
-            className="cursor-pointer rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold transition hover:bg-gray-300"
+            className="flex cursor-pointer items-center justify-center gap-2 rounded-md border border-gray-200 bg-gray-50 p-2 text-sm font-semibold transition hover:bg-gray-100"
           >
             Próxima
           </button>
