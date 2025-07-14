@@ -1,5 +1,16 @@
 {
-  "version": "5.0.0",
-  "date": "06.07.2025",
-  "news": ["+5 palavras adicionadas"]
+  "version": "6.0.0",
+  "date": "11.07.2025",
+  "news": [
+    "Sistema de favoritos completamente reformulado",
+    "Performance 3x mais rápida",
+    "Sincronização instantânea entre telas",
+    "Barra de pesquisa redesenhada",
+    "Estabilidade aumentada e bugs corrigidos",
+    "Experiência de usuário aprimorada",
+    "Histórico de palavras acessadas recentemente gratuito",
+    "+5 palavras adicionadas",
+    "+3 correções de exemplos feitas",
+    "Fomulário de sugestões de palavras melhorado"
+  ]
 }
