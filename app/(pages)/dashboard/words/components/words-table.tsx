@@ -1,20 +1,20 @@
 "use client";
 
+import { useWordsManagement } from "@/hooks/use-words-management";
 import { Word } from "@/interfaces/word";
-import { useState } from "react";
 import {
-  EditIcon,
-  TrashIcon,
-  SearchIcon,
-  VolumeXIcon,
-  ChevronUpIcon,
   ChevronDownIcon,
-  EyeIcon,
+  ChevronUpIcon,
   CircleCheckIcon,
   CircleXIcon,
+  EditIcon,
+  EyeIcon,
+  SearchIcon,
+  Trash2Icon,
+  VolumeXIcon,
 } from "lucide-react";
 import Link from "next/link";
-import { useWordsManagement } from "@/hooks/use-words-management";
+import { useState } from "react";
 
 interface WordsTableProps {
   words: Word[];
@@ -246,31 +246,35 @@ export function WordsTable({ words }: WordsTableProps) {
                   )}
                 </td>
                 <td className="px-6 py-4 text-sm font-medium whitespace-nowrap">
-                  <div className="flex items-center gap-2">
-                    <Link
-                      href={`/words/${word.word}`}
-                      className="text-blue-600 hover:text-blue-900"
-                      title="Visualizar palavra"
-                      target="_blank"
-                    >
-                      <EyeIcon size={16} />
-                    </Link>
-                    <Link
-                      href={`/dashboard/words/edit/${encodeURIComponent(word.word)}`}
-                      className="text-gray-600 hover:text-gray-900"
-                      title="Editar palavra"
-                    >
-                      <EditIcon size={16} />
-                    </Link>
-                    <button
-                      onClick={() => handleDeleteWord(word.word)}
-                      disabled={isDeleting}
-                      className="text-red-600 hover:text-red-900 disabled:cursor-not-allowed disabled:opacity-50"
-                      title="Remover palavra"
-                    >
-                      <TrashIcon size={16} />
-                    </button>
-                  </div>
+                  <td className="px-6 py-4 text-center whitespace-nowrap">
+                    <div className="flex items-center justify-center gap-2">
+                      <Link
+                        href={`/words/${word.word}`}
+                        target="_blank"
+                        className="rounded-md bg-green-100 p-2 text-green-600 hover:bg-green-200 focus:ring-2 focus:ring-green-500 focus:ring-offset-2 focus:outline-none"
+                        title="Visualizar palavra"
+                      >
+                        <EyeIcon size={16} />
+                      </Link>
+
+                      <Link
+                        href={`/dashboard/words/edit/${encodeURIComponent(word.word)}`}
+                        className="rounded-md bg-blue-100 p-2 text-blue-600 hover:bg-blue-200 focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:outline-none"
+                        title="Editar Palavra"
+                      >
+                        <EditIcon size={16} />
+                      </Link>
+
+                      <button
+                        onClick={() => handleDeleteWord(word.word)}
+                        disabled={isDeleting}
+                        className="rounded-md bg-red-100 p-2 text-red-600 hover:bg-red-200 focus:ring-2 focus:ring-red-500 focus:ring-offset-2 focus:outline-none disabled:opacity-50"
+                        title="Deletar Palavra"
+                      >
+                        <Trash2Icon size={16} />
+                      </button>
+                    </div>
+                  </td>
                 </td>
               </tr>
             ))}
