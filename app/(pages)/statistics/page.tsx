@@ -128,7 +128,7 @@ export default function StatisticsPage() {
           <h1 className="text-2xl font-bold text-gray-700">
             Estatísticas do Dicionário
           </h1>
-          <p className="text-gray-600">
+          <p className="text-md text-gray-600">
             Dados e análises sobre o crescimento e conteúdo do nosso dicionário
           </p>
         </div>

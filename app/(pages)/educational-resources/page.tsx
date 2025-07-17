@@ -175,7 +175,7 @@ export default function EducationalResourcesPage() {
           Recursos Educacionais
         </h1>
 
-        <p className="text-gray-600">
+        <p className="text-md text-gray-600">
           Explore nossos recursos educacionais cuidadosamente desenvolvidos para
           apoiar o aprendizado do português angolano. Nossos materiais são
           adequados para estudantes, professores, pesquisadores e qualquer

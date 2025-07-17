@@ -131,7 +131,7 @@ export default function LanguageHistoryPage() {
           <h1 className="text-2xl font-bold text-gray-700">
             História da Língua Portuguesa em Angola
           </h1>
-          <p className="text-gray-600">
+          <p className="text-md text-gray-600">
             Conheça a rica história da evolução da língua portuguesa em Angola e
             sua influência cultural única.
           </p>

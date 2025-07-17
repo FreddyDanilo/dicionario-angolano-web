@@ -33,7 +33,7 @@ export default function TransparencyPage() {
       <Breadcrumbs items={[{ label: "Transparência" }]} />
 
       <div className="grid gap-2">
-        <h1 className="text-xl font-bold text-gray-700">Transparência</h1>
+        <h1 className="text-2xl font-bold text-gray-700">Transparência</h1>
         <p className="text-sm text-gray-600">
           Última atualização: {new Date().toLocaleDateString("pt-AO")}
         </p>

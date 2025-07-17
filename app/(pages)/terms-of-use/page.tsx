@@ -26,7 +26,7 @@ export default function TermsOfUsePage() {
       <Breadcrumbs items={[{ label: "Termos de Uso" }]} />
 
       <div className="grid gap-2">
-        <h1 className="text-xl font-bold text-gray-700">Termos de Uso</h1>
+        <h1 className="text-2xl font-bold text-gray-700">Termos de Uso</h1>
         <p className="text-sm text-gray-600">
           Última atualização: {new Date().toLocaleDateString("pt-AO")}
         </p>

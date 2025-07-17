@@ -47,7 +47,7 @@ export default function QuizPage() {
             <h1 className="text-2xl font-bold text-gray-700">
               Quiz - Teste os seus conhecimentos
             </h1>
-            <p className="text-gray-600">
+            <p className="text-md text-gray-600">
               Desafie seus conhecimentos com nossos quizzes interativos sobre o
               português angolano, cultura, história, geografia e muito mais.
             </p>

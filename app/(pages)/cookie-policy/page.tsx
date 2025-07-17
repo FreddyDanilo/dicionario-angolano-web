@@ -26,8 +26,10 @@ export default function CookiePolicyPage() {
       <Breadcrumbs items={[{ label: "Política de Cookies" }]} />
 
       <div className="grid gap-2">
-        <h1 className="text-xl font-bold text-gray-700">Política de Cookies</h1>
-        <p className="text-sm text-gray-600">
+        <h1 className="text-2xl font-bold text-gray-700">
+          Política de Cookies
+        </h1>
+        <p className="text-md text-gray-600">
           Última atualização: {new Date().toLocaleDateString("pt-AO")}
         </p>
         <p>

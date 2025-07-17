@@ -33,7 +33,7 @@ export default function AboutUsPage() {
       <Breadcrumbs items={[{ label: "Sobre" }]} />
 
       <div className="grid gap-2">
-        <h1 className="text-xl font-bold text-gray-700">Sobre</h1>
+        <h1 className="text-2xl font-bold text-gray-700">Sobre</h1>
 
         <p>
           O Dicionário angolano é um projeto dedicado à preservação e promoção

@@ -182,7 +182,7 @@ export default function StudyGuidesPage() {
 
         <h1 className="text-2xl font-bold text-gray-700">Guias de Estudo</h1>
 
-        <p className="text-gray-600">
+        <p className="text-md text-gray-600">
           Aprenda português angolano de forma estruturada e progressiva. Nossos
           guias são organizados por níveis de dificuldade e incluem exercícios
           práticos, técnicas de memorização e contexto cultural.

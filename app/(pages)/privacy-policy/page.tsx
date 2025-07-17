@@ -25,7 +25,7 @@ export default function PrivacyPolicyPage() {
       <Breadcrumbs items={[{ label: "Política de Privacidade" }]} />
 
       <div className="grid gap-2">
-        <h1 className="text-xl font-bold text-gray-700">
+        <h1 className="text-2xl font-bold text-gray-700">
           Política de Privacidade
         </h1>
         <p className="text-sm text-gray-600">

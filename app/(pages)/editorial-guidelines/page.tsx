@@ -37,7 +37,7 @@ export default function EditorialGuidelinesPage() {
           Diretrizes Editoriais
         </h1>
 
-        <div className="grid gap-4 text-gray-700">
+        <div className="text-md grid gap-4 text-gray-700">
           <section>
             <h2 className="mb-4 text-xl font-semibold">1. Missão Editorial</h2>
             <p className="mb-4">

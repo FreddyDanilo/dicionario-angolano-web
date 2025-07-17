@@ -50,7 +50,7 @@ export default function TeacherResourcesPage() {
           Recursos para Professores
         </h1>
 
-        <p className="text-gray-600">
+        <p className="text-md text-gray-600">
           Materiais especializados para educadores que desejam ensinar português
           angolano. Planos de aula prontos, atividades práticas, ferramentas de
           avaliação e recursos para desenvolvimento profissional.

@@ -50,7 +50,7 @@ export default function ExercisesPage() {
           Exercícios Práticos
         </h1>
 
-        <p className="text-gray-600">
+        <p className="text-md text-gray-600">
           Desenvolva suas habilidades no português angolano através de
           exercícios práticos e estruturados. Pratique escrita, escuta,
           conversação e memorização com atividades baseadas em situações reais.

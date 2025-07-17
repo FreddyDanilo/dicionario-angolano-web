@@ -36,7 +36,7 @@ export default function AdvancedSearchPage() {
       <div className="grid gap-4">
         <div className="grid gap-2">
           <h1 className="text-2xl font-bold text-gray-700">Busca Avançada</h1>
-          <p className="text-gray-600">
+          <p className="text-md text-gray-600">
             Use filtros avançados para encontrar exatamente o que você procura
             no nosso dicionário
           </p>

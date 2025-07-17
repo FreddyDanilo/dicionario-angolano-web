@@ -45,7 +45,7 @@ export default function ContributePage() {
             <h1 className="text-2xl font-bold text-gray-700">
               Como Contribuir
             </h1>
-            <p className="text-gray-600">
+            <p className="text-md text-gray-600">
               Ajude-nos a expandir e melhorar o Dicionário angolano. Sua
               contribuição é fundamental para preservar o português de Angola.
             </p>

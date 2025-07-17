@@ -33,8 +33,8 @@ export default function ContactPage() {
       <Breadcrumbs items={[{ label: "Contato" }]} />
 
       <div className="grid gap-2">
-        <h1 className="text-xl font-bold text-gray-700">Entre em Contato</h1>
-        <p>
+        <h1 className="text-2xl font-bold text-gray-700">Entre em Contato</h1>
+        <p className="text-md">
           Se você tiver dúvidas, sugestões ou comentários sobre o Dicionário
           angolano, ficaremos felizes em ouvir você. Por favor, seja gentil,
           pois, às vezes, nossas mães leem nossos e-mails. Preencha o formulário

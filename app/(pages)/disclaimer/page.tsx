@@ -34,12 +34,12 @@ export default function DisclaimerPage() {
       <Breadcrumbs items={[{ label: "Disclaimer" }]} />
 
       <div className="grid gap-2">
-        <h1 className="text-xl font-bold text-gray-700">Disclaimer</h1>
+        <h1 className="text-2xl font-bold text-gray-700">Disclaimer</h1>
         <p className="text-sm text-gray-600">
           Última atualização: {new Date().toLocaleDateString("pt-AO")}
         </p>
 
-        <p>
+        <p className="text-md">
           O Dicionário Angolano é uma plataforma dedicada à preservação e
           promoção do português angolano, com o objetivo de fornecer um recurso
           para a aprendizagem e compreensão das palavras e expressões da cultura
