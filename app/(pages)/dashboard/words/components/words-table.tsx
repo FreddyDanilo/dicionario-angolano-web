@@ -100,9 +100,9 @@ export function WordsTable({ words }: WordsTableProps) {
   const SortIcon = ({ field }: { field: SortField }) => {
     if (sortField !== field) return null;
     return sortDirection === "asc" ? (
-      <ChevronUpIcon className="h-4 w-4" />
+      <ChevronUpIcon size={16} />
     ) : (
-      <ChevronDownIcon className="h-4 w-4" />
+      <ChevronDownIcon size={16} />
     );
   };
 
@@ -116,7 +116,7 @@ export function WordsTable({ words }: WordsTableProps) {
             onClick={clearMessages}
             className="ml-auto text-green-500 hover:text-green-700"
           >
-            <CircleXIcon className="h-4 w-4" />
+            <CircleXIcon size={16} />
           </button>
         </div>
       )}
@@ -129,7 +129,7 @@ export function WordsTable({ words }: WordsTableProps) {
             onClick={clearMessages}
             className="ml-auto text-red-500 hover:text-red-700"
           >
-            <CircleXIcon className="h-4 w-4" />
+            <CircleXIcon size={16} />
           </button>
         </div>
       )}
@@ -248,18 +248,19 @@ export function WordsTable({ words }: WordsTableProps) {
                 <td className="px-6 py-4 text-sm font-medium whitespace-nowrap">
                   <div className="flex items-center gap-2">
                     <Link
-                      href={`/dictionary/${word.word}`}
+                      href={`/words/${word.word}`}
                       className="text-blue-600 hover:text-blue-900"
                       title="Visualizar palavra"
+                      target="_blank"
                     >
-                      <EyeIcon className="h-4 w-4" />
+                      <EyeIcon size={16} />
                     </Link>
                     <Link
                       href={`/dashboard/words/edit/${encodeURIComponent(word.word)}`}
                       className="text-gray-600 hover:text-gray-900"
                       title="Editar palavra"
                     >
-                      <EditIcon className="h-4 w-4" />
+                      <EditIcon size={16} />
                     </Link>
                     <button
                       onClick={() => handleDeleteWord(word.word)}
@@ -267,7 +268,7 @@ export function WordsTable({ words }: WordsTableProps) {
                       className="text-red-600 hover:text-red-900 disabled:cursor-not-allowed disabled:opacity-50"
                       title="Remover palavra"
                     >
-                      <TrashIcon className="h-4 w-4" />
+                      <TrashIcon size={16} />
                     </button>
                   </div>
                 </td>
