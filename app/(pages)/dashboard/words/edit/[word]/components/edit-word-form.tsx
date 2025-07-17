@@ -188,23 +188,23 @@ export function EditWordForm({ word }: EditWordFormProps) {
   }, [successMessage, clearMessages]);
 
   return (
-    <div className="grid gap-6">
+    <div className="grid gap-4">
       {successMessage && (
-        <div className="flex items-center gap-2 rounded-lg bg-green-50 p-4 text-green-700">
+        <div className="flex items-center gap-2 rounded-md bg-green-50 p-4 text-green-700">
           <CircleCheckIcon className="h-5 w-5" />
           <span className="text-sm font-medium">{successMessage}</span>
         </div>
       )}
 
       {errorMessage && (
-        <div className="flex items-center gap-2 rounded-lg bg-red-50 p-4 text-red-700">
+        <div className="flex items-center gap-2 rounded-md bg-red-50 p-4 text-red-700">
           <CircleXIcon className="h-5 w-5" />
           <span className="text-sm font-medium">{errorMessage}</span>
         </div>
       )}
 
-      <form onSubmit={handleSubmit(onSubmit)} className="grid gap-6">
-        <div className="grid gap-4 rounded-lg border border-gray-200 bg-white p-6">
+      <form onSubmit={handleSubmit(onSubmit)} className="grid gap-4">
+        <div className="grid gap-4 rounded-md border border-gray-200 bg-white p-4">
           <h3 className="text-lg font-medium text-gray-900">
             Informações Básicas
           </h3>
@@ -221,7 +221,7 @@ export function EditWordForm({ word }: EditWordFormProps) {
                 {...register("word")}
                 type="text"
                 id="word"
-                className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
+                className="mt-1 block w-full rounded-md border border-gray-300 px-4 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
                 placeholder="Digite a palavra"
               />
               {errors.word && (
@@ -242,7 +242,7 @@ export function EditWordForm({ word }: EditWordFormProps) {
                 {...register("syllables")}
                 type="text"
                 id="syllables"
-                className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
+                className="mt-1 block w-full rounded-md border border-gray-300 px-4 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
                 placeholder="pa-la-vra"
               />
               {errors.syllables && (
@@ -263,7 +263,7 @@ export function EditWordForm({ word }: EditWordFormProps) {
                 {...register("author")}
                 type="text"
                 id="author"
-                className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
+                className="mt-1 block w-full rounded-md border border-gray-300 px-4 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
                 placeholder="Nome do autor"
               />
               {errors.author && (
@@ -283,7 +283,7 @@ export function EditWordForm({ word }: EditWordFormProps) {
               <select
                 {...register("part-of-speech")}
                 id="part-of-speech"
-                className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
+                className="mt-1 block w-full rounded-md border border-gray-300 px-4 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
               >
                 <option value="">Selecione uma classe</option>
                 <option value="Substantivo">Substantivo</option>
@@ -316,7 +316,7 @@ export function EditWordForm({ word }: EditWordFormProps) {
               {...register("description")}
               id="description"
               rows={3}
-              className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
+              className="mt-1 block w-full rounded-md border border-gray-300 px-4 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
               placeholder="Descrição adicional da palavra"
             />
             {errors.description && (
@@ -337,7 +337,7 @@ export function EditWordForm({ word }: EditWordFormProps) {
               {...register("audio")}
               type="url"
               id="audio"
-              className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
+              className="mt-1 block w-full rounded-md border border-gray-300 px-4 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
               placeholder="https://exemplo.com/audio.mp3"
             />
             {errors.audio && (
@@ -363,7 +363,7 @@ export function EditWordForm({ word }: EditWordFormProps) {
           </div>
         </div>
 
-        <div className="grid gap-4 rounded-lg border border-gray-200 bg-white p-6">
+        <div className="grid gap-4 rounded-md border border-gray-200 bg-white p-4">
           <div className="flex items-center justify-between">
             <h3 className="text-lg font-medium text-gray-900">
               Significados *
@@ -371,21 +371,21 @@ export function EditWordForm({ word }: EditWordFormProps) {
             <button
               type="button"
               onClick={addMeaning}
-              className="flex items-center gap-2 rounded-md bg-blue-600 px-3 py-2 text-sm font-medium text-white hover:bg-blue-700"
+              className="flex items-center gap-2 rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700"
             >
               <PlusIcon className="h-4 w-4" />
               Adicionar
             </button>
           </div>
 
-          <div className="grid gap-3">
+          <div className="grid gap-4">
             {means.map((meaning, index) => (
               <div key={index} className="flex gap-2">
                 <input
                   type="text"
                   value={meaning}
                   onChange={(e) => updateMeaning(index, e.target.value)}
-                  className="flex-1 rounded-md border border-gray-300 px-3 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
+                  className="flex-1 rounded-md border border-gray-300 px-4 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
                   placeholder={`Significado ${index + 1}`}
                   required
                 />
@@ -393,7 +393,7 @@ export function EditWordForm({ word }: EditWordFormProps) {
                   <button
                     type="button"
                     onClick={() => removeMeaning(index)}
-                    className="flex items-center justify-center rounded-md border border-gray-300 px-3 py-2 text-gray-400 hover:text-red-500"
+                    className="flex items-center justify-center rounded-md border border-gray-300 px-4 py-2 text-gray-400 hover:text-red-500"
                   >
                     <XIcon className="h-4 w-4" />
                   </button>
@@ -403,7 +403,7 @@ export function EditWordForm({ word }: EditWordFormProps) {
           </div>
         </div>
 
-        <div className="grid gap-4 rounded-lg border border-gray-200 bg-white p-6">
+        <div className="grid gap-4 rounded-md border border-gray-200 bg-white p-4">
           <div className="flex items-center justify-between">
             <h3 className="text-lg font-medium text-gray-900">
               Traduções em Inglês *
@@ -411,21 +411,21 @@ export function EditWordForm({ word }: EditWordFormProps) {
             <button
               type="button"
               onClick={addEnglishMeaning}
-              className="flex items-center gap-2 rounded-md bg-blue-600 px-3 py-2 text-sm font-medium text-white hover:bg-blue-700"
+              className="flex items-center gap-2 rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700"
             >
               <PlusIcon className="h-4 w-4" />
               Adicionar
             </button>
           </div>
 
-          <div className="grid gap-3">
+          <div className="grid gap-4">
             {englishMeanings.map((meaning, index) => (
               <div key={index} className="flex gap-2">
                 <input
                   type="text"
                   value={meaning}
                   onChange={(e) => updateEnglishMeaning(index, e.target.value)}
-                  className="flex-1 rounded-md border border-gray-300 px-3 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
+                  className="flex-1 rounded-md border border-gray-300 px-4 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
                   placeholder={`Tradução ${index + 1}`}
                   required
                 />
@@ -433,7 +433,7 @@ export function EditWordForm({ word }: EditWordFormProps) {
                   <button
                     type="button"
                     onClick={() => removeEnglishMeaning(index)}
-                    className="flex items-center justify-center rounded-md border border-gray-300 px-3 py-2 text-gray-400 hover:text-red-500"
+                    className="flex items-center justify-center rounded-md border border-gray-300 px-4 py-2 text-gray-400 hover:text-red-500"
                   >
                     <XIcon className="h-4 w-4" />
                   </button>
@@ -443,13 +443,13 @@ export function EditWordForm({ word }: EditWordFormProps) {
           </div>
         </div>
 
-        <div className="grid gap-4 rounded-lg border border-gray-200 bg-white p-6">
+        <div className="grid gap-4 rounded-md border border-gray-200 bg-white p-4">
           <div className="flex items-center justify-between">
             <h3 className="text-lg font-medium text-gray-900">Exemplos *</h3>
             <button
               type="button"
               onClick={addExample}
-              className="flex items-center gap-2 rounded-md bg-blue-600 px-3 py-2 text-sm font-medium text-white hover:bg-blue-700"
+              className="flex items-center gap-2 rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700"
             >
               <PlusIcon className="h-4 w-4" />
               Adicionar
@@ -460,7 +460,7 @@ export function EditWordForm({ word }: EditWordFormProps) {
             {examples.map((example, index) => (
               <div
                 key={index}
-                className="grid gap-3 rounded-lg border border-gray-200 p-4"
+                className="grid gap-4 rounded-md border border-gray-200 p-4"
               >
                 <div className="flex items-center justify-between">
                   <span className="text-sm font-medium text-gray-700">
@@ -477,7 +477,7 @@ export function EditWordForm({ word }: EditWordFormProps) {
                   )}
                 </div>
 
-                <div className="grid gap-3">
+                <div className="grid gap-4">
                   <div>
                     <label className="block text-sm text-gray-600">
                       Com a palavra-chave *
@@ -488,7 +488,7 @@ export function EditWordForm({ word }: EditWordFormProps) {
                       onChange={(e) =>
                         updateExample(index, "withKey", e.target.value)
                       }
-                      className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
+                      className="mt-1 block w-full rounded-md border border-gray-300 px-4 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
                       placeholder="Exemplo usando a palavra"
                       required
                     />
@@ -504,7 +504,7 @@ export function EditWordForm({ word }: EditWordFormProps) {
                       onChange={(e) =>
                         updateExample(index, "withoutKey", e.target.value)
                       }
-                      className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
+                      className="mt-1 block w-full rounded-md border border-gray-300 px-4 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
                       placeholder="Exemplo substituindo a palavra"
                       required
                     />
@@ -520,7 +520,7 @@ export function EditWordForm({ word }: EditWordFormProps) {
                       onChange={(e) =>
                         updateExample(index, "translation", e.target.value)
                       }
-                      className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
+                      className="mt-1 block w-full rounded-md border border-gray-300 px-4 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none"
                       placeholder="Tradução do exemplo"
                       required
                     />
@@ -531,7 +531,7 @@ export function EditWordForm({ word }: EditWordFormProps) {
           </div>
         </div>
 
-        <div className="flex justify-end gap-3">
+        <div className="flex justify-end gap-4">
           <button
             type="button"
             onClick={() => router.push("/dashboard/words")}
