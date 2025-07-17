@@ -52,7 +52,8 @@ export default function AddWordPage() {
       <Breadcrumbs
         items={[
           { label: "Dashboard", href: "/dashboard" },
-          { label: "Adicionar Palavra" },
+          { label: "Palavras", href: "/words" },
+          { label: "Adicionar" },
         ]}
       />
 
