@@ -3,23 +3,23 @@
 import { Breadcrumbs } from "@/app/components/breadcrumbs";
 import { SchemaOrg } from "@/app/components/schema-org";
 import { getWords } from "@/data-access/get-words";
-import { useState } from "react";
+import { useWordsManagement } from "@/hooks/use-words-management";
 import {
-  EditIcon,
-  TrashIcon,
-  SearchIcon,
-  Volume2Icon,
-  ChevronUpIcon,
+  BookOpenIcon,
   ChevronDownIcon,
-  EyeIcon,
+  ChevronUpIcon,
   CircleCheckIcon,
   CircleXIcon,
-  BookOpenIcon,
+  EditIcon,
+  EyeIcon,
   LanguagesIcon,
+  SearchIcon,
+  Trash2Icon,
   UserIcon,
+  Volume2Icon,
 } from "lucide-react";
 import Link from "next/link";
-import { useWordsManagement } from "@/hooks/use-words-management";
+import { useState } from "react";
 
 import { WordsManagementInstructions } from "./components/words-management-instructions";
 
@@ -356,28 +356,31 @@ export default function WordsPage() {
                       )}
                     </td>
                     <td className="px-6 py-4 text-sm font-medium whitespace-nowrap">
-                      <div className="flex items-center gap-2">
+                      <div className="flex items-center justify-center gap-2">
                         <Link
-                          href={`/dictionary/${word.word}`}
-                          className="text-blue-600 hover:text-blue-900"
+                          href={`/words/${word.word}`}
+                          target="_blank"
+                          className="rounded-md bg-green-100 p-2 text-green-600 hover:bg-green-200 focus:ring-2 focus:ring-green-500 focus:ring-offset-2 focus:outline-none"
                           title="Visualizar palavra"
                         >
-                          <EyeIcon className="h-4 w-4" />
+                          <EyeIcon size={16} />
                         </Link>
+
                         <Link
                           href={`/dashboard/words/edit/${encodeURIComponent(word.word)}`}
-                          className="text-gray-600 hover:text-gray-900"
-                          title="Editar palavra"
+                          className="rounded-md bg-blue-100 p-2 text-blue-600 hover:bg-blue-200 focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:outline-none"
+                          title="Editar Palavra"
                         >
-                          <EditIcon className="h-4 w-4" />
+                          <EditIcon size={16} />
                         </Link>
+
                         <button
                           onClick={() => handleDeleteWord(word.word)}
                           disabled={isDeleting}
-                          className="text-red-600 hover:text-red-900 disabled:cursor-not-allowed disabled:opacity-50"
-                          title="Remover palavra"
+                          className="rounded-md bg-red-100 p-2 text-red-600 hover:bg-red-200 focus:ring-2 focus:ring-red-500 focus:ring-offset-2 focus:outline-none disabled:opacity-50"
+                          title="Deletar Palavra"
                         >
-                          <TrashIcon className="h-4 w-4" />
+                          <Trash2Icon size={16} />
                         </button>
                       </div>
                     </td>
