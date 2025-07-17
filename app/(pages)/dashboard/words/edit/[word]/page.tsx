@@ -1,18 +1,21 @@
 import { Breadcrumbs } from "@/app/components/breadcrumbs";
 import { SchemaOrg } from "@/app/components/schema-org";
 import { getWords } from "@/data-access/get-words";
-import { EditWordForm } from "./components/edit-word-form";
-import { notFound } from "next/navigation";
 import { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { EditWordForm } from "./components/edit-word-form";
 
-interface Props {
+interface EditWordPageProps {
   params: {
-    word: string;
+    word: Promise<Record<string, string | string[] | undefined>>;
   };
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const decodedWord = decodeURIComponent(params.word);
+export async function generateMetadata({
+  params,
+}: EditWordPageProps): Promise<Metadata> {
+  const word = await params.word;
+  const decodedWord = await decodeURIComponent(String(word));
 
   return {
     title: `Editar "${decodedWord}" - Dashboard`,
@@ -24,9 +27,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-export default function EditWordPage({ params }: Props) {
+export default async function EditWordPage({ params }: EditWordPageProps) {
   const { words } = getWords();
-  const decodedWord = decodeURIComponent(params.word);
+  const data = await params.word;
+  const decodedWord = await decodeURIComponent(String(data));
 
   const word = words.find((w) => w.word === decodedWord);
 
