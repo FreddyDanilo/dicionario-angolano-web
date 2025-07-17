@@ -6,17 +6,6 @@ import { ROUTES } from "@/constants/urls";
 import { HomeIcon, SearchIcon } from "lucide-react";
 import Link from "next/link";
 import { UsefulLinksSection } from "./(pages)/(home)/components/useful-links-section";
-import { Metadata } from "next";
-
-export const metadata: Metadata = {
-  title: "Página não encontrada - Dicionário angolano",
-  description:
-    "A página que você está procurando não foi encontrada. Explore nosso dicionário de português angolano.",
-  robots: {
-    index: false,
-    follow: false,
-  },
-};
 
 export default function NotFound() {
   return (
