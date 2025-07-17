@@ -10,11 +10,11 @@ export const metadata: Metadata = {
   title: "Blog - Dicionário de Português de Angola",
   description: "Explore as últimas atualizações no blog Dicionário angolano",
   openGraph: {
-    url: process.env.NEXT_PUBLIC_URL_NAKED,
+    url: "https://dicionarioangolano.com/blog",
     type: "website",
     title: "Blog - Dicionário de Português de Angola",
     siteName: "Dicionário angolano",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: ["https://dicionarioangolano.com/banner.png"],
   },
   keywords: [
     "angolino",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "dicionário de português de angola",
     "blog",
   ],
-  alternates: { canonical: process.env.NEXT_PUBLIC_URL_NAKED! },
+  alternates: { canonical: "https://dicionarioangolano.com/blog" },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 

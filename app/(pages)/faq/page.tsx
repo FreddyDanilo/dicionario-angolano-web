@@ -11,11 +11,11 @@ export const metadata: Metadata = {
   description:
     "Encontre respostas para as perguntas mais frequentes sobre o Dicionário angolano. Tire suas dúvidas sobre como usar, pesquisar e contribuir para o nosso dicionário de português de Angola.",
   openGraph: {
-    url: `${process.env.NEXT_PUBLIC_URL!}faq`,
+    url: `https://dicionarioangolano.com/faq`,
     type: "website",
     title: "FAQ - Perguntas Frequentes - Dicionário angolano",
     siteName: "Dicionário angolano",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: [`https://dicionarioangolano.com/banner.png`],
   },
   keywords: [
     "FAQ",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     "como usar",
     "pesquisar palavras",
   ],
-  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}faq` },
+  alternates: { canonical: `https://dicionarioangolano.com/faq` },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 
@@ -104,7 +104,7 @@ export default function FAQPage() {
         type="website"
         title="FAQ - Perguntas Frequentes - Dicionário angolano"
         description="Encontre respostas para as perguntas mais frequentes sobre o Dicionário angolano"
-        url={`${process.env.NEXT_PUBLIC_URL!}faq`}
+        url={`https://dicionarioangolano.com/faq`}
       />
     </div>
   );

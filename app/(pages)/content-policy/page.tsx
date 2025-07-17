@@ -7,11 +7,11 @@ export const metadata: Metadata = {
   description:
     "Conheça nossas diretrizes e políticas de conteúdo para o Dicionário Angolano. Saiba como garantimos a qualidade e adequação do nosso conteúdo educacional.",
   openGraph: {
-    url: `${process.env.NEXT_PUBLIC_URL!}content-policy`,
+    url: `https://dicionarioangolano.com/content-policy`,
     type: "website",
     title: "Política de Conteúdo - Dicionário Angolano",
     siteName: "Dicionário Angolano",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: [`https://dicionarioangolano.com/banner.png`],
   },
   keywords: [
     "política de conteúdo",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "conteúdo educacional",
     "moderação",
   ],
-  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}content-policy` },
+  alternates: { canonical: `https://dicionarioangolano.com/content-policy` },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 
@@ -180,7 +180,7 @@ export default function ContentPolicyPage() {
         type="website"
         title="Política de Conteúdo - Dicionário Angolano"
         description="Conheça nossas diretrizes e políticas de conteúdo para o Dicionário Angolano"
-        url={`${process.env.NEXT_PUBLIC_URL!}content-policy`}
+        url={`https://dicionarioangolano.com/content-policy`}
       />
     </div>
   );

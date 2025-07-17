@@ -26,15 +26,15 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     title: `Categoria ${category}`,
     description: `Palavras que iniciam com a letra ${category.toLocaleUpperCase()}`,
     openGraph: {
-      url: `${process.env.NEXT_PUBLIC_URL!}category/${category}`,
+      url: `https://dicionarioangolano.com/category/${category}`,
       type: "website",
       title: `Categoria ${category}`,
       siteName: "Dicionário angolano",
-      images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+      images: [`https://dicionarioangolano.com/banner.png`],
     },
     keywords: [category, "dicionário", "angolano"],
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_URL!}category/${category}`,
+      canonical: `https://dicionarioangolano.com/category/${category}`,
     },
     authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
   };

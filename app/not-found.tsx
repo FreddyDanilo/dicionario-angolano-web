@@ -5,6 +5,17 @@ import { ROUTES } from "@/constants/urls";
 import { HomeIcon, SearchIcon } from "lucide-react";
 import Link from "next/link";
 import { UsefulLinksSection } from "./(pages)/(home)/components/useful-links-section";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Página não encontrada - Dicionário angolano",
+  description:
+    "A página que você está procurando não foi encontrada. Explore nosso dicionário de português angolano.",
+  robots: {
+    index: false,
+    follow: false,
+  },
+};
 
 export default function NotFound() {
   return (
@@ -80,7 +91,7 @@ export default function NotFound() {
         type="website"
         title="Página não encontrada - Dicionário angolano"
         description="A página que você está procurando não foi encontrada no Dicionário angolano"
-        url={`${process.env.NEXT_PUBLIC_URL!}404`}
+        url={`https://dicionarioangolano.com/404`}
       />
     </div>
   );

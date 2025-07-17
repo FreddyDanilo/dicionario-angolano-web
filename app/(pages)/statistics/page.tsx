@@ -17,11 +17,11 @@ export const metadata: Metadata = {
   description:
     "Veja as estatísticas detalhadas do Dicionário angolano: número de palavras, categorias, crescimento e muito mais.",
   openGraph: {
-    url: `${process.env.NEXT_PUBLIC_URL!}statistics`,
+    url: `https://dicionarioangolano.com/statistics`,
     type: "website",
     title: "Estatísticas - Dicionário angolano",
     siteName: "Dicionário angolano",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: [`https://dicionarioangolano.com/banner.png`],
   },
   keywords: [
     "estatísticas",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     "crescimento",
     "análise",
   ],
-  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}statistics` },
+  alternates: { canonical: `https://dicionarioangolano.com/statistics` },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 
@@ -299,7 +299,7 @@ export default function StatisticsPage() {
         type="website"
         title="Estatísticas - Dicionário angolano"
         description="Veja as estatísticas detalhadas do Dicionário angolano"
-        url={`${process.env.NEXT_PUBLIC_URL!}statistics`}
+        url={`https://dicionarioangolano.com/statistics`}
       />
     </div>
   );

@@ -13,11 +13,11 @@ export const metadata: Metadata = {
   description:
     "Descubra como você pode ajudar a expandir o Dicionário angolano. Contribua com palavras, correções, exemplos e ajude a preservar o português de Angola.",
   openGraph: {
-    url: `${process.env.NEXT_PUBLIC_URL!}contribute`,
+    url: `https://dicionarioangolano.com/contribute`,
     type: "website",
     title: "Como Contribuir - Dicionário angolano",
     siteName: "Dicionário angolano",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: [`https://dicionarioangolano.com/banner.png`],
   },
   keywords: [
     "contribuir",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     "correções",
     "comunidade",
   ],
-  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}contribute` },
+  alternates: { canonical: `https://dicionarioangolano.com/contribute` },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 
@@ -235,7 +235,7 @@ export default function ContributePage() {
         type="website"
         title="Como Contribuir - Dicionário angolano"
         description="Descubra como você pode ajudar a expandir o Dicionário angolano"
-        url={`${process.env.NEXT_PUBLIC_URL!}contribute`}
+        url={"https://dicionarioangolano.com/contribute"}
       />
     </div>
   );

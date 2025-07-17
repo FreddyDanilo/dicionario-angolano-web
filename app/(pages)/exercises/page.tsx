@@ -16,11 +16,11 @@ export const metadata: Metadata = {
   description:
     "Exercícios práticos para aprender português angolano. Atividades de escrita, escuta, conversação e memorização para todos os níveis.",
   openGraph: {
-    url: `${process.env.NEXT_PUBLIC_URL!}exercises`,
+    url: `https://dicionarioangolano.com/exercises`,
     type: "website",
     title: "Exercícios Práticos - Dicionário Angolano",
     siteName: "Dicionário Angolano",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: [`https://dicionarioangolano.com/banner.png`],
   },
   keywords: [
     "exercícios práticos",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     "conversação",
     "memorização",
   ],
-  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}exercises` },
+  alternates: { canonical: `https://dicionarioangolano.com/exercises` },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 
@@ -209,7 +209,7 @@ export default function ExercisesPage() {
         type="article"
         title="Exercícios Práticos - Dicionário Angolano"
         description="Exercícios práticos para aprender português angolano com atividades estruturadas"
-        url={`${process.env.NEXT_PUBLIC_URL!}exercises`}
+        url={`https://dicionarioangolano.com/exercises`}
       />
     </div>
   );

@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: "Postagem não encontrada - Dicionário angolano",
       description:
         "A postagem que você está a procurar não foi encontrada no nosso site.",
-      alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}blog/${slug}` },
+      alternates: { canonical: `https://dicionarioangolano.com/blog/${slug}` },
     };
   }
 
@@ -38,11 +38,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: post.title,
     description: post.resume,
     openGraph: {
-      url: `${process.env.NEXT_PUBLIC_URL!}blog/${slug}`,
+      url: `https://dicionarioangolano.com/blog/${slug}`,
       type: "article",
       title: post.title,
       siteName: "Dicionário angolano",
-      images: [`${process.env.NEXT_PUBLIC_URL_NAKED!}${post.smallCoverUrl}`],
+      images: [`https://dicionarioangolano.com${post.smallCoverUrl}`],
       publishedTime: post.createdAt.toISOString(),
       modifiedTime:
         post.updatedAt?.toISOString() || post.createdAt.toISOString(),
@@ -54,11 +54,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       card: "summary_large_image",
       title: post.title,
       description: post.resume,
-      images: `${process.env.NEXT_PUBLIC_URL_NAKED!}${post.smallCoverUrl}`,
+      images: `https://dicionarioangolano.com${post.smallCoverUrl}`,
     },
     keywords: post.keywords,
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_URL!}blog/${post.slug}`,
+      canonical: `https://dicionarioangolano.com/blog/${post.slug}`,
     },
     authors: [{ name: post.author, url: "https://freddydanilo.com" }],
     category: "Education",

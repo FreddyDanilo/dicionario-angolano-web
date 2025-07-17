@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: "Quiz não encontrado - Dicionário angolano",
       description:
         "O quiz que você está a procurar não foi encontrado no nosso site.",
-      alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}quiz/${slug}` },
+      alternates: { canonical: `https://dicionarioangolano.com/quiz/${slug}` },
     };
   }
 
@@ -34,21 +34,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${quiz.title} - Quiz`,
     description: quiz.description,
     openGraph: {
-      url: `${process.env.NEXT_PUBLIC_URL!}quiz/${slug}`,
+      url: `https://dicionarioangolano.com/quiz/${slug}`,
       type: "website",
       title: `${quiz.title} - Quiz`,
       siteName: "Dicionário angolano",
-      images: [`${process.env.NEXT_PUBLIC_URL_NAKED!}${smallCoverUrl}`],
+      images: [`https://dicionarioangolano.com${smallCoverUrl}`],
     },
     twitter: {
       card: "summary_large_image",
       title: `${quiz.title} - Quiz`,
       description: quiz.description,
-      images: `${process.env.NEXT_PUBLIC_URL_NAKED!}${smallCoverUrl}`,
+      images: `https://dicionarioangolano.com${smallCoverUrl}`,
     },
     keywords: quiz.description,
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_URL!}quiz/${quiz.slug}`,
+      canonical: `https://dicionarioangolano.com/quiz/${quiz.slug}`,
     },
     authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
   };

@@ -14,11 +14,11 @@ export const metadata: Metadata = {
   description:
     "Guias de estudo estruturados para aprender português angolano de forma progressiva. Desde iniciante até avançado, com exercícios práticos e dicas de memorização.",
   openGraph: {
-    url: `${process.env.NEXT_PUBLIC_URL!}study-guides`,
+    url: `https://dicionarioangolano.com/study-guides`,
     type: "website",
     title: "Guias de Estudo - Dicionário Angolano",
     siteName: "Dicionário Angolano",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: [`https://dicionarioangolano.com/banner.png`],
   },
   keywords: [
     "guias de estudo",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     "linguística",
     "cultura angolana",
   ],
-  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}study-guides` },
+  alternates: { canonical: `https://dicionarioangolano.com/study-guides` },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 
@@ -360,7 +360,7 @@ export default function StudyGuidesPage() {
         type="article"
         title="Guias de Estudo - Dicionário Angolano"
         description="Guias de estudo estruturados para aprender português angolano de forma progressiva"
-        url={`${process.env.NEXT_PUBLIC_URL!}study-guides`}
+        url={`https://dicionarioangolano.com/study-guides`}
       />
     </div>
   );

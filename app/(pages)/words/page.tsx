@@ -16,10 +16,10 @@ export const metadata: Metadata = {
     type: "website",
     title: "Dicionário de Português de Angola",
     siteName: "Dicionário angolano",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: [`https://dicionarioangolano.com/banner.png`],
   },
   keywords: ["angolino", "angolano", "dicionário", "angola", "mwangolé"],
-  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL}words` },
+  alternates: { canonical: `https://dicionarioangolano.com/words` },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 

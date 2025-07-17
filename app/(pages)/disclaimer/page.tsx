@@ -9,12 +9,12 @@ export const metadata: Metadata = {
   description:
     "Leia o disclaimer do Dicionário Angolano para entender as condições de uso, a limitação de responsabilidade e as políticas relacionadas ao conteúdo e serviços oferecidos.",
   openGraph: {
-    url: `${process.env.NEXT_PUBLIC_URL!}disclaimer`,
+    url: `https://dicionarioangolano.com/disclaimer`,
     type: "website",
     title: "Disclaimer - Dicionário Angolano",
     description:
       "Leia o disclaimer do Dicionário Angolano para entender as condições de uso, a limitação de responsabilidade e as políticas relacionadas ao conteúdo e serviços oferecidos.",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: [`https://dicionarioangolano.com/banner.png`],
   },
   keywords: [
     "disclaimer",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     "limitação de responsabilidade",
     "termos de uso",
   ],
-  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}disclaimer` },
+  alternates: { canonical: `https://dicionarioangolano.com/disclaimer` },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 

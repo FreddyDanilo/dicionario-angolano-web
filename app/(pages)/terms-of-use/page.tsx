@@ -9,14 +9,14 @@ export const metadata: Metadata = {
   description:
     "Conheça os Termos de Uso do Dicionário angolano, o dicionário exclusivo que conecta você ao português angolano. Entenda suas responsabilidades ao utilizar nossos serviços e saiba mais sobre nossas diretrizes de uso.",
   openGraph: {
-    url: `${process.env.NEXT_PUBLIC_URL!}terms-of-use`,
+    url: `https://dicionarioangolano.com/terms-of-use`,
     type: "website",
     title: "Termos de Uso - Dicionário angolano",
     siteName: "Dicionário angolano",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: [`https://dicionarioangolano.com/banner.png`],
   },
   keywords: ["angolino", "termos de uso", "dicionário", "angolano", "angola"],
-  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}terms-of-use` },
+  alternates: { canonical: `https://dicionarioangolano.com/terms-of-use` },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 

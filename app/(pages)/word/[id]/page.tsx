@@ -28,7 +28,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
       title: "Palavra não encontrada - Dicionário angolano",
       description:
         "A palavra pesquisada não foi encontrada no Dicionário de Português de Angola. Explore nosso extenso vocabulário angolano.",
-      alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}word/${id}` },
+      alternates: { canonical: `https://dicionarioangolano.com/word/${id}` },
       robots: {
         index: false,
         follow: true,
@@ -42,14 +42,14 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     title: `${word.word} - Significado | Dicionário de Português de Angola`,
     description: richDescription,
     openGraph: {
-      url: `${process.env.NEXT_PUBLIC_URL!}word/${word.word}`,
+      url: `https://dicionarioangolano.com/word/${word.word}`,
       type: "article",
       title: `${word.word} - Significado | Dicionário de Português de Angola`,
       siteName: "Dicionário angolano",
       description: richDescription,
       images: [
         {
-          url: `${process.env.NEXT_PUBLIC_URL!}words/${word.word}.png`,
+          url: `https://dicionarioangolano.com/words/${word.word}.png`,
           width: 1200,
           height: 630,
           alt: `Significado da palavra ${word.word} em português angolano`,
@@ -61,7 +61,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
       card: "summary_large_image",
       title: `${word.word} - Significado | Dicionário de Português de Angola`,
       description: richDescription,
-      images: `${process.env.NEXT_PUBLIC_URL!}words/${word.word}.png`,
+      images: `https://dicionarioangolano.com/words/${word.word}.png`,
       creator: "@freddydanilo",
     },
     keywords: [
@@ -84,7 +84,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
       "recursos educacionais angola",
     ].join(", "),
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_URL!}word/${word.word}`,
+      canonical: `https://dicionarioangolano.com/word/${word.word}`,
     },
     authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
     publisher: "Dicionário angolano",

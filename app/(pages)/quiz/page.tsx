@@ -14,11 +14,11 @@ export const metadata: Metadata = {
   description:
     "Desafie seus conhecimentos os com nossos quizzes interativos! Responda a perguntas baseadas em expressões, palavras, cultura de Angola e muito mais.",
   openGraph: {
-    url: process.env.NEXT_PUBLIC_URL_NAKED,
+    url: `https://dicionarioangolano.com/quiz`,
     type: "website",
     title: "Quiz - Teste os seus conhecimentos",
     siteName: "Dicionário angolano",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: [`https://dicionarioangolano.com/banner.png`],
   },
   keywords: [
     "quiz",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     "mwangolé",
     "dicionário angolano",
   ],
-  alternates: { canonical: process.env.NEXT_PUBLIC_URL_NAKED! },
+  alternates: { canonical: `https://dicionarioangolano.com/quiz` },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 

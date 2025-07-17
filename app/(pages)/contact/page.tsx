@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   description:
     "Entre em contato com a equipe do Dicionário angolano para dúvidas, sugestões ou comentários. Estamos aqui para ajudar!",
   openGraph: {
-    url: `${process.env.NEXT_PUBLIC_URL!}contact`,
+    url: `https://dicionarioangolano.com/contact`,
     type: "website",
     title: "Contato - Dicionário angolano",
     description:
       "Entre em contato com a equipe do Dicionário angolano para dúvidas, sugestões ou comentários. Estamos aqui para ajudar!",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: [`https://dicionarioangolano.com/banner.png`],
   },
   keywords: [
     "contato",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     "angolino",
     "dicionário angolano",
   ],
-  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}contact` },
+  alternates: { canonical: `https://dicionarioangolano.com/contact` },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 

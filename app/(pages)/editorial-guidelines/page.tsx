@@ -7,11 +7,11 @@ export const metadata: Metadata = {
   description:
     "Conheça nossos padrões editoriais e processos de criação de conteúdo para o Dicionário Angolano. Garantimos qualidade e precisão em todo nosso material educativo.",
   openGraph: {
-    url: `${process.env.NEXT_PUBLIC_URL!}editorial-guidelines`,
+    url: `https://dicionarioangolano.com/editorial-guidelines`,
     type: "website",
     title: "Diretrizes Editoriais - Dicionário Angolano",
     siteName: "Dicionário Angolano",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: [`https://dicionarioangolano.com/banner.png`],
   },
   keywords: [
     "diretrizes editoriais",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     "linguística",
   ],
   alternates: {
-    canonical: `${process.env.NEXT_PUBLIC_URL!}editorial-guidelines`,
+    canonical: `https://dicionarioangolano.com/editorial-guidelines`,
   },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
@@ -246,7 +246,7 @@ export default function EditorialGuidelinesPage() {
         type="website"
         title="Diretrizes Editoriais - Dicionário Angolano"
         description="Conheça nossos padrões editoriais e processos de criação de conteúdo para o Dicionário Angolano"
-        url={`${process.env.NEXT_PUBLIC_URL!}editorial-guidelines`}
+        url={`https://dicionarioangolano.com/editorial-guidelines`}
       />
     </div>
   );

@@ -1,9 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   experimental: { serverActions: { bodySizeLimit: "10mb" } },
-  skipTrailingSlashRedirect: true,
+  trailingSlash: false,
+  skipTrailingSlashRedirect: false,
 
-  // Configurações para SEO e Google News
   async headers() {
     return [
       {
@@ -48,11 +48,29 @@ const nextConfig = {
     ];
   },
 
-  // Configurações para otimização
+  async redirects() {
+    return [
+      {
+        source: "/words/:path*",
+        destination: "/word/:path*",
+        permanent: true,
+      },
+      {
+        source: "/categories/:path*",
+        destination: "/category/:path*",
+        permanent: true,
+      },
+      {
+        source: "/posts/:path*",
+        destination: "/blog/:path*",
+        permanent: true,
+      },
+    ];
+  },
+
   compress: true,
   poweredByHeader: false,
 
-  // Configurações para imagens
   images: {
     domains: ["dicionarioangolano.com"],
     formats: ["image/avif", "image/webp"],

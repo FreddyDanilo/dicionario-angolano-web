@@ -9,14 +9,14 @@ export const metadata: Metadata = {
   description:
     "Entenda como utilizamos cookies no Dicionário angolano para melhorar sua experiência de navegação e personalizar conteúdo.",
   openGraph: {
-    url: `${process.env.NEXT_PUBLIC_URL!}cookie-policy`,
+    url: `https://dicionarioangolano.com/cookie-policy`,
     type: "website",
     title: "Política de Cookies - Dicionário angolano",
     siteName: "Dicionário angolano",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: [`https://dicionarioangolano.com/banner.png`],
   },
   keywords: ["cookies", "política", "privacidade", "dicionário angolano"],
-  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}cookie-policy` },
+  alternates: { canonical: `https://dicionarioangolano.com/cookie-policy` },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 

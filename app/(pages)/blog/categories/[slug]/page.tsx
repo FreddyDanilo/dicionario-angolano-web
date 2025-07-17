@@ -39,7 +39,7 @@ export async function generateMetadata({
       title: "Categoria não encontrada - Dicionário angolano",
       description: "Não foram encontrados posts nesta categoria.",
       alternates: {
-        canonical: `${process.env.NEXT_PUBLIC_URL!}blog/categories/${slug}`,
+        canonical: `https://dicionarioangolano.com/blog/categories/${slug}`,
       },
     };
   }
@@ -48,21 +48,21 @@ export async function generateMetadata({
     title: `Postagens na categoria: ${category}`,
     description: `Explore postagens na categoria ${category}.`,
     openGraph: {
-      url: `${process.env.NEXT_PUBLIC_URL!}blog/categories/${slug}`,
+      url: `https://dicionarioangolano.com/blog/categories/${slug}`,
       type: "website",
       title: `Postagens na categoria: ${category}`,
       siteName: "Dicionário angolano",
-      images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+      images: [`https://dicionarioangolano.com/banner.png`],
     },
     twitter: {
       card: "summary_large_image",
       title: `Postagens na categoria: ${category}`,
       description: `Explore postagens na categoria ${category}.`,
-      images: `${process.env.NEXT_PUBLIC_URL!}banner.png`,
+      images: `https://dicionarioangolano.com/banner.png`,
     },
     keywords: slug,
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_URL!}blog/categories/${slug}`,
+      canonical: `https://dicionarioangolano.com/blog/categories/${slug}`,
     },
     authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
   };

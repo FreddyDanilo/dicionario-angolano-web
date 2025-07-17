@@ -16,11 +16,11 @@ export const metadata: Metadata = {
   description:
     "Explore nossos recursos educacionais para aprender sobre o português angolano. Materiais didáticos, guias de estudo e ferramentas para professores e estudantes.",
   openGraph: {
-    url: `${process.env.NEXT_PUBLIC_URL!}educational-resources`,
+    url: `https://dicionarioangolano.com/educational-resources`,
     type: "website",
     title: "Recursos Educacionais - Dicionário Angolano",
     siteName: "Dicionário Angolano",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: [`https://dicionarioangolano.com/banner.png`],
   },
   keywords: [
     "recursos educacionais",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     "estudantes",
   ],
   alternates: {
-    canonical: `${process.env.NEXT_PUBLIC_URL!}educational-resources`,
+    canonical: `https://dicionarioangolano.com/educational-resources`,
   },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
@@ -321,7 +321,7 @@ export default function EducationalResourcesPage() {
         type="website"
         title="Recursos Educacionais - Dicionário Angolano"
         description="Explore nossos recursos educacionais para aprender sobre o português angolano"
-        url={`${process.env.NEXT_PUBLIC_URL!}educational-resources`}
+        url={`https://dicionarioangolano.com/educational-resources`}
       />
     </div>
   );

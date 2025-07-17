@@ -9,11 +9,11 @@ export const metadata: Metadata = {
   description:
     "Saiba tudo sobre como o Dicionário angolano opera, desde os nossos objetivos até as práticas que mantêm a confiança dos nossos usuários. A transparência é uma prioridade para nós.",
   openGraph: {
-    url: `${process.env.NEXT_PUBLIC_URL!}transparency`,
+    url: `https://dicionarioangolano.com/transparency`,
     type: "website",
     title: "Transparência - Dicionário angolano",
     siteName: "Dicionário angolano",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: [`https://dicionarioangolano.com/banner.png`],
   },
   keywords: [
     "transparência",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     "confiança",
     "angola",
   ],
-  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}transparency` },
+  alternates: { canonical: `https://dicionarioangolano.com/transparency` },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 

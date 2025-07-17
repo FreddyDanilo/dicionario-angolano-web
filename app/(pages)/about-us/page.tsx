@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   description:
     "Dicionário angolano é um projeto dedicado à preservação do português angolano, proporcionando um dicionário único com palavras e expressões da rica cultura de Angola. Descubra mais sobre nosso trabalho e como preservamos a língua.",
   openGraph: {
-    url: `${process.env.NEXT_PUBLIC_URL!}about-us`,
+    url: "https://dicionarioangolano.com/about-us",
     type: "website",
     title: "Sobre - Dicionário angolano",
     description:
       "Dicionário angolano é um projeto dedicado à preservação do português angolano, proporcionando um dicionário único com palavras e expressões da rica cultura de Angola. Descubra mais sobre nosso trabalho e como preservamos a língua.",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: ["https://dicionarioangolano.com/banner.png"],
   },
   keywords: [
     "angolino",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     "cultura de angola",
     "língua portuguesa",
   ],
-  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}about-us` },
+  alternates: { canonical: "https://dicionarioangolano.com/about-us" },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 

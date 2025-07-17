@@ -18,11 +18,11 @@ export const metadata: Metadata = {
   description:
     "Conheça a rica história da evolução da língua portuguesa em Angola e sua influência cultural única. Descubra como a língua portuguesa se desenvolveu no contexto angolano.",
   openGraph: {
-    url: `${process.env.NEXT_PUBLIC_URL!}language-history`,
+    url: `https://dicionarioangolano.com/language-history`,
     type: "website",
     title: "História da Língua Portuguesa em Angola - Dicionário angolano",
     siteName: "Dicionário angolano",
-    images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+    images: [`https://dicionarioangolano.com/banner.png`],
   },
   keywords: [
     "história",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     "português angolano",
     "línguas nacionais",
   ],
-  alternates: { canonical: `${process.env.NEXT_PUBLIC_URL!}language-history` },
+  alternates: { canonical: `https://dicionarioangolano.com/language-history` },
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 

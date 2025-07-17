@@ -26,16 +26,16 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
       description:
         "Mergulhe nas expressões vibrantes e únicas do português angolano com o nosso dicionário exclusivo.",
       openGraph: {
-        url: `${process.env.NEXT_PUBLIC_URL!}word`,
+        url: `https://dicionarioangolano.com/word`,
         type: "website",
         title: "Dicionário de Português de Angola",
         siteName: "Dicionário angolano",
-        images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+        images: [`https://dicionarioangolano.com/banner.png`],
       },
       keywords: query,
-      metadataBase: new URL(`${process.env.NEXT_PUBLIC_URL!}word`),
+      metadataBase: new URL(`https://dicionarioangolano.com/word`),
       alternates: {
-        canonical: `${process.env.NEXT_PUBLIC_URL!}word`,
+        canonical: `https://dicionarioangolano.com/word`,
       },
       authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
     };
@@ -44,16 +44,16 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     title: query + " - resultados da busca",
     description: `Resultados da busca ${query}`,
     openGraph: {
-      url: `${process.env.NEXT_PUBLIC_URL!}word?query=${query}`,
+      url: `https://dicionarioangolano.com/word?query=${query}`,
       type: "website",
       title: query + " - resultados da busca",
       siteName: "Dicionário angolano",
-      images: [`${process.env.NEXT_PUBLIC_URL!}banner.png`],
+      images: [`https://dicionarioangolano.com/banner.png`],
     },
     keywords: query,
-    metadataBase: new URL(`${process.env.NEXT_PUBLIC_URL!}word?query=${query}`),
+    metadataBase: new URL(`https://dicionarioangolano.com/word?query=${query}`),
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_URL!}word?query=${query}`,
+      canonical: `https://dicionarioangolano.com/word?query=${query}`,
     },
     authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
   };
