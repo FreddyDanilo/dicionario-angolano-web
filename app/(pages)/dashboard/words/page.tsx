@@ -142,9 +142,9 @@ export default function WordsPage() {
   const SortIcon = ({ field }: { field: SortField }) => {
     if (sortField !== field) return null;
     return sortDirection === "asc" ? (
-      <ChevronUpIcon className="h-4 w-4" />
+      <ChevronUpIcon size={16} />
     ) : (
-      <ChevronDownIcon className="h-4 w-4" />
+      <ChevronDownIcon size={16} />
     );
   };
 
@@ -167,10 +167,10 @@ export default function WordsPage() {
       <div className="grid gap-4">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <div className="grid gap-2">
-            <h1 className="text-xl font-bold text-gray-700">
+            <h1 className="text-2xl font-bold text-gray-700">
               Gerenciar Palavras
             </h1>
-            <p className="text-sm text-gray-600">
+            <p className="text-md text-gray-600">
               Visualize e gerencie todas as palavras do dicionário
             </p>
           </div>
@@ -218,7 +218,7 @@ export default function WordsPage() {
                 onClick={clearMessages}
                 className="ml-auto text-green-500 hover:text-green-700"
               >
-                <CircleXIcon className="h-4 w-4" />
+                <CircleXIcon size={16} />
               </button>
             </div>
           )}
@@ -231,7 +231,7 @@ export default function WordsPage() {
                 onClick={clearMessages}
                 className="ml-auto text-red-500 hover:text-red-700"
               >
-                <CircleXIcon className="h-4 w-4" />
+                <CircleXIcon size={16} />
               </button>
             </div>
           )}
@@ -263,7 +263,7 @@ export default function WordsPage() {
               <thead className="bg-gray-50">
                 <tr>
                   <th
-                    className="cursor-pointer px-6 py-3 text-left text-xs font-medium tracking-wider text-gray-500 uppercase hover:bg-gray-100"
+                    className="cursor-pointer px-6 py-3 text-left text-xs font-medium tracking-wider text-gray-500 hover:bg-gray-100"
                     onClick={() => handleSort("word")}
                   >
                     <div className="flex items-center gap-1">
@@ -272,7 +272,7 @@ export default function WordsPage() {
                     </div>
                   </th>
                   <th
-                    className="cursor-pointer px-6 py-3 text-left text-xs font-medium tracking-wider text-gray-500 uppercase hover:bg-gray-100"
+                    className="cursor-pointer px-6 py-3 text-left text-xs font-medium tracking-wider text-gray-500 hover:bg-gray-100"
                     onClick={() => handleSort("partOfSpeech")}
                   >
                     <div className="flex items-center gap-1">
@@ -281,7 +281,7 @@ export default function WordsPage() {
                     </div>
                   </th>
                   <th
-                    className="cursor-pointer px-6 py-3 text-left text-xs font-medium tracking-wider text-gray-500 uppercase hover:bg-gray-100"
+                    className="cursor-pointer px-6 py-3 text-left text-xs font-medium tracking-wider text-gray-500 hover:bg-gray-100"
                     onClick={() => handleSort("meansCount")}
                   >
                     <div className="flex items-center gap-1">
@@ -290,7 +290,7 @@ export default function WordsPage() {
                     </div>
                   </th>
                   <th
-                    className="cursor-pointer px-6 py-3 text-left text-xs font-medium tracking-wider text-gray-500 uppercase hover:bg-gray-100"
+                    className="cursor-pointer px-6 py-3 text-left text-xs font-medium tracking-wider text-gray-500 hover:bg-gray-100"
                     onClick={() => handleSort("author")}
                   >
                     <div className="flex items-center gap-1">
@@ -299,7 +299,7 @@ export default function WordsPage() {
                     </div>
                   </th>
                   <th
-                    className="cursor-pointer px-6 py-3 text-left text-xs font-medium tracking-wider text-gray-500 uppercase hover:bg-gray-100"
+                    className="cursor-pointer px-6 py-3 text-left text-xs font-medium tracking-wider text-gray-500 hover:bg-gray-100"
                     onClick={() => handleSort("hasAudio")}
                   >
                     <div className="flex items-center gap-1">
@@ -307,7 +307,7 @@ export default function WordsPage() {
                       <SortIcon field="hasAudio" />
                     </div>
                   </th>
-                  <th className="px-6 py-3 text-left text-xs font-medium tracking-wider text-gray-500 uppercase">
+                  <th className="px-6 py-3 text-left text-xs font-medium tracking-wider text-gray-500">
                     Ações
                   </th>
                 </tr>

@@ -58,15 +58,15 @@ export default function AddWordPage() {
       />
 
       <div className="grid gap-2">
-        <h1 className="text-xl font-bold text-gray-700">Adicionar Palavra</h1>
-        <p className="text-sm text-gray-600">
+        <h1 className="text-2xl font-bold text-gray-700">Adicionar Palavra</h1>
+        <p className="text-md text-gray-600">
           Visualize e gerencie todas as palavras do dicionário Contribua para o
           crescimento do Dicionário angolano adicionando novas palavras,
           expressões e significados do português angolano.
         </p>
       </div>
 
-      <div className="grid gap-6 lg:grid-cols-[1fr_320px]">
+      <div className="grid gap-4 lg:grid-cols-[1fr_320px]">
         <WordForm />
         <div className="space-y-4">
           <WordFormInstructions />

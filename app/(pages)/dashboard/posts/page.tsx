@@ -7,7 +7,7 @@ export default async function PostsPage() {
   const { posts } = await getDashboardPosts();
 
   return (
-    <div className="mx-auto grid w-full max-w-[1080px] gap-4 p-4">
+    <div className="mx-auto grid max-w-[1080px] gap-4 p-4">
       <SchemaOrg
         type="website"
         title="Gerenciar Postagens - Dashboard"

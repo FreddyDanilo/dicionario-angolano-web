@@ -73,8 +73,8 @@ export default function DashboardPage() {
       <Breadcrumbs items={[{ label: "Dashboard" }]} />
 
       <div className="grid gap-2">
-        <h1 className="text-xl font-bold text-gray-700">Dashboard</h1>
-        <p className="text-sm text-gray-600">
+        <h1 className="text-2xl font-bold text-gray-700">Dashboard</h1>
+        <p className="text-md text-gray-600">
           Bem-vindo ao painel administrativo do Dicionário angolano. Aqui você
           pode gerenciar todo o conteúdo e acompanhar as estatísticas da
           plataforma.

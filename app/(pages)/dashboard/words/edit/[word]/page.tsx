@@ -55,8 +55,8 @@ export default function EditWordPage({ params }: EditWordPageProps) {
 
       <div className="grid gap-4">
         <div className="grid gap-2">
-          <h1 className="text-xl font-bold text-gray-700">Editar Palavra</h1>
-          <p className="text-sm text-gray-600">
+          <h1 className="text-2xl font-bold text-gray-700">Editar Palavra</h1>
+          <p className="text-md text-gray-600">
             Edite as informações da palavra &ldquo;{decodedWord}&rdquo;
           </p>
         </div>
