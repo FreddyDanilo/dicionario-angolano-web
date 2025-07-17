@@ -52,7 +52,7 @@ export default function AddWordPage() {
       <Breadcrumbs
         items={[
           { label: "Dashboard", href: "/dashboard" },
-          { label: "Palavras", href: "/words" },
+          { label: "Palavras", href: "/dashboard/words" },
           { label: "Adicionar" },
         ]}
       />
@@ -60,8 +60,9 @@ export default function AddWordPage() {
       <div className="grid gap-2">
         <h1 className="text-xl font-bold text-gray-700">Adicionar Palavra</h1>
         <p className="text-sm text-gray-600">
-          Contribua para o crescimento do Dicionário angolano adicionando novas
-          palavras, expressões e significados do português angolano.
+          Visualize e gerencie todas as palavras do dicionário Contribua para o
+          crescimento do Dicionário angolano adicionando novas palavras,
+          expressões e significados do português angolano.
         </p>
       </div>
 
