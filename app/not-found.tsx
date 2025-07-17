@@ -1,4 +1,5 @@
 "use client";
+
 import { Breadcrumbs } from "@/app/components/breadcrumbs";
 import { SchemaOrg } from "@/app/components/schema-org";
 import { ROUTES } from "@/constants/urls";

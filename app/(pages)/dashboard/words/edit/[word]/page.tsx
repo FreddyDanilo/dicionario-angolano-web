@@ -6,16 +6,16 @@ import { notFound } from "next/navigation";
 import { EditWordForm } from "./components/edit-word-form";
 
 interface EditWordPageProps {
-  params: {
-    word: Promise<Record<string, string | string[] | undefined>>;
-  };
+  params: Promise<{
+    word: string;
+  }>;
 }
 
 export async function generateMetadata({
   params,
 }: EditWordPageProps): Promise<Metadata> {
-  const word = await params.word;
-  const decodedWord = await decodeURIComponent(String(word));
+  const paramsData = await params;
+  const decodedWord = decodeURIComponent(paramsData.word);
 
   return {
     title: `Editar "${decodedWord}" - Dashboard`,
@@ -29,8 +29,8 @@ export async function generateMetadata({
 
 export default async function EditWordPage({ params }: EditWordPageProps) {
   const { words } = getWords();
-  const data = await params.word;
-  const decodedWord = await decodeURIComponent(String(data));
+  const paramsData = await params;
+  const decodedWord = decodeURIComponent(paramsData.word);
 
   const word = words.find((w) => w.word === decodedWord);
 
