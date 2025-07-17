@@ -5,15 +5,13 @@ import { EditWordForm } from "./components/edit-word-form";
 import { notFound } from "next/navigation";
 import { Metadata } from "next";
 
-interface EditWordPageProps {
+interface Props {
   params: {
     word: string;
   };
 }
 
-export async function generateMetadata({
-  params,
-}: EditWordPageProps): Promise<Metadata> {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const decodedWord = decodeURIComponent(params.word);
 
   return {
@@ -26,7 +24,7 @@ export async function generateMetadata({
   };
 }
 
-export default function EditWordPage({ params }: EditWordPageProps) {
+export default function EditWordPage({ params }: Props) {
   const { words } = getWords();
   const decodedWord = decodeURIComponent(params.word);
 
