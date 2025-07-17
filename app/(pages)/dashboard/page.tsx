@@ -1,13 +1,6 @@
 import { Breadcrumbs } from "@/app/components/breadcrumbs";
 import { SchemaOrg } from "@/app/components/schema-org";
-import {
-  BarChart3Icon,
-  BookOpenIcon,
-  FileTextIcon,
-  PlusIcon,
-  SettingsIcon,
-  TagIcon,
-} from "lucide-react";
+import { BarChart3Icon, BookOpenIcon, FileTextIcon } from "lucide-react";
 import { Metadata } from "next";
 import Link from "next/link";
 
@@ -45,25 +38,18 @@ export const metadata: Metadata = {
 
 const dashboardCards = [
   {
-    title: "Criar Postagem",
-    description: "Adicione novo conteúdo ao blog do dicionário",
-    href: "/dashboard/post",
-    icon: PlusIcon,
-    color: "bg-blue-500",
-  },
-  {
-    title: "Gerenciar Posts",
-    description: "Visualize e edite posts existentes",
+    title: "Postagens",
+    description: "Gerencie as postagens do blog",
     href: "/dashboard/posts",
     icon: FileTextIcon,
     color: "bg-green-500",
   },
   {
-    title: "Categorias",
-    description: "Organize o conteúdo em categorias",
-    href: "/dashboard/categories",
-    icon: TagIcon,
-    color: "bg-purple-500",
+    title: "Palavras",
+    description: "Gerencie as palavras do dicionário",
+    href: "/dashboard/words",
+    icon: BookOpenIcon,
+    color: "bg-indigo-500",
   },
   {
     title: "Estatísticas",
@@ -71,27 +57,6 @@ const dashboardCards = [
     href: "/statistics",
     icon: BarChart3Icon,
     color: "bg-orange-500",
-  },
-  {
-    title: "Palavras",
-    description: "Gerencie o dicionário de palavras",
-    href: "/dashboard/words",
-    icon: BookOpenIcon,
-    color: "bg-indigo-500",
-  },
-  {
-    title: "Adicionar Palavra",
-    description: "Adicione novas palavras ao dicionário",
-    href: "/dashboard/add-word",
-    icon: PlusIcon,
-    color: "bg-emerald-500",
-  },
-  {
-    title: "Configurações",
-    description: "Ajustes e preferências do sistema",
-    href: "/dashboard/settings",
-    icon: SettingsIcon,
-    color: "bg-gray-500",
   },
 ];
 
@@ -121,11 +86,11 @@ export default function DashboardPage() {
             <Link
               key={card.title}
               href={card.href}
-              className="group rounded-lg border border-gray-200 bg-white p-6 shadow-sm transition-all hover:border-gray-300 hover:shadow-md"
+              className="group rounded-md border border-gray-200 bg-white p-6 transition-all hover:border-gray-300"
             >
               <div className="flex items-start gap-4">
                 <div
-                  className={`flex h-12 w-12 items-center justify-center rounded-lg ${card.color}`}
+                  className={`flex h-12 w-12 items-center justify-center rounded-md ${card.color}`}
                 >
                   <card.icon className="h-6 w-6 text-white" />
                 </div>
