@@ -152,7 +152,6 @@ export function WordForm() {
     await handleWordFormSubmit(fullData);
   };
 
-  // Reset form quando houver sucesso
   if (successMessage && !isLoading) {
     setTimeout(() => {
       reset();
@@ -163,23 +162,23 @@ export function WordForm() {
   }
 
   return (
-    <div className="grid gap-6">
+    <div className="grid gap-4">
       {successMessage && (
-        <div className="flex items-center gap-2 rounded-lg bg-green-50 p-4 text-green-700">
+        <div className="flex items-center gap-2 rounded-md bg-green-50 p-4 text-green-700">
           <CircleCheckIcon className="h-5 w-5" />
           <span className="text-sm font-medium">{successMessage}</span>
         </div>
       )}
 
       {errorMessage && (
-        <div className="flex items-center gap-2 rounded-lg bg-red-50 p-4 text-red-700">
+        <div className="flex items-center gap-2 rounded-md bg-red-50 p-4 text-red-700">
           <CircleXIcon className="h-5 w-5" />
           <span className="text-sm font-medium">{errorMessage}</span>
         </div>
       )}
 
-      <form onSubmit={handleSubmit(onSubmit)} className="grid gap-6">
-        <div className="grid gap-4 rounded-lg border border-gray-200 bg-white p-6">
+      <form onSubmit={handleSubmit(onSubmit)} className="grid gap-4">
+        <div className="grid gap-4 rounded-md border border-gray-200 bg-white p-6">
           <h3 className="text-lg font-medium text-gray-900">
             Informações Básicas
           </h3>
@@ -271,6 +270,9 @@ export function WordForm() {
                 <option value="Artigo">Artigo</option>
                 <option value="Pronome">Pronome</option>
                 <option value="Numeral">Numeral</option>
+                <option value="Expressão idiomática">
+                  Expressão idiomática
+                </option>
               </select>
               {errors.partOfSpeech && (
                 <p className="mt-1 text-sm text-red-600">
@@ -338,7 +340,7 @@ export function WordForm() {
           </div>
         </div>
 
-        <div className="grid gap-4 rounded-lg border border-gray-200 bg-white p-6">
+        <div className="grid gap-4 rounded-md border border-gray-200 bg-white p-6">
           <div className="flex items-center justify-between">
             <h3 className="text-lg font-medium text-gray-900">
               Significados *
@@ -353,7 +355,7 @@ export function WordForm() {
             </button>
           </div>
 
-          <div className="grid gap-3">
+          <div className="grid gap-4">
             {means.map((meaning, index) => (
               <div key={index} className="flex gap-2">
                 <input
@@ -378,7 +380,7 @@ export function WordForm() {
           </div>
         </div>
 
-        <div className="grid gap-4 rounded-lg border border-gray-200 bg-white p-6">
+        <div className="grid gap-4 rounded-md border border-gray-200 bg-white p-6">
           <div className="flex items-center justify-between">
             <h3 className="text-lg font-medium text-gray-900">
               Traduções em Inglês *
@@ -393,7 +395,7 @@ export function WordForm() {
             </button>
           </div>
 
-          <div className="grid gap-3">
+          <div className="grid gap-4">
             {englishMeanings.map((meaning, index) => (
               <div key={index} className="flex gap-2">
                 <input
@@ -418,7 +420,7 @@ export function WordForm() {
           </div>
         </div>
 
-        <div className="grid gap-4 rounded-lg border border-gray-200 bg-white p-6">
+        <div className="grid gap-4 rounded-md border border-gray-200 bg-white p-6">
           <div className="flex items-center justify-between">
             <h3 className="text-lg font-medium text-gray-900">Exemplos *</h3>
             <button
@@ -435,7 +437,7 @@ export function WordForm() {
             {examples.map((example, index) => (
               <div
                 key={index}
-                className="grid gap-3 rounded-lg border border-gray-200 p-4"
+                className="grid gap-4 rounded-md border border-gray-200 p-4"
               >
                 <div className="flex items-center justify-between">
                   <span className="text-sm font-medium text-gray-700">
@@ -452,7 +454,7 @@ export function WordForm() {
                   )}
                 </div>
 
-                <div className="grid gap-3">
+                <div className="grid gap-4">
                   <div>
                     <label className="block text-sm text-gray-600">
                       Com a palavra-chave *
