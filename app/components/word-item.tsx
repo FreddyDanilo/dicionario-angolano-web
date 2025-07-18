@@ -1,11 +1,11 @@
-import Link from "next/link";
+import { ROUTES } from "@/constants/urls";
 import { Word } from "@/interfaces/word";
 import {
   MessageCircleMoreIcon,
   TriangleAlertIcon,
   Volume2Icon,
 } from "lucide-react";
-import { ROUTES } from "@/constants/urls";
+import Link from "next/link";
 
 interface Props {
   item: Word;
@@ -19,7 +19,7 @@ export function WordItem({ item }: Props) {
     <Link
       href={ROUTES.word + `/${item.word}`}
       className={
-        "flex items-center justify-between gap-2 rounded-md border border-gray-300 p-4 transition duration-200 hover:border-gray-500"
+        "flex items-center justify-between gap-2 rounded-md border border-gray-300 bg-gray-50 p-4 transition duration-200 hover:border-gray-500"
       }
       title={item.isSensitive ? "Palavra sensível" : ""}
     >
