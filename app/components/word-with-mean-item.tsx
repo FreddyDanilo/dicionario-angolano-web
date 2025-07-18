@@ -20,7 +20,7 @@ export function WordWithMeanItem({ item }: Props) {
     <Link
       href={ROUTES.word + `/${item.word}`}
       className={
-        "flex items-center justify-between gap-2 rounded-md border border-gray-300 p-4 transition duration-200 hover:border-gray-500"
+        "flex items-center justify-between gap-2 rounded-md border border-gray-300 bg-blue-50 p-4 transition duration-200 hover:border-gray-500"
       }
       title={item.isSensitive ? "Palavra sensível" : ""}
     >
