@@ -48,26 +48,6 @@ const nextConfig = {
     ];
   },
 
-  async redirects() {
-    return [
-      {
-        source: "/words/:path*",
-        destination: "/word/:path*",
-        permanent: true,
-      },
-      {
-        source: "/categories/:path*",
-        destination: "/category/:path*",
-        permanent: true,
-      },
-      {
-        source: "/posts/:path*",
-        destination: "/blog/:path*",
-        permanent: true,
-      },
-    ];
-  },
-
   compress: true,
   poweredByHeader: false,
 
