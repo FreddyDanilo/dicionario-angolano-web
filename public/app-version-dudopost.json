@@ -1,11 +1,12 @@
 {
-  "version": "7.0.0",
+  "version": "7.0.1",
   "news": [
     "2 Novos gradientes adicionados",
     "Efeito de ruído adicionado",
     "2 Novos selos adicionados",
     "Animações melhoradas",
     "Design melhorado",
-    "Funcionalidade de editar a fonte de letra do nome do perfil adicionada"
+    "Funcionalidade de editar a fonte de letra do nome do perfil adicionada",
+    "Funcionalidade de arredondar as bordas adicionada"
   ]
 }
