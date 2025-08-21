@@ -40,7 +40,7 @@ export function GoogleAnalytics() {
       <Script
         async
         crossOrigin="anonymous"
-        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3841849696117214"
+        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2085200373687174"
       />
     </Fragment>
   );

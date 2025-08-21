@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     google: "n4QHlQDTt-rq85WoVIZ2pz2zW1PSHnbAHirCK_qJBss",
   },
   other: {
-    "google-adsense-account": "ca-pub-3841849696117214",
+    "google-adsense-account": "ca-pub-2085200373687174",
     "facebook-domain-verification": "419iyw08o9il0mqkz3wrm2wz93m6wg",
     "theme-color": "#ffffff",
     "msapplication-TileColor": "#ffffff",
