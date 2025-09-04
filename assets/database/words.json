@@ -11716,6 +11716,38 @@
       ],
       "part-of-speech": "Substantivo",
       "english-meanings": ["Drugs", "Junkie", "Crime scene"]
+    },
+    {
+      "word": "Laise",
+      "syllables": "lai-se",
+      "audio": "",
+      "means": ["Mulher", "Menina", "Namorada"],
+      "author": "Victor B",
+      "examples": [
+        {
+          "withKey": "Essa é a minha Laise.",
+          "withoutKey": "Essa é a minha mulher.",
+          "translation": "This is my woman."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Woman", "Girl", "Girlfriend"]
+    },
+    {
+      "word": "Dondinho",
+      "syllables": "don-di-nho",
+      "audio": "",
+      "means": ["Ferida no dedão do pé"],
+      "author": "Freddy Danilo",
+      "examples": [
+        {
+          "withKey": "Se tirei dondinho ao jogar futebol.",
+          "withoutKey": "Me aleijei no dedão do pé ao jogar futebol.",
+          "translation": "I hurt my toe while playing soccer."
+        }
+      ],
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Toe injury"]
     }
   ]
 }
