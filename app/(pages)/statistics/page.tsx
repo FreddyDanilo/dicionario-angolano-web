@@ -267,7 +267,7 @@ export default function StatisticsPage() {
           </div>
         </div>
 
-        <div className="rounded-md border border-blue-200 bg-gradient-to-r from-blue-50 to-purple-50 p-6">
+        <div className="rounded-md border border-gray-200 p-6">
           <h3 className="mb-4 text-lg font-semibold text-gray-700">
             Sobre o Crescimento
           </h3>
