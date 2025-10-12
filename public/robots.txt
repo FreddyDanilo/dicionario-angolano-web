@@ -1,80 +1,74 @@
-User-agent: *
-Allow: /
+user-agent: *
+allow: /
 
-# Sitemap
-Sitemap: https://dicionarioangolano.com/sitemap.xml
-Sitemap: https://dicionarioangolano.com/news-sitemap.xml
+# sitemap
+sitemap: https://dicionarioangolano.com/sitemap.xml
+sitemap: https://dicionarioangolano.com/news-sitemap.xml
 
-# Disallow admin/dashboard pages
-Disallow: /dashboard/
-Disallow: /admin/
-Disallow: /api/
-Disallow: /private/
-Disallow: /_next/
-Disallow: /uploads/temp/
+# disallow admin/dashboard pages
+disallow: /dashboard/
+disallow: /admin/
+disallow: /api/
+disallow: /private/
+disallow: /_next/
+disallow: /uploads/temp/
 
-# Allow important pages for crawling
-Allow: /
-Allow: /words
-Allow: /word/
-Allow: /category/
-Allow: /blog
-Allow: /blog/
-Allow: /quiz
-Allow: /about-us
-Allow: /contact
-Allow: /faq
-Allow: /search
-Allow: /statistics
-Allow: /contribute
-Allow: /content-policy
-Allow: /editorial-guidelines
-Allow: /educational-resources
-Allow: /privacy-policy
-Allow: /terms-of-use
-Allow: /disclaimer
-Allow: /transparency
-Allow: /cookie-policy
-Allow: /study-guides
-Allow: /exercises
-Allow: /teacher-resources
-Allow: /language-history
+# allow important pages for crawling
+allow: /
+allow: /words
+allow: /word/
+allow: /category/
+allow: /blog
+allow: /blog/
+allow: /quiz
+allow: /about-us
+allow: /contact
+allow: /faq
+allow: /search
+allow: /statistics
+allow: /contribute
+allow: /content-policy
+allow: /editorial-guidelines
+allow: /educational-resources
+allow: /privacy-policy
+allow: /terms-of-use
+allow: /disclaimer
+allow: /transparency
+allow: /cookie-policy
+allow: /study-guides
+allow: /exercises
+allow: /teacher-resources
+allow: /language-history
 
-# Crawl-delay for respectful crawling
-Crawl-delay: 1
+# host specification
+host: https://dicionarioangolano.com
 
-# Host specification
-Host: https://dicionarioangolano.com
+# allow search engines to crawl images
+allow: /words/*.png
+allow: /images/
+allow: /uploads/
+allow: /*.jpg
+allow: /*.png
+allow: /*.jpeg
+allow: /*.gif
+allow: /*.webp
 
-# Allow search engines to crawl images
-Allow: /words/*.png
-Allow: /images/
-Allow: /uploads/
-Allow: /*.jpg
-Allow: /*.png
-Allow: /*.jpeg
-Allow: /*.gif
-Allow: /*.webp
+# specific rules for different user agents
+user-agent: googlebot
+allow: /
 
-# Specific rules for different user agents
-User-agent: Googlebot
-Allow: /
-Crawl-delay: 1
+user-agent: bingbot
+allow: /
 
-User-agent: Bingbot
-Allow: /
-Crawl-delay: 1
+user-agent: slurp
+allow: /
 
-User-agent: Slurp
-Allow: /
-Crawl-delay: 2
+# block unwanted bots
+user-agent: semrushbot
+disallow: /
 
-# Block unwanted bots
-User-agent: SemrushBot
-Disallow: /
+user-agent: ahrefsbot
+disallow: /
 
-User-agent: AhrefsBot
-Disallow: /
-
-User-agent: MJ12bot
-Disallow: /
+user-agent: mj12bot
+disallow: /
