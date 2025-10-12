@@ -165,6 +165,12 @@ export function Footer() {
             >
               Disclaimer
             </Link>
+            <Link
+              href={ROUTES.potential_policy_violations}
+              className="text-gray-600 transition-colors hover:text-gray-900"
+            >
+              Violações de Política
+            </Link>
           </div>
         </div>
       </div>

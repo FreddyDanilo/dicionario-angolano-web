@@ -2,6 +2,7 @@
 
 import { ROUTES, URL } from "@/constants/urls";
 import {
+  AlertTriangleIcon,
   ArrowUpRightIcon,
   BarChart3Icon,
   BookOpenIcon,
@@ -148,6 +149,12 @@ const menuItems = [
     href: ROUTES.cookie_policy,
     label: "Política de Cookies",
     icon: ShieldIcon,
+    section: "legal",
+  },
+  {
+    href: ROUTES.potential_policy_violations,
+    label: "Violações de Política",
+    icon: AlertTriangleIcon,
     section: "legal",
   },
 ];

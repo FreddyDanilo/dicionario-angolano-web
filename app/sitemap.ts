@@ -119,6 +119,11 @@ const staticPagesConfig: StaticPageConfig[] = [
     changeFrequency: "yearly",
   },
   {
+    path: "potential-policy-violations",
+    priority: 0.6,
+    changeFrequency: "yearly",
+  },
+  {
     path: "editorial-guidelines",
     priority: 0.6,
     changeFrequency: "yearly",

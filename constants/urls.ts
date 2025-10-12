@@ -39,4 +39,5 @@ export const ROUTES = {
   exercises: "/exercises",
   teacher_resources: "/teacher-resources",
   language_history: "/language-history",
+  potential_policy_violations: "/potential-policy-violations",
 };
