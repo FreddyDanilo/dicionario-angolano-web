@@ -20,9 +20,8 @@ export function HeroSection() {
           Bem-vindo ao Dicionário de Português de Angola
         </h1>
         <p className="relative mx-auto mb-4 max-w-2xl text-base text-gray-500 md:text-lg">
-          Explore a riqueza e a diversidade do português falado em Angola.
-          Descubra gírias, provérbios e expressões culturais que tornam o idioma
-          único neste dicionário online completo e atualizado.
+          Felizmente nós temos muitos idiomas regionais, que influenciaram
+          diretamente o português falado em Angola nos dias de hoje.
         </p>
 
         <Link
