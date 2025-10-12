@@ -19,34 +19,123 @@ export function AboutSection() {
   return (
     <div className="bg-[url('/wallpaper.png')] bg-cover bg-center">
       <div className="mx-auto grid w-full max-w-[1080px] p-4 md:py-8">
-        <div className="grid gap-4 rounded-md bg-white p-8">
-          <div className="grid gap-2">
-            <h1 className="text-2xl font-bold text-gray-700">
+        <div className="grid gap-8 rounded-md border border-white/40 bg-white/95 p-8 backdrop-blur-md">
+          <div className="grid gap-6">
+            <h2 className="text-3xl font-bold text-gray-800">
               O que é o Dicionário angolano?
-            </h1>
+            </h2>
 
-            <p>
-              O Dicionário angolano é um projeto dedicado à preservação e
-              promoção do português angolano. Nosso objetivo é fornecer uma
-              plataforma para que todos possam aprender e entender melhor as
-              palavras e expressões que fazem parte da rica cultura linguística
-              de Angola.
-            </p>
+            <div className="grid gap-4 md:grid-cols-2">
+              <div className="grid gap-4">
+                <p className="text-lg leading-relaxed text-gray-700">
+                  O Dicionário angolano é um projeto acadêmico e cultural
+                  dedicado à preservação e promoção do português angolano. Nossa
+                  missão é documentar e compartilhar a riqueza linguística de
+                  Angola, oferecendo uma plataforma educativa completa para
+                  estudantes, professores, pesquisadores e entusiastas da língua
+                  portuguesa.
+                </p>
 
-            <p>
-              Não se trata de gírias, mas de palavras autênticas do nosso
-              português, muitas das quais têm origem nas línguas nacionais de
-              Angola. É importante ressaltar que estas palavras fazem parte da
-              identidade e cultura de nosso povo, e não devem ser tratadas como
-              gírias.
-            </p>
+                <p className="text-lg leading-relaxed text-gray-700">
+                  Nosso acervo conta com aproximadamente{" "}
+                  <strong>{totalWords} palavras</strong> cuidadosamente
+                  documentadas, cada uma com:
+                </p>
 
-            <p>
-              Atualmente, contamos com aproximadamente {totalWords} palavras
-              registradas em nossa plataforma, e estamos constantemente
-              trabalhando para expandir nosso conteúdo e trazer mais riqueza
-              para a nossa língua.
-            </p>
+                <ul className="grid gap-2 text-gray-700">
+                  <li className="flex items-center gap-2">
+                    <svg
+                      className="h-5 w-5 text-orange-500"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M5 13l4 4L19 7"
+                      />
+                    </svg>
+                    Definições precisas e contextualizadas
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <svg
+                      className="h-5 w-5 text-orange-500"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M5 13l4 4L19 7"
+                      />
+                    </svg>
+                    Exemplos de uso no cotidiano
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <svg
+                      className="h-5 w-5 text-orange-500"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M5 13l4 4L19 7"
+                      />
+                    </svg>
+                    Áudio com pronúncia autêntica
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <svg
+                      className="h-5 w-5 text-orange-500"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M5 13l4 4L19 7"
+                      />
+                    </svg>
+                    Informações etimológicas
+                  </li>
+                </ul>
+              </div>
+
+              <div className="grid gap-4">
+                <div className="rounded-md border border-white/40 bg-white/30 p-6">
+                  <h3 className="mb-4 text-xl font-semibold text-gray-800">
+                    Por que é importante?
+                  </h3>
+                  <p className="text-gray-700">
+                    Não se trata apenas de um dicionário de gírias, mas um
+                    registro científico do patrimônio linguístico angolano.
+                    Muitas das palavras têm origem nas línguas nacionais de
+                    Angola e são parte fundamental da nossa identidade cultural.
+                  </p>
+                </div>
+
+                <div className="rounded-md border border-white/40 bg-white/30 p-6">
+                  <h3 className="mb-4 text-xl font-semibold text-gray-800">
+                    Nossa Contribuição
+                  </h3>
+                  <p className="text-gray-700">
+                    Através de pesquisa contínua e colaboração com linguistas,
+                    professores e falantes nativos, estamos construindo o mais
+                    completo e confiável recurso sobre o português angolano
+                    disponível online.
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
 
           <div className="grid gap-2">
@@ -122,7 +211,7 @@ export function AboutSection() {
             <ReviewsCarousel reviews={REVIEWS} />
           </div>
 
-          <div className="rounded-md bg-blue-50 p-6 text-center">
+          <div className="rounded-md border border-white/40 bg-white/30 p-6 text-center">
             <h2 className="mb-2 text-lg font-bold text-gray-700">
               Contribua para o Crescimento do Dicionário
             </h2>
@@ -133,7 +222,7 @@ export function AboutSection() {
             <div className="flex flex-wrap justify-center gap-2">
               <Link
                 href="/contact"
-                className="inline-flex items-center rounded-md bg-blue-600 px-4 py-2 text-sm text-white transition-colors hover:bg-blue-700"
+                className="inline-flex items-center rounded-md bg-orange-500 px-6 py-2 text-white transition-colors hover:bg-orange-600"
               >
                 Enviar Sugestão
               </Link>
