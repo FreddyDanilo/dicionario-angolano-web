@@ -13,10 +13,10 @@ export function FeaturesSection() {
     },
     {
       icon: SearchIcon,
-      title: "Busca Inteligente",
+      title: "Busca Avançada",
       description:
         "Encontre palavras mesmo com grafias diferentes através do nosso algoritmo avançado",
-      link: "/words",
+      link: "/search",
       linkText: "Pesquisar",
     },
     {
@@ -39,9 +39,9 @@ export function FeaturesSection() {
 
   return (
     <div className="bg-white py-12">
-      <div className="mx-auto max-w-[1080px] px-4">
+      <div className="mx-auto px-4 max-w-[1080px]">
         <div className="mb-8 text-center">
-          <h2 className="mb-2 text-2xl font-bold text-gray-700">
+          <h2 className="mb-2 font-bold text-gray-700 text-2xl">
             Recursos do Dicionário Angolano
           </h2>
           <p className="text-gray-600">
@@ -50,24 +50,24 @@ export function FeaturesSection() {
           </p>
         </div>
 
-        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+        <div className="gap-4 grid md:grid-cols-2 lg:grid-cols-4">
           {features.map((feature) => (
             <div
               key={feature.title}
-              className="rounded-md border border-gray-200 p-6 text-center transition-shadow hover:shadow-lg"
+              className="hover:shadow-lg p-6 border border-gray-200 rounded-md text-center transition-shadow"
             >
-              <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-full bg-blue-100">
-                <feature.icon className="h-6 w-6 text-blue-600" />
+              <div className="inline-flex justify-center items-center bg-blue-100 mb-4 rounded-full w-12 h-12">
+                <feature.icon className="w-6 h-6 text-blue-600" />
               </div>
-              <h3 className="mb-2 text-lg font-semibold text-gray-700">
+              <h3 className="mb-2 font-semibold text-gray-700 text-lg">
                 {feature.title}
               </h3>
-              <p className="mb-4 text-sm text-gray-600">
+              <p className="mb-4 text-gray-600 text-sm">
                 {feature.description}
               </p>
               <Link
                 href={feature.link}
-                className="inline-flex items-center text-sm font-medium text-blue-600 hover:text-blue-800"
+                className="inline-flex items-center font-medium text-blue-600 hover:text-blue-800 text-sm"
               >
                 {feature.linkText}
                 <span className="ml-1">→</span>

@@ -20,6 +20,7 @@ export const ROUTES = {
   contact: "/contact",
   team: "/team",
   terms_of_use: "/terms-of-use",
+  terms_of_service: "/terms-of-service",
   transparency: "/transparency",
   privacy_policy: "/privacy-policy",
   cookie_policy: "/cookie-policy",

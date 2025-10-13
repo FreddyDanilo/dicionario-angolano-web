@@ -10,12 +10,19 @@ export function CookieConsent() {
   if (!isCookieOpen) return null;
 
   return (
-    <div className="fixed right-0 bottom-0 left-0 z-50 p-4">
-      <div className="mx-auto flex max-w-[1080px] flex-col items-center justify-between gap-4 rounded-md border border-gray-300 bg-white/50 p-4 shadow-lg backdrop-blur-md md:flex-row">
-        <div className="text-center text-sm font-medium md:text-left">
+    <div className="right-0 bottom-0 left-0 z-50 fixed p-4">
+      <div className="flex md:flex-row flex-col justify-between items-center gap-4 bg-white/50 shadow-lg backdrop-blur-md mx-auto p-4 border border-gray-300 rounded-md max-w-[1080px]">
+        <div className="font-medium text-sm md:text-left text-center">
           🍪 Utilizamos cookies para melhorar sua experiência de navegação,
           personalizar conteúdo e analisar nosso tráfego. Ao continuar
-          navegando, você concorda com nossa{" "}
+          navegando, você concorda com nossos{" "}
+          <Link
+            href={ROUTES.terms_of_service}
+            className="font-semibold text-blue-600 hover:underline"
+          >
+            Termos de Serviço
+          </Link>
+          ,{" "}
           <Link
             href={ROUTES.privacy_policy}
             className="font-semibold text-blue-600 hover:underline"
@@ -36,7 +43,7 @@ export function CookieConsent() {
           <button
             type="button"
             onClick={handleAcceptCookieClick}
-            className="cursor-pointer rounded-md bg-blue-600 px-4 py-2 text-sm font-semibold whitespace-nowrap text-white transition-colors hover:bg-blue-700"
+            className="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-md font-semibold text-white text-sm whitespace-nowrap transition-colors cursor-pointer"
           >
             Aceitar Cookies
           </button>
