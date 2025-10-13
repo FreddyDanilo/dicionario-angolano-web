@@ -31,7 +31,9 @@ allow: /content-policy
 allow: /editorial-guidelines
 allow: /educational-resources
 allow: /privacy-policy
+allow: /potential-policy-violations
 allow: /terms-of-use
+allow: /terms-of-service
 allow: /disclaimer
 allow: /transparency
 allow: /cookie-policy
