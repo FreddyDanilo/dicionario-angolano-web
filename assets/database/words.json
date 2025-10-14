@@ -1,6 +1,22 @@
 {
   "words": [
     {
+      "word": "Piocotar",
+      "syllables": "pio-co-tar",
+      "audio": "",
+      "means": ["Mexer muito em algo"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Verbo",
+      "english-meanings": ["Mess around with something"],
+      "examples": [
+        {
+          "withKey": "Para de piocotar no meu telefone.",
+          "withoutKey": "Para de mexer no meu celular.",
+          "translation": "Stop messing around with my phone."
+        }
+      ]
+    },
+    {
       "word": "Pacotinho",
       "syllables": "pa-co-ti-nho",
       "audio": "",
