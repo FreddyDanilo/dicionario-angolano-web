@@ -1,11 +1,8 @@
 import { Breadcrumbs } from "@/app/components/breadcrumbs";
-import { Download } from "@/app/components/download";
 import { Dudopost } from "@/app/components/dudopost";
-import { MistakeFound } from "@/app/components/mistake-found";
 import { Newsletter } from "@/app/components/newsletter";
 import { RandomWord } from "@/app/components/random-word";
 import { SchemaOrg } from "@/app/components/schema-org";
-import { SharePage } from "@/app/components/share-page";
 import { ROUTES } from "@/constants/urls";
 import { getWord } from "@/data-access/get-word";
 import { Metadata } from "next";
@@ -168,12 +165,6 @@ export default async function WordPage(props: Props) {
             <WordEducationalContent word={word} />
             <WordFAQ word={word} />
           </main>
-
-          <aside className="grid gap-4">
-            <MistakeFound />
-            <SharePage title={word.word} />
-            <Download />
-          </aside>
         </div>
 
         <aside

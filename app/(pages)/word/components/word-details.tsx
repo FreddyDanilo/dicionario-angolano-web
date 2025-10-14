@@ -10,6 +10,9 @@ import { WordSensitive } from "./word-sensitive";
 import { WordMeanings } from "./word-meanings";
 import { WordRelated } from "./word-related";
 import { WordDescription } from "./word-description";
+import { Download } from "@/app/components/download";
+import { MistakeFound } from "@/app/components/mistake-found";
+import { SharePage } from "@/app/components/share-page";
 
 interface Props {
   word: Word;
@@ -61,9 +64,15 @@ export function WordDetails({ word }: Props) {
 
       <WordRelated word={word.word} />
 
+      <Download />
+
       <WordSuggestionForm word={word.word} />
 
       <WordAuthors authors={authors} />
+
+      <MistakeFound />
+
+      <SharePage title={word.word} />
     </article>
   );
 }
