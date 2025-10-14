@@ -14,7 +14,7 @@ export function HeroSection() {
             <CountUp end={2000} prefix="+" duration={3} />
           </div>
 
-          <span className="font-medium text-gray-700">Usuários mensais</span>
+          <span className="font-medium text-gray-700">Visitantes mensais</span>
         </div>
         <h1 className="relative mb-4 max-w-4xl bg-gradient-to-r from-gray-700 via-gray-500 to-gray-600 bg-clip-text text-4xl font-bold text-transparent transition-all md:text-6xl">
           Bem-vindo ao Dicionário de Português de Angola
