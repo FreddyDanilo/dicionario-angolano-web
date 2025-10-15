@@ -8409,9 +8409,9 @@
       "author": "Freddy Danilo",
       "examples": [
         {
-          "withKey": "Ele é muito agarrado, nunca paga nada.",
-          "withoutKey": "Ele é muito mão de vaca, nunca paga nada.",
-          "translation": "He is very miserly, he never pays for anything."
+          "withKey": "Na ANA ser agarrado é motivo de orgulho.",
+          "withoutKey": "Na ANA ser mão de vaca é motivo de orgulho.",
+          "translation": "In the ANA being miserly is a source of pride."
         }
       ],
       "part-of-speech": "Adjetivo",
