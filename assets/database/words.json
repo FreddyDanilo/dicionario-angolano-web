@@ -17,6 +17,23 @@
       ]
     },
     {
+      "word": "RRPL",
+      "syllables": "R-R-P-L",
+      "audio": "",
+      "means": ["Reis do Rompimento Primeira Liga"],
+      "author": "Freddy Danilo",
+      "part-of-speech": "Substantivo",
+      "english-meanings": ["Kings of Freestyle First League"],
+      "description": "Criada em 2013 por Fly Skuad, a RRPL (Reis do Rompimento Primeira Liga) é a principal liga de batalhas de rap em Angola, criada para promover o estilo conhecido como 'rompimento'. Tornou-se um fenômeno cultural, reunindo MCs de destaque, milhões de visualizações no YouTube e fãs em toda a lusofonia. Além de ser um espaço de competição artística, a RRPL é também um palco de expressão social, onde temas como política, identidade e desigualdade são frequentemente abordados nas rimas.",
+      "examples": [
+        {
+          "withKey": "A RRPL é a maior liga de rompimento em Angola.",
+          "withoutKey": "Os Reis do Rompimento Primeira Liga são a maior liga de batalhas de rap em Angola.",
+          "translation": "RRPL is the biggest freestyle battle league in Angola."
+        }
+      ]
+    },
+    {
       "word": "Pacotinho",
       "syllables": "pa-co-ti-nho",
       "audio": "",
