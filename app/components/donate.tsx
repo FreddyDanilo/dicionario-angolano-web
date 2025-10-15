@@ -42,7 +42,7 @@ export function Donate() {
             </button>
 
             <Link
-              href="https://www.paypal.com/donate/?hosted_button_id=HXPWLEGUNFD5U"
+              href="https://www.paypal.com/donate/?hosted_button_id=P7GBD6GNX2D6Q"
               target="_blank"
               className="flex cursor-pointer items-center justify-center gap-2 rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold transition hover:bg-gray-300"
             >
