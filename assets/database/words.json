@@ -27,6 +27,32 @@
       "description": "Movimento de educação económica masculina criada pelo rapper angolano Eddy Flow, que ironiza as pressões financeiras em relacionamentos e se tornou um símbolo de identidade juvenil e crítica social em Angola."
     },
     {
+      "word": "Kambambarote",
+      "syllables": "Kam-bam-ba-ro-te",
+      "audio": "",
+      "means": ["Lata de sardinha", "Carro antigo", "Motorizada"],
+      "author": "Alfredo Manuel Francisco da Rosa",
+      "part-of-speech": "Subastantivo",
+      "examples": [
+        {
+          "withKey": "O Minguito fez o seu carro com 3 kambambarote.",
+          "withoutKey": "O Miguito fez o seu carro de brinquedo com 3 latas de sardinhas.",
+          "translation": "He made his toy car with 3 cans of sardines."
+        },
+        {
+          "withKey": "Estava com pouco dinheiro, acabei por comprar um kambambarote.",
+          "withoutKey": "Estava com pouco dinheiro, acabei por comprar um carro antigo.",
+          "translation": "I was short on money, so I ended up buying an old car."
+        },
+        {
+          "withKey": " Chama um Kambambarote para a tia, ela já vai.",
+          "withoutKey": "Chama uma moto-táxi para a tia, ela já vai.",
+          "translation": "Call a moto-taxi for auntie, she's going."
+        }
+      ],
+      "english-meanings": ["Can of sardines", "Old car", "Motorbike"]
+    },
+    {
       "word": "RRPL",
       "syllables": "R-R-P-L",
       "audio": "",
