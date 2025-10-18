@@ -1781,7 +1781,7 @@
       "syllables": "nga-pa",
       "audio": "",
       "means": [
-        "Feitiçeiro",
+        "Feiticeiro",
         "Invesojo, odiador, que não presta, falso, reira"
       ],
       "author": "Freddy Danilo",
@@ -10290,12 +10290,12 @@
       "word": "Kimbanda",
       "syllables": "kim-ban-da",
       "audio": "kimbanda.mp3",
-      "means": ["Feitiçeiro"],
+      "means": ["Feiticeiro"],
       "author": "Freddy Danilo",
       "examples": [
         {
           "withKey": "O kimbanda fez um ritual.",
-          "withoutKey": "O feitiçeiro fez um ritual.",
+          "withoutKey": "O feiticeiro fez um ritual.",
           "translation": "The sorcerer performed a ritual."
         }
       ],
