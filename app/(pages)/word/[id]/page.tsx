@@ -11,6 +11,8 @@ import { WordBreadcrumbs } from "../components/word-breadcrumbs";
 import { WordDetails } from "../components/word-details";
 import { WordEducationalContent } from "../components/word-educational-content";
 import { WordFAQ } from "../components/word-faq";
+import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
+import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
 
 interface Props {
   params: Promise<{ id: string }>;
@@ -164,6 +166,7 @@ export default async function WordPage(props: Props) {
             <WordDetails word={word} />
             <WordEducationalContent word={word} />
             <WordFAQ word={word} />
+            <BannerHorizontalAds />
           </main>
         </div>
 
@@ -172,6 +175,7 @@ export default async function WordPage(props: Props) {
           aria-label="Sidebar"
         >
           <RandomWord />
+          <BannerSquareAds />
           <Dudopost />
         </aside>
       </div>

@@ -6,6 +6,8 @@ import { WordItem } from "@/app/components/word-item";
 import { Breadcrumbs } from "@/app/components/breadcrumbs";
 import { SchemaOrg } from "@/app/components/schema-org";
 import { getWords } from "@/data-access/get-words";
+import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
+import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
 
 export const metadata: Metadata = {
   title: "Dicionário de Português de Angola",
@@ -37,12 +39,20 @@ export default function WordsPage() {
       <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
         <div className="grid gap-4 md:grid-cols-2">
           {words.map((item, index) => (
-            <WordItem item={item} key={index + item.word} />
+            <>
+              <WordItem item={item} key={index + item.word} />
+              {(index + 1) % 32 === 0 && (
+                <div key={index + item.word + "banner"} className="col-span-2">
+                  <BannerHorizontalAds />
+                </div>
+              )}
+            </>
           ))}
         </div>
 
         <div className="grid gap-4 md:sticky md:top-[96px]">
           <RandomWord />
+          <BannerSquareAds />
           <Dudopost />
         </div>
       </div>

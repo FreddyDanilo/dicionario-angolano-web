@@ -16,6 +16,8 @@ import { PostAuthor } from "../components/post-author";
 import { Suspense } from "react";
 import { BlogRelatedPosts } from "@/app/components/blog-related-posts";
 import { QuizHighlights } from "@/app/components/quiz-highlights";
+import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
+import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -117,6 +119,8 @@ export default async function PostPage({ params }: Props) {
 
         <SharePage title={post.title} />
 
+        <BannerHorizontalAds />
+
         <div
           className="grid gap-4"
           dangerouslySetInnerHTML={{ __html: post.content }}
@@ -133,6 +137,8 @@ export default async function PostPage({ params }: Props) {
           />
         </Suspense>
 
+        <BannerHorizontalAds />
+
         <Suspense>
           <QuizHighlights />
         </Suspense>
@@ -140,7 +146,7 @@ export default async function PostPage({ params }: Props) {
 
       <div className="grid gap-4 md:sticky md:top-[96px]">
         <RandomWord />
-
+        <BannerSquareAds />
         <Dudopost />
       </div>
 

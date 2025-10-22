@@ -1,18 +1,19 @@
-import { Word } from "@/interfaces/word";
-import { WordRhymes } from "./word-rhymes";
-import { WordExamples } from "./word-examples";
-import { WordAuthors } from "./word-authors";
-import { WordSuggestionForm } from "./word-suggestion-form";
-import { WordPartOfSpeech } from "./word-part-of-speech";
-import { WordEnglishMeanings } from "./word-english-meanings";
-import { WordHeader } from "./word-header";
-import { WordSensitive } from "./word-sensitive";
-import { WordMeanings } from "./word-meanings";
-import { WordRelated } from "./word-related";
-import { WordDescription } from "./word-description";
 import { Download } from "@/app/components/download";
 import { MistakeFound } from "@/app/components/mistake-found";
 import { SharePage } from "@/app/components/share-page";
+import { Word } from "@/interfaces/word";
+import { WordAuthors } from "./word-authors";
+import { WordDescription } from "./word-description";
+import { WordEnglishMeanings } from "./word-english-meanings";
+import { WordExamples } from "./word-examples";
+import { WordHeader } from "./word-header";
+import { WordMeanings } from "./word-meanings";
+import { WordPartOfSpeech } from "./word-part-of-speech";
+import { WordRelated } from "./word-related";
+import { WordRhymes } from "./word-rhymes";
+import { WordSensitive } from "./word-sensitive";
+import { WordSuggestionForm } from "./word-suggestion-form";
+import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
 
 interface Props {
   word: Word;
@@ -46,6 +47,8 @@ export function WordDetails({ word }: Props) {
         </section>
       )}
 
+      <BannerHorizontalAds />
+
       {examples && examples.length > 0 && (
         <section>
           <WordExamples examples={examples} />
@@ -68,11 +71,15 @@ export function WordDetails({ word }: Props) {
 
       <WordSuggestionForm word={word.word} />
 
+      {/* <ReviewerCard reviewer={professionals[0]} word={word.word} /> */}
+
       <WordAuthors authors={authors} />
 
       <MistakeFound />
 
       <SharePage title={word.word} />
+
+      <BannerHorizontalAds />
     </article>
   );
 }
