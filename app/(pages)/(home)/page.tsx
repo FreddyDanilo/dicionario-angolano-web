@@ -14,6 +14,8 @@ import { RandomWords } from "./components/random-words";
 import { UsefulLinksSection } from "./components/useful-links-section";
 import { HeroSection } from "./components/hero-section";
 import { MultiplexAds } from "@/app/components/ads/multiplex-ads";
+import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
+import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
 
 export const metadata: Metadata = {
   title:
@@ -59,6 +61,8 @@ export default function HomePage() {
           <div className="grid gap-4">
             <RandomWords />
 
+            <BannerHorizontalAds />
+
             <Suspense>
               <BlogHighlightsPosts />
             </Suspense>
@@ -68,7 +72,7 @@ export default function HomePage() {
 
           <div className="grid gap-4 md:sticky md:top-[96px]">
             <RandomWord />
-
+            <BannerSquareAds />
             <Dudopost />
 
             <Suspense>
@@ -78,7 +82,9 @@ export default function HomePage() {
         </div>
       </div>
 
-      <MultiplexAds />
+      <div className="mx-auto max-w-[1080px] p-4">
+        <MultiplexAds />
+      </div>
 
       <Newsletter />
 
