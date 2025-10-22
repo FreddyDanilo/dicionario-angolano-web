@@ -1,0 +1,39 @@
+"use client";
+
+import { useEffect } from "react";
+import Script from "next/script";
+
+declare global {
+  interface Window {
+    adsbygoogle?: Array<Record<string, unknown>>;
+  }
+}
+
+export function MultiplexAds() {
+  useEffect(() => {
+    try {
+      (window.adsbygoogle = window.adsbygoogle || []).push({});
+    } catch (e) {
+      console.error("adsense error:", e);
+    }
+  }, []);
+
+  return (
+    <>
+      <Script
+        async
+        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2085200373687174"
+        crossOrigin="anonymous"
+        strategy="afterInteractive"
+      />
+
+      <ins
+        className="adsbygoogle"
+        style={{ display: "block" }}
+        data-ad-client="ca-pub-2085200373687174"
+        data-ad-slot="7428453552"
+        data-ad-format="autorelaxed"
+      />
+    </>
+  );
+}

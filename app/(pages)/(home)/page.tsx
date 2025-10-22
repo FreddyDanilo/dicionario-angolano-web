@@ -13,6 +13,7 @@ import { FeaturesSection } from "./components/features-section";
 import { RandomWords } from "./components/random-words";
 import { UsefulLinksSection } from "./components/useful-links-section";
 import { HeroSection } from "./components/hero-section";
+import { MultiplexAds } from "@/app/components/ads/multiplex-ads";
 
 export const metadata: Metadata = {
   title:
@@ -76,6 +77,8 @@ export default function HomePage() {
           </div>
         </div>
       </div>
+
+      <MultiplexAds />
 
       <Newsletter />
 
