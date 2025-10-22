@@ -1,15 +1,16 @@
-import { Download } from "@/app/components/download";
+import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
+import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
 import { Breadcrumbs } from "@/app/components/breadcrumbs";
-import { SchemaOrg } from "@/app/components/schema-org";
-import { Metadata } from "next";
+import { Download } from "@/app/components/download";
 import { Dudopost } from "@/app/components/dudopost";
-import { RandomWord } from "@/app/components/random-word";
 import { MistakeFound } from "@/app/components/mistake-found";
-import { Donate } from "@/app/components/donate";
-import { QuizGame } from "./components/quiz-game";
+import { RandomWord } from "@/app/components/random-word";
+import { SchemaOrg } from "@/app/components/schema-org";
 import { ROUTES } from "@/constants/urls";
-import { redirect } from "next/navigation";
 import { getQuiz } from "@/data-access/get-quiz";
+import { Metadata } from "next";
+import { redirect } from "next/navigation";
+import { QuizGame } from "./components/quiz-game";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -69,16 +70,17 @@ export default async function QuizPage({ params }: Props) {
 
         <QuizGame quiz={quiz} />
 
+        <BannerHorizontalAds />
         <MistakeFound />
 
         <Download />
 
-        <Donate />
+        {/* <Donate /> */}
       </div>
 
       <div className="grid gap-4 md:sticky md:top-[96px]">
         <RandomWord />
-
+        <BannerSquareAds />
         <Dudopost />
       </div>
 

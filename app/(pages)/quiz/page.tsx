@@ -1,3 +1,4 @@
+import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
 import { BlogCategories } from "@/app/components/blog-categories";
 import { Breadcrumbs } from "@/app/components/breadcrumbs";
 import { Dudopost } from "@/app/components/dudopost";
@@ -60,7 +61,7 @@ export default function QuizPage() {
 
         <div className="grid gap-4 md:sticky md:top-[96px]">
           <RandomWord />
-
+          <BannerSquareAds />
           <Dudopost />
 
           <Suspense>

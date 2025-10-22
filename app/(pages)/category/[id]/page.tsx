@@ -9,6 +9,8 @@ import { getWords } from "@/data-access/get-words";
 import { Categories } from "@/app/components/categories";
 import { WordItem } from "@/app/components/word-item";
 import { getCategory } from "@/data-access/get-category";
+import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
+import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
 
 interface Props {
   params: Promise<{ id: string }>;
@@ -83,17 +85,36 @@ export default async function CategoryPage(props: Props) {
             {words.length > 1 && (
               <div className="grid gap-4 md:grid-cols-2">
                 {filteredWords.map((item, index) => (
-                  <WordItem item={item} key={index + item.word} />
+                  <>
+                    {index === 0 && (
+                      <BannerHorizontalAds
+                        className="md:col-span-2"
+                        key={item.word + index + +"banner"}
+                      />
+                    )}
+
+                    <WordItem item={item} key={index + item.word} />
+
+                    {(index + 1) % 32 === 0 && (
+                      <BannerHorizontalAds
+                        className="md:col-span-2"
+                        key={index + item.word + "banner"}
+                      />
+                    )}
+                  </>
                 ))}
               </div>
             )}
 
             <Download />
+
+            <BannerHorizontalAds />
           </div>
         </div>
 
         <div className="grid gap-4 md:sticky md:top-[96px]">
           <RandomWord />
+          <BannerSquareAds />
           <Dudopost />
         </div>
       </div>

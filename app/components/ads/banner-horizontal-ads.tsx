@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import clsx from "clsx";
 
 declare global {
   interface Window {
@@ -8,7 +9,11 @@ declare global {
   }
 }
 
-export function BannerHorizontalAds() {
+interface BannerHorizontalAdsProps {
+  className?: string;
+}
+
+export function BannerHorizontalAds({ className }: BannerHorizontalAdsProps) {
   useEffect(() => {
     try {
       (window.adsbygoogle = window.adsbygoogle || []).push({});
@@ -18,7 +23,12 @@ export function BannerHorizontalAds() {
   }, []);
 
   return (
-    <div className="bg-red flex w-full justify-center overflow-hidden p-4">
+    <div
+      className={clsx(
+        "flex w-full justify-center overflow-hidden p-4",
+        className,
+      )}
+    >
       <ins
         className="adsbygoogle block w-full"
         data-ad-client="ca-pub-2085200373687174"

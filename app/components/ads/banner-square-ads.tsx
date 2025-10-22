@@ -18,7 +18,7 @@ export function BannerSquareAds() {
   }, []);
 
   return (
-    <div className="bg-red flex w-full justify-center overflow-hidden p-4">
+    <div className="flex w-full justify-center overflow-hidden p-4">
       <ins
         className="adsbygoogle block w-full"
         data-ad-client="ca-pub-2085200373687174"
