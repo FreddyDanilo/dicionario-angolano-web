@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect } from "react";
-import Script from "next/script";
 
 declare global {
   interface Window {
@@ -20,13 +19,6 @@ export function MultiplexAds() {
 
   return (
     <>
-      <Script
-        async
-        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2085200373687174"
-        crossOrigin="anonymous"
-        strategy="afterInteractive"
-      />
-
       <ins
         className="adsbygoogle"
         style={{ display: "block" }}

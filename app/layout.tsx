@@ -5,6 +5,7 @@ import { Navbar } from "@/app/components/navbar";
 import { Metadata } from "next";
 import { Space_Grotesk } from "next/font/google";
 import "./globals.css";
+import Script from "next/script";
 
 const space_grotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
@@ -65,6 +66,12 @@ export default function RootLayout({
           <CookieConsent />
           <Footer />
           <GoogleAnalytics />
+          <Script
+            async
+            src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2085200373687174"
+            crossOrigin="anonymous"
+            strategy="afterInteractive"
+          />
         </div>
       </body>
     </html>
