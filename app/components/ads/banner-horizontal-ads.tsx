@@ -19,7 +19,7 @@ export function BannerHorizontalAds() {
   }, []);
 
   return (
-    <>
+    <div className="p-4">
       <Script
         async
         src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2085200373687174"
@@ -36,6 +36,6 @@ export function BannerHorizontalAds() {
         data-full-width-responsive="true"
       ></ins>
       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-    </>
+    </div>
   );
 }

@@ -19,7 +19,7 @@ export function BannerSquareAds() {
   }, []);
 
   return (
-    <>
+    <div className="p-4">
       <Script
         async
         src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2085200373687174"
@@ -35,6 +35,6 @@ export function BannerSquareAds() {
         data-ad-format="auto"
         data-full-width-responsive="true"
       />
-    </>
+    </div>
   );
 }
