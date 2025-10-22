@@ -19,7 +19,7 @@ export function BannerHorizontalAds() {
   }, []);
 
   return (
-    <div className="flex w-full p-4">
+    <div className="bg-red flex w-full justify-center overflow-hidden p-4">
       <Script
         async
         src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2085200373687174"
@@ -28,8 +28,7 @@ export function BannerHorizontalAds() {
       />
 
       <ins
-        className="adsbygoogle"
-        style={{ display: "block" }}
+        className="adsbygoogle block"
         data-ad-client="ca-pub-2085200373687174"
         data-ad-slot="1761193907"
         data-ad-format="auto"
