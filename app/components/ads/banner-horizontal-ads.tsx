@@ -19,7 +19,7 @@ export function BannerHorizontalAds() {
   }, []);
 
   return (
-    <div className="p-4">
+    <div className="flex w-full p-4">
       <Script
         async
         src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2085200373687174"

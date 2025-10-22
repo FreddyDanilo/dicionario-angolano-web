@@ -82,7 +82,7 @@ export default function HomePage() {
         </div>
       </div>
 
-      <div className="mx-auto max-w-[1080px] p-4">
+      <div className="mx-auto flex max-w-[1080px] p-4">
         <MultiplexAds />
       </div>
 
