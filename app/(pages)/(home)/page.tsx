@@ -1,3 +1,5 @@
+import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
+import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
 import { BlogCategories } from "@/app/components/blog-categories";
 import { BlogHighlightsPosts } from "@/app/components/blog-highlights-posts";
 import { Breadcrumbs } from "@/app/components/breadcrumbs";
@@ -10,12 +12,9 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { AboutSection } from "./components/about-section";
 import { FeaturesSection } from "./components/features-section";
+import { HeroSection } from "./components/hero-section";
 import { RandomWords } from "./components/random-words";
 import { UsefulLinksSection } from "./components/useful-links-section";
-import { HeroSection } from "./components/hero-section";
-import { MultiplexAds } from "@/app/components/ads/multiplex-ads";
-import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
-import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
 
 export const metadata: Metadata = {
   title:
@@ -82,8 +81,8 @@ export default function HomePage() {
         </div>
       </div>
 
-      <div className="mx-auto flex max-w-[1080px] justify-center overflow-hidden p-4">
-        <MultiplexAds />
+      <div className="mx-auto max-w-[1080px]">
+        <BannerHorizontalAds />
       </div>
 
       <Newsletter />
