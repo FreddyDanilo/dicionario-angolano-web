@@ -12,17 +12,35 @@ async function sortWords() {
     // const withExamples = jsonData.words.filter((word) => word.examples);
     // const withoutExamples = jsonData.words.filter((word) => !word.examples);
 
-    // const withExamples = jsonData.words.filter((word) => !word.audio);
-    // const withoutExamples = jsonData.words.filter((word) => word.audio);
+    const withoutExamples = jsonData.words.filter((word) => !word.audio);
+    const withExamples = jsonData.words.filter((word) => word.audio);
 
     // const withExamples = jsonData.words.filter((word) => word.isSensitive);
     // const withoutExamples = jsonData.words.filter((word) => !word.isSensitive);
 
-    const withExamples = jsonData.words.filter((word) => word.description);
-    const withoutExamples = jsonData.words.filter((word) => !word.description);
+    // const withExamples = jsonData.words.filter((word) => word.description);
+    // const withoutExamples = jsonData.words.filter((word) => !word.description);
+
+    function phoneticNormalize(name) {
+      return name
+        .replace(/[áàãâä]/gi, "aa")
+        .replace(/[éêëè]/gi, "ee")
+        .replace(/[íïîì]/gi, "ii")
+        .replace(/[óôõöò]/gi, "oo")
+        .replace(/[úüûù]/gi, "uu")
+        .replace(/ç/gi, "c")
+        .replace(/[^a-zA-Z0-9_.-]/g, "_")
+        .toLowerCase();
+    }
 
     const sortedData = {
-      words: [...withExamples, ...withoutExamples],
+      words: [
+        ...withExamples.map((word) => ({
+          ...word,
+          audio: phoneticNormalize(word.audio),
+        })),
+        ...withoutExamples,
+      ],
     };
 
     const filePath = path.join(OUTPUT_DIR, "words.json");
