@@ -89,6 +89,10 @@ export default function HomePage() {
 
       <FeaturesSection />
 
+      <div className="mx-auto max-w-[1080px]">
+        <BannerHorizontalAds />
+      </div>
+
       <UsefulLinksSection />
 
       <AboutSection />
