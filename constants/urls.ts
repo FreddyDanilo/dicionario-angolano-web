@@ -2,6 +2,8 @@ export const URL = {
   website: process.env.NEXT_PUBLIC_URL,
   google_play:
     "https://play.google.com/store/apps/details?id=com.freddudo.dicionariodeportuguesangola",
+  app_store:
+    "https://apps.apple.com/us/app/dicion%C3%A1rio-angolano/id6754894580",
   google_play_dudopost:
     "https://play.google.com/store/apps/details?id=com.freddydanilo.dudopost",
   my_instagram: "https://www.instagram.com/freddy_danilo",

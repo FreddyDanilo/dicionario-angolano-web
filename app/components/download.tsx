@@ -20,7 +20,7 @@ export function Download() {
           />
         </Link>
 
-        {/* <Link href={URL.google_play} target="_blank">
+        <Link href={URL.app_store} target="_blank">
           <Image
             src="/apple-store.png"
             width={150}
@@ -30,7 +30,7 @@ export function Download() {
             className="rounded"
             title="Baixar na app store"
           />
-        </Link> */}
+        </Link>
       </div>
     </div>
   );
