@@ -85,7 +85,7 @@ export default async function PostPage({ params }: Props) {
   if (!post) return redirect(ROUTES.home);
 
   return (
-    <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
+    <div className="items-start gap-4 grid grid-cols-1 md:grid-cols-[1fr_360px] mx-auto p-4 max-w-[1080px]">
       <NewsMetaTags
         title={post.title}
         description={post.resume}
@@ -102,7 +102,7 @@ export default async function PostPage({ params }: Props) {
           items={[{ label: "Blog", href: "/blog" }, { label: post.title }]}
         />
 
-        <h1 className="text-xl font-bold text-gray-700">{post.title}</h1>
+        <h1 className="font-bold text-gray-700 text-xl">{post.title}</h1>
 
         <PostCategories categories={post.categories} />
 
@@ -111,7 +111,7 @@ export default async function PostPage({ params }: Props) {
         <Image
           src={post.coverUrl}
           alt={post.title}
-          className="aspect-video w-full rounded-md object-cover"
+          className="rounded-md w-full object-cover aspect-video"
           width={0}
           sizes="100vw"
           height={0}
@@ -122,13 +122,15 @@ export default async function PostPage({ params }: Props) {
         <BannerHorizontalAds />
 
         <div
-          className="grid gap-4"
+          className="gap-4 grid"
           dangerouslySetInnerHTML={{ __html: post.content }}
         />
 
         <MistakeFound />
 
         <Download />
+
+        <BannerHorizontalAds />
 
         <Suspense>
           <BlogRelatedPosts
@@ -144,7 +146,7 @@ export default async function PostPage({ params }: Props) {
         </Suspense>
       </div>
 
-      <div className="grid gap-4 md:sticky md:top-[96px]">
+      <div className="md:top-[96px] md:sticky gap-4 grid">
         <RandomWord />
         <BannerSquareAds />
         <Dudopost />
