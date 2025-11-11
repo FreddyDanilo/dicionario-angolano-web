@@ -26,6 +26,13 @@ export function RandomWords() {
     <div className="grid gap-4 md:grid-cols-2">
       {words.map((item, index) => (
         <>
+          {index === 0 && (
+            <BannerHorizontalAds
+              className="md:col-span-2"
+              key={item.word + index + +"banner"}
+            />
+          )}
+
           <WordItem item={item} key={index + item.word} />
 
           {(index + 1) % 20 === 0 && (
