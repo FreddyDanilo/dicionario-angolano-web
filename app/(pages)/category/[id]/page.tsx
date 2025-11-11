@@ -95,7 +95,7 @@ export default async function CategoryPage(props: Props) {
 
                     <WordItem item={item} key={index + item.word} />
 
-                    {(index + 1) % 24 === 0 && (
+                    {(index + 1) % 20 === 0 && (
                       <BannerHorizontalAds
                         className="md:col-span-2"
                         key={index + item.word + "banner"}
