@@ -60,8 +60,6 @@ export default function HomePage() {
           <div className="grid gap-4">
             <RandomWords />
 
-            <BannerHorizontalAds />
-
             <Suspense>
               <BlogHighlightsPosts />
             </Suspense>
