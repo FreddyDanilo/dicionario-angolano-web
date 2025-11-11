@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import data from "@/assets/database/words.json";
 import { WordItem } from "@/app/components/word-item";
 import { Word } from "@/interfaces/word";
+import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
 
 interface Props {
   size: number;
@@ -24,7 +25,16 @@ export function RandomWords() {
   return (
     <div className="grid gap-4 md:grid-cols-2">
       {words.map((item, index) => (
-        <WordItem item={item} key={index + item.word} />
+        <>
+          <WordItem item={item} key={index + item.word} />
+
+          {(index + 1) % 20 === 0 && (
+            <BannerHorizontalAds
+              className="md:col-span-2"
+              key={index + item.word + "banner"}
+            />
+          )}
+        </>
       ))}
     </div>
   );
