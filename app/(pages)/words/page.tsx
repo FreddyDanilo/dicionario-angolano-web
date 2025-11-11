@@ -49,7 +49,7 @@ export default function WordsPage() {
 
               <WordItem item={item} key={index + item.word} />
 
-              {(index + 1) % 32 === 0 && (
+              {(index + 1) % 24 === 0 && (
                 <BannerHorizontalAds
                   className="md:col-span-2"
                   key={index + item.word + "banner"}
