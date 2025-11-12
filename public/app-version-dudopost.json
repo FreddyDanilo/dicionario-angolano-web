@@ -1,4 +1,4 @@
 {
-  "version": "8.0.0",
-  "news": ["Performance melhorada"]
+  "version": "8.0.1",
+  "news": ["Bug na bottom bar corrigido"]
 }
