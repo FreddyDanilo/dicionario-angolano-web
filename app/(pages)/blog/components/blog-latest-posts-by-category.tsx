@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ROUTES } from "@/constants/urls";
 import Image from "next/image";
 import { Color, COLORS } from "@/constants/colors";
+import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
 
 interface Props {
   latestPostsIds: number[];
@@ -18,6 +19,8 @@ export async function BlogLatestPostsByCategory({ latestPostsIds }: Props) {
   return (
     <div className="grid items-start gap-4 md:grid-cols-[1fr_360px]">
       <div className="grid gap-4">
+        <BannerSquareAds />
+
         {categoriesWithPosts.map(({ category, posts }) => (
           <div key={category.id} className="grid gap-4">
             <Link
@@ -56,12 +59,15 @@ export async function BlogLatestPostsByCategory({ latestPostsIds }: Props) {
                 </Link>
               ))}
             </div>
+
+            <BannerSquareAds />
           </div>
         ))}
       </div>
 
       <div className="grid gap-4 md:sticky md:top-[96px]">
         <RandomWord />
+        <BannerSquareAds />
 
         <Dudopost />
       </div>
