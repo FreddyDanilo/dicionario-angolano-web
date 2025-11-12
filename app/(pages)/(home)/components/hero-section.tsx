@@ -11,7 +11,7 @@ export function HeroSection() {
         <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-gray-300 px-4 py-2">
           <div className="flex items-center gap-1 text-gray-500">
             <UserPlusIcon size={18} />
-            <CountUp end={11000} prefix="+" duration={3} />
+            <CountUp end={12000} prefix="+" duration={3} />
           </div>
 
           <span className="font-medium text-gray-700">Visitantes mensais</span>
