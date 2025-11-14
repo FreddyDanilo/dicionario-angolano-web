@@ -13,6 +13,7 @@ import { ArrowUpRightIcon } from "lucide-react";
 import { PostAuthor } from "../../components/post-author";
 import { Dudopost } from "@/app/components/dudopost";
 import { PaginationControls } from "../../components/pagination-controls";
+import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -115,45 +116,64 @@ export default async function PostPage({ params, searchParams }: Props) {
 
         <div className="flex flex-col gap-4">
           {posts.map((post, index, array) => (
-            <div
-              key={post.slug}
-              className={`flex flex-col items-start gap-4 xl:flex-row ${index + 1 !== array.length ? "border-b border-b-gray-300 pb-4 xl:border-b-0 xl:pb-0" : ""}`}
-            >
-              <div className="w-full xl:w-sm">
-                <Image
-                  src={post.coverUrl}
-                  alt={post.title}
-                  className="aspect-video w-full rounded-md object-cover transition-all group-hover:scale-110 group-hover:blur-xs xl:aspect-square"
-                  width={0}
-                  height={0}
-                  sizes="100vw"
+            <>
+              {index === 0 && (
+                <BannerHorizontalAds
+                  className="md:col-span-2"
+                  key={post.slug + index + +"banner"}
                 />
-              </div>
+              )}
 
-              <div className="grid w-full gap-2">
-                <div className="xl:hidden">
-                  <PostAuthor author={post.author} createdAt={post.createdAt} />
+              <div
+                key={post.slug}
+                className={`flex flex-col items-start gap-4 xl:flex-row ${index + 1 !== array.length ? "border-b border-b-gray-300 pb-4 xl:border-b-0 xl:pb-0" : ""}`}
+              >
+                <div className="w-full xl:w-sm">
+                  <Image
+                    src={post.coverUrl}
+                    alt={post.title}
+                    className="aspect-video w-full rounded-md object-cover transition-all group-hover:scale-110 group-hover:blur-xs xl:aspect-square"
+                    width={0}
+                    height={0}
+                    sizes="100vw"
+                  />
                 </div>
 
-                <Link
-                  href={`${ROUTES.blog}/${post.slug}`}
-                  className="group flex items-start justify-between gap-2 font-bold transition-all hover:text-gray-700"
-                >
-                  <span>{post.title}</span>
-
-                  <div className="w-[16px] pt-1">
-                    <ArrowUpRightIcon
-                      size={16}
-                      className="transition-all group-hover:rotate-45"
+                <div className="grid w-full gap-2">
+                  <div className="xl:hidden">
+                    <PostAuthor
+                      author={post.author}
+                      createdAt={post.createdAt}
                     />
                   </div>
-                </Link>
 
-                <p className="text-sm">{post.resume}</p>
+                  <Link
+                    href={`${ROUTES.blog}/${post.slug}`}
+                    className="group flex items-start justify-between gap-2 font-bold transition-all hover:text-gray-700"
+                  >
+                    <span>{post.title}</span>
 
-                <PostCategories categories={post.categories} />
+                    <div className="w-[16px] pt-1">
+                      <ArrowUpRightIcon
+                        size={16}
+                        className="transition-all group-hover:rotate-45"
+                      />
+                    </div>
+                  </Link>
+
+                  <p className="text-sm">{post.resume}</p>
+
+                  <PostCategories categories={post.categories} />
+                </div>
               </div>
-            </div>
+
+              {(index + 1) % 4 === 0 && (
+                <BannerHorizontalAds
+                  className="md:col-span-2"
+                  key={index + post.slug + "banner"}
+                />
+              )}
+            </>
           ))}
         </div>
 
