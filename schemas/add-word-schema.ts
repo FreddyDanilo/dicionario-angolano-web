@@ -31,7 +31,7 @@ export const AddWordSchema = z.object({
     .array(z.string().min(2, "Cada tradução deve ter pelo menos 2 caracteres"))
     .min(1, "Pelo menos uma tradução é obrigatória")
     .max(10, "Máximo de 10 traduções permitidas"),
-  audio: z.string().min(5, "A URL do áudio deve ter pelo menos 5 caracteres"),
+  audio: z.string(),
   isSensitive: z.boolean().default(false),
   examples: z
     .array(
