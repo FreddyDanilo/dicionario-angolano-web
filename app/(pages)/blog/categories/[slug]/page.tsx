@@ -14,6 +14,7 @@ import { PostAuthor } from "../../components/post-author";
 import { Dudopost } from "@/app/components/dudopost";
 import { PaginationControls } from "../../components/pagination-controls";
 import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
+import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -184,6 +185,8 @@ export default async function PostPage({ params, searchParams }: Props) {
 
       <div className="grid gap-4 md:sticky md:top-[96px]">
         <RandomWord />
+
+        <BannerSquareAds />
 
         <Dudopost />
       </div>
