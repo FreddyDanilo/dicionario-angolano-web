@@ -6496,6 +6496,24 @@
       "english-meanings": ["Boy"]
     },
     {
+      "word": "Madjas",
+      "syllables": "ma-djas",
+      "means": ["Meu Deus"],
+      "author": "Freddy Danilo",
+      "description": "Termo muito usado atualmente na internet angolana, popularizado e criado pelo grupo As Tricotadas",
+      "part-of-speech": "Expressão idiomática",
+      "english-meanings": ["My God"],
+      "audio": "",
+      "isSensitive": false,
+      "examples": [
+        {
+          "withKey": "Este ruca é muito numa, eu quero um, madjas!",
+          "withoutKey": "Este carro é muito bonito, eu quero um, meu Deus!",
+          "translation": "This car is so beautiful, I want one, my God!"
+        }
+      ]
+    },
+    {
       "word": "Madó",
       "syllables": "ma-dó",
       "audio": "madoo.mp3",
