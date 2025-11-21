@@ -18,13 +18,11 @@ export function MultiplexAds() {
   }, []);
 
   return (
-    <>
-      <ins
-        className="adsbygoogle block w-full"
-        data-ad-client="ca-pub-2085200373687174"
-        data-ad-slot="7428453552"
-        data-ad-format="autorelaxed"
-      />
-    </>
+    <ins
+      className="adsbygoogle block w-full"
+      data-ad-client="ca-pub-2085200373687174"
+      data-ad-slot="7428453552"
+      data-ad-format="autorelaxed"
+    />
   );
 }
