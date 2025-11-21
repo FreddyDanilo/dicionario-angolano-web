@@ -21,28 +21,28 @@ export function WordItem({ item }: Props) {
       className={
         "flex items-center justify-between gap-2 rounded-md border border-gray-300 bg-gray-50 p-4 transition duration-200 hover:border-gray-500"
       }
-      title={item.isSensitive ? "Palavra sensível" : ""}
+      aria-label={`Ver palavra: ${item.word}${item.isSensitive ? " (conteúdo sensível)" : ""}`}
     >
       <p className="flex items-center gap-2 font-bold capitalize">
         {item.word}
       </p>
 
-      <div className="flex items-center gap-1">
+      <div className="flex items-center gap-1" aria-label="Recursos disponíveis">
         {item.isSensitive && (
           <div title="Palavra sensível" className="flex items-center gap-1">
-            <TriangleAlertIcon size={16} className="text-yellow-500" />
+            <TriangleAlertIcon size={16} className="text-yellow-500" aria-label="Conteúdo sensível" />
           </div>
         )}
 
         {hasExample && (
           <div title="Exemplos disponíveis" className="flex items-center gap-1">
-            <MessageCircleMoreIcon size={16} className="text-gray-700" />
+            <MessageCircleMoreIcon size={16} className="text-gray-700" aria-label="Tem exemplos" />
           </div>
         )}
 
         {hasAudio && (
           <div title="Áudio disponível" className="flex items-center gap-1">
-            <Volume2Icon size={16} className="text-gray-700" />
+            <Volume2Icon size={16} className="text-gray-700" aria-label="Tem áudio" />
           </div>
         )}
       </div>

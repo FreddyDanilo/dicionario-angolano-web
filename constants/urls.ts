@@ -4,8 +4,8 @@ export const URL = {
     "https://play.google.com/store/apps/details?id=com.freddudo.dicionariodeportuguesangola",
   app_store:
     "https://apps.apple.com/us/app/dicion%C3%A1rio-angolano/id6754894580",
-  google_play_dudopost:
-    "https://play.google.com/store/apps/details?id=com.freddydanilo.dudopost",
+  dudopost:
+    "https://dudopost.app",
   my_instagram: "https://www.instagram.com/freddy_danilo",
   my_facebook: "https://www.facebook.com/freddudo.danilo",
   my_linkedin: "https://www.linkedin.com/in/freddy-danilo-840b12213/",

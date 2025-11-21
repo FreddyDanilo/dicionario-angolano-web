@@ -28,12 +28,13 @@ export function RandomWord() {
     <Link
       href={`/word/${word}`}
       className="relative flex flex-col gap-2 overflow-hidden rounded-md border border-gray-300 p-4 transition hover:bg-gray-50"
+      aria-label={word ? `Ver palavra aleatória: ${word}` : "Carregando palavra aleatória"}
     >
       {word && (
         <Fragment>
           <div className="flex flex-col">
             <div className="mb-2 flex items-center gap-2">
-              <ShuffleIcon size={18} className="text-green-600" />
+              <ShuffleIcon size={18} className="text-green-600" aria-hidden="true" />
               <p className="text-sm font-semibold text-gray-700">
                 Palavra aleatória
               </p>

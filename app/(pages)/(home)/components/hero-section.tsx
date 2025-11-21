@@ -9,9 +9,9 @@ export function HeroSection() {
   return (
     <section className="flex flex-col items-center justify-center px-4 py-12 text-center">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-center gap-4">
-        <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-gray-300 px-4 py-2">
+        <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-gray-300 px-4 py-2" aria-label="Estatísticas do site">
           <div className="flex items-center gap-1 text-gray-500">
-            <UserPlusIcon size={18} />
+            <UserPlusIcon size={18} aria-hidden="true" />
             <CountUp end={12000} prefix="+" duration={3} />
           </div>
 

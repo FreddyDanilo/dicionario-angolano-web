@@ -25,7 +25,7 @@ export function BannerHorizontalAds({ className }: BannerHorizontalAdsProps) {
   return (
     <div
       className={clsx(
-        "flex w-full justify-center overflow-hidden p-4",
+        "flex w-full min-h-[100px] justify-center overflow-hidden p-4",
         className,
       )}
     >

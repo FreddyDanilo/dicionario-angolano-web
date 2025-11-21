@@ -170,16 +170,22 @@ export function MenuMobileItem() {
   const handleToggleMenu = () => setIsMenuOpen((prev) => !prev);
 
   return (
-    <div
-      className="relative place-items-center grid bg-gray-100 hover:bg-gray-200 rounded-md w-11 h-11 cursor-pointer"
+    <button
+      className="relative place-items-center grid bg-gray-100 hover:bg-gray-200 rounded-md w-11 h-11"
       onClick={handleToggleMenu}
+      aria-label={isMenuOpen ? "Fechar menu" : "Abrir menu"}
+      aria-expanded={isMenuOpen}
+      aria-controls="mobile-menu"
     >
-      {!isMenuOpen && <CgMenuRightAlt size={22} color="#202020" />}
-      {isMenuOpen && <XIcon size={22} color="#202020" />}
+      {!isMenuOpen && <CgMenuRightAlt size={22} color="#202020" aria-hidden="true" />}
+      {isMenuOpen && <XIcon size={22} color="#202020" aria-hidden="true" />}
 
       {isMenuOpen && (
-        <div
-          onClick={handleToggleMenu}
+        <nav
+          id="mobile-menu"
+          role="navigation"
+          aria-label="Menu principal"
+          onClick={(e) => e.stopPropagation()}
           className="top-0 left-0 z-50 fixed bg-white shadow-xl border-gray-200 border-l w-[min(300px,80vw)] max-w-[300px] h-[100vh]"
         >
           <div className="space-y-1 p-3 sm:p-4 pb-30 h-full overflow-y-auto">
@@ -192,24 +198,26 @@ export function MenuMobileItem() {
               return (
                 <div key={item.href}>
                   {showSeparator && (
-                    <div className="py-2">
+                    <div className="py-2" role="separator" aria-hidden="true">
                       <div className="bg-gray-200 h-px"></div>
                     </div>
                   )}
                   <Link
                     href={item.href}
                     target={item.external ? "_blank" : undefined}
+                    rel={item.external ? "noopener noreferrer" : undefined}
                     onClick={handleToggleMenu}
                     className="group flex items-center gap-2 sm:gap-3 hover:bg-gray-50 active:bg-gray-100 p-2 sm:p-3 rounded-xl text-gray-700 hover:text-gray-900 transition-all duration-200"
+                    aria-label={item.external ? `${item.label} (abre em nova aba)` : item.label}
                   >
-                    <div className="flex justify-center items-center bg-gray-100 group-hover:bg-gray-200 rounded-xl w-8 sm:w-10 h-8 sm:h-10 transition-colors">
+                    <div className="flex justify-center items-center bg-gray-100 group-hover:bg-gray-200 rounded-xl w-8 sm:w-10 h-8 sm:h-10 transition-colors" aria-hidden="true">
                       <Icon size={18} className="sm:w-5 sm:h-5" />
                     </div>
                     <span className="font-medium text-sm sm:text-base truncate">
                       {item.label}
                     </span>
                     {item.external && (
-                      <div className="flex-shrink-0 ml-auto">
+                      <div className="flex-shrink-0 ml-auto" aria-hidden="true">
                         <ArrowUpRightIcon size={16} />
                       </div>
                     )}
@@ -226,8 +234,8 @@ export function MenuMobileItem() {
               </p>
             </div>
           </div>
-        </div>
+        </nav>
       )}
-    </div>
+    </button>
   );
 }

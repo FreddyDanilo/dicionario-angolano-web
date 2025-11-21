@@ -2,6 +2,7 @@ import { getTotalWords } from "@/data-access/get-total-words";
 import data from "@/public/app-version.json";
 import { MegaphoneIcon } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 import { ReviewsCarousel } from "./reviews-carousel";
 import { REVIEWS } from "../reviews";
 
@@ -17,7 +18,14 @@ export function AboutSection() {
   const { totalWords } = getTotalWords();
 
   return (
-    <div className="bg-[url('/wallpaper.png')] bg-cover bg-center">
+    <div className="relative">
+      <Image
+        src="/wallpaper.png"
+        alt="Background"
+        fill
+        className="object-cover -z-10"
+        quality={80}
+      />
       <div className="mx-auto grid w-full max-w-[1080px] p-4 md:py-8">
         <div className="grid gap-8 rounded-md border border-white/40 bg-white/95 p-8 backdrop-blur-md">
           <div className="grid gap-6">
@@ -49,6 +57,7 @@ export function AboutSection() {
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"
+                      aria-hidden="true"
                     >
                       <path
                         strokeLinecap="round"
@@ -65,6 +74,7 @@ export function AboutSection() {
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"
+                      aria-hidden="true"
                     >
                       <path
                         strokeLinecap="round"
@@ -81,6 +91,7 @@ export function AboutSection() {
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"
+                      aria-hidden="true"
                     >
                       <path
                         strokeLinecap="round"
@@ -97,6 +108,7 @@ export function AboutSection() {
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"
+                      aria-hidden="true"
                     >
                       <path
                         strokeLinecap="round"
@@ -231,7 +243,7 @@ export function AboutSection() {
 
           <section className="grid gap-2">
             <div className="flex items-center space-x-2">
-              <MegaphoneIcon size={16} className="text-gray-600" />
+              <MegaphoneIcon size={16} className="text-gray-600" aria-hidden="true" />
               <span className="font-semibold text-gray-600">
                 Última atualização {app.date && `aos ${app.date}`}
               </span>

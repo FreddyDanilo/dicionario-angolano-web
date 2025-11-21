@@ -60,9 +60,15 @@ export default function RootLayout({
         />
       </head>
       <body className={space_grotesk.className}>
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[9999] focus:bg-orange-500 focus:text-white focus:px-4 focus:py-2 focus:rounded-md"
+        >
+          Pular para o conteúdo principal
+        </a>
         <div>
           <Navbar />
-          {children}
+          <main id="main-content">{children}</main>
           <CookieConsent />
           <Footer />
           <GoogleAnalytics />
@@ -70,7 +76,7 @@ export default function RootLayout({
             async
             src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2085200373687174"
             crossOrigin="anonymous"
-            strategy="afterInteractive"
+            strategy="lazyOnload"
           />
         </div>
       </body>

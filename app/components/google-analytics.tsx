@@ -7,9 +7,10 @@ export function GoogleAnalytics() {
   return (
     <Fragment>
       <Script
+        strategy="afterInteractive"
         src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA}`}
       />
-      <Script id="google-analytics">
+      <Script id="google-analytics" strategy="afterInteractive">
         {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
@@ -20,11 +21,12 @@ export function GoogleAnalytics() {
 
       <Script
         async
+        strategy="lazyOnload"
         type="application/javascript"
         src="https://news.google.com/swg/js/v1/swg-basic.js"
       />
 
-      <Script id="swg-basic">
+      <Script id="swg-basic" strategy="lazyOnload">
         {`
           (self.SWG_BASIC = self.SWG_BASIC || []).push(basicSubscriptions => {
             basicSubscriptions.init({
@@ -36,12 +38,6 @@ export function GoogleAnalytics() {
           });
         `}
       </Script>
-
-      <Script
-        async
-        crossOrigin="anonymous"
-        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2085200373687174"
-      />
     </Fragment>
   );
 }
