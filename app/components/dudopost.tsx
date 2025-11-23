@@ -3,7 +3,7 @@ import { URL } from "@/constants/urls";
 
 export function Dudopost() {
   return (
-    <aside className="animate-gradient flex w-full flex-col justify-between gap-4 rounded-md bg-gradient-to-r from-[#202020] to-[#355c7d] bg-[length:150%_150%] p-8 text-center" aria-label="Promoção DudoPost">
+    <aside className="animate-gradient flex w-full flex-col justify-between gap-4 rounded-2xl bg-gradient-to-r from-[#202020] to-[#355c7d] bg-[length:150%_150%] p-8 text-center" aria-label="Promoção DudoPost">
       <div>
         <span className="text-lg font-semibold text-white">
           Dificuldades para criar conteúdos nas redes sociais?
@@ -22,7 +22,7 @@ export function Dudopost() {
         </div>
 
         <Link
-          className="flex cursor-pointer items-center gap-2 rounded-md bg-gray-200 px-4 py-2 text-sm font-medium transition hover:bg-gray-300"
+          className="flex cursor-pointer items-center gap-2 rounded-xl bg-gray-200 px-4 py-2 text-sm font-medium transition hover:bg-gray-300"
           href={URL.dudopost}
           target="_blank"
           rel="noopener noreferrer"

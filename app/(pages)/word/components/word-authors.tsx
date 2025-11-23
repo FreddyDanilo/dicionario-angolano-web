@@ -6,7 +6,7 @@ interface Props {
 
 export function WordAuthors({ authors }: Props) {
   return (
-    <div className="rounded-md border border-gray-300 p-4">
+    <div className="rounded-2xl border border-gray-300 p-6">
       <h2 className="mb-4 flex items-center gap-2 text-sm font-semibold tracking-wide text-gray-600">
         <UsersIcon size={18} className="text-gray-500" />
         {authors.length > 1 ? "Contribuidores" : "Contribuidor"}

@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export function Download() {
   return (
-    <div className="flex items-center justify-between gap-2 rounded-md border border-gray-300 p-4">
+    <div className="flex items-center justify-between gap-2 rounded-2xl border border-gray-300 p-6">
       <p className="font-bold">Aplicativo</p>
 
       <div className="flex flex-wrap justify-end gap-2">
@@ -15,7 +15,7 @@ export function Download() {
             height={28}
             alt="Baixar no google play"
             sizes="100vw"
-            className="rounded"
+            className="rounded-xl"
             title="Baixar no google play"
           />
         </Link>
@@ -27,7 +27,7 @@ export function Download() {
             height={28}
             alt="Baixar na app store"
             sizes="100vw"
-            className="rounded"
+            className="rounded-xl"
             title="Baixar na app store"
           />
         </Link>

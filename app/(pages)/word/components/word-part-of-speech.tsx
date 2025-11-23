@@ -28,7 +28,7 @@ export function WordPartOfSpeech({ pos }: Props) {
   };
 
   return (
-    <div className="rounded-md border border-gray-200 bg-gradient-to-r from-blue-50 to-indigo-50 p-4">
+    <div className="rounded-2xl bg-gradient-to-r from-blue-50 to-indigo-50 p-6">
       <h2 className="mb-3 flex items-center gap-2 text-lg font-bold text-gray-700">
         <BookOpenIcon size={18} className="text-blue-600" />
         Classe Gramatical

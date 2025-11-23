@@ -1,3 +1,4 @@
+import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
 import { Download } from "@/app/components/download";
 import { MistakeFound } from "@/app/components/mistake-found";
 import { SharePage } from "@/app/components/share-page";
@@ -12,8 +13,6 @@ import { WordPartOfSpeech } from "./word-part-of-speech";
 import { WordRelated } from "./word-related";
 import { WordRhymes } from "./word-rhymes";
 import { WordSensitive } from "./word-sensitive";
-import { WordSuggestionForm } from "./word-suggestion-form";
-import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
 
 interface Props {
   word: Word;
@@ -69,9 +68,7 @@ export function WordDetails({ word }: Props) {
 
       <Download />
 
-      <WordSuggestionForm word={word.word} />
-
-      {/* <ReviewerCard reviewer={professionals[0]} word={word.word} /> */}
+      {/* <WordSuggestionForm word={word.word} /> */}
 
       <WordAuthors authors={authors} />
 

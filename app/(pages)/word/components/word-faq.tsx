@@ -25,7 +25,7 @@ export function WordFAQ({ word }: WordFAQProps) {
   ];
 
   return (
-    <section className="mt-8 rounded-md border border-gray-200 bg-white p-6">
+    <section className="mt-8 rounded-2xl border border-gray-200 bg-white p-6">
       <h2 className="mb-6 flex items-center gap-2 text-xl font-bold text-gray-800">
         <span className="text-2xl">❓</span>
         Perguntas Frequentes sobre &ldquo;{word.word}&rdquo;
@@ -34,7 +34,7 @@ export function WordFAQ({ word }: WordFAQProps) {
       <div className="space-y-4">
         {faqs.map((faq, index) => (
           <details key={index} className="group">
-            <summary className="flex cursor-pointer items-center justify-between rounded-md bg-gray-50 p-4 transition-colors hover:bg-gray-100">
+            <summary className="flex cursor-pointer items-center justify-between rounded-2xl bg-gray-50 p-4 transition-colors hover:bg-gray-100">
               <h3 className="font-semibold text-gray-800">{faq.question}</h3>
               <span className="text-gray-500 transition-transform group-open:rotate-180">
                 <svg
@@ -59,7 +59,7 @@ export function WordFAQ({ word }: WordFAQProps) {
         ))}
       </div>
 
-      <div className="mt-6 rounded-md bg-blue-50 p-4">
+      <div className="mt-6 rounded-2xl bg-blue-50 p-4">
         <h3 className="mb-2 font-semibold text-blue-800">💡 Dica de Estudo</h3>
         <p className="text-sm text-blue-700">
           Para melhor compreensão do português angolano, explore outras palavras

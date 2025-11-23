@@ -4,6 +4,7 @@ import Link from "next/link";
 import data from "@/assets/database/words.json";
 import { LoaderCircleIcon, ShuffleIcon } from "lucide-react";
 import { Fragment, useEffect, useState } from "react";
+import { motion } from "framer-motion";
 import { capitalizeFirst } from "@/helpers/capitalize-first";
 import Image from "next/image";
 
@@ -27,14 +28,29 @@ export function RandomWord() {
   return (
     <Link
       href={`/word/${word}`}
-      className="relative flex flex-col gap-2 overflow-hidden rounded-md border border-gray-300 p-4 transition hover:bg-gray-50"
+      className="relative flex flex-col gap-2 overflow-hidden rounded-2xl p-6 transition bg-gray-50 hover:bg-gray-100"
       aria-label={word ? `Ver palavra aleatória: ${word}` : "Carregando palavra aleatória"}
     >
       {word && (
         <Fragment>
           <div className="flex flex-col">
             <div className="mb-2 flex items-center gap-2">
-              <ShuffleIcon size={18} className="text-green-600" aria-hidden="true" />
+              <motion.div
+                animate={{ rotate: 360 }}
+                transition={{
+                  duration: 1,
+                  ease: "easeOut",
+                  repeat: Infinity,
+                  repeatDelay: 2,
+                  delay: 2,
+                }}
+              >
+                <ShuffleIcon
+                  size={18}
+                  className="text-green-600"
+                  aria-hidden="true"
+                />
+              </motion.div>
               <p className="text-sm font-semibold text-gray-700">
                 Palavra aleatória
               </p>

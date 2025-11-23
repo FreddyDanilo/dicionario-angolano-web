@@ -23,7 +23,7 @@ export function WordEducationalContent({ word }: WordEducationalContentProps) {
         </p>
       </section>
 
-      <section className="rounded-md bg-gray-50 p-4">
+      <section className="rounded-2xl bg-gray-50 p-6">
         <h3 className="mb-2 font-semibold text-gray-800">🎯 Uso Educativo</h3>
         <ul className="space-y-2 text-gray-700">
           <li>
@@ -55,13 +55,13 @@ export function WordEducationalContent({ word }: WordEducationalContentProps) {
         </p>
       </section>
 
-      <section className="rounded-md bg-blue-50 p-4">
+      <section className="rounded-2xl bg-blue-50 p-6">
         <h3 className="mb-2 font-semibold text-blue-800">
           💡 Dica de Aprendizagem
         </h3>
         <p className="text-blue-700">
           Para melhor compreensão, pratique o uso de{" "}
-          <strong>&ldquo;{word.word}&rdquo;</strong>
+          <strong>&ldquo;{word.word}&rdquo;</strong>{" "}
           em diferentes contextos. Explore outras palavras que começam com
           &ldquo;{firstLetter}&rdquo; em nossa{" "}
           <Link
@@ -79,7 +79,7 @@ export function WordEducationalContent({ word }: WordEducationalContentProps) {
           📖 Recursos Relacionados
         </h3>
         <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
-          <div className="rounded bg-green-50 p-3">
+          <div className="rounded-2xl bg-green-50 p-6">
             <h4 className="font-medium text-green-800">📚 Estudo Guiado</h4>
             <p className="text-sm text-green-700">
               Acesse nossos{" "}
@@ -89,7 +89,7 @@ export function WordEducationalContent({ word }: WordEducationalContentProps) {
               para aprofundar seu conhecimento sobre o português angolano.
             </p>
           </div>
-          <div className="rounded bg-purple-50 p-3">
+          <div className="rounded-2xl bg-purple-50 p-6">
             <h4 className="font-medium text-purple-800">🎲 Quiz Interativo</h4>
             <p className="text-sm text-purple-700">
               Teste seu conhecimento com nossos{" "}
@@ -102,7 +102,7 @@ export function WordEducationalContent({ word }: WordEducationalContentProps) {
         </div>
       </section>
 
-      <section className="rounded-md bg-yellow-50 p-4">
+      <section className="rounded-2xl bg-yellow-50 p-6">
         <h3 className="mb-2 font-semibold text-yellow-800">
           🎓 Valor Educacional
         </h3>

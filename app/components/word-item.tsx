@@ -19,7 +19,7 @@ export function WordItem({ item }: Props) {
     <Link
       href={ROUTES.word + `/${item.word}`}
       className={
-        "flex items-center justify-between gap-2 rounded-md border border-gray-300 bg-gray-50 p-4 transition duration-200 hover:border-gray-500"
+        "flex items-center justify-between gap-2 rounded-2xl border border-gray-300 p-5 transition duration-200 hover:border-gray-500"
       }
       aria-label={`Ver palavra: ${item.word}${item.isSensitive ? " (conteúdo sensível)" : ""}`}
     >
