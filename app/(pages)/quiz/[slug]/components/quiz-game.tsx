@@ -3,7 +3,7 @@
 import { PostAuthor } from "@/app/(pages)/blog/components/post-author";
 import { SharePage } from "@/app/components/share-page";
 import { ROUTES } from "@/constants/urls";
-import { Quiz } from "@/data-access/get-quiz";
+import { Quiz } from "@/interfaces/quiz";
 import { Gamepad2Icon } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -75,7 +75,7 @@ export function QuizGame({ quiz }: Props) {
 
           <div className="grid gap-4 md:grid-cols-2">
             {shuffledQuestions[currentQuestion]?.options.map(
-              (option, index) => (
+              (option: string, index: number) => (
                 <button
                   key={index}
                   type="button"

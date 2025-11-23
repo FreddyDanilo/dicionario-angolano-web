@@ -1,6 +1,6 @@
 "use client";
 
-import { Quiz } from "@/data-access/get-quiz";
+import { Quiz } from "@/interfaces/quiz";
 import { Clock, FileText, Gamepad2 } from "lucide-react";
 
 interface Props {

@@ -1,5 +1,5 @@
 import data from "@/assets/database/quizzes.json";
-import { Quiz } from "./get-quiz";
+import { Quiz } from "@/interfaces/quiz";
 
 export function getQuizzes() {
   const quizzes: Quiz[] = data.quizzes

@@ -1,6 +1,6 @@
 "use client";
 
-import { Quiz } from "@/data-access/get-quiz";
+import { Quiz } from "@/interfaces/quiz";
 import { Search, X } from "lucide-react";
 import { useMemo, useState } from "react";
 import { QuizList } from "./quiz-list";

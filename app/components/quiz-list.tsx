@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ROUTES } from "@/constants/urls";
-import { Quiz } from "@/data-access/get-quiz";
+import { Quiz } from "@/interfaces/quiz";
 import { Clock, User, Gamepad2 } from "lucide-react";
 
 interface Props {
