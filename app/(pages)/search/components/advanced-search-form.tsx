@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { SearchIcon, FilterIcon, XIcon } from "lucide-react";
 import { getCategories } from "@/data-access/get-categories";
-import { getWords } from "@/data-access/get-words";
+import { searchWords } from "@/app/actions/dictionary";
 import { WordItem } from "@/app/components/word-item";
 import { Word } from "@/interfaces/word";
 
@@ -29,7 +29,6 @@ export function AdvancedSearchForm() {
   const [hasSearched, setHasSearched] = useState(false);
 
   const { categories } = getCategories();
-  const { words } = getWords();
 
   const handleSearch = async () => {
     setIsSearching(true);
@@ -37,41 +36,7 @@ export function AdvancedSearchForm() {
 
     await new Promise((resolve) => setTimeout(resolve, 300));
 
-    let filteredWords = words;
-
-    if (filters.query.trim()) {
-      const query = filters.query.toLowerCase();
-      filteredWords = filteredWords.filter(
-        (word) =>
-          word.word.toLowerCase().includes(query) ||
-          word.means.some((mean) => mean.toLowerCase().includes(query)) ||
-          (word.description && word.description.toLowerCase().includes(query)),
-      );
-    }
-
-    if (filters.category) {
-      filteredWords = filteredWords.filter((word) =>
-        word.word.toLowerCase().startsWith(filters.category.toLowerCase()),
-      );
-    }
-
-    filteredWords = filteredWords.filter(
-      (word) =>
-        word.word.length >= filters.minLength &&
-        word.word.length <= filters.maxLength,
-    );
-
-    switch (filters.sortBy) {
-      case "alphabetical":
-        filteredWords.sort((a, b) => a.word.localeCompare(b.word));
-        break;
-      case "length":
-        filteredWords.sort((a, b) => a.word.length - b.word.length);
-        break;
-      case "relevance":
-      default:
-        break;
-    }
+    const filteredWords = await searchWords(filters);
 
     setResults(filteredWords);
     setIsSearching(false);

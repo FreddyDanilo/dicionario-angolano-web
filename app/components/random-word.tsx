@@ -1,28 +1,24 @@
 "use client";
 
 import Link from "next/link";
-import data from "@/assets/database/words.json";
 import { LoaderCircleIcon, ShuffleIcon } from "lucide-react";
 import { Fragment, useEffect, useState } from "react";
 import { motion } from "framer-motion";
+import { getRandomWordAction } from "@/app/actions/dictionary";
 import { capitalizeFirst } from "@/helpers/capitalize-first";
 import Image from "next/image";
 
-function getRandomWord() {
-  const filteredWords = data.words.filter((item) => !item.isSensitive);
-  const { word, means } =
-    filteredWords[Math.floor(Math.random() * filteredWords.length)];
-  return { word, means };
-}
+
 
 export function RandomWord() {
   const [word, setWord] = useState("");
   const [means, setMeans] = useState<string[]>([]);
 
   useEffect(() => {
-    const data = getRandomWord();
-    setWord(data.word);
-    setMeans(data.means);
+    getRandomWordAction().then((data) => {
+      setWord(data.word);
+      setMeans(data.means);
+    });
   }, []);
 
   return (

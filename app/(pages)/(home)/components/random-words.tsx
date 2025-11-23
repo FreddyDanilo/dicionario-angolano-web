@@ -1,25 +1,20 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import data from "@/assets/database/words.json";
+import { getRandomWordsAction } from "@/app/actions/dictionary";
 import { WordItem } from "@/app/components/word-item";
 import { Word } from "@/interfaces/word";
 import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
 
-interface Props {
-  size: number;
-}
 
-function getRandomWords({ size }: Props) {
-  const filteredWords = data.words.filter((item) => !item.isSensitive);
-  return filteredWords.sort(() => Math.random() - 0.5).slice(0, size);
-}
+
+
 
 export function RandomWords() {
   const [words, setWords] = useState<Word[]>([]);
 
   useEffect(() => {
-    setWords(getRandomWords({ size: 40 }));
+    getRandomWordsAction(40).then(setWords);
   }, []);
 
   return (
