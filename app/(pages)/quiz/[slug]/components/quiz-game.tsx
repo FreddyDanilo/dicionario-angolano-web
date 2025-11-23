@@ -74,7 +74,7 @@ export function QuizGame({ quiz }: Props) {
           )}
 
           <div className="grid gap-4 md:grid-cols-2">
-            {shuffledQuestions[currentQuestion]?.options.map(
+            {shuffledQuestions[currentQuestion]?.options?.map(
               (option: string, index: number) => (
                 <button
                   key={index}
