@@ -16,11 +16,11 @@ export function BlogLatestPosts({
 }: Props) {
   return (
     <div className="grid gap-4 md:aspect-video md:grid-cols-[1fr_360px]">
-      <div className="group relative aspect-square h-full overflow-hidden rounded-xl md:aspect-auto">
+      <div className="group relative aspect-square h-full overflow-hidden rounded-2xl md:aspect-auto">
         <Image
           src={last.coverUrl}
           alt={last.title}
-          className="h-full w-full rounded-xl object-cover transition-all duration-300 group-hover:scale-105 group-hover:blur-xs"
+          className="h-full w-full rounded-2xl object-cover transition-all duration-300 group-hover:scale-105 group-hover:blur-xs"
           width={0}
           sizes="100vw"
           height={0}
@@ -55,11 +55,11 @@ export function BlogLatestPosts({
       </div>
 
       <div className="flex h-full flex-col gap-4">
-        <div className="group relative h-full overflow-hidden rounded-xl">
+        <div className="group relative h-full overflow-hidden rounded-2xl">
           <Image
             src={penultimate.coverUrl}
             alt={penultimate.title}
-            className="h-full w-full rounded-xl object-cover transition-all duration-300 group-hover:scale-105 group-hover:blur-xs"
+            className="h-full w-full rounded-2xl object-cover transition-all duration-300 group-hover:scale-105 group-hover:blur-xs"
             width={0}
             sizes="100vw"
             height={0}
@@ -96,11 +96,11 @@ export function BlogLatestPosts({
           </div>
         </div>
 
-        <div className="group relative h-full overflow-hidden rounded-xl">
+        <div className="group relative h-full overflow-hidden rounded-2xl">
           <Image
             src={antepenultimate.coverUrl}
             alt={antepenultimate.title}
-            className="h-full w-full rounded-xl object-cover transition-all duration-300 group-hover:scale-105 group-hover:blur-xs"
+            className="h-full w-full rounded-2xl object-cover transition-all duration-300 group-hover:scale-105 group-hover:blur-xs"
             width={0}
             sizes="100vw"
             height={0}
