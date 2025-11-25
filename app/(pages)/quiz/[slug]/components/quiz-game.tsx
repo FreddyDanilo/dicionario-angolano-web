@@ -38,7 +38,7 @@ export function QuizGame({ quiz }: Props) {
 
       <Link
         href={ROUTES.quiz}
-        className="flex w-fit cursor-pointer items-center gap-2 rounded-md border border-amber-300 bg-amber-100 p-2 transition-all hover:px-3"
+        className="flex w-fit cursor-pointer items-center gap-2 rounded-xl border border-amber-300 bg-amber-100 p-2 transition-all hover:px-3"
       >
         <span className="flex items-center gap-1 text-sm text-amber-700 transition">
           <Gamepad2Icon size={12} /> Quiz
@@ -50,7 +50,7 @@ export function QuizGame({ quiz }: Props) {
       <Image
         src={quiz.coverUrl}
         alt={quiz.title}
-        className="aspect-video w-full rounded-md object-cover"
+        className="aspect-video w-full rounded-2xl object-cover"
         width={0}
         sizes="100vw"
         height={0}
@@ -66,7 +66,7 @@ export function QuizGame({ quiz }: Props) {
             <Image
               src={"/uploads/0a9c8d2c-0705-43d3-848a-3d3cea8ab3ff.png"}
               alt="Image for the question"
-              className="mb-4 h-auto w-full rounded-md"
+              className="mb-4 h-auto w-full rounded-xl"
               width={0}
               height={0}
               sizes="100vw"
@@ -79,7 +79,7 @@ export function QuizGame({ quiz }: Props) {
                 <button
                   key={index}
                   type="button"
-                  className={`w-full cursor-pointer rounded-md border border-gray-300 p-4 ${
+                  className={`w-full cursor-pointer rounded-2xl border border-gray-300 p-4 ${
                     selectedOptions.includes(option)
                       ? "border-blue-300 bg-blue-50"
                       : "hover:bg-gray-50"
@@ -101,14 +101,14 @@ export function QuizGame({ quiz }: Props) {
           <button
             type="submit"
             onClick={handleNextQuestionClick}
-            className="flex cursor-pointer items-center justify-center gap-2 rounded-md border border-gray-200 bg-gray-50 p-2 text-sm font-semibold transition hover:bg-gray-100"
+            className="flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-gray-200 bg-gray-50 p-2 text-sm font-semibold transition hover:bg-gray-100"
           >
             Próxima
           </button>
 
           {progress > 0 && (
             <div
-              className="h-2 rounded-md bg-green-500 transition-all"
+              className="h-2 rounded-xl bg-green-500 transition-all"
               style={{ width: `${progress}%` }}
             />
           )}
@@ -116,7 +116,7 @@ export function QuizGame({ quiz }: Props) {
       )}
 
       {quizEnded && (
-        <div className="grid gap-4 rounded-md border border-gray-300 p-4">
+        <div className="grid gap-4 rounded-2xl border border-gray-300 p-6">
           <p className="font-bold text-gray-700">
             Você acertou {percentage}% das perguntas!
           </p>

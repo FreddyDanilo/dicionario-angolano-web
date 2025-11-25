@@ -17,7 +17,7 @@ export function PostCategories({ categories, isAlternative = false }: Props) {
           aria-label={`Categoria ${category.name}`}
           title={`Ver postagens da categoria ${category.name}`}
           key={category.slug}
-          className={`flex items-center gap-2 rounded-md border p-2 transition-all hover:px-3 ${COLORS[category.slug as Color].border} ${isAlternative ? "backdrop-blur-md" : COLORS[category.slug as Color].bg}`}
+          className={`flex items-center gap-2 rounded-xl border p-2 transition-all hover:px-3 ${COLORS[category.slug as Color].border} ${isAlternative ? "backdrop-blur-md" : COLORS[category.slug as Color].bg}`}
         >
           <span
             className={`transition ${isAlternative ? COLORS[category.slug as Color].text_alternative : COLORS[category.slug as Color].text} flex items-center gap-1 text-sm`}

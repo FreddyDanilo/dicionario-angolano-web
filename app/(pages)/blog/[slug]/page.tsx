@@ -18,6 +18,7 @@ import { BlogRelatedPosts } from "@/app/components/blog-related-posts";
 import { QuizHighlights } from "@/app/components/quiz-highlights";
 import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
 import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
+import { ScrollBlurWrapper } from "@/app/components/scroll-blur-wrapper";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -97,7 +98,7 @@ export default async function PostPage({ params }: Props) {
         image={`https://dicionarioangolano.com${post.smallCoverUrl}`}
       />
 
-      <div className="flex flex-col gap-4 md:min-h-[70vh]">
+      <ScrollBlurWrapper className="flex flex-col gap-4 md:min-h-[70vh]">
         <Breadcrumbs
           items={[{ label: "Blog", href: "/blog" }, { label: post.title }]}
         />
@@ -111,7 +112,7 @@ export default async function PostPage({ params }: Props) {
         <Image
           src={post.coverUrl}
           alt={post.title}
-          className="rounded-md w-full object-cover aspect-video"
+          className="rounded-2xl w-full object-cover aspect-video"
           width={0}
           sizes="100vw"
           height={0}
@@ -144,7 +145,7 @@ export default async function PostPage({ params }: Props) {
         <Suspense>
           <QuizHighlights />
         </Suspense>
-      </div>
+      </ScrollBlurWrapper>
 
       <div className="md:top-[96px] md:sticky gap-4 grid">
         <RandomWord />

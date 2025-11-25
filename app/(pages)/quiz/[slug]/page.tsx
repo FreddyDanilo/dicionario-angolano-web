@@ -74,8 +74,6 @@ export default async function QuizPage({ params }: Props) {
         <MistakeFound />
 
         <Download />
-
-        {/* <Donate /> */}
       </div>
 
       <div className="grid gap-4 md:sticky md:top-[96px]">
