@@ -11,6 +11,7 @@ import { WordItem } from "@/app/components/word-item";
 import { getCategory } from "@/data-access/get-category";
 import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
 import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
+import { ScrollBlurWrapper } from "@/app/components/scroll-blur-wrapper";
 
 interface Props {
   params: Promise<{ id: string }>;
@@ -81,7 +82,7 @@ export default async function CategoryPage(props: Props) {
             </p>
           </div>
 
-          <div className="flex flex-col gap-4 md:min-h-[70vh]">
+          <ScrollBlurWrapper  className="flex flex-col gap-4 md:min-h-[70vh]">
             {words.length > 1 && (
               <div className="grid gap-4 md:grid-cols-2">
                 {filteredWords.map((item, index) => (
@@ -109,7 +110,7 @@ export default async function CategoryPage(props: Props) {
             <Download />
 
             <BannerHorizontalAds />
-          </div>
+          </ScrollBlurWrapper>
         </div>
 
         <div className="grid gap-4 md:sticky md:top-[96px]">

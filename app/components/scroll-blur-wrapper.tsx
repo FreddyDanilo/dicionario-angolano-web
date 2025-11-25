@@ -1,11 +1,10 @@
-
 "use client";
 
 import React, { useEffect, useRef } from "react";
 
 type Enumerate<
   N extends number,
-  Acc extends number[] = []
+  Acc extends number[] = [],
 > = Acc["length"] extends N
   ? Acc[number]
   : Enumerate<N, [...Acc, Acc["length"]]>;
@@ -16,7 +15,7 @@ interface ScrollBlurWrapperProps {
   children: React.ReactNode;
   className?: string;
   style?: React.CSSProperties;
-  minVelocity?: Range<101>; 
+  minVelocity?: Range<101>;
   blurDirection?: "vertical" | "horizontal";
 }
 
@@ -32,7 +31,7 @@ export const ScrollBlurWrapper = ({
   const lastScrollY = useRef(0);
   const currentBlur = useRef(0);
   const rafId = useRef<number>(0);
-  
+
   const filterId = React.useId();
   const uniqueFilterId = `motion-blur-${filterId.replace(/:/g, "")}`;
 
@@ -53,10 +52,12 @@ export const ScrollBlurWrapper = ({
 
       if (filterRef.current) {
         const val = currentBlur.current < 0.1 ? 0 : currentBlur.current;
-        
+
         const stdDeviation =
-          blurDirection === "vertical" ? `0 ${val.toFixed(1)}` : `${val.toFixed(1)} 0`;
-          
+          blurDirection === "vertical"
+            ? `0 ${val.toFixed(1)}`
+            : `${val.toFixed(1)} 0`;
+
         filterRef.current.setAttribute("stdDeviation", stdDeviation);
       }
 

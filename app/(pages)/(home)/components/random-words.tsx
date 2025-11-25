@@ -5,6 +5,7 @@ import { getRandomWordsAction } from "@/app/actions/dictionary";
 import { WordItem } from "@/app/components/word-item";
 import { Word } from "@/interfaces/word";
 import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
+import { ScrollBlurWrapper } from "@/app/components/scroll-blur-wrapper";
 
 
 
@@ -20,7 +21,7 @@ export function RandomWords() {
   return (
     <section aria-label="Palavras aleatórias do dicionário">
       <h2 className="sr-only">Palavras Aleatórias</h2>
-      <div className="grid gap-4 md:grid-cols-2">
+      <ScrollBlurWrapper className="grid gap-4 md:grid-cols-2">
         {words.map((item, index) => (
           <>
             {index === 0 && (
@@ -40,7 +41,7 @@ export function RandomWords() {
             )}
           </>
         ))}
-      </div>
+      </ScrollBlurWrapper>
     </section>
   );
 }

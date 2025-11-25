@@ -38,7 +38,7 @@ export default function WordsPage() {
       <Categories />
 
       <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
-        <ScrollBlurWrapper className="grid gap-4 md:grid-cols-2" minVelocity={20}>
+        <ScrollBlurWrapper className="grid gap-4 md:grid-cols-2">
           {words.map((item, index) => (
             <>
               {index === 0 && (
