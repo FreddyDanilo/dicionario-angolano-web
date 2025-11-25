@@ -12,6 +12,7 @@ import { getCategory } from "@/data-access/get-category";
 import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
 import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
 import { ScrollBlurWrapper } from "@/app/components/scroll-blur-wrapper";
+import { Fragment } from "react";
 
 interface Props {
   params: Promise<{ id: string }>;
@@ -86,7 +87,7 @@ export default async function CategoryPage(props: Props) {
             {words.length > 1 && (
               <div className="grid gap-4 md:grid-cols-2">
                 {filteredWords.map((item, index) => (
-                  <>
+                  <Fragment key={"fragment" + index}>
                     {index === 0 && (
                       <BannerHorizontalAds
                         className="md:col-span-2"
@@ -102,7 +103,7 @@ export default async function CategoryPage(props: Props) {
                         key={index + item.word + "banner"}
                       />
                     )}
-                  </>
+                  </Fragment>
                 ))}
               </div>
             )}
