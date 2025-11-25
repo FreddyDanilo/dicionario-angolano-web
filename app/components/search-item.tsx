@@ -31,7 +31,7 @@ export function SearchItem({ isMobile, onSearchSubmit }: Props) {
         required
         autoComplete="off"
         aria-label="Campo de busca"
-        className="w-[240px] rounded-md bg-gray-100 py-2 pr-4 pl-12 font-semibold text-black transition-all group-hover:bg-gray-100 placeholder:font-semibold placeholder:text-gray-700 valid:w-[300px] valid:bg-gray-100 focus:outline-gray-300 group-hover:md:w-[300px]"
+        className="w-[240px] rounded-xl bg-gray-100 py-2 pr-4 pl-12 font-semibold text-black transition-all group-hover:bg-gray-100 placeholder:font-semibold placeholder:text-gray-700 valid:w-[300px] valid:bg-gray-100 focus:outline-gray-300 group-hover:md:w-[300px]"
       />
     </form>
   );

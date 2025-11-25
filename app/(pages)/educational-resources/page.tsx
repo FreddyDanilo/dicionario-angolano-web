@@ -191,7 +191,7 @@ export default function EducationalResourcesPage() {
             {resources.map((resource) => (
               <div
                 key={resource.title}
-                className="rounded-md border border-gray-200 p-6 transition-shadow hover:shadow-lg"
+                className="rounded-2xl border border-gray-200 p-6 "
               >
                 <div className="mb-4 flex items-start gap-3">
                   <div className="rounded-full bg-blue-100 p-3">
@@ -237,7 +237,7 @@ export default function EducationalResourcesPage() {
             {audienceGuides.map((guide) => (
               <div
                 key={guide.title}
-                className="rounded-md border border-gray-200 p-6"
+                className="rounded-2xl border border-gray-200 p-6"
               >
                 <div className="mb-4 flex items-center gap-3">
                   <div className="rounded-full bg-green-100 p-3">
@@ -270,7 +270,7 @@ export default function EducationalResourcesPage() {
           </h2>
 
           <div className="grid gap-4 md:grid-cols-2">
-            <div className="rounded-md bg-blue-50 p-6">
+            <div className="rounded-2xl bg-blue-50 p-6">
               <h3 className="mb-3 text-lg font-semibold text-blue-900">
                 Iniciantes
               </h3>
@@ -294,7 +294,7 @@ export default function EducationalResourcesPage() {
               </ol>
             </div>
 
-            <div className="rounded-md bg-green-50 p-6">
+            <div className="rounded-2xl bg-green-50 p-6">
               <h3 className="mb-3 text-lg font-semibold text-green-900">
                 Avançados
               </h3>

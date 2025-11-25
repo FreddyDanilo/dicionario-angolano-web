@@ -133,7 +133,7 @@ export default async function PostPage({ params, searchParams }: Props) {
                   <Image
                     src={post.coverUrl}
                     alt={post.title}
-                    className="aspect-video w-full rounded-md object-cover transition-all group-hover:scale-110 group-hover:blur-xs xl:aspect-square"
+                    className="aspect-video w-full rounded-xl object-cover transition-all group-hover:scale-110 group-hover:blur-xs xl:aspect-square"
                     width={0}
                     height={0}
                     sizes="100vw"

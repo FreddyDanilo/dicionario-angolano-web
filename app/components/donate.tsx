@@ -18,7 +18,7 @@ export function Donate() {
   };
 
   return (
-    <div className="rounded-md border border-gray-300 p-4">
+    <div className="rounded-xl border border-gray-300 p-4">
       <div className="grid gap-2">
         <p>
           💵 Seu apoio faz toda a diferença! Contribua para manter este projeto
@@ -33,7 +33,7 @@ export function Donate() {
 
           <div className="grid gap-4 md:grid-cols-2">
             <button
-              className={`cursor-pointer rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold transition hover:bg-gray-300 ${copied && "text-gray-700"}`}
+              className={`cursor-pointer rounded-xl bg-gray-200 px-3 py-2 text-sm font-semibold transition hover:bg-gray-300 ${copied && "text-gray-700"}`}
               onClick={copyToClipboard}
               disabled={copied}
             >
@@ -44,7 +44,7 @@ export function Donate() {
             <Link
               href="https://www.paypal.com/donate/?hosted_button_id=P7GBD6GNX2D6Q"
               target="_blank"
-              className="flex cursor-pointer items-center justify-center gap-2 rounded-md bg-gray-200 px-3 py-2 text-sm font-semibold transition hover:bg-gray-300"
+              className="flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-gray-200 px-3 py-2 text-sm font-semibold transition hover:bg-gray-300"
             >
               <RiPaypalLine size={16} />
               Doar via PayPal

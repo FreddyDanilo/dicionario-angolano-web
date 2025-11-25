@@ -64,7 +64,7 @@ export default function CookiePolicyPage() {
         <h2 className="font-bold text-gray-700">3. Tipos de Cookies</h2>
 
         <div className="grid gap-4">
-          <div className="rounded-md border border-gray-300 p-4">
+          <div className="rounded-xl border border-gray-300 p-4">
             <h3 className="mb-2 font-semibold text-gray-700">
               Cookies Essenciais
             </h3>
@@ -74,7 +74,7 @@ export default function CookiePolicyPage() {
             </p>
           </div>
 
-          <div className="rounded-md border border-gray-300 p-4">
+          <div className="rounded-xl border border-gray-300 p-4">
             <h3 className="mb-2 font-semibold text-gray-700">
               Cookies Analíticos
             </h3>
@@ -84,7 +84,7 @@ export default function CookiePolicyPage() {
             </p>
           </div>
 
-          <div className="rounded-md border border-gray-300 p-4">
+          <div className="rounded-xl border border-gray-300 p-4">
             <h3 className="mb-2 font-semibold text-gray-700">
               Cookies de Publicidade
             </h3>

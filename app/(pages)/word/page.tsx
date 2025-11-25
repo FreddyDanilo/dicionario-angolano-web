@@ -91,7 +91,7 @@ export default async function WordPage({ searchParams }: Props) {
             )}
 
             {words.length === 1 && (
-              <div className="grid gap-4 rounded-md border border-gray-300 p-4">
+              <div className="grid gap-4 rounded-xl border border-gray-300 p-4">
                 <WordDetails word={words[0]} />
               </div>
             )}

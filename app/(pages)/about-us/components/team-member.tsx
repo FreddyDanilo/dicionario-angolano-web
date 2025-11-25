@@ -41,7 +41,7 @@ export function TeamMember({ member }: Props) {
   } = member;
 
   return (
-    <div className={`rounded-md border p-4 ${hierarchyColors[hierarchy]}`}>
+    <div className={`rounded-2xl p-6 ${hierarchyColors[hierarchy]}`}>
       <div className="mb-3 flex items-center gap-3">
         {photo ? (
           <Image
@@ -86,7 +86,7 @@ export function TeamMember({ member }: Props) {
             {specialties.map((specialty, index) => (
               <span
                 key={index}
-                className="rounded-md bg-gray-200 px-2 py-1 text-xs text-gray-700"
+                className="rounded-2xl bg-gray-200 px-2 py-1 text-xs text-gray-700"
               >
                 {specialty}
               </span>
@@ -96,7 +96,7 @@ export function TeamMember({ member }: Props) {
       )}
 
       {dedication && (
-        <div className="mt-4 rounded-md border-l-4 border-amber-400 bg-amber-50 p-3">
+        <div className="mt-4 rounded-xl border-l-4 border-amber-400 bg-amber-50 p-3">
           <p className="mb-1 text-xs font-medium text-amber-800">
             Dedicatória Especial
           </p>

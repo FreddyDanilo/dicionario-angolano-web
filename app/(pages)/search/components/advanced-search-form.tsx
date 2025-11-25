@@ -63,7 +63,7 @@ export function AdvancedSearchForm() {
 
   return (
     <div className="grid gap-4">
-      <div className="rounded-md border border-gray-200 bg-white p-6">
+      <div className="rounded-xl border border-gray-200 bg-white p-6">
         <h2 className="mb-4 flex items-center gap-2 text-lg font-semibold text-gray-700">
           <FilterIcon size={20} />
           Filtros de Busca
@@ -79,7 +79,7 @@ export function AdvancedSearchForm() {
               value={filters.query}
               onChange={(e) => handleInputChange("query", e.target.value)}
               placeholder="Digite a palavra que procura..."
-              className="w-full rounded-md border border-gray-300 px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+              className="w-full rounded-xl border border-gray-300 px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
             />
           </div>
 
@@ -90,7 +90,7 @@ export function AdvancedSearchForm() {
             <select
               value={filters.category}
               onChange={(e) => handleInputChange("category", e.target.value)}
-              className="w-full rounded-md border border-gray-300 px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+              className="w-full rounded-xl border border-gray-300 px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
             >
               <option value="">Todas as categorias</option>
               {categories.map((category) => (
@@ -114,7 +114,7 @@ export function AdvancedSearchForm() {
                 }
                 min="0"
                 max="50"
-                className="w-full rounded-md border border-gray-300 px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+                className="w-full rounded-xl border border-gray-300 px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
               />
             </div>
             <div className="grid gap-2">
@@ -129,7 +129,7 @@ export function AdvancedSearchForm() {
                 }
                 min="0"
                 max="50"
-                className="w-full rounded-md border border-gray-300 px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+                className="w-full rounded-xl border border-gray-300 px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
               />
             </div>
           </div>
@@ -146,7 +146,7 @@ export function AdvancedSearchForm() {
                   e.target.value as SearchFilters["sortBy"],
                 )
               }
-              className="w-full rounded-md border border-gray-300 px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+              className="w-full rounded-xl border border-gray-300 px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
             >
               <option value="relevance">Relevância</option>
               <option value="alphabetical">Alfabética</option>
@@ -158,14 +158,14 @@ export function AdvancedSearchForm() {
             <button
               onClick={handleSearch}
               disabled={isSearching}
-              className="flex cursor-pointer items-center gap-2 rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700 disabled:bg-blue-400"
+              className="flex cursor-pointer items-center gap-2 rounded-xl bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700 disabled:bg-blue-400"
             >
               <SearchIcon size={16} />
               {isSearching ? "Buscando..." : "Buscar"}
             </button>
             <button
               onClick={handleReset}
-              className="flex cursor-pointer items-center gap-2 rounded-md border border-gray-300 px-4 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-50"
+              className="flex cursor-pointer items-center gap-2 rounded-xl border border-gray-300 px-4 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-50"
             >
               <XIcon size={16} />
               Limpar
@@ -175,7 +175,7 @@ export function AdvancedSearchForm() {
       </div>
 
       {hasSearched && (
-        <div className="rounded-md border border-gray-200 bg-white p-6">
+        <div className="rounded-xl border border-gray-200 bg-white p-6">
           <h3 className="mb-4 text-lg font-semibold text-gray-700">
             Resultados da Busca
           </h3>

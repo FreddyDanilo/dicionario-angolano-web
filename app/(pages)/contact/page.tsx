@@ -48,7 +48,7 @@ export default function ContactPage() {
         <h2 className="font-bold text-gray-700">Outras Formas de Contato</h2>
 
         <div className="grid gap-4 md:grid-cols-2">
-          <div className="rounded-md border border-gray-300 p-4">
+          <div className="rounded-2xl border border-gray-300 p-6">
             <h3 className="mb-2 font-semibold text-gray-700">E-mail</h3>
             <p className="text-sm text-gray-600">
               Para sugestões e dúvidas gerais:
@@ -61,7 +61,7 @@ export default function ContactPage() {
             </a>
           </div>
 
-          <div className="rounded-md border border-gray-300 p-4">
+          <div className="rounded-2xl border border-gray-300 p-6">
             <h3 className="mb-2 font-semibold text-gray-700">Redes Sociais</h3>
             <div className="flex flex-col gap-2">
               <a

@@ -27,7 +27,7 @@ export function AboutSection() {
         quality={80}
       />
       <div className="mx-auto grid w-full max-w-[1080px] p-4 md:py-8">
-        <div className="grid gap-8 rounded-md border border-white/40 bg-white/95 p-8 backdrop-blur-md">
+        <div className="grid gap-8 rounded-xl border border-white/40 bg-white/95 p-8 backdrop-blur-md">
           <div className="grid gap-6">
             <h2 className="text-3xl font-bold text-gray-800">
               O que é o Dicionário angolano?
@@ -123,7 +123,7 @@ export function AboutSection() {
               </div>
 
               <div className="grid gap-4">
-                <div className="rounded-md border border-white/40 bg-white/30 p-6">
+                <div className="rounded-xl border border-white/40 bg-white/30 p-6">
                   <h3 className="mb-4 text-xl font-semibold text-gray-800">
                     Por que é importante?
                   </h3>
@@ -135,7 +135,7 @@ export function AboutSection() {
                   </p>
                 </div>
 
-                <div className="rounded-md border border-white/40 bg-white/30 p-6">
+                <div className="rounded-xl border border-white/40 bg-white/30 p-6">
                   <h3 className="mb-4 text-xl font-semibold text-gray-800">
                     Nossa Contribuição
                   </h3>
@@ -223,7 +223,7 @@ export function AboutSection() {
             <ReviewsCarousel reviews={REVIEWS} />
           </div>
 
-          <div className="rounded-md border border-white/40 bg-white/30 p-6 text-center">
+          <div className="rounded-xl border border-white/40 bg-white/30 p-6 text-center">
             <h2 className="mb-2 text-lg font-bold text-gray-700">
               Contribua para o Crescimento do Dicionário
             </h2>
@@ -234,7 +234,7 @@ export function AboutSection() {
             <div className="flex flex-wrap justify-center gap-2">
               <Link
                 href="/contact"
-                className="inline-flex items-center rounded-md bg-orange-500 px-6 py-2 text-white transition-colors hover:bg-orange-600"
+                className="inline-flex items-center rounded-xl bg-orange-500 px-6 py-2 text-white transition-colors hover:bg-orange-600"
               >
                 Enviar Sugestão
               </Link>

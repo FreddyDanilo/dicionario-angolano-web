@@ -51,7 +51,7 @@ export default function ContributePage() {
             </p>
           </div>
 
-          <div className="rounded-md border border-blue-200 bg-gradient-to-r from-blue-50 to-purple-50 p-6 lg:p-8">
+          <div className="rounded-xl border border-blue-200 bg-gradient-to-r from-blue-50 to-purple-50 p-6 lg:p-8">
             <div className="grid gap-4 lg:grid-cols-3">
               <div className="text-center">
                 <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-blue-100">
@@ -97,7 +97,7 @@ export default function ContributePage() {
 
         <div className="grid items-start gap-4 lg:grid-cols-[2fr_1fr]">
           <div className="grid gap-4">
-            <div className="rounded-md border border-gray-200 bg-white p-6">
+            <div className="rounded-xl border border-gray-200 bg-white p-6">
               <h2 className="mb-4 text-xl font-semibold text-gray-700">
                 Formas de Contribuir
               </h2>
@@ -154,7 +154,7 @@ export default function ContributePage() {
           </div>
 
           <div className="grid gap-4">
-            <div className="rounded-md border border-green-200 bg-green-50 p-6">
+            <div className="rounded-xl border border-green-200 bg-green-50 p-6">
               <h3 className="mb-4 text-lg font-semibold text-green-900">
                 Contribuição Rápida
               </h3>
@@ -165,7 +165,7 @@ export default function ContributePage() {
               <ContributionForm />
             </div>
 
-            <div className="rounded-md border border-blue-200 bg-blue-50 p-6">
+            <div className="rounded-xl border border-blue-200 bg-blue-50 p-6">
               <h3 className="mb-4 text-lg font-semibold text-blue-900">
                 Impacto da Comunidade
               </h3>
@@ -197,7 +197,7 @@ export default function ContributePage() {
               </div>
             </div>
 
-            <div className="rounded-md border border-purple-200 bg-purple-50 p-6">
+            <div className="rounded-xl border border-purple-200 bg-purple-50 p-6">
               <h3 className="mb-4 text-lg font-semibold text-purple-900">
                 Reconhecimento
               </h3>
@@ -213,7 +213,7 @@ export default function ContributePage() {
               </ul>
             </div>
 
-            <div className="rounded-md border border-gray-200 bg-gray-50 p-6">
+            <div className="rounded-xl border border-gray-200 bg-gray-50 p-6">
               <h3 className="mb-4 text-lg font-semibold text-gray-700">
                 Precisa de Ajuda?
               </h3>
@@ -222,7 +222,7 @@ export default function ContributePage() {
               </p>
               <Link
                 href={ROUTES.contact}
-                className="inline-flex items-center rounded-md bg-gray-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-gray-700"
+                className="inline-flex items-center rounded-xl bg-gray-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-gray-700"
               >
                 Falar Conosco
               </Link>

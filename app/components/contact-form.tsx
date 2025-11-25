@@ -20,14 +20,14 @@ export function ContactForm() {
     <form
       key="suggestion-form"
       onSubmit={handleSubmit(onSubmit)}
-      className="grid gap-4 rounded-md border border-gray-300 p-4"
+      className="grid gap-4 rounded-2xl border border-gray-300 p-6"
     >
       <div className="hidden">
         <input
           {...register("name")}
           id="word"
           disabled
-          className="rounded-md border border-gray-300 bg-gray-100 p-2 text-gray-600"
+          className="rounded-xl border border-gray-300 bg-gray-100 p-2 text-gray-600 pl-4"
         />
         {errors.name && (
           <span className="text-sm text-red-500">{errors.name.message}</span>
@@ -44,7 +44,7 @@ export function ContactForm() {
         <input
           {...register("name")}
           id="name"
-          className="w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
+          className="w-full rounded-xl border border-gray-300 px-3 py-2 pl-4 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
           placeholder="Seu nome completo"
         />
         {errors.name && (
@@ -63,7 +63,7 @@ export function ContactForm() {
           {...register("email")}
           id="email"
           type="email"
-          className="w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
+          className="w-full rounded-xl border border-gray-300 px-3 py-2 text-sm focus:ring-2 pl-4 focus:ring-blue-500 focus:outline-none"
           placeholder="seu@email.com"
         />
         {errors.email && (
@@ -81,7 +81,7 @@ export function ContactForm() {
         <textarea
           {...register("message")}
           id="suggestion"
-          className="w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
+          className="pl-4 w-full rounded-xl border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
           placeholder="Escreva sua sugestão ou correção para melhorar a definição"
           rows={4}
         />
@@ -95,7 +95,7 @@ export function ContactForm() {
 
       <button
         type="submit"
-        className="flex w-full items-center justify-center gap-2 rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700 disabled:bg-blue-400"
+        className="flex w-full items-center justify-center gap-2 rounded-xl bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700 disabled:bg-blue-400"
       >
         Enviar Sugestão
       </button>

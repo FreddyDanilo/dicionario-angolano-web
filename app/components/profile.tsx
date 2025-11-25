@@ -12,7 +12,7 @@ import {
 export function Profile() {
   return (
     <div className="max-w-fit">
-      <div className="flex items-center gap-2 rounded-md border border-gray-300 px-2 py-1">
+      <div className="flex items-center gap-2 rounded-xl border border-gray-300 px-2 py-1">
         <p className="text-sm font-semibold">Desenvolvido por Freddy Danilo</p>
 
         <Image

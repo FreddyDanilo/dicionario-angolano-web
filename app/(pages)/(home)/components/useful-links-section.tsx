@@ -108,7 +108,7 @@ export function UsefulLinksSection() {
 
         <div className="grid gap-8 md:grid-cols-2">
           {links.map((section) => (
-            <div key={section.category} className="rounded-md bg-white p-6">
+            <div key={section.category} className="rounded-xl bg-white p-6">
               <h3 className="mb-4 text-lg font-semibold text-gray-700">
                 {section.category}
               </h3>
@@ -117,7 +117,7 @@ export function UsefulLinksSection() {
                   <Link
                     key={item.href}
                     href={item.href}
-                    className="group flex items-start gap-3 rounded-md p-3 transition-colors hover:bg-gray-50"
+                    className="group flex items-start gap-3 rounded-xl p-3 transition-colors hover:bg-gray-50"
                   >
                     <ArrowRightIcon className="mt-0.5 h-4 w-4 text-blue-600 transition-transform group-hover:translate-x-1" />
                     <div>

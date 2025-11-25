@@ -137,7 +137,7 @@ export default function LanguageHistoryPage() {
           </p>
         </div>
 
-        <div className="rounded-md bg-gradient-to-r from-blue-50 to-green-50 p-6">
+        <div className="rounded-xl bg-gradient-to-r from-blue-50 to-green-50 p-6">
           <div className="mb-4 flex items-center gap-2">
             <BookOpenIcon className="h-6 w-6 text-blue-600" />
             <h2 className="text-xl font-semibold text-gray-700">
@@ -154,7 +154,7 @@ export default function LanguageHistoryPage() {
             {historicalPeriods.map((period, index) => (
               <div
                 key={index}
-                className="rounded-md border border-gray-200 bg-white p-4"
+                className="rounded-xl border border-gray-200 bg-white p-4"
               >
                 <div className="mb-3 flex items-center gap-2">
                   <period.icon className={`h-5 w-5 text-${period.color}-600`} />
@@ -191,7 +191,7 @@ export default function LanguageHistoryPage() {
             {influences.map((influence, index) => (
               <div
                 key={index}
-                className="rounded-md border border-gray-200 p-4"
+                className="rounded-xl border border-gray-200 p-4"
               >
                 <div className="mb-3 flex items-center gap-2">
                   <influence.icon className="h-5 w-5 text-blue-600" />
@@ -222,7 +222,7 @@ export default function LanguageHistoryPage() {
             {characteristics.map((char, index) => (
               <div
                 key={index}
-                className={`rounded-md bg-${char.color}-50 border border-${char.color}-200 p-4`}
+                className={`rounded-xl bg-${char.color}-50 border border-${char.color}-200 p-4`}
               >
                 <h3 className="mb-2 font-semibold text-gray-700">
                   {char.title}
@@ -243,7 +243,7 @@ export default function LanguageHistoryPage() {
           </div>
         </div>
 
-        <div className="rounded-md border border-gray-200 bg-gray-50 p-6">
+        <div className="rounded-xl border border-gray-200 bg-gray-50 p-6">
           <div className="mb-4 flex items-center gap-2">
             <ShieldIcon className="h-6 w-6 text-orange-600" />
             <h2 className="text-xl font-semibold text-gray-700">
@@ -283,7 +283,7 @@ export default function LanguageHistoryPage() {
           </div>
         </div>
 
-        <div className="rounded-md border border-blue-200 bg-blue-50 p-6">
+        <div className="rounded-xl border border-blue-200 bg-blue-50 p-6">
           <h3 className="mb-2 text-lg font-semibold text-blue-900">
             Explore Mais Sobre a Língua Angolana
           </h3>
@@ -294,14 +294,14 @@ export default function LanguageHistoryPage() {
           <div className="flex flex-wrap gap-2">
             <Link
               href="/educational-resources"
-              className="inline-flex items-center gap-1 rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700"
+              className="inline-flex items-center gap-1 rounded-xl bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700"
             >
               <BookOpenIcon className="h-4 w-4" />
               Recursos Educacionais
             </Link>
             <Link
               href="/study-guides"
-              className="inline-flex items-center gap-1 rounded-md bg-white px-4 py-2 text-sm font-medium text-blue-600 transition-colors hover:bg-blue-100"
+              className="inline-flex items-center gap-1 rounded-xl bg-white px-4 py-2 text-sm font-medium text-blue-600 transition-colors hover:bg-blue-100"
             >
               <GlobeIcon className="h-4 w-4" />
               Guias de Estudo

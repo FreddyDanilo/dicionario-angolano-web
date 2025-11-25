@@ -85,7 +85,7 @@ export function ReviewsCarousel({ reviews }: Props) {
 
   return (
     <div className="relative w-full">
-      <div className="group relative overflow-hidden rounded-md border border-gray-200/80 bg-gradient-to-br from-white via-blue-50/30 to-indigo-50/40 backdrop-blur-sm transition-all duration-500">
+      <div className="group relative overflow-hidden rounded-xl border border-gray-200/80 bg-gradient-to-br from-white via-blue-50/30 to-indigo-50/40 backdrop-blur-sm transition-all duration-500">
         <div className="absolute inset-0 opacity-[0.02]" />
 
         <div className="absolute -top-4 -right-4 text-blue-100/60 transition-all duration-700 group-hover:scale-110 group-hover:text-blue-200/80">

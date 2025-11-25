@@ -29,7 +29,7 @@ export default function NotFound() {
             </p>
 
             <div className="grid gap-4 md:grid-cols-2">
-              <div className="rounded-md border border-gray-200 bg-white p-6">
+              <div className="rounded-xl border border-gray-200 bg-white p-6">
                 <div className="mb-4 flex justify-center">
                   <div className="rounded-full bg-blue-100 p-3">
                     <HomeIcon className="h-6 w-6 text-blue-600" />
@@ -43,14 +43,14 @@ export default function NotFound() {
                 </p>
                 <Link
                   href={ROUTES.home}
-                  className="inline-flex items-center gap-2 rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700"
+                  className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700"
                 >
                   <HomeIcon size={16} />
                   Página Inicial
                 </Link>
               </div>
 
-              <div className="rounded-md border border-gray-200 bg-white p-6">
+              <div className="rounded-xl border border-gray-200 bg-white p-6">
                 <div className="mb-4 flex justify-center">
                   <div className="rounded-full bg-green-100 p-3">
                     <SearchIcon className="h-6 w-6 text-green-600" />
@@ -64,7 +64,7 @@ export default function NotFound() {
                 </p>
                 <Link
                   href={ROUTES.search}
-                  className="inline-flex items-center gap-2 rounded-md bg-green-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-green-700"
+                  className="inline-flex items-center gap-2 rounded-xl bg-green-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-green-700"
                 >
                   <SearchIcon size={16} />
                   Busca Avançada

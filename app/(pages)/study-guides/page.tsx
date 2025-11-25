@@ -197,7 +197,7 @@ export default function StudyGuidesPage() {
             {studyGuides.map((guide, index) => (
               <div
                 key={index}
-                className="rounded-md border border-gray-200 p-6"
+                className="rounded-xl border border-gray-200 p-6"
               >
                 <div className="mb-4 flex items-start justify-between">
                   <div className="flex-1">
@@ -267,7 +267,7 @@ export default function StudyGuidesPage() {
             {studyTips.map((tip, index) => (
               <div
                 key={index}
-                className="rounded-md border border-gray-200 p-6"
+                className="rounded-xl border border-gray-200 p-6"
               >
                 <div className="mb-3 flex items-center gap-3">
                   <div className="rounded-full bg-blue-100 p-2">
@@ -286,7 +286,7 @@ export default function StudyGuidesPage() {
             Plano de Estudo Semanal
           </h2>
 
-          <div className="rounded-md border border-gray-200 p-6">
+          <div className="rounded-xl border border-gray-200 p-6">
             <p className="mb-6 text-gray-600">
               Siga este plano estruturado para maximizar seu aprendizado.
               Dedique 30-45 minutos por dia para obter os melhores resultados.
@@ -294,7 +294,7 @@ export default function StudyGuidesPage() {
 
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               {weeklyPlan.map((day, index) => (
-                <div key={index} className="rounded-md bg-gray-50 p-4">
+                <div key={index} className="rounded-xl bg-gray-50 p-4">
                   <h3 className="mb-3 font-semibold text-gray-700">
                     {day.day}
                   </h3>
@@ -325,7 +325,7 @@ export default function StudyGuidesPage() {
           <div className="grid gap-4 md:grid-cols-2">
             <Link
               href="/quiz"
-              className="rounded-md border border-gray-200 p-6 transition-shadow hover:shadow-lg"
+              className="rounded-xl border border-gray-200 p-6 transition-shadow hover:shadow-lg"
             >
               <h3 className="mb-2 font-semibold text-gray-700">
                 Quizzes Interativos
@@ -340,7 +340,7 @@ export default function StudyGuidesPage() {
 
             <Link
               href="/blog"
-              className="rounded-md border border-gray-200 p-6 transition-shadow hover:shadow-lg"
+              className="rounded-xl border border-gray-200 p-6 transition-shadow hover:shadow-lg"
             >
               <h3 className="mb-2 font-semibold text-gray-700">
                 Blog Educativo

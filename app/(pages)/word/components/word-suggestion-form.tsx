@@ -53,7 +53,7 @@ export function WordSuggestionForm({ word }: Props) {
     <div className="grid gap-4">
       <button
         onClick={() => setShowForm((prev) => !prev)}
-        className="flex cursor-pointer items-center justify-center gap-2 rounded-md border border-gray-200 bg-gray-50 p-2 text-sm font-semibold transition hover:bg-gray-100"
+        className="flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-gray-200 bg-gray-50 p-2 text-sm font-semibold transition hover:bg-gray-100"
       >
         <MessageSquarePlus className="h-4 w-4" />
         {showForm ? "Cancelar sugestão" : "Fazer sugestão"}
@@ -68,14 +68,14 @@ export function WordSuggestionForm({ word }: Props) {
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.3 }}
             onSubmit={handleSubmit(onSubmit)}
-            className="grid gap-4 rounded-md border border-gray-300 p-4"
+            className="grid gap-4 rounded-xl border border-gray-300 p-4"
           >
             <div className="hidden">
               <input
                 {...register("word")}
                 id="word"
                 disabled
-                className="rounded-md border border-gray-300 bg-gray-100 p-2 text-gray-600"
+                className="rounded-xl border border-gray-300 bg-gray-100 p-2 text-gray-600"
               />
               {errors.word && (
                 <span className="text-sm text-red-500">
@@ -94,7 +94,7 @@ export function WordSuggestionForm({ word }: Props) {
               <input
                 {...register("name")}
                 id="name"
-                className="w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
+                className="w-full rounded-xl border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
                 placeholder="Seu nome completo"
               />
               {errors.name && (
@@ -115,7 +115,7 @@ export function WordSuggestionForm({ word }: Props) {
                 {...register("email")}
                 id="email"
                 type="email"
-                className="w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
+                className="w-full rounded-xl border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
                 placeholder="seu@email.com"
               />
               {errors.email && (
@@ -135,7 +135,7 @@ export function WordSuggestionForm({ word }: Props) {
               <textarea
                 {...register("suggestion")}
                 id="suggestion"
-                className="w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
+                className="w-full rounded-xl border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
                 placeholder="Escreva sua sugestão ou correção para melhorar a definição"
                 rows={4}
               />
@@ -157,7 +157,7 @@ export function WordSuggestionForm({ word }: Props) {
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.9 }}
                   transition={{ duration: 0.2 }}
-                  className="rounded-md border border-green-200 bg-green-50 p-3 text-center text-sm text-green-600"
+                  className="rounded-xl border border-green-200 bg-green-50 p-3 text-center text-sm text-green-600"
                 >
                   Sugestão enviada com sucesso! Obrigado por nos ajudar a
                   melhorar.
@@ -170,7 +170,7 @@ export function WordSuggestionForm({ word }: Props) {
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.9 }}
                   transition={{ duration: 0.2 }}
-                  className="rounded-md border border-red-200 bg-red-50 p-3 text-center text-sm text-red-600"
+                  className="rounded-xl border border-red-200 bg-red-50 p-3 text-center text-sm text-red-600"
                 >
                   Erro ao enviar sugestão. Tente novamente.
                 </motion.div>
@@ -180,7 +180,7 @@ export function WordSuggestionForm({ word }: Props) {
             <button
               type="submit"
               disabled={isLoading}
-              className="flex w-full items-center justify-center gap-2 rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700 disabled:bg-blue-400"
+              className="flex w-full items-center justify-center gap-2 rounded-xl bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700 disabled:bg-blue-400"
             >
               {isLoading ? (
                 <Loader2Icon size={16} className="animate-spin" />

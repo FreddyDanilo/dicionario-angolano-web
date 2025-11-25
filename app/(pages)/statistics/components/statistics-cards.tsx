@@ -47,11 +47,11 @@ export function StatisticsCards({ stats }: Props) {
         return (
           <div
             key={index}
-            className={`${colors.bg} ${colors.border} rounded-md border p-6`}
+            className={`${colors.bg} ${colors.border} rounded-xl border p-6`}
           >
             <div className="mb-4 flex items-center justify-between">
               <div
-                className={`h-12 w-12 ${colors.bg} flex items-center justify-center rounded-md`}
+                className={`h-12 w-12 ${colors.bg} flex items-center justify-center rounded-xl`}
               >
                 <stat.icon size={24} className={colors.icon} />
               </div>

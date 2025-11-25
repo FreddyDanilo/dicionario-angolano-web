@@ -42,7 +42,7 @@ export function SharePage({ title }: ShareProps) {
         {shareButtons.map((button) => (
           <div
             key={button.platform}
-            className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-md border border-transparent bg-gray-100 text-gray-700 transition-all hover:border-gray-300"
+            className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-xl border border-transparent bg-gray-100 text-gray-700 transition-all hover:border-gray-300"
             onClick={() => sharePage(button.platform, title)}
           >
             {button.icon}

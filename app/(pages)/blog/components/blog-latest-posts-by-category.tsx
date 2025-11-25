@@ -28,7 +28,7 @@ export async function BlogLatestPostsByCategory({ latestPostsIds }: Props) {
               aria-label={`Categoria ${category.name}`}
               title={`Ver postagens da categoria ${category.name}`}
               key={category.slug}
-              className={`flex items-center gap-2 rounded-md border p-2 transition-all hover:px-3 ${COLORS[category.slug as Color].border} ${COLORS[category.slug as Color].bg}`}
+              className={`flex items-center gap-2 rounded-xl border p-2 transition-all hover:px-3 ${COLORS[category.slug as Color].border} ${COLORS[category.slug as Color].bg}`}
             >
               <span
                 className={`transition ${COLORS[category.slug as Color].text} flex items-center gap-1 text-sm`}
@@ -42,7 +42,7 @@ export async function BlogLatestPostsByCategory({ latestPostsIds }: Props) {
                 <Link
                   href={`${ROUTES.blog}/${post.slug}`}
                   key={post.slug}
-                  className="group relative aspect-video overflow-hidden rounded-md"
+                  className="group relative aspect-video overflow-hidden rounded-xl"
                 >
                   <Image
                     src={post.coverUrl}

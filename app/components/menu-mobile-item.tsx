@@ -171,7 +171,7 @@ export function MenuMobileItem() {
 
   return (
     <button
-      className="relative place-items-center grid bg-gray-100 hover:bg-gray-200 rounded-md w-11 h-11"
+      className="relative place-items-center grid bg-gray-100 hover:bg-gray-200 rounded-xl w-11 h-11"
       onClick={handleToggleMenu}
       aria-label={isMenuOpen ? "Fechar menu" : "Abrir menu"}
       aria-expanded={isMenuOpen}

@@ -71,7 +71,7 @@ export function ContributionGuidelines() {
   };
 
   return (
-    <div className="rounded-md border border-gray-200 bg-white p-6">
+    <div className="rounded-xl border border-gray-200 bg-white p-6">
       <h2 className="mb-6 text-xl font-semibold text-gray-700">
         Diretrizes para Contribuições
       </h2>
@@ -83,7 +83,7 @@ export function ContributionGuidelines() {
           return (
             <div
               key={index}
-              className={`${colors.bg} ${colors.border} rounded-md border p-4`}
+              className={`${colors.bg} ${colors.border} rounded-xl border p-4`}
             >
               <div className="mb-4 flex items-center gap-3">
                 <div
@@ -112,7 +112,7 @@ export function ContributionGuidelines() {
         })}
       </div>
 
-      <div className="mt-6 rounded-md border border-yellow-200 bg-yellow-50 p-4">
+      <div className="mt-6 rounded-xl border border-yellow-200 bg-yellow-50 p-4">
         <h4 className="mb-2 font-semibold text-yellow-900">
           📝 Lembrete Importante
         </h4>
