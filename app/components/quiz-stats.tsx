@@ -39,7 +39,7 @@ export function QuizStats({ quizzes }: Props) {
   return (
     <div className="grid gap-4 lg:grid-cols-3">
       {stats.map((stat, index) => (
-        <div key={index} className={`rounded-md border p-4 ${stat.color}`}>
+        <div key={index} className={`rounded-2xl border p-4 ${stat.color}`}>
           <div className="flex items-center gap-3">
             <div className="flex-shrink-0">{stat.icon}</div>
             <div>

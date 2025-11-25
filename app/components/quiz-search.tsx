@@ -39,7 +39,7 @@ export function QuizSearch({ quizzes }: Props) {
           placeholder="Pesquisar quizzes..."
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
-          className="w-full rounded-md border border-gray-300 py-2 pr-4 pl-10 focus:border-transparent focus:ring-2 focus:ring-blue-500 focus:outline-none"
+          className="w-full rounded-xl border border-gray-300 py-2 pr-4 pl-10 focus:border-transparent focus:ring-2 focus:ring-blue-500 focus:outline-none"
         />
       </div>
 

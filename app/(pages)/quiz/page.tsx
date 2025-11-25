@@ -6,6 +6,7 @@ import { QuizSearch } from "@/app/components/quiz-search";
 import { QuizStats } from "@/app/components/quiz-stats";
 import { RandomWord } from "@/app/components/random-word";
 import { SchemaOrg } from "@/app/components/schema-org";
+import { ScrollBlurWrapper } from "@/app/components/scroll-blur-wrapper";
 import { getQuizzes } from "@/data-access/get-quizzes";
 import type { Metadata } from "next";
 import { Suspense } from "react";
@@ -41,7 +42,7 @@ export default function QuizPage() {
   return (
     <div className="mx-auto grid w-full max-w-[1080px]">
       <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
-        <div className="flex flex-col gap-4">
+        <ScrollBlurWrapper className="flex flex-col gap-4">
           <Breadcrumbs items={[{ label: "Quiz" }]} />
 
           <div className="grid gap-2">
@@ -57,7 +58,7 @@ export default function QuizPage() {
           <QuizStats quizzes={quizzes} />
 
           <QuizSearch quizzes={quizzes} />
-        </div>
+        </ScrollBlurWrapper>
 
         <div className="grid gap-4 md:sticky md:top-[96px]">
           <RandomWord />

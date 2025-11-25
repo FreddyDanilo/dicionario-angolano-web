@@ -17,7 +17,7 @@ export function QuizList({ quizzes }: Props) {
         <Link
           href={`${ROUTES.quiz}/${quiz.slug}`}
           key={quiz.slug}
-          className="group relative overflow-hidden rounded-md border border-gray-200 bg-white transition-all"
+          className="group relative overflow-hidden rounded-2xl border border-gray-200 bg-white transition-all"
         >
           <div className="aspect-video overflow-hidden">
             <Image

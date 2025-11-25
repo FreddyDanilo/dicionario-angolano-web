@@ -26,7 +26,7 @@ export async function BlogRelatedPosts({ slug, categories }: Props) {
           <Link
             href={`${ROUTES.blog}/${post.slug}`}
             key={post.slug}
-            className="group relative aspect-video overflow-hidden rounded-md"
+            className="group relative aspect-video overflow-hidden rounded-2xl"
           >
             <Image
               src={post.coverUrl}
