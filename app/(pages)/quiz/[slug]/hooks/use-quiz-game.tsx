@@ -1,5 +1,5 @@
-import { Question } from "@/data-access/get-quiz";
 import { shuffleArray } from "@/helpers/shuffle-array";
+import { Question } from "@/interfaces/quiz";
 import {
   CheckCircleIcon,
   FrownIcon,
