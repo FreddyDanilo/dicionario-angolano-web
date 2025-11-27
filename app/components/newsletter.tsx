@@ -17,7 +17,7 @@ export function Newsletter() {
   return (
     <div className="mx-auto max-w-[1080px] p-4">
       <div className="relative grid gap-4 rounded-2xl border border-gray-300 p-8">
-        <div className="absolute top-[-20px] left-1/2 -translate-x-1/2 transform rounded-full bg-indigo-500 p-3 shadow-md">
+        <div className="absolute top-[-20px] left-1/2 -translate-x-1/2 transform rounded-full bg-red-600 p-3 shadow-md">
           <MailIcon className="text-white" size={22} />
         </div>
 
@@ -38,14 +38,14 @@ export function Newsletter() {
             <input
               {...register("email")}
               type="email"
-              className="w-full rounded-xl border border-gray-300 p-2 pl-4 focus:ring-2 focus:ring-indigo-400 focus:outline-none"
+              className="w-full rounded-xl border border-gray-300 p-2 pl-4 focus:ring-2 focus:ring-red-500 focus:outline-none"
               placeholder="Seu endereço de e-mail"
             />
 
             <button
               type="submit"
               disabled={isLoading}
-              className="cursor-pointer rounded-xl bg-indigo-500 px-4 py-2 font-semibold text-white transition hover:bg-indigo-600 focus:ring-2 focus:ring-indigo-400 focus:outline-none"
+              className="cursor-pointer rounded-xl bg-red-600 px-4 py-2 font-semibold text-white transition hover:bg-red-700 focus:ring-2 focus:ring-indigo-400 focus:outline-none"
             >
               {!isLoading && "Inscrever"}
               {isLoading && <Loader2Icon size={16} className="animate-spin" />}

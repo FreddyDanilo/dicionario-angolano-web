@@ -119,9 +119,9 @@ export function UsefulLinksSection() {
                     href={item.href}
                     className="group flex items-start gap-3 rounded-xl p-3 transition-colors hover:bg-gray-50"
                   >
-                    <ArrowRightIcon className="mt-0.5 h-4 w-4 text-blue-600 transition-transform group-hover:translate-x-1" />
+                    <ArrowRightIcon className="mt-0.5 h-4 w-4 text-red-600 transition-transform group-hover:translate-x-1" />
                     <div>
-                      <h4 className="font-medium text-gray-700 group-hover:text-blue-600">
+                      <h4 className="font-medium text-gray-700 group-hover:text-red-600">
                         {item.title}
                       </h4>
                       <p className="text-sm text-gray-500">
