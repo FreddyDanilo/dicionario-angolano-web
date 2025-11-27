@@ -42,8 +42,8 @@ export function HeroSection() {
           </h1>
 
           <p className="mb-6 text-lg text-gray-600">
-            Explore a riqueza dos nossos idiomas regionais e descubra como eles
-            influenciaram o português falado em Angola hoje.
+            Felizmente nós temos muitos idiomas regionais, que influenciaram
+            diretamente o português falado em Angola nos dias de hoje.
           </p>
 
           <div className="grid gap-6">
