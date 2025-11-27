@@ -48,7 +48,7 @@ export function AdvancedSearchForm() {
       category: "",
       minLength: 0,
       maxLength: 50,
-      sortBy: "relevance",
+      sortBy: "alphabetical",
     });
     setResults([]);
     setHasSearched(false);
@@ -79,7 +79,7 @@ export function AdvancedSearchForm() {
               value={filters.query}
               onChange={(e) => handleInputChange("query", e.target.value)}
               placeholder="Digite a palavra que procura..."
-              className="w-full rounded-xl border border-gray-300 px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+              className="w-full rounded-xl border border-gray-300 px-3 py-2 pl-4 focus:ring-2 focus:ring-blue-500 focus:outline-none"
             />
           </div>
 
@@ -90,7 +90,7 @@ export function AdvancedSearchForm() {
             <select
               value={filters.category}
               onChange={(e) => handleInputChange("category", e.target.value)}
-              className="w-full rounded-xl border border-gray-300 px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+              className="w-full rounded-xl border border-gray-300 px-3 py-2 pl-4 focus:ring-2 focus:ring-blue-500 focus:outline-none"
             >
               <option value="">Todas as categorias</option>
               {categories.map((category) => (
@@ -114,7 +114,7 @@ export function AdvancedSearchForm() {
                 }
                 min="0"
                 max="50"
-                className="w-full rounded-xl border border-gray-300 px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+                className="w-full rounded-xl border border-gray-300 px-3 py-2 pl-4 focus:ring-2 focus:ring-blue-500 focus:outline-none"
               />
             </div>
             <div className="grid gap-2">
@@ -129,7 +129,7 @@ export function AdvancedSearchForm() {
                 }
                 min="0"
                 max="50"
-                className="w-full rounded-xl border border-gray-300 px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+                className="w-full rounded-xl border border-gray-300 px-3 py-2 pl-4 focus:ring-2 focus:ring-blue-500 focus:outline-none"
               />
             </div>
           </div>
@@ -146,9 +146,8 @@ export function AdvancedSearchForm() {
                   e.target.value as SearchFilters["sortBy"],
                 )
               }
-              className="w-full rounded-xl border border-gray-300 px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+              className="w-full rounded-xl border border-gray-300 px-3 py-2 pl-4 focus:ring-2 focus:ring-blue-500 focus:outline-none"
             >
-              <option value="relevance">Relevância</option>
               <option value="alphabetical">Alfabética</option>
               <option value="length">Tamanho da palavra</option>
             </select>

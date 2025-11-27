@@ -45,16 +45,9 @@ export function StatisticsCards({ stats }: Props) {
       {stats.map((stat, index) => {
         const colors = colorClasses[stat.color];
         return (
-          <div
-            key={index}
-            className={`${colors.bg} ${colors.border} rounded-xl border p-6`}
-          >
+          <div key={index} className={`${colors.bg} rounded-2xl p-6`}>
             <div className="mb-4 flex items-center justify-between">
-              <div
-                className={`h-12 w-12 ${colors.bg} flex items-center justify-center rounded-xl`}
-              >
-                <stat.icon size={24} className={colors.icon} />
-              </div>
+              <stat.icon size={24} className={colors.icon} />
             </div>
 
             <div className="space-y-2">

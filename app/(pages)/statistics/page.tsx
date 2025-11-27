@@ -136,7 +136,7 @@ export default function StatisticsPage() {
         <StatisticsCards stats={quickStats} />
 
         <div className="grid gap-4 lg:grid-cols-2">
-          <div className="rounded-xl border border-gray-200 bg-white p-6">
+          <div className="rounded-2xl border border-gray-200 p-6">
             <h3 className="mb-4 text-lg font-semibold text-gray-700">
               Distribuição por Categoria
             </h3>
@@ -167,7 +167,7 @@ export default function StatisticsPage() {
             </div>
           </div>
 
-          <div className="rounded-xl border border-gray-200 bg-white p-6">
+          <div className="rounded-2xl border border-gray-200 p-6">
             <h3 className="mb-4 text-lg font-semibold text-gray-700">
               Distribuição por Tamanho
             </h3>
@@ -200,7 +200,7 @@ export default function StatisticsPage() {
             </div>
           </div>
 
-          <div className="rounded-xl border border-gray-200 bg-white p-6">
+          <div className="rounded-2xl border border-gray-200 p-6">
             <h3 className="mb-4 text-lg font-semibold text-gray-700">
               Tipos de Palavras
             </h3>
@@ -228,7 +228,7 @@ export default function StatisticsPage() {
             </div>
           </div>
 
-          <div className="rounded-xl border border-gray-200 bg-white p-6">
+          <div className="rounded-2xl border border-gray-200 p-6">
             <h3 className="mb-4 text-lg font-semibold text-gray-700">
               Qualidade do Conteúdo
             </h3>
@@ -267,7 +267,7 @@ export default function StatisticsPage() {
           </div>
         </div>
 
-        <div className="rounded-xl border border-gray-200 p-6">
+        <div>
           <h3 className="mb-4 text-lg font-semibold text-gray-700">
             Sobre o Crescimento
           </h3>

@@ -44,7 +44,7 @@ export function SearchTips() {
 
   return (
     <div className="grid gap-4">
-      <div className="rounded-xl border border-amber-200 bg-amber-50 p-6">
+      <div className="rounded-2xl bg-amber-50 p-6">
         <h3 className="mb-4 flex items-center gap-2 text-lg font-semibold text-amber-900">
           <LightbulbIcon size={20} />
           Dicas de Busca
@@ -65,17 +65,14 @@ export function SearchTips() {
         </div>
       </div>
 
-      <div className="rounded-xl border border-blue-200 bg-blue-50 p-6">
+      <div className="rounded-2xl bg-blue-50 p-6">
         <h3 className="mb-4 text-lg font-semibold text-blue-900">
           Exemplos de Busca
         </h3>
 
         <div className="grid gap-3">
           {examples.map((example, index) => (
-            <div
-              key={index}
-              className="rounded-xl border border-blue-200 bg-white p-3"
-            >
+            <div key={index} className="rounded-xl bg-white p-4">
               <div className="mb-1 font-medium text-blue-900">
                 {example.search}
               </div>
