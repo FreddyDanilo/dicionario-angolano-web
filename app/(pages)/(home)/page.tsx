@@ -2,7 +2,6 @@ import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads"
 import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
 import { BlogCategories } from "@/app/components/blog-categories";
 import { BlogHighlightsPosts } from "@/app/components/blog-highlights-posts";
-import { Breadcrumbs } from "@/app/components/breadcrumbs";
 import { Dudopost } from "@/app/components/dudopost";
 import { Newsletter } from "@/app/components/newsletter";
 import { QuizHighlights } from "@/app/components/quiz-highlights";
@@ -14,6 +13,7 @@ import { AboutSection } from "./components/about-section";
 import { HeroSection } from "./components/hero-section";
 import { RandomWords } from "./components/random-words";
 import { UsefulLinksSection } from "./components/useful-links-section";
+import { ScrollBlurWrapper } from "@/app/components/scroll-blur-wrapper";
 
 export const metadata: Metadata = {
   title:
@@ -45,18 +45,12 @@ export const metadata: Metadata = {
 
 export default function HomePage() {
   return (
-    <div className="">
+    <div>
+      <HeroSection />
+
       <div className="mx-auto grid w-full max-w-[1080px]">
-        <div className="flex flex-col gap-4 p-4 pb-0">
-          <Breadcrumbs
-            items={[{ label: "Um pouco do nosso dicionário", href: "/words" }]}
-          />
-        </div>
-
-        <HeroSection />
-
         <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
-          <div className="grid gap-4">
+          <ScrollBlurWrapper className="grid gap-4">
             <RandomWords />
 
             <Suspense>
@@ -64,9 +58,9 @@ export default function HomePage() {
             </Suspense>
 
             <QuizHighlights />
-          </div>
+          </ScrollBlurWrapper>
 
-          <div className="grid gap-4 md:sticky md:top-[96px]">
+          <ScrollBlurWrapper className="grid gap-4 md:sticky md:top-[96px]">
             <RandomWord />
             <BannerSquareAds />
             <Dudopost />
@@ -74,7 +68,7 @@ export default function HomePage() {
             <Suspense>
               <BlogCategories />
             </Suspense>
-          </div>
+          </ScrollBlurWrapper>
         </div>
       </div>
 
