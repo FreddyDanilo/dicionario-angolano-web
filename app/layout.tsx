@@ -6,6 +6,7 @@ import { Metadata } from "next";
 import { Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import Script from "next/script";
+import { ScrollBlurWrapper } from "./components/scroll-blur-wrapper";
 
 const space_grotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
@@ -60,15 +61,11 @@ export default function RootLayout({
         />
       </head>
       <body className={space_grotesk.className}>
-        <a
-          href="#main-content"
-          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[9999] focus:bg-orange-500 focus:text-white focus:px-4 focus:py-2 focus:rounded-xl"
-        >
-          Pular para o conteúdo principal
-        </a>
         <div>
           <Navbar />
-          <main id="main-content">{children}</main>
+          <main>
+            <ScrollBlurWrapper>{children}</ScrollBlurWrapper>
+          </main>
           <CookieConsent />
           <Footer />
           <GoogleAnalytics />

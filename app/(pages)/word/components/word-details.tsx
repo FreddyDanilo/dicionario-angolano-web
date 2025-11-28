@@ -13,7 +13,6 @@ import { WordPartOfSpeech } from "./word-part-of-speech";
 import { WordRelated } from "./word-related";
 import { WordRhymes } from "./word-rhymes";
 import { WordSensitive } from "./word-sensitive";
-import { ScrollBlurWrapper } from "@/app/components/scroll-blur-wrapper";
 
 interface Props {
   word: Word;
@@ -26,7 +25,7 @@ export function WordDetails({ word }: Props) {
   const examples = word.examples;
 
   return (
-    <ScrollBlurWrapper className="grid gap-4">
+    <div className="grid gap-4">
       <WordSensitive isSensitive={word.isSensitive} />
 
       <header>
@@ -78,6 +77,6 @@ export function WordDetails({ word }: Props) {
       <SharePage title={word.word} />
 
       <BannerHorizontalAds />
-    </ScrollBlurWrapper>
+    </div>
   );
 }

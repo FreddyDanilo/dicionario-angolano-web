@@ -8,6 +8,8 @@ import { AiOutlineWhatsApp } from "react-icons/ai";
 import { LiaTelegram } from "react-icons/lia";
 import { TbBrandFacebook } from "react-icons/tb";
 
+import { motion } from "framer-motion";
+
 type ShareProps = { title: string };
 
 const shareButtons = [
@@ -39,14 +41,21 @@ export function SharePage({ title }: ShareProps) {
       <p className="text-sm font-semibold text-gray-700">Compartilhe</p>
 
       <div className="flex gap-2">
-        {shareButtons.map((button) => (
-          <div
+        {shareButtons.map((button, i) => (
+          <motion.div
             key={button.platform}
             className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-xl border border-transparent bg-gray-100 text-gray-700 transition-all hover:border-gray-300"
             onClick={() => sharePage(button.platform, title)}
+            animate={{ y: [2, -2, 2] }}
+            transition={{
+              duration: 1.8,
+              ease: "easeInOut",
+              repeat: Infinity,
+              delay: i * 0.2,
+            }}
           >
             {button.icon}
-          </div>
+          </motion.div>
         ))}
       </div>
     </div>

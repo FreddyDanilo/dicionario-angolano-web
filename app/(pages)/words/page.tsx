@@ -8,7 +8,7 @@ import { SchemaOrg } from "@/app/components/schema-org";
 import { getWords } from "@/data-access/get-words";
 import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
 import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
-import { ScrollBlurWrapper } from "@/app/components/scroll-blur-wrapper";
+import { Fragment } from "react";
 
 export const metadata: Metadata = {
   title: "Dicionário de Português de Angola",
@@ -38,9 +38,9 @@ export default function WordsPage() {
       <Categories />
 
       <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
-        <ScrollBlurWrapper className="grid gap-4 md:grid-cols-2">
+        <div className="grid gap-4 md:grid-cols-2">
           {words.map((item, index) => (
-            <>
+            <Fragment key={"fragment" + index}>
               {index === 0 && (
                 <BannerHorizontalAds
                   className="md:col-span-2"
@@ -56,9 +56,9 @@ export default function WordsPage() {
                   key={index + item.word + "banner"}
                 />
               )}
-            </>
+            </Fragment>
           ))}
-        </ScrollBlurWrapper>
+        </div>
 
         <div className="grid gap-4 md:sticky md:top-[96px]">
           <RandomWord />

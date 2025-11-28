@@ -13,7 +13,6 @@ import { AboutSection } from "./components/about-section";
 import { HeroSection } from "./components/hero-section";
 import { RandomWords } from "./components/random-words";
 import { UsefulLinksSection } from "./components/useful-links-section";
-import { ScrollBlurWrapper } from "@/app/components/scroll-blur-wrapper";
 
 export const metadata: Metadata = {
   title:
@@ -50,7 +49,7 @@ export default function HomePage() {
 
       <div className="mx-auto grid w-full max-w-[1080px]">
         <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
-          <ScrollBlurWrapper className="grid gap-4">
+          <div className="grid gap-4">
             <RandomWords />
 
             <Suspense>
@@ -58,9 +57,9 @@ export default function HomePage() {
             </Suspense>
 
             <QuizHighlights />
-          </ScrollBlurWrapper>
+          </div>
 
-          <ScrollBlurWrapper className="grid gap-4 md:sticky md:top-[96px]">
+          <div className="grid gap-4 md:sticky md:top-[96px]">
             <RandomWord />
             <BannerSquareAds />
             <Dudopost />
@@ -68,7 +67,7 @@ export default function HomePage() {
             <Suspense>
               <BlogCategories />
             </Suspense>
-          </ScrollBlurWrapper>
+          </div>
         </div>
       </div>
 

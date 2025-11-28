@@ -18,7 +18,6 @@ import { BlogRelatedPosts } from "@/app/components/blog-related-posts";
 import { QuizHighlights } from "@/app/components/quiz-highlights";
 import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
 import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
-import { ScrollBlurWrapper } from "@/app/components/scroll-blur-wrapper";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -86,7 +85,7 @@ export default async function PostPage({ params }: Props) {
   if (!post) return redirect(ROUTES.home);
 
   return (
-    <div className="items-start gap-4 grid grid-cols-1 md:grid-cols-[1fr_360px] mx-auto p-4 max-w-[1080px]">
+    <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
       <NewsMetaTags
         title={post.title}
         description={post.resume}
@@ -98,12 +97,12 @@ export default async function PostPage({ params }: Props) {
         image={`https://dicionarioangolano.com${post.smallCoverUrl}`}
       />
 
-      <ScrollBlurWrapper className="flex flex-col gap-4 md:min-h-[70vh]">
+      <div className="flex flex-col gap-4 md:min-h-[70vh]">
         <Breadcrumbs
           items={[{ label: "Blog", href: "/blog" }, { label: post.title }]}
         />
 
-        <h1 className="font-bold text-gray-700 text-xl">{post.title}</h1>
+        <h1 className="text-xl font-bold text-gray-700">{post.title}</h1>
 
         <PostCategories categories={post.categories} />
 
@@ -112,7 +111,7 @@ export default async function PostPage({ params }: Props) {
         <Image
           src={post.coverUrl}
           alt={post.title}
-          className="rounded-2xl w-full object-cover aspect-video"
+          className="aspect-video w-full rounded-2xl object-cover"
           width={0}
           sizes="100vw"
           height={0}
@@ -123,7 +122,7 @@ export default async function PostPage({ params }: Props) {
         <BannerHorizontalAds />
 
         <div
-          className="gap-4 grid"
+          className="grid gap-4"
           dangerouslySetInnerHTML={{ __html: post.content }}
         />
 
@@ -145,9 +144,9 @@ export default async function PostPage({ params }: Props) {
         <Suspense>
           <QuizHighlights />
         </Suspense>
-      </ScrollBlurWrapper>
+      </div>
 
-      <div className="md:top-[96px] md:sticky gap-4 grid">
+      <div className="grid gap-4 md:sticky md:top-[96px]">
         <RandomWord />
         <BannerSquareAds />
         <Dudopost />
