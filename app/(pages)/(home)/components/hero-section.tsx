@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { Download } from "./download";
+import { Title } from "./title";
 import { TotalVisitors } from "./total-visitors";
 
 export function HeroSection() {
@@ -15,10 +16,7 @@ export function HeroSection() {
         <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
           <TotalVisitors />
 
-          <h1 className="mb-6 text-5xl font-bold text-gray-900 md:text-7xl md:leading-[1.1]">
-            Dicionário de <br />
-            Português de Angola<span className="text-red-500">.</span>
-          </h1>
+          <Title />
 
           <p className="mb-6 text-lg text-gray-600">
             Felizmente nós temos muitos idiomas regionais, que influenciaram
@@ -42,8 +40,8 @@ export function HeroSection() {
         </div>
 
         <div className="relative hidden lg:block">
-          <div className="relative mx-auto w-[300px] rounded-[2.5rem] border-[8px] border-gray-900 bg-gray-900">
-            <div className="relative h-full w-full overflow-hidden rounded-[2rem] bg-white">
+          <div className="relative mx-auto w-[300px] rounded-4xl border-[8px] border-gray-900 bg-gray-900">
+            <div className="relative h-full w-full overflow-hidden rounded-3xl bg-white">
               <Image
                 src="/android-screenshot.png"
                 alt="App Screenshot"
