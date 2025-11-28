@@ -3,8 +3,8 @@
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import CountUp from "react-countup";
 import { Download } from "./download";
+import { TotalVisitors } from "./total-visitors";
 
 export function HeroSection() {
   return (
@@ -13,28 +13,7 @@ export function HeroSection() {
 
       <div className="relative mx-auto grid w-full max-w-[1080px] gap-12 lg:grid-cols-2 lg:items-center">
         <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
-          <div
-            className="mb-6 flex items-center gap-3 rounded-full border border-gray-100 bg-white/80 px-4 py-2"
-            aria-label="Estatísticas do site"
-          >
-            <div className="flex -space-x-2">
-              {[1, 2, 3].map((i) => (
-                <div
-                  key={i}
-                  className="h-6 w-6 rounded-full border-2 border-white bg-gray-100"
-                  style={{
-                    backgroundImage: `url(https://api.dicebear.com/7.x/avataaars/svg?seed=${i * new Date().getHours()})`,
-                  }}
-                />
-              ))}
-            </div>
-            <div className="flex items-center gap-1.5 text-sm font-medium text-gray-600">
-              <span className="flex items-center font-bold text-gray-900">
-                <CountUp end={12000} prefix="+" duration={2} />
-              </span>
-              <span>Visitantes mensais</span>
-            </div>
-          </div>
+          <TotalVisitors />
 
           <h1 className="mb-6 text-5xl font-bold text-gray-900 md:text-7xl md:leading-[1.1]">
             Dicionário de <br />
