@@ -23,7 +23,7 @@ export function HeroSection() {
                   key={i}
                   className="h-6 w-6 rounded-full border-2 border-white bg-gray-100"
                   style={{
-                    backgroundImage: `url(https://api.dicebear.com/7.x/avataaars/svg?seed=${Math.ceil(Math.random() * 1000)})`,
+                    backgroundImage: `url(https://api.dicebear.com/7.x/avataaars/svg?seed=${i * new Date().getHours()})`,
                   }}
                 />
               ))}

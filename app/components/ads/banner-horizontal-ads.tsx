@@ -16,7 +16,7 @@ interface BannerHorizontalAdsProps {
 export function BannerHorizontalAds({ className }: BannerHorizontalAdsProps) {
   useEffect(() => {
     try {
-      (window.adsbygoogle = window.adsbygoogle || []).push({});
+      window.adsbygoogle = window.adsbygoogle || [];
     } catch (e) {
       console.error("adsense error:", e);
     }
@@ -25,7 +25,7 @@ export function BannerHorizontalAds({ className }: BannerHorizontalAdsProps) {
   return (
     <div
       className={clsx(
-        "flex w-full min-h-[100px] justify-center overflow-hidden p-4",
+        "flex min-h-[100px] w-full justify-center overflow-hidden p-4",
         className,
       )}
     >
