@@ -16,7 +16,7 @@ interface BannerHorizontalAdsProps {
 export function BannerHorizontalAds({ className }: BannerHorizontalAdsProps) {
   useEffect(() => {
     try {
-      window.adsbygoogle = window.adsbygoogle || [];
+      (window.adsbygoogle = window.adsbygoogle || []).push({});
     } catch (e) {
       console.error("adsense error:", e);
     }
