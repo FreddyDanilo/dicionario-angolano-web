@@ -43,7 +43,7 @@ export function HeroSection() {
           <div className="relative mx-auto w-[300px] rounded-4xl border-[8px] border-gray-900 bg-gray-900">
             <div className="relative h-full w-full overflow-hidden rounded-3xl bg-white">
               <Image
-                src="/android-screenshot.png"
+                src="/android-screenshot.jpg"
                 alt="App Screenshot"
                 width={0}
                 height={0}

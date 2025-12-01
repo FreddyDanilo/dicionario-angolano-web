@@ -52,9 +52,11 @@ const nextConfig = {
   poweredByHeader: false,
 
   images: {
-    domains: ["dicionarioangolano.com"],
+    domains: ["dicionarioangolano.com", "placehold.co"],
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 31536000,
+    dangerouslyAllowSVG: true,
+    contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
   },
 };
 
