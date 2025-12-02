@@ -27,7 +27,11 @@ export async function getBlogPostsByCategory({ slug, page }: Props) {
   let posts: PostCategory[] = [];
 
   try {
-    const dataCategory = await prisma.category.findUnique({ where: { slug } });
+    const decodedSlug = decodeURIComponent(slug);
+
+    const dataCategory = await prisma.category.findUnique({
+      where: { slug: decodedSlug },
+    });
 
     if (!dataCategory?.name) {
       throw new Error();
@@ -37,7 +41,7 @@ export async function getBlogPostsByCategory({ slug, page }: Props) {
 
     const data = await prisma.post.findMany({
       orderBy: { createdAt: "desc" },
-      where: { categories: { some: { slug: slug } } },
+      where: { categories: { some: { slug: decodedSlug } } },
       include: { categories: true },
       skip: (page - 1) * postsPerPage,
       take: postsPerPage,

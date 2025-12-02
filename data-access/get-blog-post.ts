@@ -15,8 +15,10 @@ export async function getBlogPost({ slug }: Props) {
   let post: PostBlog | null = null;
 
   try {
+    const decodedSlug = decodeURIComponent(slug);
+
     const data = await prisma.post.findFirst({
-      where: { slug },
+      where: { slug: decodedSlug },
       include: { categories: true },
     });
 
