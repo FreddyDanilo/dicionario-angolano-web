@@ -37,7 +37,7 @@ const menuItems = [
     icon: BookOpenIcon,
     section: "main",
   },
-  { href: ROUTES.blog, label: "Blog", icon: PenToolIcon, section: "main" },
+
   { href: ROUTES.quiz, label: "Quizzes", icon: PlayIcon, section: "main" },
 
   // Seção educacional
@@ -171,13 +171,15 @@ export function MenuMobileItem() {
 
   return (
     <button
-      className="relative place-items-center grid bg-gray-100 hover:bg-gray-200 rounded-xl w-11 h-11"
+      className="relative grid h-11 w-11 place-items-center rounded-xl bg-gray-100 hover:bg-gray-200"
       onClick={handleToggleMenu}
       aria-label={isMenuOpen ? "Fechar menu" : "Abrir menu"}
       aria-expanded={isMenuOpen}
       aria-controls="mobile-menu"
     >
-      {!isMenuOpen && <CgMenuRightAlt size={22} color="#202020" aria-hidden="true" />}
+      {!isMenuOpen && (
+        <CgMenuRightAlt size={22} color="#202020" aria-hidden="true" />
+      )}
       {isMenuOpen && <XIcon size={22} color="#202020" aria-hidden="true" />}
 
       {isMenuOpen && (
@@ -186,9 +188,9 @@ export function MenuMobileItem() {
           role="navigation"
           aria-label="Menu principal"
           onClick={(e) => e.stopPropagation()}
-          className="top-0 left-0 z-50 fixed bg-white shadow-xl border-gray-200 border-l w-[min(300px,80vw)] max-w-[300px] h-[100vh]"
+          className="fixed top-0 left-0 z-50 h-[100vh] w-[min(300px,80vw)] max-w-[300px] border-l border-gray-200 bg-white shadow-xl"
         >
-          <div className="space-y-1 p-3 sm:p-4 pb-30 h-full overflow-y-auto">
+          <div className="h-full space-y-1 overflow-y-auto p-3 pb-30 sm:p-4">
             {menuItems.map((item, index) => {
               const Icon = item.icon;
               const prevSection =
@@ -199,7 +201,7 @@ export function MenuMobileItem() {
                 <div key={item.href}>
                   {showSeparator && (
                     <div className="py-2" role="separator" aria-hidden="true">
-                      <div className="bg-gray-200 h-px"></div>
+                      <div className="h-px bg-gray-200"></div>
                     </div>
                   )}
                   <Link
@@ -207,17 +209,24 @@ export function MenuMobileItem() {
                     target={item.external ? "_blank" : undefined}
                     rel={item.external ? "noopener noreferrer" : undefined}
                     onClick={handleToggleMenu}
-                    className="group flex items-center gap-2 sm:gap-3 hover:bg-gray-50 active:bg-gray-100 p-2 sm:p-3 rounded-xl text-gray-700 hover:text-gray-900 transition-all duration-200"
-                    aria-label={item.external ? `${item.label} (abre em nova aba)` : item.label}
+                    className="group flex items-center gap-2 rounded-xl p-2 text-gray-700 transition-all duration-200 hover:bg-gray-50 hover:text-gray-900 active:bg-gray-100 sm:gap-3 sm:p-3"
+                    aria-label={
+                      item.external
+                        ? `${item.label} (abre em nova aba)`
+                        : item.label
+                    }
                   >
-                    <div className="flex justify-center items-center bg-gray-100 group-hover:bg-gray-200 rounded-xl w-8 sm:w-10 h-8 sm:h-10 transition-colors" aria-hidden="true">
-                      <Icon size={18} className="sm:w-5 sm:h-5" />
+                    <div
+                      className="flex h-8 w-8 items-center justify-center rounded-xl bg-gray-100 transition-colors group-hover:bg-gray-200 sm:h-10 sm:w-10"
+                      aria-hidden="true"
+                    >
+                      <Icon size={18} className="sm:h-5 sm:w-5" />
                     </div>
-                    <span className="font-medium text-sm sm:text-base truncate">
+                    <span className="truncate text-sm font-medium sm:text-base">
                       {item.label}
                     </span>
                     {item.external && (
-                      <div className="flex-shrink-0 ml-auto" aria-hidden="true">
+                      <div className="ml-auto flex-shrink-0" aria-hidden="true">
                         <ArrowUpRightIcon size={16} />
                       </div>
                     )}
@@ -227,9 +236,9 @@ export function MenuMobileItem() {
             })}
           </div>
 
-          <div className="right-0 bottom-0 left-0 absolute bg-gray-50 p-4 sm:p-6 border-gray-200 border-t">
+          <div className="absolute right-0 bottom-0 left-0 border-t border-gray-200 bg-gray-50 p-4 sm:p-6">
             <div className="text-center">
-              <p className="font-medium text-gray-800 text-xs sm:text-sm">
+              <p className="text-xs font-medium text-gray-800 sm:text-sm">
                 Dicionário Angolano
               </p>
             </div>

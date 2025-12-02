@@ -1,14 +1,13 @@
 import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
 import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
-import { BlogCategories } from "@/app/components/blog-categories";
-import { BlogHighlightsPosts } from "@/app/components/blog-highlights-posts";
+
 import { Dudopost } from "@/app/components/dudopost";
 import { Newsletter } from "@/app/components/newsletter";
 import { QuizHighlights } from "@/app/components/quiz-highlights";
 import { RandomWord } from "@/app/components/random-word";
 import { SchemaOrg } from "@/app/components/schema-org";
 import type { Metadata } from "next";
-import { Suspense } from "react";
+
 import { AboutSection } from "./components/about-section";
 import { HeroSection } from "./components/hero-section";
 import { RandomWords } from "./components/random-words";
@@ -52,10 +51,6 @@ export default function HomePage() {
           <div className="grid gap-4">
             <RandomWords />
 
-            <Suspense>
-              <BlogHighlightsPosts />
-            </Suspense>
-
             <QuizHighlights />
           </div>
 
@@ -63,10 +58,6 @@ export default function HomePage() {
             <RandomWord />
             <BannerSquareAds />
             <Dudopost />
-
-            <Suspense>
-              <BlogCategories />
-            </Suspense>
           </div>
         </div>
       </div>

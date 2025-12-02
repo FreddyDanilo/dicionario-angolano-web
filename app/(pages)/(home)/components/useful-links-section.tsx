@@ -16,11 +16,11 @@ export function UsefulLinksSection() {
           href: "/category/a",
           description: "Palavras organizadas por letra",
         },
-        {
-          title: "Blog",
-          href: "/blog",
-          description: "Artigos sobre cultura e linguística",
-        },
+        // {
+        //   title: "Blog",
+        //   href: "/blog",
+        //   description: "Artigos sobre cultura e linguística",
+        // },
         {
           title: "Quiz",
           href: "/quiz",

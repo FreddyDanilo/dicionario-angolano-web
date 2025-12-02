@@ -46,12 +46,7 @@ export function Footer() {
               >
                 Palavras
               </Link>
-              <Link
-                href={ROUTES.blog}
-                className="block text-sm text-gray-600 transition-colors hover:text-gray-900"
-              >
-                Blog
-              </Link>
+
               <Link
                 href={ROUTES.quiz}
                 className="block text-sm text-gray-600 transition-colors hover:text-gray-900"
