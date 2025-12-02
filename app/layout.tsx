@@ -4,9 +4,8 @@ import { GoogleAnalytics } from "@/app/components/google-analytics";
 import { Navbar } from "@/app/components/navbar";
 import { Metadata } from "next";
 import { Space_Grotesk } from "next/font/google";
-import "./globals.css";
 import Script from "next/script";
-import { ScrollBlurWrapper } from "./components/scroll-blur-wrapper";
+import "./globals.css";
 
 const space_grotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
@@ -64,7 +63,7 @@ export default function RootLayout({
         <div>
           <Navbar />
           <main>
-            <ScrollBlurWrapper>{children}</ScrollBlurWrapper>
+            <div>{children}</div>
           </main>
           <CookieConsent />
           <Footer />

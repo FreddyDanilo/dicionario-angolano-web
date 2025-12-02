@@ -1,4 +1,18 @@
 {
-  "version": "8.0.1",
-  "news": ["Bug na bottom bar corrigido"]
+  "version": "9.0.0",
+  "news": [
+    "Modo ilha na bottom bar",
+    "Qualidade das Texturas aumentadas",
+    "Todos os degradê foram melhorados",
+    "3 novos estilos adicionados",
+    "Novos ícones de verificado adicionados",
+    "Borda de story postado adicionada",
+    "Qualidade de imagens salvas aumentada",
+    "Sistema de selecionar a cor em destaque melhorado",
+    "Modal de configuração melhorada",
+    "Bug na aba de verificados corrigido",
+    "Efeito de ruído melhorado",
+    "Sistema de múltiplos perfis adicionado",
+    "Tela de carregamento melhorada"
+  ]
 }

@@ -1,5 +1,13 @@
 {
-  "version": "8.0.1",
-  "date": "08.11.2025",
-  "news": ["+10 palavras adicionadas "]
+  "version": "9.0.0",
+  "date": "02.12.2025",
+  "news": [
+    "+10 palavras adicionadas",
+    "Nova interface",
+    "Definição da palavra mais intuitiva",
+    "Sistema de busca melhorado",
+    "+10 exemplos adicionados",
+    "Lentidão na tela de carregamento corrigida",
+    "Animações adicionadas"
+  ]
 }
