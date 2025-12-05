@@ -194,8 +194,6 @@ export function AboutSection() {
           <div className="mx-auto flex w-fit items-center justify-center gap-2 rounded-full bg-white px-6 py-2 text-center text-sm text-gray-500">
             <MegaphoneIcon size={16} className="text-red-600" />
             <span>Última atualização: {app.date && `aos ${app.date}`}</span>
-            <span className="hidden sm:inline">•</span>
-            <span className="hidden sm:inline">{app.news.join(", ")}</span>
           </div>
         </div>
       </div>
