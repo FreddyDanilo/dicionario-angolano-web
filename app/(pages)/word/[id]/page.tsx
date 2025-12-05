@@ -1,3 +1,5 @@
+import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
+import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
 import { Breadcrumbs } from "@/app/components/breadcrumbs";
 import { Dudopost } from "@/app/components/dudopost";
 import { Newsletter } from "@/app/components/newsletter";
@@ -9,10 +11,6 @@ import { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { WordBreadcrumbs } from "../components/word-breadcrumbs";
 import { WordDetails } from "../components/word-details";
-import { WordEducationalContent } from "../components/word-educational-content";
-import { WordFAQ } from "../components/word-faq";
-import { BannerHorizontalAds } from "@/app/components/ads/banner-horizontal-ads";
-import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
 
 interface Props {
   params: Promise<{ id: string }>;
@@ -164,9 +162,9 @@ export default async function WordPage(props: Props) {
 
           <main>
             <WordDetails word={word} />
-            <WordEducationalContent word={word} />
-            <WordFAQ word={word} />
-            <BannerHorizontalAds />
+            {/* <WordEducationalContent word={word} /> */}
+            {/* <WordFAQ word={word} /> */}
+            {/* <BannerHorizontalAds /> */}
           </main>
         </div>
 
