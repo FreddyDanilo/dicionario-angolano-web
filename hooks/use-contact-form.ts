@@ -1,4 +1,5 @@
 import { ContactFormData } from "@/schemas/contact-schema";
+import { navigateTo } from "@/helpers/navigation";
 
 export function useContactForm() {
   const handleContactFormSubmit = (formData: ContactFormData) => {
@@ -9,7 +10,7 @@ export function useContactForm() {
       subject,
     )}&body=${encodeURIComponent(body)}`;
 
-    window.location.href = mailtoLink;
+    navigateTo(mailtoLink);
   };
 
   return { handleContactFormSubmit };

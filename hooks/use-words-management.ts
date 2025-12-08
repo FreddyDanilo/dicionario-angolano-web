@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { deleteWord } from "@/actions/delete-word";
+import { reloadPage } from "@/helpers/navigation";
 
 export function useWordsManagement() {
   const [isDeleting, setIsDeleting] = useState(false);
@@ -26,9 +27,8 @@ export function useWordsManagement() {
 
       if (result.success) {
         setSuccessMessage(result.message);
-        // Recarregar a página após 1 segundo para mostrar as mudanças
         setTimeout(() => {
-          window.location.reload();
+          reloadPage();
         }, 1000);
         return true;
       } else {
