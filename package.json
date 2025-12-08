@@ -20,7 +20,7 @@
   "dependencies": {
     "@gsap/react": "^2.1.2",
     "@hookform/resolvers": "^5.2.2",
-    "@prisma/client": "^7.1.0",
+    "@prisma/client": "^5.22.0",
     "@tailwindcss/postcss": "^4.1.17",
     "autoprefixer": "^10.4.22",
     "canvas": "^3.2.0",
@@ -54,7 +54,7 @@
     "jest-environment-jsdom": "^30.2.0",
     "prettier": "^3.7.4",
     "prettier-plugin-tailwindcss": "^0.7.2",
-    "prisma": "^7.1.0",
+    "prisma": "^5.22.0",
     "tailwindcss": "^4.1.17",
     "ts-jest": "^29.4.6",
     "ts-node": "^10.9.2",
