@@ -1,25 +1,25 @@
 import { getWordsSearched } from "./get-words-searched";
-import { ROUTES } from "@/constants/urls";
-import { redirect } from "next/navigation";
 
 jest.mock("@/assets/database/words.json", () => ({
   words: [
-    { word: "word1", means: ["mean1word1"] },
-    { word: "word2", means: ["mean1word2"] },
+    { word: "word1", means: ["mean1word1"], "english-meanings": [] },
+    { word: "word2", means: ["mean1word2"], "english-meanings": [] },
   ],
 }));
 
 jest.mock("next/navigation", () => ({ redirect: jest.fn() }));
 
 describe("getWordsSearched", () => {
-  it("should redirect if query is empty", () => {
-    getWordsSearched({ query: "" });
-    expect(redirect).toHaveBeenCalledWith(ROUTES.words);
+  it("should return empty results if query is empty", () => {
+    const result = getWordsSearched({ query: "" });
+    expect(result).toEqual({ words: [], means: [], english_meanings: [] });
   });
 
   it("should return words matching the query", () => {
     const result = getWordsSearched({ query: "word1" });
-    expect(result.words).toEqual([{ word: "word1", means: ["mean1word1"] }]);
+    expect(result.words).toEqual([
+      { word: "word1", means: ["mean1word1"], "english-meanings": [] },
+    ]);
   });
 
   it("should return means matching the query", () => {
