@@ -1,11 +1,14 @@
 {
-  "version": "9.0.2",
+  "version": "9.0.5",
   "news": [
-    "⭐ Criação de vídeo (Experimental)",
-    "Seleção de perfil melhorado",
-    "Funcionalidade de adicionar sticker",
-    "Bugs do layout no iOS corrigidos",
-    "Tema de natal adicionado",
-    "Bug no texto em highlight no template DudoPost corrigido"
+    "⭐ Novas funcionalidades adicionadas na criação de vídeos (experimental)",
+    "Multidiomas no criador de vídeos adicionados",
+    "Performance aprimorada ao exportar vídeos",
+    "Bug ao compartilhar/salvar postagem no iphone com proporção 9:16",
+    "Novas proporções de postagens adicionadas",
+    "Limpeza do cache automático",
+    "Histórico de últimas postagens adicionado",
+    "Estatísticas de criações adicionada",
+    "Bug de papel de parede personalizado desaparecer sozinho corrigido"
   ]
 }
