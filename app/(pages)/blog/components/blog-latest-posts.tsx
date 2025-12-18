@@ -29,7 +29,7 @@ export function BlogLatestPosts({
           height={0}
         />
 
-        <div className="absolute bottom-0 left-0 flex h-[95%] w-full flex-col justify-end overflow-hidden bg-linear-to-t from-black to-transparent p-4 transition-all duration-300 group-hover:h-[100%] md:h-[75%]">
+        <div className="absolute bottom-0 left-0 flex h-[95%] w-full flex-col justify-end overflow-hidden bg-linear-to-t from-black to-transparent p-4 transition-all duration-300 group-hover:h-full md:h-[75%]">
           <div className="grid gap-2">
             <PostCategories categories={last.categories} isAlternative />
 
@@ -68,7 +68,7 @@ export function BlogLatestPosts({
             height={0}
           />
 
-          <div className="absolute bottom-0 left-0 flex h-[95%] w-full flex-col justify-end overflow-hidden bg-linear-to-t from-black to-transparent p-4 transition-all duration-300 group-hover:h-[100%]">
+          <div className="absolute bottom-0 left-0 flex h-[95%] w-full flex-col justify-end overflow-hidden bg-linear-to-t from-black to-transparent p-4 transition-all duration-300 group-hover:h-full">
             <div className="grid gap-2">
               <PostCategories
                 categories={penultimate.categories}
@@ -109,7 +109,7 @@ export function BlogLatestPosts({
             height={0}
           />
 
-          <div className="absolute bottom-0 left-0 flex h-[95%] w-full flex-col justify-end overflow-hidden bg-linear-to-t from-black to-transparent p-4 transition-all duration-300 group-hover:h-[100%]">
+          <div className="absolute bottom-0 left-0 flex h-[95%] w-full flex-col justify-end overflow-hidden bg-linear-to-t from-black to-transparent p-4 transition-all duration-300 group-hover:h-full">
             <div className="grid gap-2">
               <PostCategories
                 categories={antepenultimate.categories}
