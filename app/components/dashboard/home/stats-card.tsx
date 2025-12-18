@@ -14,7 +14,7 @@ export function StatsCard({
   colorClass,
 }: StatsCardProps) {
   return (
-    <div className="rounded-xl border border-gray-200 bg-white p-6 transition-shadow hover:shadow-sm">
+    <div className="rounded-xl border border-gray-200 bg-white p-6">
       <div className="mb-4 flex items-center justify-between">
         <div className={`rounded-lg p-2 ${colorClass}`}>
           <Icon size={24} />
