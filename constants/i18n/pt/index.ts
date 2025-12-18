@@ -7,6 +7,17 @@ import { terms_of_service } from "./terms-of-service";
 import { terms_of_use } from "./terms-of-use";
 import { transparency } from "./transparency";
 import { disclaimer } from "./disclaimer";
+import { content_policy } from "./content-policy";
+import { cookie_policy } from "./cookie-policy";
+import { editorial_guidelines } from "./editorial-guidelines";
+import { potential_policy_violations } from "./potential-policy-violations";
+import { contact } from "./contact";
+import { faq } from "./faq";
+import { educational_resources } from "./educational-resources";
+import { teacher_resources } from "./teacher-resources";
+import { study_guides } from "./study-guides";
+import { language_history } from "./language-history";
+import { contribute } from "./contribute";
 
 export const pt = {
   menu,
@@ -18,4 +29,15 @@ export const pt = {
   terms_of_use,
   transparency,
   disclaimer,
+  content_policy,
+  cookie_policy,
+  editorial_guidelines,
+  potential_policy_violations,
+  contact,
+  faq,
+  educational_resources,
+  teacher_resources,
+  study_guides,
+  language_history,
+  contribute,
 } as const;

@@ -1,48 +1,32 @@
+"use client";
+
+import { useLanguage } from "@/app/context/language-context";
 import { AlertTriangleIcon, InfoIcon, ShieldIcon } from "lucide-react";
 
 export function ContributionGuidelines() {
+  const { t } = useLanguage();
+
   const guidelines = [
     {
       type: "do",
-      title: "O que fazer",
+      title: t("contribute.guidelines.do.title"),
       icon: InfoIcon,
       color: "blue",
-      items: [
-        "Verifique se a palavra já existe no dicionário",
-        "Forneça significados claros e precisos",
-        "Inclua exemplos de uso real",
-        "Mencione o contexto cultural quando relevante",
-        "Use linguagem respeitosa e apropriada",
-        "Cite fontes quando possível",
-      ],
+      itemsCount: 6, // translations have 6 items
     },
     {
       type: "dont",
-      title: "O que evitar",
+      title: t("contribute.guidelines.dont.title"),
       icon: AlertTriangleIcon,
       color: "red",
-      items: [
-        "Não envie palavras ofensivas ou inadequadas",
-        "Não copie conteúdo protegido por direitos autorais",
-        "Não invente significados ou palavras",
-        "Não use linguagem preconceituosa",
-        "Não envie informações falsas ou imprecisas",
-        "Não spam ou contribuições repetitivas",
-      ],
+      itemsCount: 6, // translations have 6 items
     },
     {
       type: "quality",
-      title: "Critérios de Qualidade",
+      title: t("contribute.guidelines.quality.title"),
       icon: ShieldIcon,
       color: "green",
-      items: [
-        "Palavra deve ser de uso comum em Angola",
-        "Significado deve ser verificável",
-        "Exemplos devem ser autênticos",
-        "Informação deve ser culturalmente apropriada",
-        "Ortografia deve seguir padrões aceitos",
-        "Conteúdo deve ser educativo e útil",
-      ],
+      itemsCount: 6, // translations have 6 items
     },
   ];
 
@@ -73,7 +57,7 @@ export function ContributionGuidelines() {
   return (
     <div className="rounded-xl border border-gray-200 bg-white p-6">
       <h2 className="mb-6 text-xl font-semibold text-gray-700">
-        Diretrizes para Contribuições
+        {t("contribute.guidelines.title")}
       </h2>
 
       <div className="grid gap-4 md:grid-cols-1 lg:grid-cols-3">
@@ -97,15 +81,21 @@ export function ContributionGuidelines() {
               </div>
 
               <ul className="space-y-2">
-                {guideline.items.map((item, itemIndex) => (
-                  <li
-                    key={itemIndex}
-                    className={`text-sm ${colors.text} flex items-start gap-2`}
-                  >
-                    <span className="mt-1 text-xs">•</span>
-                    <span>{item}</span>
-                  </li>
-                ))}
+                {Array.from({ length: guideline.itemsCount }).map(
+                  (_, itemIndex) => (
+                    <li
+                      key={itemIndex}
+                      className={`text-sm ${colors.text} flex items-start gap-2`}
+                    >
+                      <span className="mt-1 text-xs">•</span>
+                      <span>
+                        {t(
+                          `contribute.guidelines.${guideline.type}.items.${itemIndex}`,
+                        )}
+                      </span>
+                    </li>
+                  ),
+                )}
               </ul>
             </div>
           );
@@ -114,13 +104,10 @@ export function ContributionGuidelines() {
 
       <div className="mt-6 rounded-xl border border-yellow-200 bg-yellow-50 p-4">
         <h4 className="mb-2 font-semibold text-yellow-900">
-          📝 Lembrete Importante
+          {t("contribute.guidelines.reminder.title")}
         </h4>
         <p className="text-sm text-yellow-800">
-          Todas as contribuições passam por um processo de revisão antes de
-          serem publicadas. Isso garante a qualidade e precisão do nosso
-          dicionário. O processo pode levar de 1 a 5 dias úteis, dependendo da
-          complexidade da contribuição.
+          {t("contribute.guidelines.reminder.text")}
         </p>
       </div>
     </div>

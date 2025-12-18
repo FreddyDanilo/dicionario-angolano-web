@@ -1,5 +1,6 @@
 "use client";
 
+import { useLanguage } from "@/app/context/language-context";
 import { useSuggestionForm } from "@/hooks/use-suggestion-form";
 import { AnimatePresence, motion } from "framer-motion";
 import { Loader2Icon } from "lucide-react";
@@ -13,6 +14,7 @@ interface FormData {
 }
 
 export function ContributionForm() {
+  const { t } = useLanguage();
   const [isSuccess, setIsSuccess] = useState(false);
   const [isError, setIsError] = useState(false);
 
@@ -54,13 +56,13 @@ export function ContributionForm() {
             htmlFor="word"
             className="block text-sm font-medium text-gray-700"
           >
-            Palavra ou expressão *
+            {t("contribute.form.word_label")}
           </label>
           <input
             {...register("word")}
             id="word"
             className="w-full rounded-xl border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-green-500 focus:outline-none"
-            placeholder="Ex: mwangolé"
+            placeholder={t("contribute.form.word_placeholder")}
           />
           {errors.word && (
             <span className="text-sm text-red-500">{errors.word.message}</span>
@@ -72,13 +74,13 @@ export function ContributionForm() {
             htmlFor="name"
             className="block text-sm font-medium text-gray-700"
           >
-            Seu nome *
+            {t("contribute.form.name_label")}
           </label>
           <input
             {...register("name")}
             id="name"
             className="w-full rounded-xl border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-green-500 focus:outline-none"
-            placeholder="Seu nome completo"
+            placeholder={t("contribute.form.name_placeholder")}
           />
           {errors.name && (
             <span className="text-sm text-red-500">{errors.name.message}</span>
@@ -90,19 +92,19 @@ export function ContributionForm() {
             htmlFor="email"
             className="block text-sm font-medium text-gray-700"
           >
-            Seu email *
+            {t("contribute.form.email_label")}
           </label>
           <input
             {...register("email")}
             id="email"
             className="w-full rounded-xl border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-green-500 focus:outline-none"
-            placeholder="seu@email.com"
+            placeholder={t("contribute.form.email_placeholder")}
           />
           {errors.email && (
             <span className="text-sm text-red-500">{errors.email.message}</span>
           )}
           <p className="mt-1 text-xs text-gray-500">
-            Para receber atualizações sobre sua contribuição
+            {t("contribute.form.email_help")}
           </p>
         </div>
 
@@ -111,13 +113,13 @@ export function ContributionForm() {
             htmlFor="suggestion"
             className="block text-sm font-medium text-gray-700"
           >
-            Sugestão *
+            {t("contribute.form.suggestion_label")}
           </label>
           <textarea
             {...register("suggestion")}
             id="suggestion"
             className="w-full rounded-xl border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-green-500 focus:outline-none"
-            placeholder="Explique o significado da palavra, dê exemplos de uso e contexto cultural. Mínimo 10 palavras."
+            placeholder={t("contribute.form.suggestion_placeholder")}
             rows={5}
           />
           {errors.suggestion && (
@@ -126,8 +128,7 @@ export function ContributionForm() {
             </span>
           )}
           <p className="mt-1 text-xs text-gray-500">
-            Inclua significado, exemplos de uso e contexto cultural (mínimo 10
-            palavras)
+            {t("contribute.form.suggestion_help")}
           </p>
         </div>
 
@@ -140,8 +141,7 @@ export function ContributionForm() {
               transition={{ duration: 0.2 }}
               className="rounded-xl border border-green-200 bg-green-50 p-3 text-center text-sm text-green-600"
             >
-              Contribuição enviada com sucesso! Obrigado por ajudar a expandir
-              nosso dicionário.
+              {t("contribute.form.success_message")}
             </motion.div>
           )}
 
@@ -153,7 +153,7 @@ export function ContributionForm() {
               transition={{ duration: 0.2 }}
               className="rounded-xl border border-red-200 bg-red-50 p-3 text-center text-sm text-red-600"
             >
-              Erro ao enviar contribuição. Tente novamente.
+              {t("contribute.form.error_message")}
             </motion.div>
           )}
         </AnimatePresence>
@@ -166,12 +166,12 @@ export function ContributionForm() {
           {isPending ? (
             <Loader2Icon size={16} className="animate-spin" />
           ) : (
-            "Enviar Contribuição"
+            t("contribute.form.submit_button")
           )}
         </button>
 
         <p className="text-center text-xs text-gray-500">
-          * Campos obrigatórios
+          {t("contribute.form.required_fields")}
         </p>
       </form>
     </div>

@@ -26,7 +26,7 @@ export function Breadcrumbs({ items }: Props) {
     >
       <Link
         href="/"
-        className="flex flex-shrink-0 items-center gap-1 text-gray-600 transition-colors hover:text-gray-900"
+        className="flex shrink-0 items-center gap-1 text-gray-600 transition-colors hover:text-gray-900"
       >
         <HomeIcon size={16} />
         <span className="hidden sm:inline">Início</span>
@@ -36,10 +36,7 @@ export function Breadcrumbs({ items }: Props) {
         const responsiveText = getResponsiveText(item.label);
         return (
           <Fragment key={index}>
-            <ChevronRightIcon
-              size={16}
-              className="flex-shrink-0 text-gray-400"
-            />
+            <ChevronRightIcon size={16} className="shrink-0 text-gray-400" />
             {item.href ? (
               <Link
                 href={item.href}

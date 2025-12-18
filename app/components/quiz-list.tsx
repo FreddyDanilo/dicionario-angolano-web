@@ -32,7 +32,7 @@ export function QuizList({ quizzes }: Props) {
 
           <div className="grid gap-4 p-4">
             <div className="flex flex-col items-start gap-2">
-              <div className="flex-shrink-0 rounded-full bg-blue-100 p-2">
+              <div className="shrink-0 rounded-full bg-blue-100 p-2">
                 <Gamepad2 size={16} className="text-blue-600" />
               </div>
               <div className="flex-1">

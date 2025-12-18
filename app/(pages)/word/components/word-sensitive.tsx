@@ -10,7 +10,7 @@ export function WordSensitive({ isSensitive }: Props) {
   return (
     <div className="rounded-2xl border border-amber-200 bg-amber-50 p-6">
       <div className="flex items-start gap-3">
-        <div className="flex-shrink-0">
+        <div className="shrink-0">
           <TriangleAlertIcon className="h-5 w-5 text-amber-600" />
         </div>
 

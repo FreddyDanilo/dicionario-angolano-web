@@ -41,7 +41,7 @@ export function QuizStats({ quizzes }: Props) {
       {stats.map((stat, index) => (
         <div key={index} className={`rounded-2xl border p-4 ${stat.color}`}>
           <div className="flex items-center gap-3">
-            <div className="flex-shrink-0">{stat.icon}</div>
+            <div className="shrink-0">{stat.icon}</div>
             <div>
               <p className="text-sm font-medium text-gray-600">{stat.label}</p>
               <p className="text-lg font-bold text-gray-900">{stat.value}</p>

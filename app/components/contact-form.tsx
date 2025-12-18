@@ -4,9 +4,11 @@ import { useContactForm } from "@/hooks/use-contact-form";
 import { ContactFormData, contactSchema } from "@/schemas/contact-schema";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
+import { useLanguage } from "@/app/context/language-context";
 
 export function ContactForm() {
   const { handleContactFormSubmit } = useContactForm();
+  const { t } = useLanguage();
 
   const {
     register,
@@ -27,7 +29,7 @@ export function ContactForm() {
           {...register("name")}
           id="word"
           disabled
-          className="rounded-xl border border-gray-300 bg-gray-100 p-2 text-gray-600 pl-4"
+          className="rounded-xl border border-gray-300 bg-gray-100 p-2 pl-4 text-gray-600"
         />
         {errors.name && (
           <span className="text-sm text-red-500">{errors.name.message}</span>
@@ -39,13 +41,13 @@ export function ContactForm() {
           htmlFor="name"
           className="block text-sm font-medium text-gray-700"
         >
-          Seu nome *
+          {t("contact.form.name_label")}
         </label>
         <input
           {...register("name")}
           id="name"
           className="w-full rounded-xl border border-gray-300 px-3 py-2 pl-4 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
-          placeholder="Seu nome completo"
+          placeholder={t("contact.form.name_placeholder")}
         />
         {errors.name && (
           <span className="text-sm text-red-500">{errors.name.message}</span>
@@ -57,14 +59,14 @@ export function ContactForm() {
           htmlFor="email"
           className="block text-sm font-medium text-gray-700"
         >
-          Seu email *
+          {t("contact.form.email_label")}
         </label>
         <input
           {...register("email")}
           id="email"
           type="email"
-          className="w-full rounded-xl border border-gray-300 px-3 py-2 text-sm focus:ring-2 pl-4 focus:ring-blue-500 focus:outline-none"
-          placeholder="seu@email.com"
+          className="w-full rounded-xl border border-gray-300 px-3 py-2 pl-4 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
+          placeholder={t("contact.form.email_placeholder")}
         />
         {errors.email && (
           <span className="text-sm text-red-500">{errors.email.message}</span>
@@ -76,20 +78,20 @@ export function ContactForm() {
           htmlFor="suggestion"
           className="block text-sm font-medium text-gray-700"
         >
-          Mensagem *
+          {t("contact.form.message_label")}
         </label>
         <textarea
           {...register("message")}
           id="suggestion"
-          className="pl-4 w-full rounded-xl border border-gray-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
-          placeholder="Escreva sua sugestão ou correção para melhorar a definição"
+          className="w-full rounded-xl border border-gray-300 px-3 py-2 pl-4 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
+          placeholder={t("contact.form.message_placeholder")}
           rows={4}
         />
         {errors.message && (
           <span className="text-sm text-red-500">{errors.message.message}</span>
         )}
         <p className="mt-1 text-xs text-gray-500">
-          Ajude-nos a melhorar a definição ou adicione informações relevantes
+          {t("contact.form.message_help")}
         </p>
       </div>
 
@@ -97,10 +99,12 @@ export function ContactForm() {
         type="submit"
         className="flex w-full items-center justify-center gap-2 rounded-xl bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700 disabled:bg-blue-400"
       >
-        Enviar Sugestão
+        {t("contact.form.submit_button")}
       </button>
 
-      <p className="text-center text-xs text-gray-500">* Campos obrigatórios</p>
+      <p className="text-center text-xs text-gray-500">
+        {t("contact.form.required_fields")}
+      </p>
     </form>
   );
 }

@@ -53,7 +53,7 @@ export function SearchTips() {
         <div className="grid gap-4">
           {tips.map((tip, index) => (
             <div key={index} className="flex gap-3">
-              <div className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-amber-100">
+              <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-amber-100">
                 <tip.icon size={16} className="text-amber-600" />
               </div>
               <div>
