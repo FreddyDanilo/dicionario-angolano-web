@@ -1,21 +1,9 @@
 "use client";
 
+import { useLanguage } from "@/app/context/language-context";
+import { Member } from "@/data-access/get-team-data";
 import { UserIcon } from "lucide-react";
 import Image from "next/image";
-
-interface Member {
-  id: string;
-  name: string;
-  role: string;
-  hierarchy: "founder" | "honorary" | "contributor" | "volunteer";
-  photo?: string;
-  bio: string;
-  joinDate: string;
-  location?: string;
-  specialties?: string[];
-  contributionCount: number;
-  dedication?: string;
-}
 
 interface Props {
   member: Member;
@@ -29,6 +17,7 @@ const hierarchyColors = {
 };
 
 export function TeamMember({ member }: Props) {
+  const { t } = useLanguage();
   const {
     name,
     role,
@@ -39,6 +28,8 @@ export function TeamMember({ member }: Props) {
     contributionCount,
     dedication,
   } = member;
+
+  const translatedRole = role.startsWith("about.team.roles.") ? t(role) : role;
 
   return (
     <div className={`rounded-2xl p-6 ${hierarchyColors[hierarchy]}`}>
@@ -60,7 +51,7 @@ export function TeamMember({ member }: Props) {
 
         <div>
           <h3 className="font-semibold text-gray-800">{name}</h3>
-          <p className="text-sm text-gray-600">{role}</p>
+          <p className="text-sm text-gray-600">{translatedRole}</p>
         </div>
       </div>
 
@@ -71,7 +62,9 @@ export function TeamMember({ member }: Props) {
           <div className="flex items-center gap-2 text-xs text-gray-600">
             <span className="font-medium">
               {contributionCount}{" "}
-              {contributionCount === 1 ? "contribuição" : "contribuições"}
+              {contributionCount === 1
+                ? t("about.team.contributions_one")
+                : t("about.team.contributions_other")}
             </span>
           </div>
         </div>
@@ -80,7 +73,7 @@ export function TeamMember({ member }: Props) {
       {specialties && specialties.length > 0 && (
         <div className="mt-3">
           <p className="mb-2 text-xs font-medium text-gray-700">
-            Especialidades:
+            {t("about.team.specialties")}
           </p>
           <div className="flex flex-wrap gap-1">
             {specialties.map((specialty, index) => (
@@ -98,12 +91,12 @@ export function TeamMember({ member }: Props) {
       {dedication && (
         <div className="mt-4 rounded-xl border-l-4 border-amber-400 bg-amber-50 p-3">
           <p className="mb-1 text-xs font-medium text-amber-800">
-            Dedicatória Especial
+            {t("about.team.dedication_title")}
           </p>
           <p className="text-sm leading-relaxed text-amber-700">
             {dedication}{" "}
             <span className="font-medium italic">
-              &quot;por Freddy Danilo&quot;
+              &quot;{t("about.team.dedication_by")} Freddy Danilo&quot;
             </span>
           </p>
         </div>
