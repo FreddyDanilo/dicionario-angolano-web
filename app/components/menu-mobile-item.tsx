@@ -1,5 +1,6 @@
 "use client";
 
+import { useLanguage } from "@/app/context/language-context";
 import { ROUTES, URL } from "@/constants/urls";
 import {
   AlertTriangleIcon,
@@ -26,48 +27,67 @@ import {
 import Link from "next/link";
 import { useState } from "react";
 import { CgMenuRightAlt } from "react-icons/cg";
+import { LucideIcon } from "lucide-react";
 
-const menuItems = [
+type MenuItem = {
+  href: string;
+  labelKey: string;
+  icon: LucideIcon;
+  section: string;
+  external?: boolean;
+};
+
+const menuItems: MenuItem[] = [
   // Seção principal
-  { href: "/", label: "Início", icon: HomeIcon, section: "main" },
-  { href: ROUTES.about_us, label: "Sobre", icon: UsersIcon, section: "main" },
+  { href: "/", labelKey: "menu.home", icon: HomeIcon, section: "main" },
+  {
+    href: ROUTES.about_us,
+    labelKey: "menu.about",
+    icon: UsersIcon,
+    section: "main",
+  },
   {
     href: ROUTES.words,
-    label: "Palavras",
+    labelKey: "menu.words",
     icon: BookOpenIcon,
     section: "main",
   },
 
-  { href: ROUTES.quiz, label: "Quizzes", icon: PlayIcon, section: "main" },
+  {
+    href: ROUTES.quiz,
+    labelKey: "menu.quizzes",
+    icon: PlayIcon,
+    section: "main",
+  },
 
   // Seção educacional
   {
     href: ROUTES.educational_resources,
-    label: "Recursos Educacionais",
+    labelKey: "menu.educational_resources",
     icon: GraduationCapIcon,
     section: "educational",
   },
   {
     href: ROUTES.study_guides,
-    label: "Guias de Estudo",
+    labelKey: "menu.study_guides",
     icon: BookOpenIcon,
     section: "educational",
   },
   {
     href: ROUTES.exercises,
-    label: "Exercícios",
+    labelKey: "menu.exercises",
     icon: PenToolIcon,
     section: "educational",
   },
   {
     href: ROUTES.teacher_resources,
-    label: "Recursos para Professores",
+    labelKey: "menu.teacher_resources",
     icon: UsersIcon,
     section: "educational",
   },
   {
     href: ROUTES.language_history,
-    label: "História da Língua",
+    labelKey: "menu.language_history",
     icon: HistoryIcon,
     section: "educational",
   },
@@ -75,35 +95,40 @@ const menuItems = [
   // Seção de ferramentas
   {
     href: ROUTES.search,
-    label: "Busca Avançada",
+    labelKey: "menu.advanced_search",
     icon: SearchIcon,
     section: "tools",
   },
   {
     href: ROUTES.statistics,
-    label: "Estatísticas",
+    labelKey: "menu.statistics",
     icon: BarChart3Icon,
     section: "tools",
   },
   {
     href: ROUTES.contribute,
-    label: "Contribuir",
+    labelKey: "menu.contribute",
     icon: MessageSquareIcon,
     section: "tools",
   },
-  { href: ROUTES.faq, label: "FAQ", icon: HelpCircleIcon, section: "tools" },
+  {
+    href: ROUTES.faq,
+    labelKey: "menu.faq",
+    icon: HelpCircleIcon,
+    section: "tools",
+  },
 
   // Seção externa
   {
     href: URL.google_play,
-    label: "App Google Play",
+    labelKey: "menu.app_google_play",
     icon: SmartphoneIcon,
     external: true,
     section: "external",
   },
   {
     href: ROUTES.contact,
-    label: "Contato",
+    labelKey: "menu.contact",
     icon: ContactIcon,
     section: "external",
   },
@@ -111,55 +136,55 @@ const menuItems = [
   // Seção legal
   {
     href: ROUTES.disclaimer,
-    label: "Disclaimer",
+    labelKey: "menu.disclaimer",
     icon: FileTextIcon,
     section: "legal",
   },
   {
     href: ROUTES.transparency,
-    label: "Transparência",
+    labelKey: "menu.transparency",
     icon: EyeIcon,
     section: "legal",
   },
   {
     href: ROUTES.content_policy,
-    label: "Política de Conteúdo",
+    labelKey: "menu.content_policy",
     icon: FileTextIcon,
     section: "legal",
   },
   {
     href: ROUTES.editorial_guidelines,
-    label: "Diretrizes Editoriais",
+    labelKey: "menu.editorial_guidelines",
     icon: FileTextIcon,
     section: "legal",
   },
   {
     href: ROUTES.terms_of_use,
-    label: "Termos de Uso",
+    labelKey: "menu.terms_of_use",
     icon: GavelIcon,
     section: "legal",
   },
   {
     href: ROUTES.terms_of_service,
-    label: "Termos de Serviço",
+    labelKey: "menu.terms_of_service",
     icon: GavelIcon,
     section: "legal",
   },
   {
     href: ROUTES.privacy_policy,
-    label: "Política de Privacidade",
+    labelKey: "menu.privacy_policy",
     icon: ShieldIcon,
     section: "legal",
   },
   {
     href: ROUTES.cookie_policy,
-    label: "Política de Cookies",
+    labelKey: "menu.cookie_policy",
     icon: ShieldIcon,
     section: "legal",
   },
   {
     href: ROUTES.potential_policy_violations,
-    label: "Violações de Política",
+    labelKey: "menu.policy_violations",
     icon: AlertTriangleIcon,
     section: "legal",
   },
@@ -167,13 +192,14 @@ const menuItems = [
 
 export function MenuMobileItem() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const { t } = useLanguage();
   const handleToggleMenu = () => setIsMenuOpen((prev) => !prev);
 
   return (
     <button
       className="relative grid h-11 w-11 place-items-center rounded-xl bg-gray-100 hover:bg-gray-200"
       onClick={handleToggleMenu}
-      aria-label={isMenuOpen ? "Fechar menu" : "Abrir menu"}
+      aria-label={isMenuOpen ? t("menu.close_menu") : t("menu.open_menu")}
       aria-expanded={isMenuOpen}
       aria-controls="mobile-menu"
     >
@@ -186,9 +212,9 @@ export function MenuMobileItem() {
         <nav
           id="mobile-menu"
           role="navigation"
-          aria-label="Menu principal"
+          aria-label={t("menu.title") || "Menu principal"}
           onClick={(e) => e.stopPropagation()}
-          className="fixed top-0 left-0 z-50 h-[100vh] w-[min(300px,80vw)] max-w-[300px] border-l border-gray-200 bg-white shadow-xl"
+          className="fixed top-0 left-0 z-50 h-screen w-[min(300px,80vw)] max-w-[300px] border-l border-gray-200 bg-white shadow-xl"
         >
           <div className="h-full space-y-1 overflow-y-auto p-3 pb-30 sm:p-4">
             {menuItems.map((item, index) => {
@@ -196,6 +222,7 @@ export function MenuMobileItem() {
               const prevSection =
                 index > 0 ? menuItems[index - 1].section : null;
               const showSeparator = prevSection && prevSection !== item.section;
+              const label = t(item.labelKey);
 
               return (
                 <div key={item.href}>
@@ -212,8 +239,8 @@ export function MenuMobileItem() {
                     className="group flex items-center gap-2 rounded-xl p-2 text-gray-700 transition-all duration-200 hover:bg-gray-50 hover:text-gray-900 active:bg-gray-100 sm:gap-3 sm:p-3"
                     aria-label={
                       item.external
-                        ? `${item.label} (abre em nova aba)`
-                        : item.label
+                        ? `${label} ${t("menu.opens_new_tab")}`
+                        : label
                     }
                   >
                     <div
@@ -223,10 +250,10 @@ export function MenuMobileItem() {
                       <Icon size={18} className="sm:h-5 sm:w-5" />
                     </div>
                     <span className="truncate text-sm font-medium sm:text-base">
-                      {item.label}
+                      {label}
                     </span>
                     {item.external && (
-                      <div className="ml-auto flex-shrink-0" aria-hidden="true">
+                      <div className="ml-auto shrink-0" aria-hidden="true">
                         <ArrowUpRightIcon size={16} />
                       </div>
                     )}
@@ -239,7 +266,7 @@ export function MenuMobileItem() {
           <div className="absolute right-0 bottom-0 left-0 border-t border-gray-200 bg-gray-50 p-4 sm:p-6">
             <div className="text-center">
               <p className="text-xs font-medium text-gray-800 sm:text-sm">
-                Dicionário Angolano
+                {t("menu.title")}
               </p>
             </div>
           </div>

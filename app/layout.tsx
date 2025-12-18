@@ -2,6 +2,7 @@ import { CookieConsent } from "@/app/components/cookie-conset";
 import { Footer } from "@/app/components/footer";
 import { GoogleAnalytics } from "@/app/components/google-analytics";
 import { Navbar } from "@/app/components/navbar";
+import { LanguageProvider } from "@/app/context/language-context";
 import { Metadata } from "next";
 import { Space_Grotesk } from "next/font/google";
 import Script from "next/script";
@@ -60,21 +61,23 @@ export default function RootLayout({
         />
       </head>
       <body className={space_grotesk.className}>
-        <div>
-          <Navbar />
-          <main>
-            <div>{children}</div>
-          </main>
-          <CookieConsent />
-          <Footer />
-          <GoogleAnalytics />
-          <Script
-            async
-            src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2085200373687174"
-            crossOrigin="anonymous"
-            strategy="lazyOnload"
-          />
-        </div>
+        <LanguageProvider>
+          <div>
+            <Navbar />
+            <main>
+              <div>{children}</div>
+            </main>
+            <CookieConsent />
+            <Footer />
+            <GoogleAnalytics />
+            <Script
+              async
+              src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2085200373687174"
+              crossOrigin="anonymous"
+              strategy="lazyOnload"
+            />
+          </div>
+        </LanguageProvider>
       </body>
     </html>
   );
