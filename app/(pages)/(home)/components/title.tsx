@@ -1,11 +1,15 @@
+"use client";
+
+import { useLanguage } from "@/app/context/language-context";
 import { motion } from "framer-motion";
 
 export function Title() {
+  const { t } = useLanguage();
+
   return (
     <div className="relative overflow-hidden">
       <h1 className="mb-6 text-5xl font-bold text-black md:text-7xl md:leading-[1.1]">
-        Dicionário de <br />
-        Português de Angola
+        {t("home.hero.title")}
         <span className="text-red-500">.</span>
       </h1>
 
@@ -18,7 +22,7 @@ export function Title() {
           ease: "easeInOut",
           repeatDelay: 1.5,
         }}
-        className="absolute top-0 left-0 h-full w-1/4 rotate-[15deg] bg-gradient-to-r from-transparent via-white/70 to-transparent blur-md"
+        className="absolute top-0 left-0 h-full w-1/4 rotate-15 bg-linear-to-r from-transparent via-white/70 to-transparent blur-md"
       />
     </div>
   );

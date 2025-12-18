@@ -1,23 +1,34 @@
+"use client";
+
 import Link from "next/link";
 import { URL } from "@/constants/urls";
+import { useLanguage } from "@/app/context/language-context";
 
 export function Dudopost() {
+  const { t } = useLanguage();
+
   return (
-    <aside className="animate-gradient flex w-full flex-col justify-between gap-4 rounded-2xl bg-gradient-to-r from-[#202020] to-[#355c7d] bg-[length:150%_150%] p-8 text-center" aria-label="Promoção DudoPost">
+    <aside
+      className="animate-gradient flex w-full flex-col justify-between gap-4 rounded-2xl bg-linear-to-r from-[#202020] to-[#355c7d] bg-size-[150%_150%] p-8 text-center"
+      aria-label={t("home.dudopost.label")}
+    >
       <div>
         <span className="text-lg font-semibold text-white">
-          Dificuldades para criar conteúdos nas redes sociais?
+          {t("home.dudopost.title")}
         </span>
 
         <p className="mt-2 text-sm text-gray-100">
-          Com o DudoPost, acabou-se! Baixe agora e transforme suas postagens em
-          verdadeiros sucessos.
+          {t("home.dudopost.description")}
         </p>
       </div>
 
-      <div className="flex justify-between items-center gap-4">
+      <div className="flex items-center justify-between gap-4">
         <div className="flex items-center gap-2">
-          <div className="h-14 w-14 rounded-full bg-white bg-[url('/dudopost.png')] bg-cover" role="img" aria-label="Logo DudoPost" />
+          <div
+            className="h-14 w-14 rounded-full bg-white bg-[url('/dudopost.png')] bg-cover"
+            role="img"
+            aria-label={t("home.dudopost.logo_label")}
+          />
           <span className="text-base font-semibold text-white">Dudopost</span>
         </div>
 
@@ -26,9 +37,9 @@ export function Dudopost() {
           href={URL.dudopost}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Acessar DudoPost (abre em nova aba)"
+          aria-label={t("home.dudopost.button_aria")}
         >
-          Acessar
+          {t("home.dudopost.button")}
         </Link>
       </div>
     </aside>

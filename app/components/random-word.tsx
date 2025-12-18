@@ -7,12 +7,12 @@ import { motion } from "framer-motion";
 import { getRandomWordAction } from "@/app/actions/dictionary";
 import { capitalizeFirst } from "@/helpers/capitalize-first";
 import Image from "next/image";
-
-
+import { useLanguage } from "@/app/context/language-context";
 
 export function RandomWord() {
   const [word, setWord] = useState("");
   const [means, setMeans] = useState<string[]>([]);
+  const { t } = useLanguage();
 
   useEffect(() => {
     getRandomWordAction().then((data) => {
@@ -24,8 +24,12 @@ export function RandomWord() {
   return (
     <Link
       href={`/word/${word}`}
-      className="relative flex flex-col gap-2 overflow-hidden rounded-2xl p-6 transition bg-gray-50 hover:bg-gray-100"
-      aria-label={word ? `Ver palavra aleatória: ${word}` : "Carregando palavra aleatória"}
+      className="relative flex flex-col gap-2 overflow-hidden rounded-2xl bg-gray-50 p-6 transition hover:bg-gray-100"
+      aria-label={
+        word
+          ? `${t("home.random_word_widget.view_word")} ${word}`
+          : t("home.random_word_widget.loading")
+      }
     >
       {word && (
         <Fragment>
@@ -48,7 +52,7 @@ export function RandomWord() {
                 />
               </motion.div>
               <p className="text-sm font-semibold text-gray-700">
-                Palavra aleatória
+                {t("home.random_word_widget.title")}
               </p>
             </div>
 
@@ -56,7 +60,9 @@ export function RandomWord() {
           </div>
 
           <div>
-            <p className="text-xs text-gray-700">Significados</p>
+            <p className="text-xs text-gray-700">
+              {t("home.random_word_widget.meanings")}
+            </p>
 
             <p className="mr-[80px] font-medium text-shadow-gray-700">
               {capitalizeFirst(means[0])}

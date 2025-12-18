@@ -1,13 +1,16 @@
 "use client";
 
+import { useLanguage } from "@/app/context/language-context";
 import { motion } from "framer-motion";
 import CountUp from "react-countup";
 
 export function TotalVisitors() {
+  const { t } = useLanguage();
+
   return (
     <div
       className="mb-6 flex items-center gap-3 rounded-full border border-gray-100 bg-white/80 px-4 py-2"
-      aria-label="Estatísticas do site"
+      aria-label={t("home.stats_aria_label")}
     >
       <div className="flex -space-x-2">
         {[1, 2, 3].map((i) => (
@@ -36,7 +39,7 @@ export function TotalVisitors() {
         <span className="flex items-center font-bold text-gray-900">
           <CountUp end={12000} prefix="+" duration={2} />
         </span>
-        <span>Visitantes mensais</span>
+        <span>{t("home.hero.monthly_visitors")}</span>
       </div>
     </div>
   );

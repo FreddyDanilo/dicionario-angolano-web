@@ -1,20 +1,25 @@
+"use client";
+
 import Link from "next/link";
 import { ArrowRightIcon } from "lucide-react";
+import { useLanguage } from "@/app/context/language-context";
 
 export function UsefulLinksSection() {
+  const { t } = useLanguage();
+
   const links = [
     {
-      category: "Navegação Principal",
+      category: t("home.useful_links.main_nav"),
       items: [
         {
-          title: "Todas as Palavras",
+          title: t("home.useful_links.items.all_words.title"),
           href: "/words",
-          description: "Explore nosso dicionário completo",
+          description: t("home.useful_links.items.all_words.desc"),
         },
         {
-          title: "Categorias",
+          title: t("home.useful_links.items.categories.title"),
           href: "/category/a",
-          description: "Palavras organizadas por letra",
+          description: t("home.useful_links.items.categories.desc"),
         },
         // {
         //   title: "Blog",
@@ -22,75 +27,75 @@ export function UsefulLinksSection() {
         //   description: "Artigos sobre cultura e linguística",
         // },
         {
-          title: "Quiz",
+          title: t("home.useful_links.items.quiz.title"),
           href: "/quiz",
-          description: "Teste seus conhecimentos",
+          description: t("home.useful_links.items.quiz.desc"),
         },
         {
-          title: "Busca Avançada",
+          title: t("home.useful_links.items.search.title"),
           href: "/search",
-          description: "Pesquise com filtros específicos",
+          description: t("home.useful_links.items.search.desc"),
         },
         {
-          title: "Recursos Educacionais",
+          title: t("home.useful_links.items.edu.title"),
           href: "/educational-resources",
-          description: "Materiais didáticos e guias",
+          description: t("home.useful_links.items.edu.desc"),
         },
         {
-          title: "Estatísticas",
+          title: t("home.useful_links.items.stats.title"),
           href: "/statistics",
-          description: "Dados do dicionário",
+          description: t("home.useful_links.items.stats.desc"),
         },
         {
-          title: "História da Língua",
+          title: t("home.useful_links.items.history.title"),
           href: "/language-history",
-          description: "Evolução do português angolano",
+          description: t("home.useful_links.items.history.desc"),
         },
       ],
     },
     {
-      category: "Informações",
+      category: t("home.useful_links.info"),
       items: [
         {
-          title: "Sobre Nós",
+          title: t("home.useful_links.items.about.title"),
           href: "/about-us",
-          description: "Conheça nossa missão e história",
+          description: t("home.useful_links.items.about.desc"),
         },
         {
-          title: "Contato",
+          title: t("home.useful_links.items.contact.title"),
           href: "/contact",
-          description: "Entre em contato conosco",
+          description: t("home.useful_links.items.contact.desc"),
         },
         {
-          title: "FAQ",
+          title: t("home.useful_links.items.faq.title"),
           href: "/faq",
-          description: "Perguntas frequentes",
+          description: t("home.useful_links.items.faq.desc"),
         },
 
         {
-          title: "Como Contribuir",
+          title: t("home.useful_links.items.contribute.title"),
           href: "/contribute",
-          description: "Ajude a expandir o dicionário",
+          description: t("home.useful_links.items.contribute.desc"),
         },
         {
-          title: "Transparência",
+          title: t("home.useful_links.items.transparency.title"),
           href: "/transparency",
-          description: "Informações sobre o projeto",
+          description: t("home.useful_links.items.transparency.desc"),
         },
         {
-          title: "Política de Privacidade",
+          title: t("home.useful_links.items.privacy.title"),
           href: "/privacy-policy",
-          description: "Como protegemos seus dados",
+          description: t("home.useful_links.items.privacy.desc"),
         },
         {
-          title: "Política de Conteúdo",
+          title: t("home.useful_links.items.content_policy.title"),
           href: "/content-policy",
-          description: "Nossas diretrizes de conteúdo",
+          description: t("home.useful_links.items.content_policy.desc"),
         },
         {
-          title: "Diretrizes Editoriais",
+          title: t("home.useful_links.items.editorial.title"),
           href: "/editorial-guidelines",
-          description: "Nossos padrões de qualidade",
+          description: t("home.useful_links.items.editorial.desc"),
         },
       ],
     },
@@ -100,10 +105,10 @@ export function UsefulLinksSection() {
     <div className="bg-gray-50 py-12">
       <div className="mx-auto max-w-[1080px] px-4">
         <div className="mb-8 text-center">
-          <h2 className="mb-2 text-2xl font-bold text-gray-700">Links Úteis</h2>
-          <p className="text-gray-600">
-            Navegue facilmente por todas as seções do nosso site
-          </p>
+          <h2 className="mb-2 text-2xl font-bold text-gray-700">
+            {t("home.useful_links.title")}
+          </h2>
+          <p className="text-gray-600">{t("home.useful_links.description")}</p>
         </div>
 
         <div className="grid gap-8 md:grid-cols-2">

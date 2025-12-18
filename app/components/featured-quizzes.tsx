@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ROUTES } from "@/constants/urls";
 import { Quiz } from "@/interfaces/quiz";
 import { Star, Clock, User } from "lucide-react";
+import { useLanguage } from "@/app/context/language-context";
 
 interface Props {
   quizzes: Quiz[];
@@ -12,12 +13,15 @@ interface Props {
 
 export function FeaturedQuizzes({ quizzes }: Props) {
   const featuredQuizzes = quizzes.slice(0, 3);
+  const { t } = useLanguage();
 
   return (
     <div className="grid gap-4">
       <div className="flex items-center gap-2">
         <Star size={20} className="text-yellow-500" />
-        <h2 className="text-lg font-bold text-gray-700">Quizzes em Destaque</h2>
+        <h2 className="text-lg font-bold text-gray-700">
+          {t("home.quizzes.title")}
+        </h2>
       </div>
 
       <div className="grid gap-4 md:grid-cols-3">
@@ -53,7 +57,9 @@ export function FeaturedQuizzes({ quizzes }: Props) {
                 </div>
                 <div className="flex items-center gap-1">
                   <Clock size={12} />
-                  <span>{quiz.questions.length} perguntas</span>
+                  <span>
+                    {quiz.questions.length} {t("home.quizzes.questions_count")}
+                  </span>
                 </div>
               </div>
             </div>

@@ -1,9 +1,13 @@
+"use client";
+
 import { ROUTES } from "@/constants/urls";
 import Image from "next/image";
 import Link from "next/link";
+import { useLanguage } from "@/app/context/language-context";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
+  const { t } = useLanguage();
 
   return (
     <footer className="w-full border-t border-gray-200 bg-white">
@@ -18,88 +22,93 @@ export function Footer() {
                 src="/logo.png"
                 width={32}
                 height={32}
-                alt="Dicionário de Português de Angola"
+                alt={t("footer.brand.title")}
                 sizes="100vw"
                 className="rounded"
                 title="Angolino"
               />
               <div>
                 <h3 className="text-sm font-bold text-gray-900">
-                  Dicionário angolano
+                  {t("footer.brand.title")}
                 </h3>
-                <p className="text-xs text-gray-600">Português de Angola</p>
+                <p className="text-xs text-gray-600">
+                  {t("footer.brand.subtitle")}
+                </p>
               </div>
             </Link>
 
             <p className="max-w-md text-sm text-gray-600">
-              Surpreenda-se ao descobrir o verdadeiro significado por trás das
-              palavras que dão vida à cultura de Angola.
+              {t("footer.brand.description")}
             </p>
           </div>
 
           <div className="space-y-4">
-            <h4 className="text-sm font-semibold text-gray-900">Navegação</h4>
+            <h4 className="text-sm font-semibold text-gray-900">
+              {t("footer.sections.navigation")}
+            </h4>
             <div className="space-y-2">
               <Link
                 href={ROUTES.words}
                 className="block text-sm text-gray-600 transition-colors hover:text-gray-900"
               >
-                Palavras
+                {t("menu.words")}
               </Link>
 
               <Link
                 href={ROUTES.quiz}
                 className="block text-sm text-gray-600 transition-colors hover:text-gray-900"
               >
-                Quizzes
+                {t("menu.quizzes")}
               </Link>
               <Link
                 href={ROUTES.search}
                 className="block text-sm text-gray-600 transition-colors hover:text-gray-900"
               >
-                Busca Avançada
+                {t("menu.advanced_search")}
               </Link>
               <Link
                 href={ROUTES.statistics}
                 className="block text-sm text-gray-600 transition-colors hover:text-gray-900"
               >
-                Estatísticas
+                {t("menu.statistics")}
               </Link>
             </div>
           </div>
 
           <div className="space-y-4">
-            <h4 className="text-sm font-semibold text-gray-900">Suporte</h4>
+            <h4 className="text-sm font-semibold text-gray-900">
+              {t("footer.sections.support")}
+            </h4>
             <div className="space-y-2">
               <Link
                 href={ROUTES.contribute}
                 className="block text-sm text-gray-600 transition-colors hover:text-gray-900"
               >
-                Contribuir
+                {t("menu.contribute")}
               </Link>
               <Link
                 href={ROUTES.faq}
                 className="block text-sm text-gray-600 transition-colors hover:text-gray-900"
               >
-                FAQ
+                {t("menu.faq")}
               </Link>
               <Link
                 href={ROUTES.contact}
                 className="block text-sm text-gray-600 transition-colors hover:text-gray-900"
               >
-                Contato
+                {t("menu.contact")}
               </Link>
               <Link
                 href={ROUTES.about_us}
                 className="block text-sm text-gray-600 transition-colors hover:text-gray-900"
               >
-                Sobre
+                {t("menu.about")}
               </Link>
               <Link
                 href={ROUTES.educational_resources}
                 className="block text-sm text-gray-600 transition-colors hover:text-gray-900"
               >
-                Recursos Educacionais
+                {t("menu.educational_resources")}
               </Link>
             </div>
           </div>
@@ -113,55 +122,55 @@ export function Footer() {
               href={ROUTES.privacy_policy}
               className="text-gray-600 transition-colors hover:text-gray-900"
             >
-              Política de Privacidade
+              {t("menu.privacy_policy")}
             </Link>
             <Link
               href={ROUTES.cookie_policy}
               className="text-gray-600 transition-colors hover:text-gray-900"
             >
-              Política de Cookies
+              {t("menu.cookie_policy")}
             </Link>
             <Link
               href={ROUTES.terms_of_use}
               className="text-gray-600 transition-colors hover:text-gray-900"
             >
-              Termos de Uso
+              {t("menu.terms_of_use")}
             </Link>
             <Link
               href={ROUTES.terms_of_service}
               className="text-gray-600 transition-colors hover:text-gray-900"
             >
-              Termos de Serviço
+              {t("menu.terms_of_service")}
             </Link>
             <Link
               href={ROUTES.content_policy}
               className="text-gray-600 transition-colors hover:text-gray-900"
             >
-              Política de Conteúdo
+              {t("menu.content_policy")}
             </Link>
             <Link
               href={ROUTES.editorial_guidelines}
               className="text-gray-600 transition-colors hover:text-gray-900"
             >
-              Diretrizes Editoriais
+              {t("menu.editorial_guidelines")}
             </Link>
             <Link
               href={ROUTES.transparency}
               className="text-gray-600 transition-colors hover:text-gray-900"
             >
-              Transparência
+              {t("menu.transparency")}
             </Link>
             <Link
               href={ROUTES.disclaimer}
               className="text-gray-600 transition-colors hover:text-gray-900"
             >
-              Disclaimer
+              {t("menu.disclaimer")}
             </Link>
             <Link
               href={ROUTES.potential_policy_violations}
               className="text-gray-600 transition-colors hover:text-gray-900"
             >
-              Violações de Política
+              {t("menu.policy_violations")}
             </Link>
           </div>
         </div>
@@ -176,12 +185,12 @@ export function Footer() {
                 href={ROUTES.about_us}
                 className="font-medium text-gray-900 hover:underline"
               >
-                Dicionário angolano
+                {t("footer.brand.title")}
               </Link>
-              . Todos os direitos reservados.
+              . {t("footer.copyright.text")}
             </p>
             <p className="text-xs text-gray-500">
-              Preservando e promovendo o português angolano
+              {t("footer.copyright.slogan")}
             </p>
           </div>
         </div>

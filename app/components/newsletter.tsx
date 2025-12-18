@@ -2,6 +2,7 @@
 
 import { useNewsletterForm } from "@/hooks/use-newsletter-form";
 import { Loader2Icon, MailIcon } from "lucide-react";
+import { useLanguage } from "@/app/context/language-context";
 
 export function Newsletter() {
   const {
@@ -13,6 +14,7 @@ export function Newsletter() {
     errors,
     handleSubscribe,
   } = useNewsletterForm();
+  const { t } = useLanguage();
 
   return (
     <div className="mx-auto max-w-[1080px] p-4">
@@ -22,12 +24,11 @@ export function Newsletter() {
         </div>
 
         <h2 className="text-center text-2xl font-semibold text-gray-800">
-          Newsletter
+          {t("home.newsletter.title")}
         </h2>
 
         <p className="max-w-xl justify-self-center text-center text-gray-700">
-          Fique atualizado com as últimas novidades e lançamentos de produtos.
-          Você pode cancelar a assinatura a qualquer momento.
+          {t("home.newsletter.description")}
         </p>
 
         {!isSubscribed ? (
@@ -39,7 +40,7 @@ export function Newsletter() {
               {...register("email")}
               type="email"
               className="w-full rounded-xl border border-gray-300 p-2 pl-4 focus:ring-2 focus:ring-red-500 focus:outline-none"
-              placeholder="Seu endereço de e-mail"
+              placeholder={t("home.newsletter.placeholder")}
             />
 
             <button
@@ -47,13 +48,13 @@ export function Newsletter() {
               disabled={isLoading}
               className="cursor-pointer rounded-xl bg-red-600 px-4 py-2 font-semibold text-white transition hover:bg-red-700 focus:ring-2 focus:ring-indigo-400 focus:outline-none"
             >
-              {!isLoading && "Inscrever"}
+              {!isLoading && t("home.newsletter.button")}
               {isLoading && <Loader2Icon size={16} className="animate-spin" />}
             </button>
           </form>
         ) : (
           <div className="text-center font-semibold text-green-700">
-            Obrigado por se inscrever! 🎉
+            {t("home.newsletter.subscribed")}
           </div>
         )}
 
@@ -63,12 +64,12 @@ export function Newsletter() {
 
         {isError && (
           <div className="text-center text-sm text-red-500">
-            Ocorreu um erro ao realizar a assinatura.
+            {t("home.newsletter.error_generic")}
           </div>
         )}
 
         <p className="text-center text-gray-700">
-          Seu e-mail está seguro conosco, nós não enviamos spam.
+          {t("home.newsletter.privacy")}
         </p>
       </div>
     </div>

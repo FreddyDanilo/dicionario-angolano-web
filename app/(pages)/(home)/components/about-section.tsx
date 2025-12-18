@@ -5,6 +5,7 @@ import data from "@/public/app-version.json";
 import { MegaphoneIcon } from "lucide-react";
 import { REVIEWS } from "../reviews";
 import { ReviewsCarousel } from "./reviews-carousel";
+import { useLanguage } from "@/app/context/language-context";
 
 const app = data as AppVersion;
 
@@ -16,47 +17,42 @@ type AppVersion = {
 
 export function AboutSection() {
   const { totalWords } = getTotalWords();
+  const { t } = useLanguage();
 
   return (
     <div className="relative overflow-hidden bg-white py-16">
-      <div className="absolute inset-0 z-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
+      <div className="absolute inset-0 z-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-size-[24px_24px]"></div>
 
       <div className="relative mx-auto w-full max-w-[1080px] px-4">
         <div className="grid gap-12">
           <div className="text-center">
             <h2 className="mb-2 text-2xl font-bold text-gray-700">
-              O que é o Dicionário angolano?
+              {t("home.about.title")}
             </h2>
 
-            <p className="text-gray-600">
-              O Dicionário angolano é um projeto acadêmico e cultural dedicado à
-              preservação e promoção do português angolano.
-            </p>
+            <p className="text-gray-600">{t("home.about.intro")}</p>
           </div>
 
           <div className="grid gap-8 md:grid-cols-2">
             <div className="space-y-6">
               <div className="rounded-2xl bg-white p-8">
                 <p className="mb-6 text-lg leading-relaxed text-gray-700">
-                  Nossa missão é documentar e compartilhar a riqueza linguística
-                  de Angola, oferecendo uma plataforma educativa completa para
-                  estudantes, professores, pesquisadores e entusiastas da língua
-                  portuguesa.
+                  {t("home.about.mission")}
                 </p>
                 <p className="mb-6 text-lg leading-relaxed text-gray-700">
-                  Nosso acervo conta com aproximadamente{" "}
+                  {t("home.about.collection_prefix")}{" "}
                   <strong className="text-red-600">
-                    {totalWords} palavras
+                    {totalWords} {t("home.words")}
                   </strong>{" "}
-                  cuidadosamente documentadas, cada uma com:
+                  {t("home.about.collection_suffix")}
                 </p>
 
                 <ul className="grid gap-3 text-gray-700">
                   {[
-                    "Definições precisas e contextualizadas",
-                    "Exemplos de uso no cotidiano",
-                    "Áudio com pronúncia autêntica",
-                    "Informações etimológicas",
+                    t("home.about.bullets.0"),
+                    t("home.about.bullets.1"),
+                    t("home.about.bullets.2"),
+                    t("home.about.bullets.3"),
                   ].map((item, index) => (
                     <li key={index} className="flex items-center gap-3">
                       <div className="flex h-6 w-6 items-center justify-center rounded-full bg-red-100 text-red-600">
@@ -84,25 +80,19 @@ export function AboutSection() {
             <div className="space-y-6">
               <div className="rounded-2xl bg-white p-8">
                 <h3 className="mb-2 text-xl font-bold text-gray-700">
-                  Por que é importante?
+                  {t("home.about.importance_title")}
                 </h3>
                 <p className="text-gray-700">
-                  Não se trata apenas de um dicionário de gírias, mas um
-                  registro científico do patrimônio linguístico angolano. Muitas
-                  das palavras têm origem nas línguas nacionais de Angola e são
-                  parte fundamental da nossa identidade cultural.
+                  {t("home.about.importance_desc")}
                 </p>
               </div>
 
               <div className="rounded-2xl bg-white p-8">
                 <h3 className="mb-2 text-xl font-bold text-gray-700">
-                  Nossa Contribuição
+                  {t("home.about.contribution_title")}
                 </h3>
                 <p className="text-gray-700">
-                  Através de pesquisa contínua e colaboração com linguistas,
-                  professores e falantes nativos, estamos construindo o mais
-                  completo e confiável recurso sobre o português angolano
-                  disponível online.
+                  {t("home.about.contribution_desc")}
                 </p>
               </div>
             </div>
@@ -112,29 +102,22 @@ export function AboutSection() {
             <div className="grid gap-8 md:grid-cols-2 md:items-center">
               <div>
                 <h2 className="mb-2 text-2xl font-bold text-gray-700">
-                  Como consultar no Dicionário?
+                  {t("home.about.consult_title")}
                 </h2>
                 <div className="space-y-4 text-gray-700">
-                  <p>
-                    Para obter os melhores resultados, prefira pesquisar por
-                    termos no masculino singular ou por verbos no infinitivo.
-                  </p>
-                  <p>
-                    O Dicionário angolano possui um algoritmo de busca
-                    inteligente que permite encontrar palavras mesmo que sejam
-                    digitadas conforme sua pronúncia.
-                  </p>
+                  <p>{t("home.about.consult_tips_1")}</p>
+                  <p>{t("home.about.consult_tips_2")}</p>
                   <div>
                     <p className="text-sm text-gray-600">
-                      Exemplo: para encontrar{" "}
+                      {t("home.about.consult_example_prefix")}{" "}
                       <span className="font-bold text-red-700">
                         &quot;kwanza&quot;
                       </span>
-                      , você pode digitar{" "}
+                      {t("home.about.consult_example_input")}{" "}
                       <span className="font-bold text-red-700">
                         &quot;cuanza&quot;{" "}
                       </span>
-                      ou{" "}
+                      {t("home.about.consult_example_or")}{" "}
                       <span className="font-bold text-red-700">
                         &quot;quanza&quot;
                       </span>
@@ -144,24 +127,26 @@ export function AboutSection() {
                 </div>
               </div>
               <div className="grid gap-4">
-                <h3 className="font-bold text-gray-900">Nossos Valores:</h3>
+                <h3 className="font-bold text-gray-900">
+                  {t("home.about.values_title")}
+                </h3>
                 <ul className="space-y-3">
                   {[
                     {
-                      title: "Preservação Cultural",
-                      desc: "Mantemos viva a riqueza linguística",
+                      title: t("home.about.values.culture.title"),
+                      desc: t("home.about.values.culture.desc"),
                     },
                     {
-                      title: "Educação Gratuita",
-                      desc: "Conhecimento acessível para todos",
+                      title: t("home.about.values.education.title"),
+                      desc: t("home.about.values.education.desc"),
                     },
                     {
-                      title: "Qualidade",
-                      desc: "Conteúdo verificado e confiável",
+                      title: t("home.about.values.quality.title"),
+                      desc: t("home.about.values.quality.desc"),
                     },
                     {
-                      title: "Inclusão",
-                      desc: "Respeitamos todas as variações",
+                      title: t("home.about.values.inclusion.title"),
+                      desc: t("home.about.values.inclusion.desc"),
                     },
                   ].map((item, index) => (
                     <li
@@ -186,14 +171,16 @@ export function AboutSection() {
 
           <div className="space-y-8">
             <h2 className="mb-2 text-center text-2xl font-bold text-gray-700">
-              O que dizem sobre nós
+              {t("home.about.reviews_title")}
             </h2>
             <ReviewsCarousel reviews={REVIEWS} />
           </div>
 
           <div className="mx-auto flex w-fit items-center justify-center gap-2 rounded-full bg-white px-6 py-2 text-center text-sm text-gray-500">
             <MegaphoneIcon size={16} className="text-red-600" />
-            <span>Última atualização: {app.date && `aos ${app.date}`}</span>
+            <span>
+              {t("home.about.last_update")} {app.date && ` ${app.date}`}
+            </span>
           </div>
         </div>
       </div>
