@@ -36,7 +36,7 @@ export async function BlogHighlightsPosts() {
               height={0}
             />
 
-            <div className="group-hover: absolute bottom-0 left-0 flex h-[75%] w-full items-end bg-gradient-to-t from-black to-transparent p-4 font-bold text-white transition-all group-hover:p-6">
+            <div className="group-hover: absolute bottom-0 left-0 flex h-[75%] w-full items-end bg-linear-to-t from-black to-transparent p-4 font-bold text-white transition-all group-hover:p-6">
               <p>{post.title}</p>
             </div>
           </Link>

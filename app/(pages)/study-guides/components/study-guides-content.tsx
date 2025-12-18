@@ -187,7 +187,7 @@ export function StudyGuidesContent() {
           </section>
         </div>
 
-        <section className="rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-700 p-8 text-white">
+        <section className="rounded-2xl bg-linear-to-r from-blue-600 to-indigo-700 p-8 text-white">
           <div className="text-center">
             <h2 className="mb-4 text-2xl font-bold">
               {t("study_guides.complementary_resources.title")}

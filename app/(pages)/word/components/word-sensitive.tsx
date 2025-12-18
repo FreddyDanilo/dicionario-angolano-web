@@ -1,10 +1,15 @@
+"use client";
+
 import { TriangleAlertIcon } from "lucide-react";
+import { useLanguage } from "@/app/context/language-context";
 
 interface Props {
   isSensitive?: boolean;
 }
 
 export function WordSensitive({ isSensitive }: Props) {
+  const { t } = useLanguage();
+
   if (!isSensitive) return null;
 
   return (
@@ -16,13 +21,11 @@ export function WordSensitive({ isSensitive }: Props) {
 
         <div className="flex-1 space-y-2">
           <h3 className="text-sm font-semibold text-amber-800">
-            Conteúdo Sensível
+            {t("word.sensitive.title")}
           </h3>
 
           <p className="text-sm leading-relaxed text-amber-700">
-            Esta palavra pode ser sensível, ofensiva ou pejorativa. Ela pode se
-            referir a partes do corpo ou funções biológicas. Recomendamos usá-la
-            com cuidado e respeito, dependendo do contexto e da audiência.
+            {t("word.sensitive.description")}
           </p>
         </div>
       </div>

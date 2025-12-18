@@ -47,11 +47,11 @@ const staticPagesConfig: StaticPageConfig[] = [
     priority: 0.9,
     changeFrequency: "daily",
   },
-  // {
-  //   path: "blog",
-  //   priority: 0.9,
-  //   changeFrequency: "daily",
-  // },
+  
+  
+  
+  
+  
   {
     path: "quiz",
     priority: 0.8,
@@ -172,15 +172,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       }),
     );
 
-    const [wordsData, categoriesData, /*posts, blogCategories,*/ quizzes] =
+    const [wordsData, categoriesData,  quizzes] =
       await Promise.all([
         getWords(),
         getCategories(),
-        // prisma.post.findMany({
-        //   select: { slug: true, updatedAt: true, createdAt: true },
-        //   orderBy: { updatedAt: "desc" },
-        // }),
-        // prisma.category.findMany({ select: { slug: true } }),
+        
+        
+        
+        
+        
         Promise.resolve(getQuizzes()),
       ]);
 
@@ -191,21 +191,21 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.9,
     }));
 
-    // const blogPostPages: SitemapEntry[] = posts.map((post) => ({
-    //   url: `${baseUrl}blog/${post.slug}`,
-    //   lastModified: post.updatedAt || post.createdAt,
-    //   changeFrequency: "weekly" as const,
-    //   priority: 0.9,
-    // }));
+    
+    
+    
+    
+    
+    
 
-    // const blogCategoryPages: SitemapEntry[] = blogCategories.map(
-    //   (category) => ({
-    //     url: `${baseUrl}blog/categories/${category.slug}`,
-    //     lastModified: currentDate,
-    //     changeFrequency: "weekly" as const,
-    //     priority: 0.9,
-    //   }),
-    // );
+    
+    
+    
+    
+    
+    
+    
+    
 
     const wordCategoryPages: SitemapEntry[] = categoriesData.categories.map(
       (category) => ({
@@ -226,8 +226,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const allPages: SitemapEntry[] = [
       ...staticPages,
       ...wordPages,
-      // ...blogPostPages,
-      // ...blogCategoryPages,
+      
+      
       ...wordCategoryPages,
       ...quizPages,
     ].sort((a, b) => (b.priority || 0) - (a.priority || 0));

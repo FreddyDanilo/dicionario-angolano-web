@@ -1,8 +1,5 @@
 import { Metadata } from "next";
-import { Breadcrumbs } from "@/app/components/breadcrumbs";
-import { SchemaOrg } from "@/app/components/schema-org";
-import { AdvancedSearchForm } from "./components/advanced-search-form";
-import { SearchTips } from "./components/search-tips";
+import { SearchContent } from "./components/search-content";
 
 export const metadata: Metadata = {
   title: "Busca Avançada - Dicionário angolano",
@@ -29,36 +26,5 @@ export const metadata: Metadata = {
 };
 
 export default function AdvancedSearchPage() {
-  return (
-    <div className="mx-auto grid w-full max-w-[1080px] gap-4 p-4">
-      <Breadcrumbs items={[{ label: "Busca Avançada" }]} />
-
-      <div className="grid gap-4">
-        <div className="grid gap-2">
-          <h1 className="text-2xl font-bold text-gray-700">Busca Avançada</h1>
-          <p className="text-md text-gray-600">
-            Use filtros avançados para encontrar exatamente o que você procura
-            no nosso dicionário
-          </p>
-        </div>
-
-        <div className="grid items-start gap-4 lg:grid-cols-[2fr_1fr]">
-          <div className="grid gap-4">
-            <AdvancedSearchForm />
-          </div>
-
-          <div className="grid gap-4">
-            <SearchTips />
-          </div>
-        </div>
-      </div>
-
-      <SchemaOrg
-        type="website"
-        title="Busca Avançada - Dicionário angolano"
-        description="Use nossa busca avançada para encontrar palavras e expressões específicas no Dicionário angolano"
-        url={`https://dicionarioangolano.com/search`}
-      />
-    </div>
-  );
+  return <SearchContent />;
 }

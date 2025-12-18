@@ -21,11 +21,11 @@ export function UsefulLinksSection() {
           href: "/category/a",
           description: t("home.useful_links.items.categories.desc"),
         },
-        // {
-        //   title: "Blog",
-        //   href: "/blog",
-        //   description: "Artigos sobre cultura e linguística",
-        // },
+        
+        
+        
+        
+        
         {
           title: t("home.useful_links.items.quiz.title"),
           href: "/quiz",

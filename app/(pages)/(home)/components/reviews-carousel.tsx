@@ -165,7 +165,7 @@ export function ReviewsCarousel({ reviews }: Props) {
 
         <div className="absolute bottom-0 left-0 h-1 w-full bg-gray-200/50">
           <div
-            className="h-full bg-gradient-to-r from-yellow-500 to-red-500 transition-all duration-300 ease-out"
+            className="h-full bg-linear-to-r from-yellow-500 to-red-500 transition-all duration-300 ease-out"
             style={{
               width: `${((currentIndex + 1) / reviews.length) * 100}%`,
             }}

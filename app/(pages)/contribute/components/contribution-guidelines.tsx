@@ -12,21 +12,21 @@ export function ContributionGuidelines() {
       title: t("contribute.guidelines.do.title"),
       icon: InfoIcon,
       color: "blue",
-      itemsCount: 6, // translations have 6 items
+      itemsCount: 6, 
     },
     {
       type: "dont",
       title: t("contribute.guidelines.dont.title"),
       icon: AlertTriangleIcon,
       color: "red",
-      itemsCount: 6, // translations have 6 items
+      itemsCount: 6, 
     },
     {
       type: "quality",
       title: t("contribute.guidelines.quality.title"),
       icon: ShieldIcon,
       color: "green",
-      itemsCount: 6, // translations have 6 items
+      itemsCount: 6, 
     },
   ];
 

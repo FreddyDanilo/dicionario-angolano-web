@@ -9,17 +9,17 @@ async function sortWords() {
     const data = await fs.readFile(JSON_PATH, "utf8");
     const jsonData = JSON.parse(data);
 
-    // const withExamples = jsonData.words.filter((word) => word.examples);
-    // const withoutExamples = jsonData.words.filter((word) => !word.examples);
+    
+    
 
     const withoutExamples = jsonData.words.filter((word) => !word.audio);
     const withExamples = jsonData.words.filter((word) => word.audio);
 
-    // const withExamples = jsonData.words.filter((word) => word.isSensitive);
-    // const withoutExamples = jsonData.words.filter((word) => !word.isSensitive);
+    
+    
 
-    // const withExamples = jsonData.words.filter((word) => word.description);
-    // const withoutExamples = jsonData.words.filter((word) => !word.description);
+    
+    
 
     function phoneticNormalize(name) {
       return name

@@ -1,15 +1,22 @@
+"use client";
+
 import { UsersIcon } from "lucide-react";
+import { useLanguage } from "@/app/context/language-context";
 
 interface Props {
   authors: string[];
 }
 
 export function WordAuthors({ authors }: Props) {
+  const { t } = useLanguage();
+
   return (
     <div className="rounded-2xl border border-gray-300 p-6">
       <h2 className="mb-4 flex items-center gap-2 text-sm font-semibold tracking-wide text-gray-600">
         <UsersIcon size={18} className="text-gray-500" />
-        {authors.length > 1 ? "Contribuidores" : "Contribuidor"}
+        {authors.length > 1
+          ? t("word.authors.title_plural")
+          : t("word.authors.title_singular")}
       </h2>
 
       <div className="space-y-3">
@@ -24,9 +31,7 @@ export function WordAuthors({ authors }: Props) {
       </div>
 
       <div className="mt-4 border-t border-gray-200 pt-3">
-        <p className="text-xs text-gray-500">
-          Agradecemos as contribuições para o Dicionário Angolano
-        </p>
+        <p className="text-xs text-gray-500">{t("word.authors.thank_you")}</p>
       </div>
     </div>
   );

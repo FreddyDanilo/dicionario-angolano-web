@@ -1,5 +1,4 @@
 import { BannerSquareAds } from "@/app/components/ads/banner-square-ads";
-import { Breadcrumbs } from "@/app/components/breadcrumbs";
 import { Dudopost } from "@/app/components/dudopost";
 import { Newsletter } from "@/app/components/newsletter";
 import { RandomWord } from "@/app/components/random-word";
@@ -9,6 +8,7 @@ import { getWord } from "@/data-access/get-word";
 import { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { WordBreadcrumbs } from "../components/word-breadcrumbs";
+import { WordDetailBreadcrumbs } from "../components/word-detail-breadcrumbs";
 import { WordDetails } from "../components/word-details";
 
 interface Props {
@@ -148,22 +148,13 @@ export default async function WordPage(props: Props) {
 
       <div className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
         <div className="flex flex-col gap-4 md:min-h-[70vh]">
-          <Breadcrumbs
-            items={[
-              { label: "Palavras", href: "/words" },
-              {
-                label: `Categoria ${word.word.charAt(0).toUpperCase()}`,
-                href: `/category/${word.word.charAt(0).toLowerCase()}`,
-              },
-              { label: word.word },
-            ]}
-          />
+          <WordDetailBreadcrumbs word={word.word} />
 
           <main>
             <WordDetails word={word} />
-            {/* <WordEducationalContent word={word} /> */}
-            {/* <WordFAQ word={word} /> */}
-            {/* <BannerHorizontalAds /> */}
+            {}
+            {}
+            {}
           </main>
         </div>
 

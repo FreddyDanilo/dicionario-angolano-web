@@ -1,10 +1,8 @@
 import { Metadata } from "next";
-import { Breadcrumbs } from "@/app/components/breadcrumbs";
-import { SchemaOrg } from "@/app/components/schema-org";
 import { getTotalWords } from "@/data-access/get-total-words";
 import { getCategories } from "@/data-access/get-categories";
 import { getWords } from "@/data-access/get-words";
-import { StatisticsCards } from "./components/statistics-cards";
+import { StatisticsContent } from "./components/statistics-content";
 import {
   BarChart3Icon,
   TrendingUpIcon,
@@ -59,6 +57,9 @@ export default function StatisticsPage() {
   ).length;
 
   const wordsWithAudio = words.filter((word) => word.audio).length;
+  const wordsWithMultipleMeanings = words.filter(
+    (w) => w.means.length > 1,
+  ).length;
 
   const partOfSpeechStats = words.reduce(
     (acc, word) => {
@@ -90,217 +91,37 @@ export default function StatisticsPage() {
 
   const quickStats = [
     {
-      icon: BookOpenIcon,
-      title: "Total de Palavras",
+      icon: "book",
       value: totalWords.toLocaleString(),
-      description: "Palavras registradas no dicionário",
       color: "blue" as const,
     },
     {
-      icon: BarChart3Icon,
-      title: "Categorias",
+      icon: "chart",
       value: categories.length.toString(),
-      description: "Letras do alfabeto com palavras",
       color: "green" as const,
     },
     {
-      icon: TrendingUpIcon,
-      title: "Tamanho Médio",
+      icon: "trend",
       value: avgWordLength.toFixed(1),
-      description: "Caracteres por palavra",
       color: "purple" as const,
     },
     {
-      icon: UsersIcon,
-      title: "Com Exemplos",
+      icon: "users",
       value: `${Math.round((wordsWithExamples / totalWords) * 100)}%`,
-      description: "Palavras com exemplos de uso",
       color: "orange" as const,
     },
   ];
 
   return (
-    <div className="mx-auto grid w-full max-w-[1080px] gap-4 p-4">
-      <Breadcrumbs items={[{ label: "Estatísticas" }]} />
-
-      <div className="grid gap-4">
-        <div className="grid gap-2">
-          <h1 className="text-2xl font-bold text-gray-700">
-            Estatísticas do Dicionário
-          </h1>
-          <p className="text-md text-gray-600">
-            Dados e análises sobre o crescimento e conteúdo do nosso dicionário
-          </p>
-        </div>
-
-        <StatisticsCards stats={quickStats} />
-
-        <div className="grid gap-4 lg:grid-cols-2">
-          <div className="rounded-2xl border border-gray-200 p-6">
-            <h3 className="mb-4 text-lg font-semibold text-gray-700">
-              Distribuição por Categoria
-            </h3>
-            <div className="max-h-64 space-y-3 overflow-y-auto">
-              {wordsPerCategory.map((item) => (
-                <div
-                  key={item.category}
-                  className="flex items-center justify-between"
-                >
-                  <span className="font-medium text-gray-700">
-                    {item.category}
-                  </span>
-                  <div className="flex items-center gap-2">
-                    <div className="h-2 w-24 rounded-full bg-gray-200">
-                      <div
-                        className="h-2 rounded-full bg-blue-600"
-                        style={{
-                          width: `${Math.max((item.count / wordsPerCategory[0].count) * 100, 2)}%`,
-                        }}
-                      />
-                    </div>
-                    <span className="w-12 text-right text-sm text-gray-600">
-                      {item.count}
-                    </span>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          <div className="rounded-2xl border border-gray-200 p-6">
-            <h3 className="mb-4 text-lg font-semibold text-gray-700">
-              Distribuição por Tamanho
-            </h3>
-            <div className="space-y-3">
-              {Object.entries(lengthDistribution)
-                .sort(([a], [b]) => a.localeCompare(b))
-                .map(([range, count]) => (
-                  <div
-                    key={range}
-                    className="flex items-center justify-between"
-                  >
-                    <span className="font-medium text-gray-700">
-                      {range} caracteres
-                    </span>
-                    <div className="flex items-center gap-2">
-                      <div className="h-2 w-24 rounded-full bg-gray-200">
-                        <div
-                          className="h-2 rounded-full bg-green-600"
-                          style={{
-                            width: `${Math.max((count / totalWords) * 100, 2)}%`,
-                          }}
-                        />
-                      </div>
-                      <span className="w-12 text-right text-sm text-gray-600">
-                        {count}
-                      </span>
-                    </div>
-                  </div>
-                ))}
-            </div>
-          </div>
-
-          <div className="rounded-2xl border border-gray-200 p-6">
-            <h3 className="mb-4 text-lg font-semibold text-gray-700">
-              Tipos de Palavras
-            </h3>
-            <div className="max-h-64 space-y-3 overflow-y-auto">
-              {Object.entries(partOfSpeechStats)
-                .sort(([, a], [, b]) => b - a)
-                .map(([pos, count]) => (
-                  <div key={pos} className="flex items-center justify-between">
-                    <span className="font-medium text-gray-700">{pos}</span>
-                    <div className="flex items-center gap-2">
-                      <div className="h-2 w-24 rounded-full bg-gray-200">
-                        <div
-                          className="h-2 rounded-full bg-purple-600"
-                          style={{
-                            width: `${Math.max((count / totalWords) * 100, 2)}%`,
-                          }}
-                        />
-                      </div>
-                      <span className="w-12 text-right text-sm text-gray-600">
-                        {count}
-                      </span>
-                    </div>
-                  </div>
-                ))}
-            </div>
-          </div>
-
-          <div className="rounded-2xl border border-gray-200 p-6">
-            <h3 className="mb-4 text-lg font-semibold text-gray-700">
-              Qualidade do Conteúdo
-            </h3>
-            <div className="space-y-4">
-              <div className="flex items-center justify-between">
-                <span className="font-medium text-gray-700">
-                  Com exemplos de uso
-                </span>
-                <span className="text-sm text-gray-600">
-                  {wordsWithExamples} (
-                  {Math.round((wordsWithExamples / totalWords) * 100)}%)
-                </span>
-              </div>
-              <div className="flex items-center justify-between">
-                <span className="font-medium text-gray-700">Com áudio</span>
-                <span className="text-sm text-gray-600">
-                  {wordsWithAudio} (
-                  {Math.round((wordsWithAudio / totalWords) * 100)}%)
-                </span>
-              </div>
-              <div className="flex items-center justify-between">
-                <span className="font-medium text-gray-700">
-                  Com múltiplos significados
-                </span>
-                <span className="text-sm text-gray-600">
-                  {words.filter((w) => w.means.length > 1).length} (
-                  {Math.round(
-                    (words.filter((w) => w.means.length > 1).length /
-                      totalWords) *
-                      100,
-                  )}
-                  %)
-                </span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div>
-          <h3 className="mb-4 text-lg font-semibold text-gray-700">
-            Sobre o Crescimento
-          </h3>
-          <div className="grid gap-4 md:grid-cols-2">
-            <div>
-              <h4 className="mb-2 font-medium text-gray-700">
-                Como o dicionário cresce
-              </h4>
-              <p className="text-sm text-gray-600">
-                Nosso dicionário cresce através de contribuições da comunidade,
-                pesquisa linguística e documentação do uso cotidiano da língua
-                portuguesa em Angola.
-              </p>
-            </div>
-            <div>
-              <h4 className="mb-2 font-medium text-gray-700">
-                Próximos objetivos
-              </h4>
-              <p className="text-sm text-gray-600">
-                Estamos trabalhando para adicionar mais exemplos de uso,
-                gravações de áudio e expandir as definições existentes.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <SchemaOrg
-        type="website"
-        title="Estatísticas - Dicionário angolano"
-        description="Veja as estatísticas detalhadas do Dicionário angolano"
-        url={`https://dicionarioangolano.com/statistics`}
-      />
-    </div>
+    <StatisticsContent
+      quickStats={quickStats}
+      wordsPerCategory={wordsPerCategory}
+      lengthDistribution={lengthDistribution}
+      partOfSpeechStats={partOfSpeechStats}
+      totalWords={totalWords}
+      wordsWithExamples={wordsWithExamples}
+      wordsWithAudio={wordsWithAudio}
+      wordsWithMultipleMeanings={wordsWithMultipleMeanings}
+    />
   );
 }

@@ -1,7 +1,21 @@
-import { LucideIcon } from "lucide-react";
+"use client";
+
+import {
+  BarChart3Icon,
+  BookOpenIcon,
+  TrendingUpIcon,
+  UsersIcon,
+} from "lucide-react";
+
+const ICON_MAP = {
+  book: BookOpenIcon,
+  chart: BarChart3Icon,
+  trend: TrendingUpIcon,
+  users: UsersIcon,
+};
 
 interface StatItem {
-  icon: LucideIcon;
+  icon: keyof typeof ICON_MAP;
   title: string;
   value: string;
   description: string;
@@ -44,10 +58,12 @@ export function StatisticsCards({ stats }: Props) {
     <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
       {stats.map((stat, index) => {
         const colors = colorClasses[stat.color];
+        const Icon = ICON_MAP[stat.icon];
+
         return (
           <div key={index} className={`${colors.bg} rounded-2xl p-6`}>
             <div className="mb-4 flex items-center justify-between">
-              <stat.icon size={24} className={colors.icon} />
+              {Icon && <Icon size={24} className={colors.icon} />}
             </div>
 
             <div className="space-y-2">

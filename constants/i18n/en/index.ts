@@ -19,6 +19,15 @@ import { study_guides } from "./study-guides";
 import { language_history } from "./language-history";
 import { contribute } from "./contribute";
 
+import { blog } from "./blog";
+import { category } from "./category";
+import { quiz } from "./quiz";
+import { exercises } from "./exercises";
+import { statistics } from "./statistics";
+import { search } from "./search";
+import { words } from "./words";
+import { word } from "./word";
+
 export const en = {
   menu,
   home,
@@ -40,4 +49,12 @@ export const en = {
   study_guides,
   language_history,
   contribute,
+  blog,
+  category,
+  quiz,
+  exercises,
+  statistics,
+  search,
+  words,
+  word,
 } as const;

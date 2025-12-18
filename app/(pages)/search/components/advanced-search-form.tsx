@@ -6,6 +6,7 @@ import { getCategories } from "@/data-access/get-categories";
 import { searchWords } from "@/app/actions/dictionary";
 import { WordItem } from "@/app/components/word-item";
 import { Word } from "@/interfaces/word";
+import { useLanguage } from "@/app/context/language-context";
 
 interface SearchFilters {
   query: string;
@@ -16,6 +17,7 @@ interface SearchFilters {
 }
 
 export function AdvancedSearchForm() {
+  const { t } = useLanguage();
   const [filters, setFilters] = useState<SearchFilters>({
     query: "",
     category: "",
@@ -66,33 +68,33 @@ export function AdvancedSearchForm() {
       <div className="rounded-xl border border-gray-200 bg-white p-6">
         <h2 className="mb-4 flex items-center gap-2 text-lg font-semibold text-gray-700">
           <FilterIcon size={20} />
-          Filtros de Busca
+          {t("search.title")}
         </h2>
 
         <div className="grid gap-4">
           <div className="grid gap-2">
             <label className="text-sm font-medium text-gray-700">
-              Palavra ou expressão
+              {t("search.form.placeholder")}
             </label>
             <input
               type="text"
               value={filters.query}
               onChange={(e) => handleInputChange("query", e.target.value)}
-              placeholder="Digite a palavra que procura..."
+              placeholder={t("search.form.placeholder")}
               className="w-full rounded-xl border border-gray-300 px-3 py-2 pl-4 focus:ring-2 focus:ring-blue-500 focus:outline-none"
             />
           </div>
 
           <div className="grid gap-2">
             <label className="text-sm font-medium text-gray-700">
-              Categoria (letra inicial)
+              {t("search.form.category_label")}
             </label>
             <select
               value={filters.category}
               onChange={(e) => handleInputChange("category", e.target.value)}
               className="w-full rounded-xl border border-gray-300 px-3 py-2 pl-4 focus:ring-2 focus:ring-blue-500 focus:outline-none"
             >
-              <option value="">Todas as categorias</option>
+              <option value="">{t("blog.categories.all")}</option>
               {categories.map((category) => (
                 <option key={category} value={category}>
                   {category.toUpperCase()}
@@ -160,14 +162,14 @@ export function AdvancedSearchForm() {
               className="flex cursor-pointer items-center gap-2 rounded-xl bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700 disabled:bg-blue-400"
             >
               <SearchIcon size={16} />
-              {isSearching ? "Buscando..." : "Buscar"}
+              {isSearching ? "..." : t("search.form.search_button")}
             </button>
             <button
               onClick={handleReset}
               className="flex cursor-pointer items-center gap-2 rounded-xl border border-gray-300 px-4 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-50"
             >
               <XIcon size={16} />
-              Limpar
+              {t("search.form.clear_filters")}
             </button>
           </div>
         </div>
@@ -176,23 +178,24 @@ export function AdvancedSearchForm() {
       {hasSearched && (
         <div className="rounded-xl border border-gray-200 bg-white p-6">
           <h3 className="mb-4 text-lg font-semibold text-gray-700">
-            Resultados da Busca
+            Resultados
           </h3>
 
           {results.length === 0 ? (
             <div className="py-8 text-center">
               <p className="text-gray-500">
-                Nenhuma palavra encontrada com os filtros aplicados.
+                {t("search.results.none").replace("{query}", filters.query)}
               </p>
               <p className="mt-2 text-sm text-gray-400">
-                Tente ajustar os filtros ou usar termos diferentes.
+                {t("search.results.try_again")}
               </p>
             </div>
           ) : (
             <div className="grid gap-4">
               <p className="text-sm text-gray-600">
-                Encontradas {results.length} palavra
-                {results.length !== 1 ? "s" : ""}
+                {t("search.results.found")
+                  .replace("{count}", results.length.toString())
+                  .replace("{query}", filters.query)}
               </p>
 
               <div className="grid gap-4">

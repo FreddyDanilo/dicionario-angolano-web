@@ -1,3 +1,5 @@
+"use client";
+
 import { ROUTES } from "@/constants/urls";
 import { Word } from "@/interfaces/word";
 import {
@@ -6,12 +8,14 @@ import {
   Volume2Icon,
 } from "lucide-react";
 import Link from "next/link";
+import { useLanguage } from "@/app/context/language-context";
 
 interface Props {
   item: Word;
 }
 
 export function WordItem({ item }: Props) {
+  const { t } = useLanguage();
   const hasAudio = item.audio;
   const hasExample = item.examples;
 
@@ -21,28 +25,51 @@ export function WordItem({ item }: Props) {
       className={
         "flex items-center justify-between gap-2 rounded-2xl border border-gray-300 p-5 transition duration-200 hover:border-gray-500"
       }
-      aria-label={`Ver palavra: ${item.word}${item.isSensitive ? " (conteúdo sensível)" : ""}`}
+      aria-label={`${t("words.word_card.read_more")}: ${item.word}${
+        item.isSensitive ? ` (${t("word.sensitive")})` : ""
+      }`}
     >
       <p className="flex items-center gap-2 font-bold capitalize">
         {item.word}
       </p>
 
-      <div className="flex items-center gap-1" aria-label="Recursos disponíveis">
+      <div
+        className="flex items-center gap-1"
+        aria-label={t("words.word_card.features")}
+      >
         {item.isSensitive && (
-          <div title="Palavra sensível" className="flex items-center gap-1">
-            <TriangleAlertIcon size={16} className="text-yellow-500" aria-label="Conteúdo sensível" />
+          <div title={t("word.sensitive")} className="flex items-center gap-1">
+            <TriangleAlertIcon
+              size={16}
+              className="text-yellow-500"
+              aria-label={t("word.sensitive")}
+            />
           </div>
         )}
 
         {hasExample && (
-          <div title="Exemplos disponíveis" className="flex items-center gap-1">
-            <MessageCircleMoreIcon size={16} className="text-gray-700" aria-label="Tem exemplos" />
+          <div
+            title={t("words.word_card.examples")}
+            className="flex items-center gap-1"
+          >
+            <MessageCircleMoreIcon
+              size={16}
+              className="text-gray-700"
+              aria-label={t("words.word_card.examples")}
+            />
           </div>
         )}
 
         {hasAudio && (
-          <div title="Áudio disponível" className="flex items-center gap-1">
-            <Volume2Icon size={16} className="text-gray-700" aria-label="Tem áudio" />
+          <div
+            title={t("word.sections.audio")}
+            className="flex items-center gap-1"
+          >
+            <Volume2Icon
+              size={16}
+              className="text-gray-700"
+              aria-label={t("word.sections.audio")}
+            />
           </div>
         )}
       </div>

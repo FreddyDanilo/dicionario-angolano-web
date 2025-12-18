@@ -9,6 +9,7 @@ import { LiaTelegram } from "react-icons/lia";
 import { TbBrandFacebook } from "react-icons/tb";
 
 import { motion } from "framer-motion";
+import { useLanguage } from "@/app/context/language-context";
 
 type ShareProps = { title: string };
 
@@ -36,9 +37,13 @@ const shareButtons = [
 ];
 
 export function SharePage({ title }: ShareProps) {
+  const { t } = useLanguage();
+
   return (
     <div className="grid gap-2">
-      <p className="text-sm font-semibold text-gray-700">Compartilhe</p>
+      <p className="text-sm font-semibold text-gray-700">
+        {t("word.share.title")}
+      </p>
 
       <div className="flex gap-2">
         {shareButtons.map((button, i) => (

@@ -1,7 +1,10 @@
+"use client";
+
 import { PlaySound } from "@/app/components/play-sound";
 import { ROUTES } from "@/constants/urls";
 import Link from "next/link";
 import React from "react";
+import { useLanguage } from "@/app/context/language-context";
 
 interface Props {
   word: string;
@@ -10,6 +13,8 @@ interface Props {
 }
 
 export function WordHeader({ word, audio, syllables }: Props) {
+  const { t } = useLanguage();
+
   return (
     <div>
       <div className="flex items-center gap-2">
@@ -24,7 +29,7 @@ export function WordHeader({ word, audio, syllables }: Props) {
 
       <p
         className="pl-4 text-sm font-bold text-gray-700"
-        title="Separação silábica"
+        title={t("word.syllables_label") || "Separação silábica"}
       >
         • {syllables}
       </p>

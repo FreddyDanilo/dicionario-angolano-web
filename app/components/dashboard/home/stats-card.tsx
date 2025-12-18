@@ -4,7 +4,7 @@ interface StatsCardProps {
   label: string;
   value: number | string;
   icon: LucideIcon;
-  colorClass: string; // e.g., "bg-blue-100 text-blue-600"
+  colorClass: string; 
 }
 
 export function StatsCard({

@@ -68,7 +68,7 @@ export function WordDetails({ word }: Props) {
 
       <Download />
 
-      {/* <WordSuggestionForm word={word.word} /> */}
+      {}
 
       <WordAuthors authors={authors} />
 

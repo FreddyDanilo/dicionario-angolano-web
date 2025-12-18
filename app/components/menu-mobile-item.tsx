@@ -38,7 +38,7 @@ type MenuItem = {
 };
 
 const menuItems: MenuItem[] = [
-  // Seção principal
+  
   { href: "/", labelKey: "menu.home", icon: HomeIcon, section: "main" },
   {
     href: ROUTES.about_us,
@@ -60,7 +60,7 @@ const menuItems: MenuItem[] = [
     section: "main",
   },
 
-  // Seção educacional
+  
   {
     href: ROUTES.educational_resources,
     labelKey: "menu.educational_resources",
@@ -92,7 +92,7 @@ const menuItems: MenuItem[] = [
     section: "educational",
   },
 
-  // Seção de ferramentas
+  
   {
     href: ROUTES.search,
     labelKey: "menu.advanced_search",
@@ -118,7 +118,7 @@ const menuItems: MenuItem[] = [
     section: "tools",
   },
 
-  // Seção externa
+  
   {
     href: URL.google_play,
     labelKey: "menu.app_google_play",
@@ -133,7 +133,7 @@ const menuItems: MenuItem[] = [
     section: "external",
   },
 
-  // Seção legal
+  
   {
     href: ROUTES.disclaimer,
     labelKey: "menu.disclaimer",

@@ -26,7 +26,7 @@ const faqStructure = [
 export function FAQContent() {
   const { t } = useLanguage();
 
-  // Get unique categories
+  
   const categoriesKey = [
     ...new Set(faqStructure.map((item) => item.categoryKey)),
   ];

@@ -6,6 +6,7 @@ import { PostCategories } from "./post-categories";
 import { ROUTES } from "@/constants/urls";
 import Link from "next/link";
 import { ArrowUpRightIcon } from "lucide-react";
+import { useLanguage } from "@/app/context/language-context";
 
 interface Props {
   latestPosts: PostCategory[];
@@ -14,6 +15,8 @@ interface Props {
 export function BlogLatestPosts({
   latestPosts: [last, penultimate, antepenultimate],
 }: Props) {
+  const { t } = useLanguage();
+
   return (
     <div className="grid gap-4 md:aspect-video md:grid-cols-[1fr_360px]">
       <div className="group relative aspect-square h-full overflow-hidden rounded-2xl md:aspect-auto">
@@ -26,7 +29,7 @@ export function BlogLatestPosts({
           height={0}
         />
 
-        <div className="absolute bottom-0 left-0 flex h-[95%] w-full flex-col justify-end overflow-hidden bg-gradient-to-t from-black to-transparent p-4 transition-all duration-300 group-hover:h-[100%] md:h-[75%]">
+        <div className="absolute bottom-0 left-0 flex h-[95%] w-full flex-col justify-end overflow-hidden bg-linear-to-t from-black to-transparent p-4 transition-all duration-300 group-hover:h-[100%] md:h-[75%]">
           <div className="grid gap-2">
             <PostCategories categories={last.categories} isAlternative />
 
@@ -65,7 +68,7 @@ export function BlogLatestPosts({
             height={0}
           />
 
-          <div className="absolute bottom-0 left-0 flex h-[95%] w-full flex-col justify-end overflow-hidden bg-gradient-to-t from-black to-transparent p-4 transition-all duration-300 group-hover:h-[100%]">
+          <div className="absolute bottom-0 left-0 flex h-[95%] w-full flex-col justify-end overflow-hidden bg-linear-to-t from-black to-transparent p-4 transition-all duration-300 group-hover:h-[100%]">
             <div className="grid gap-2">
               <PostCategories
                 categories={penultimate.categories}
@@ -106,7 +109,7 @@ export function BlogLatestPosts({
             height={0}
           />
 
-          <div className="absolute bottom-0 left-0 flex h-[95%] w-full flex-col justify-end overflow-hidden bg-gradient-to-t from-black to-transparent p-4 transition-all duration-300 group-hover:h-[100%]">
+          <div className="absolute bottom-0 left-0 flex h-[95%] w-full flex-col justify-end overflow-hidden bg-linear-to-t from-black to-transparent p-4 transition-all duration-300 group-hover:h-[100%]">
             <div className="grid gap-2">
               <PostCategories
                 categories={antepenultimate.categories}
