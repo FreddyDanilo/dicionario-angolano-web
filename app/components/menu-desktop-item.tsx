@@ -1,5 +1,5 @@
-import Link from "next/link";
 import { ROUTES } from "@/constants/urls";
+import Link from "next/link";
 import { Fragment } from "react";
 
 export function MenuDesktopItem() {
