@@ -44,7 +44,7 @@ export const word = {
     definitions: "Significado",
     description: "Descrição",
     english_meanings: "Meanings in English",
-    examples: "Examples of use",
+    examples: "Exemplos de Uso",
     synonyms: "Sinônimos",
     related: "Palavras Relacionadas",
     audio: "Pronúncia",

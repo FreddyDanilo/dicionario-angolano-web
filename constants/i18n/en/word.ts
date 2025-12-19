@@ -43,7 +43,7 @@ export const word = {
     definitions: "Meaning",
     description: "Description",
     english_meanings: "Meanings in English",
-    examples: "Usage Examples",
+    examples: "Examples of use",
     synonyms: "Synonyms",
     related: "Related Words",
     audio: "Pronunciation",
