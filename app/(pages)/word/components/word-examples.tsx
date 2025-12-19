@@ -1,9 +1,8 @@
 "use client";
 
-import { MessageSquareIcon } from "lucide-react";
-import { pluralize } from "@/helpers/pluralize";
-import { Example } from "@/interfaces/word";
 import { useLanguage } from "@/app/context/language-context";
+import { Example } from "@/interfaces/word";
+import { MessageSquareIcon } from "lucide-react";
 
 interface Props {
   examples: Example[] | undefined;
@@ -18,11 +17,7 @@ export function WordExamples({ examples }: Props) {
     <div className="rounded-2xl bg-linear-to-r from-teal-50 to-cyan-50 p-6">
       <h2 className="mb-4 flex items-center gap-2 text-lg font-bold text-gray-700">
         <MessageSquareIcon size={18} className="text-teal-600" />
-        {}
-        {pluralize({
-          value: t("word.sections.examples"),
-          size: examples.length,
-        })}
+        {t("word.sections.examples")}
       </h2>
 
       <div className="space-y-4">
@@ -38,7 +33,7 @@ export function WordExamples({ examples }: Props) {
                 <div className="mt-3 border-l-4 border-amber-400 pl-3">
                   <p className="text-sm font-medium text-gray-600">
                     <span className="text-amber-600">🌍</span>{" "}
-                    {t("word.example_translation_label") || "Tradução"}:
+                    {t("word.example_translation_label")}:
                   </p>
                   <p className="font-medium text-gray-700">
                     {example.translation}

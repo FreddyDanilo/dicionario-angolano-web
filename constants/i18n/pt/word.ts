@@ -1,6 +1,6 @@
 export const word = {
   breadcrumbs: "Palavra",
-
+  example_translation_label: "Tradução",
   feedback: {
     title: "Encontrou um erro?",
     report_button: "Reportar Erro",
