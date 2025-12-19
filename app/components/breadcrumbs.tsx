@@ -1,6 +1,9 @@
+"use client";
+
 import Link from "next/link";
 import { ChevronRightIcon, HomeIcon } from "lucide-react";
 import { Fragment } from "react";
+import { useLanguage } from "@/app/context/language-context";
 
 interface Props {
   items: { label: string; href?: string }[];
@@ -19,6 +22,8 @@ function getResponsiveText(text: string): { mobile: string; desktop: string } {
 }
 
 export function Breadcrumbs({ items }: Props) {
+  const { t } = useLanguage();
+
   return (
     <nav
       aria-label="Breadcrumb"
@@ -29,7 +34,7 @@ export function Breadcrumbs({ items }: Props) {
         className="flex shrink-0 items-center gap-1 text-gray-600 transition-colors hover:text-gray-900"
       >
         <HomeIcon size={16} />
-        <span className="hidden sm:inline">Início</span>
+        <span className="hidden sm:inline">{t("menu.home")}</span>
       </Link>
 
       {items.map((item, index) => {
