@@ -1,14 +1,11 @@
 {
-  "version": "9.0.5",
+  "version": "9.0.6",
   "news": [
-    "⭐ Novas funcionalidades adicionadas na criação de vídeos (experimental)",
-    "Multidiomas no criador de vídeos adicionados",
-    "Performance aprimorada ao exportar vídeos",
-    "Bug ao compartilhar/salvar postagem no iphone com proporção 9:16",
-    "Novas proporções de postagens adicionadas",
-    "Limpeza do cache automático",
-    "Histórico de últimas postagens adicionado",
-    "Estatísticas de criações adicionada",
-    "Bug de papel de parede personalizado desaparecer sozinho corrigido"
+    "Bug ao selecionar cor em destaque corrigido",
+    "Tamanho do aplicativo reduzido",
+    "Histórico de últimas postagens criadas aumentado para 20",
+    "Adicionar com desejada com o HEX adicionado",
+    "Bug de imagens selecionadas sempre serem quadradas no iOS corrigido",
+    "Bug ao posicionar stickers no iOS corrigido"
   ]
 }
