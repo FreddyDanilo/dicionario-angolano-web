@@ -9,6 +9,7 @@ import {
   PlusCircle,
   List,
   ChevronDown,
+  Lightbulb,
 } from "lucide-react";
 import { useState } from "react";
 import clsx from "clsx";
@@ -28,7 +29,7 @@ export function Sidebar() {
   const isChildActive = (basePath: string) => pathname.startsWith(basePath);
 
   return (
-    <aside className="flex min-h-screen w-64 flex-col border-r border-gray-200 bg-white text-gray-900">
+    <aside className="flex min-h-screen w-96 flex-col border-r border-gray-200 bg-white text-gray-900">
       <nav className="flex-1 space-y-2 overflow-y-auto p-4">
         <Link
           href="/dashboard"
@@ -154,6 +155,19 @@ export function Sidebar() {
             </div>
           )}
         </div>
+
+        <Link
+          href="/dashboard/suggestions"
+          className={clsx(
+            "flex items-center gap-3 rounded-lg px-3 py-2.5 transition-colors",
+            isActive("/dashboard/suggestions")
+              ? "bg-gray-100 text-gray-900"
+              : "text-gray-600 hover:bg-gray-50 hover:text-gray-900",
+          )}
+        >
+          <Lightbulb size={20} />
+          <span className="font-medium">Sugestões</span>
+        </Link>
       </nav>
     </aside>
   );

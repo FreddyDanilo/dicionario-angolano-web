@@ -5,7 +5,7 @@ export default function DashboardLayout({ children }: { children: ReactNode }) {
   return (
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar />
-      <div className="grid w-full max-w-[1080px] p-4">{children}</div>
+      <div className="grid w-full p-4">{children}</div>
     </div>
   );
 }
