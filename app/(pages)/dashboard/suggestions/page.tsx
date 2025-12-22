@@ -1,6 +1,8 @@
 import { Breadcrumbs } from "@/app/components/breadcrumbs";
 import { getSuggestions } from "@/data-access/get-suggestions";
 import { SuggestionsTable } from "@/app/components/dashboard/suggestions-table";
+import { Suspense } from "react";
+import { PageLoading } from "@/app/components/loading";
 
 export default async function SuggestionsPage() {
   const { suggestions } = await getSuggestions();
@@ -20,7 +22,9 @@ export default async function SuggestionsPage() {
         </h1>
       </div>
 
-      <SuggestionsTable suggestions={suggestions} />
+      <Suspense fallback={<PageLoading />}>
+        <SuggestionsTable suggestions={suggestions} />
+      </Suspense>
     </div>
   );
 }
