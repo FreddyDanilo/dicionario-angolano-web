@@ -12,6 +12,7 @@ import { AboutSection } from "./components/about-section";
 import { HeroSection } from "./components/hero-section";
 import { RandomWords } from "./components/random-words";
 import { UsefulLinksSection } from "./components/useful-links-section";
+import { getVisitorCount } from "@/data-access/get-metrics";
 
 export const metadata: Metadata = {
   title:
@@ -41,10 +42,12 @@ export const metadata: Metadata = {
   authors: [{ name: "Freddy Danilo", url: "https://freddydanilo.com" }],
 };
 
-export default function HomePage() {
+export default async function HomePage() {
+  const visitorCount = await getVisitorCount();
+
   return (
     <div>
-      <HeroSection />
+      <HeroSection totalVisitors={visitorCount} />
 
       <div className="mx-auto grid w-full max-w-[1080px]">
         <div className="grid items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
@@ -54,7 +57,7 @@ export default function HomePage() {
             <QuizHighlights />
           </div>
 
-          <div className="grid gap-4 md:sticky md:top-[96px]">
+          <div className="md:top-24` grid gap-4 md:sticky">
             <RandomWord />
             <BannerSquareAds />
             <Dudopost />

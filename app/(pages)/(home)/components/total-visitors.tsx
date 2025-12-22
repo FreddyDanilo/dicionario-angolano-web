@@ -4,7 +4,11 @@ import { useLanguage } from "@/app/context/language-context";
 import { motion } from "framer-motion";
 import CountUp from "react-countup";
 
-export function TotalVisitors() {
+interface TotalVisitorsProps {
+  count: number;
+}
+
+export function TotalVisitors({ count }: TotalVisitorsProps) {
   const { t } = useLanguage();
 
   return (
@@ -37,7 +41,7 @@ export function TotalVisitors() {
 
       <div className="flex items-center gap-1.5 text-sm font-medium text-gray-600">
         <span className="flex items-center font-bold text-gray-900">
-          <CountUp end={12000} prefix="+" duration={2} />
+          <CountUp end={count} prefix="+" duration={2} />
         </span>
         <span>{t("home.hero.monthly_visitors")}</span>
       </div>

@@ -18,6 +18,7 @@
     "db:prod": "prisma generate"
   },
   "dependencies": {
+    "@google-analytics/data": "^5.2.1",
     "@gsap/react": "^2.1.2",
     "@hookform/resolvers": "^5.2.2",
     "@prisma/client": "^5.22.0",

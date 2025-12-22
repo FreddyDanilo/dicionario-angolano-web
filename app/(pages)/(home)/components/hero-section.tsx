@@ -8,7 +8,11 @@ import { Download } from "./download";
 import { Title } from "./title";
 import { TotalVisitors } from "./total-visitors";
 
-export function HeroSection() {
+interface HeroSectionProps {
+  totalVisitors: number;
+}
+
+export function HeroSection({ totalVisitors }: HeroSectionProps) {
   const { t } = useLanguage();
 
   return (
@@ -17,7 +21,7 @@ export function HeroSection() {
 
       <div className="relative mx-auto grid w-full max-w-[1080px] gap-12 lg:grid-cols-2 lg:items-center">
         <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
-          <TotalVisitors />
+          <TotalVisitors count={totalVisitors} />
 
           <Title />
 
