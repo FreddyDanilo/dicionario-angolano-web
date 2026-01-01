@@ -1,11 +1,21 @@
 {
-  "version": "9.0.6",
+  "version": "9.0.7",
   "news": [
-    "Bug ao selecionar cor em destaque corrigido",
-    "Tamanho do aplicativo reduzido",
-    "Histórico de últimas postagens criadas aumentado para 20",
-    "Adicionar com desejada com o HEX adicionado",
-    "Bug de imagens selecionadas sempre serem quadradas no iOS corrigido",
-    "Bug ao posicionar stickers no iOS corrigido"
+    "Editar postagens que estão no hitórico de postagens adicionado",
+    "Criar postagens com colaboração de outras páginas",
+    "Criar postagens com publicidade",
+    "Posicionar o papel de parede",
+    "Definir modo de encaixe do papel de parede adicionado",
+    "+1 fonte de letra adicionada",
+    "Link do botão atualizar no iOS corrigido",
+    "Sistema de atualização do app melhorado",
+    "Bug de precisar clicar duas vezes ao usar pela primeira vez o botão on-off @ corrigido",
+    "Bug do Sticker que não apagava corrigido",
+    "Bug do Sticker que voltava a posição inicial quando tentavas rotacionar ou redimensionar corrigido",
+    "Novo estilo de postagem adicionado",
+    "Capas de alguns estilos de postagem atualizadas",
+    "Assinaturas adicionadas",
+    "Sistema de ganhar estrelas melhorado",
+    "Performance ao salvar vídeos melhorada"
   ]
 }
