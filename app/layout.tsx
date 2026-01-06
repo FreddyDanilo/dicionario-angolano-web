@@ -1,3 +1,4 @@
+import { ConsoleGreeter } from "@/app/components/console-greeter";
 import { CookieConsent } from "@/app/components/cookie-conset";
 import { Footer } from "@/app/components/footer";
 import { GoogleAnalytics } from "@/app/components/google-analytics";
@@ -62,6 +63,7 @@ export default function RootLayout({
       </head>
       <body className={space_grotesk.className}>
         <LanguageProvider>
+          <ConsoleGreeter />
           <div>
             <Navbar />
             <main>

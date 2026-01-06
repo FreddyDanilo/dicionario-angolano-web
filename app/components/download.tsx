@@ -16,6 +16,7 @@ export function Download() {
             alt="Baixar no google play"
             sizes="100vw"
             className="rounded-xl"
+            style={{ height: "auto" }}
             title="Baixar no google play"
           />
         </Link>
@@ -28,6 +29,7 @@ export function Download() {
             alt="Baixar na app store"
             sizes="100vw"
             className="rounded-xl"
+            style={{ height: "auto" }}
             title="Baixar na app store"
           />
         </Link>

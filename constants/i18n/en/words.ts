@@ -12,5 +12,6 @@ export const words = {
     synonyms: "Synonyms",
     examples: "Examples",
     read_more: "View details",
+    features: "Features",
   },
 };
