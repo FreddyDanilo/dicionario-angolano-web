@@ -116,4 +116,67 @@ export const contribute = {
       },
     },
   },
+  features: {
+    love: {
+      title: "Feito com Amor",
+      text: "Cada palavra do nosso dicionário é cuidadosamente revisada e adicionada com carinho.",
+    },
+    community: {
+      title: "Comunidade Ativa",
+      text: "Mais de 1.000 pessoas já contribuíram com palavras e sugestões para nosso dicionário.",
+    },
+    culture: {
+      title: "Preservação Cultural",
+      text: "Cada contribuição ajuda a preservar a riqueza linguística e cultural de Angola.",
+    },
+  },
+  methods: {
+    title: "Formas de Contribuir",
+    new_words: {
+      title: "Sugerir Novas Palavras",
+      text: "Conhece uma palavra angolana que não está no nosso dicionário? Sugira para nós! Inclua a palavra, significado e, se possível, exemplos de uso.",
+    },
+    corrections: {
+      title: "Correções e Melhorias",
+      text: "Encontrou algum erro ou tem uma sugestão de melhoria? Reporte através do botão 'Erro encontrado?' nas páginas das palavras.",
+    },
+    examples: {
+      title: "Exemplos de Uso",
+      text: "Ajude a enriquecer nosso dicionário sugerindo frases e contextos onde as palavras são usadas no dia a dia em Angola.",
+    },
+    audio: {
+      title: "Gravações de Áudio",
+      text: "Se você tem uma boa pronúncia angolana, pode nos ajudar gravando áudios para as palavras do dicionário.",
+    },
+  },
+  sidebar: {
+    quick: {
+      title: "Contribuição Rápida",
+      text: "Tem uma palavra para sugerir agora mesmo? Use o formulário abaixo:",
+    },
+    impact: {
+      title: "Impacto da Comunidade",
+      items: {
+        received: "Contribuições recebidas",
+        added: "Palavras adicionadas",
+        corrections: "Correções aplicadas",
+        active: "Contribuidores ativos",
+      },
+    },
+    recognition: {
+      title: "Reconhecimento",
+      text: "Valorizamos cada contribuição! Contribuidores ativos são reconhecidos:",
+      items: {
+        0: "Créditos na página 'Sobre'",
+        1: "Menção nas redes sociais",
+        2: "Certificado de contribuição",
+        3: "Acesso antecipado a novidades",
+      },
+    },
+    help: {
+      title: "Precisa de Ajuda?",
+      text: "Tem dúvidas sobre como contribuir? Entre em contato conosco!",
+      button: "Falar Conosco",
+    },
+  },
 };

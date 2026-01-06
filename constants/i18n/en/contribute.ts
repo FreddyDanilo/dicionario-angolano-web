@@ -116,4 +116,67 @@ export const contribute = {
       },
     },
   },
+  features: {
+    love: {
+      title: "Made with Love",
+      text: "Each word in our dictionary is carefully reviewed and added with care.",
+    },
+    community: {
+      title: "Active Community",
+      text: "More than 1,000 people have already contributed words and suggestions to our dictionary.",
+    },
+    culture: {
+      title: "Cultural Preservation",
+      text: "Every contribution helps preserve Angola's linguistic and cultural richness.",
+    },
+  },
+  methods: {
+    title: "Ways to Contribute",
+    new_words: {
+      title: "Suggest New Words",
+      text: "Know an Angolan word that isn't in our dictionary? Suggest it to us! Include the word, meaning, and if possible, usage examples.",
+    },
+    corrections: {
+      title: "Corrections and Improvements",
+      text: "Found an error or have an improvement suggestion? Report via the 'Error found?' button on word pages.",
+    },
+    examples: {
+      title: "Usage Examples",
+      text: "Help enrich our dictionary by suggesting phrases and contexts where words are used in daily life in Angola.",
+    },
+    audio: {
+      title: "Audio Recordings",
+      text: "If you have good Angolan pronunciation, you can help us by recording audio for dictionary words.",
+    },
+  },
+  sidebar: {
+    quick: {
+      title: "Quick Contribution",
+      text: "Have a word to suggest right now? Use the form below:",
+    },
+    impact: {
+      title: "Community Impact",
+      items: {
+        received: "Contributions received",
+        added: "Words added",
+        corrections: "Corrections applied",
+        active: "Active contributors",
+      },
+    },
+    recognition: {
+      title: "Recognition",
+      text: "We value every contribution! Active contributors are recognized:",
+      items: {
+        0: "Credits on the 'About' page",
+        1: "Mention on social media",
+        2: "Contribution certificate",
+        3: "Early access to new features",
+      },
+    },
+    help: {
+      title: "Need Help?",
+      text: "Have questions about how to contribute? Contact us!",
+      button: "Contact Us",
+    },
+  },
 };
