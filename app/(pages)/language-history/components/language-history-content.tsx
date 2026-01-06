@@ -55,7 +55,7 @@ export function LanguageHistoryContent() {
               <div className="space-y-4 text-blue-900">
                 <p>{t("language_history.evolution.p1")}</p>
                 <ul className="grid gap-3 md:grid-cols-2">
-                  <div className="rounded-xl bg-white p-4 shadow-sm">
+                  <div className="rounded-xl bg-white p-4">
                     <h3 className="mb-2 font-bold text-blue-800">
                       {t("language_history.evolution.stages.0.title")}
                     </h3>
@@ -63,7 +63,7 @@ export function LanguageHistoryContent() {
                       {t("language_history.evolution.stages.0.text")}
                     </p>
                   </div>
-                  <div className="rounded-xl bg-white p-4 shadow-sm">
+                  <div className="rounded-xl bg-white p-4">
                     <h3 className="mb-2 font-bold text-blue-800">
                       {t("language_history.evolution.stages.1.title")}
                     </h3>

@@ -27,5 +27,6 @@ export const search = {
     found: "{count} results found for '{query}'",
     none: "No results found for '{query}'",
     try_again: "Try different terms or remove filters.",
+    word_plural: "words",
   },
 };

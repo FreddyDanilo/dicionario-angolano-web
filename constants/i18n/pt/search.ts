@@ -27,5 +27,6 @@ export const search = {
     found: "{count} resultados encontrados para '{query}'",
     none: "Nenhum resultado encontrado para '{query}'",
     try_again: "Tente termos diferentes ou remova os filtros.",
+    word_plural: "palavras",
   },
 };
