@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "API para Desenvolvedores | Dicionário de Português de Angola",
     siteName: "Dicionário angolano",
-    images: ["https://dicionarioangolano.com/banner.png"],
+    images: ["https://dicionarioangolano.com/banner-api.png"],
     description:
       "Acessa o banco de dados do dicionário angolano gratuitamente.",
   },
