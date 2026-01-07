@@ -21,11 +21,6 @@ export function UsefulLinksSection() {
           href: "/category/a",
           description: t("home.useful_links.items.categories.desc"),
         },
-        
-        
-        
-        
-        
         {
           title: t("home.useful_links.items.quiz.title"),
           href: "/quiz",
@@ -50,6 +45,11 @@ export function UsefulLinksSection() {
           title: t("home.useful_links.items.history.title"),
           href: "/language-history",
           description: t("home.useful_links.items.history.desc"),
+        },
+        {
+          title: t("home.useful_links.items.api.title"),
+          href: "/api",
+          description: t("home.useful_links.items.api.desc"),
         },
       ],
     },

@@ -62,6 +62,10 @@ export const home = {
         title: "Editorial Guidelines",
         desc: "Our quality standards",
       },
+      api: {
+        title: "API",
+        desc: "Documentation for developers",
+      },
     },
   },
   about: {

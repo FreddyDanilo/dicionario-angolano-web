@@ -65,6 +65,10 @@ export const home = {
         title: "Diretrizes Editoriais",
         desc: "Nossos padrões de qualidade",
       },
+      api: {
+        title: "API",
+        desc: "Documentação para desenvolvedores",
+      },
     },
   },
   about: {

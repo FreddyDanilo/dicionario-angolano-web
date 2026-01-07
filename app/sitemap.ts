@@ -47,11 +47,6 @@ const staticPagesConfig: StaticPageConfig[] = [
     priority: 0.9,
     changeFrequency: "daily",
   },
-  
-  
-  
-  
-  
   {
     path: "quiz",
     priority: 0.8,
@@ -66,6 +61,11 @@ const staticPagesConfig: StaticPageConfig[] = [
     path: "contact",
     priority: 0.7,
     changeFrequency: "monthly",
+  },
+  {
+    path: "api",
+    priority: 0.5,
+    changeFrequency: "yearly",
   },
   {
     path: "privacy-policy",
@@ -172,17 +172,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       }),
     );
 
-    const [wordsData, categoriesData,  quizzes] =
-      await Promise.all([
-        getWords(),
-        getCategories(),
-        
-        
-        
-        
-        
-        Promise.resolve(getQuizzes()),
-      ]);
+    const [wordsData, categoriesData, quizzes] = await Promise.all([
+      getWords(),
+      getCategories(),
+
+      Promise.resolve(getQuizzes()),
+    ]);
 
     const wordPages: SitemapEntry[] = wordsData.words.map(({ word }) => ({
       url: `${baseUrl}word/${encodeURIComponent(word)}`,
@@ -190,22 +185,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly" as const,
       priority: 0.9,
     }));
-
-    
-    
-    
-    
-    
-    
-
-    
-    
-    
-    
-    
-    
-    
-    
 
     const wordCategoryPages: SitemapEntry[] = categoriesData.categories.map(
       (category) => ({
@@ -226,8 +205,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const allPages: SitemapEntry[] = [
       ...staticPages,
       ...wordPages,
-      
-      
+
       ...wordCategoryPages,
       ...quizPages,
     ].sort((a, b) => (b.priority || 0) - (a.priority || 0));
