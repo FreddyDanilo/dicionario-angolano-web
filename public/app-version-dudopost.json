@@ -1,21 +1,4 @@
 {
-  "version": "9.0.7",
-  "news": [
-    "Editar postagens que estão no hitórico de postagens adicionado",
-    "Criar postagens com colaboração de outras páginas",
-    "Criar postagens com publicidade",
-    "Posicionar o papel de parede",
-    "Definir modo de encaixe do papel de parede adicionado",
-    "+1 fonte de letra adicionada",
-    "Link do botão atualizar no iOS corrigido",
-    "Sistema de atualização do app melhorado",
-    "Bug de precisar clicar duas vezes ao usar pela primeira vez o botão on-off @ corrigido",
-    "Bug do Sticker que não apagava corrigido",
-    "Bug do Sticker que voltava a posição inicial quando tentavas rotacionar ou redimensionar corrigido",
-    "Novo estilo de postagem adicionado",
-    "Capas de alguns estilos de postagem atualizadas",
-    "Assinaturas adicionadas",
-    "Sistema de ganhar estrelas melhorado",
-    "Performance ao salvar vídeos melhorada"
-  ]
+  "version": "9.0.8",
+  "news": ["Melhorias no gerador de vídeos"]
 }
