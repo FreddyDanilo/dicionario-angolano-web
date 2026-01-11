@@ -16,7 +16,7 @@ export function HeroSection({ totalVisitors }: HeroSectionProps) {
   const { t } = useLanguage();
 
   return (
-    <section className="relative flex min-h-[90vh] flex-col items-center justify-center overflow-x-hidden bg-white px-4 pt-24 pb-16 md:pt-32">
+    <section className="overflow relative flex min-h-[90vh] flex-col items-center justify-center bg-white px-4 pt-24 pb-16 md:pt-32">
       <div className="absolute inset-0 z-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-size-[24px_24px]"></div>
 
       <div className="relative mx-auto grid w-full max-w-[1080px] gap-12 lg:grid-cols-2 lg:items-center">
