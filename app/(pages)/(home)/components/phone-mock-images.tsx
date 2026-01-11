@@ -66,7 +66,7 @@ export function PhoneMockImages() {
       </motion.div>
 
       <motion.div
-        className="absolute top-30 right-80 z-40"
+        className="absolute top-25 right-70 z-40"
         animate={{ y: [0, -12, 0] }}
         transition={{
           duration: 5,
@@ -83,7 +83,7 @@ export function PhoneMockImages() {
           sizes="100vw"
           unoptimized
           className="object-contain"
-          style={{ width: "150px", height: "auto" }}
+          style={{ minWidth: "150px", minHeight: "auto" }}
         />
       </motion.div>
 
@@ -105,7 +105,7 @@ export function PhoneMockImages() {
           sizes="100vw"
           unoptimized
           className="object-contain"
-          style={{ width: "200px", height: "auto" }}
+          style={{ minWidth: "200px", minHeight: "auto" }}
         />
       </motion.div>
     </div>
