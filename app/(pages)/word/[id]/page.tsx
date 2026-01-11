@@ -152,16 +152,10 @@ export default async function WordPage(props: Props) {
 
           <main>
             <WordDetails word={word} />
-            {}
-            {}
-            {}
           </main>
         </div>
 
-        <aside
-          className="grid gap-4 md:sticky md:top-[96px]"
-          aria-label="Sidebar"
-        >
+        <aside className="grid gap-4 md:sticky md:top-24" aria-label="Sidebar">
           <RandomWord />
           <BannerSquareAds />
           <Dudopost />

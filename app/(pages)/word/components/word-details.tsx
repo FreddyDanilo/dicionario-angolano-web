@@ -68,9 +68,7 @@ export function WordDetails({ word }: Props) {
 
       <Download />
 
-      {}
-
-      <WordAuthors authors={authors} />
+      {word.author && <WordAuthors authors={authors} />}
 
       <MistakeFound />
 

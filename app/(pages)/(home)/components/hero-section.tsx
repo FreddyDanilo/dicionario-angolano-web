@@ -2,9 +2,9 @@
 
 import { useLanguage } from "@/app/context/language-context";
 import { ArrowRight } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
 import { Download } from "./download";
+import { PhoneMockImages } from "./phone-mock-images";
 import { Title } from "./title";
 import { TotalVisitors } from "./total-visitors";
 
@@ -16,7 +16,7 @@ export function HeroSection({ totalVisitors }: HeroSectionProps) {
   const { t } = useLanguage();
 
   return (
-    <section className="relative flex min-h-[90vh] flex-col items-center justify-center overflow-hidden bg-white px-4 pt-24 pb-16 md:pt-32">
+    <section className="relative flex min-h-[90vh] flex-col items-center justify-center overflow-x-hidden bg-white px-4 pt-24 pb-16 md:pt-32">
       <div className="absolute inset-0 z-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-size-[24px_24px]"></div>
 
       <div className="relative mx-auto grid w-full max-w-[1080px] gap-12 lg:grid-cols-2 lg:items-center">
@@ -47,20 +47,8 @@ export function HeroSection({ totalVisitors }: HeroSectionProps) {
           </div>
         </div>
 
-        <div className="relative hidden lg:block">
-          <div className="relative mx-auto w-[300px] rounded-4xl border-8 border-gray-900 bg-gray-900">
-            <div className="relative h-full w-full overflow-hidden rounded-3xl bg-white">
-              <Image
-                src="/android-screenshot.jpg"
-                alt="App Screenshot"
-                width={0}
-                height={0}
-                sizes="100vw"
-                className="h-auto w-full"
-                priority
-              />
-            </div>
-          </div>
+        <div className="relative hidden h-full lg:block">
+          <PhoneMockImages />
         </div>
       </div>
     </section>

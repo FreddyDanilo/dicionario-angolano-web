@@ -1,0 +1,113 @@
+"use client";
+
+import { motion } from "framer-motion";
+import Image from "next/image";
+
+export function PhoneMockImages() {
+  return (
+    <div className="mt relative mt-[-30%] ml-32">
+      <motion.div
+        className="absolute top-0 left-0 min-h-[403px] min-w-[535px]"
+        animate={{ y: [0, -15, 0] }}
+        transition={{
+          duration: 6,
+          repeat: Infinity,
+          ease: "easeInOut",
+        }}
+      >
+        <Image
+          src="/mock/IPHONE-02.png"
+          alt="App Screenshot Back"
+          width={0}
+          height={0}
+          sizes="100vw"
+          className="h-full w-full object-contain"
+        />
+      </motion.div>
+
+      <motion.div
+        className="absolute right-[-35%] min-h-[754px] min-w-[852px]"
+        animate={{ y: [0, -20, 0] }}
+        transition={{
+          duration: 7,
+          repeat: Infinity,
+          ease: "easeInOut",
+          delay: 0.5,
+        }}
+      >
+        <Image
+          src="/mock/IPHONE-01.png"
+          alt="App Screenshot Front"
+          width={0}
+          height={0}
+          sizes="100vw"
+          className="h-full w-full object-contain"
+        />
+      </motion.div>
+
+      <motion.div
+        className="absolute top-40 right-50 z-40 min-h-[550px] min-w-[550px]"
+        animate={{ y: [0, -10, 0] }}
+        transition={{
+          duration: 8,
+          repeat: Infinity,
+          ease: "easeInOut",
+          delay: 1,
+        }}
+      >
+        <Image
+          src="/mock/PALANCA.png"
+          alt="Palanca"
+          width={0}
+          height={0}
+          sizes="100vw"
+          className="h-full w-full object-contain"
+        />
+      </motion.div>
+
+      <motion.div
+        className="absolute top-30 right-80 z-40"
+        animate={{ y: [0, -12, 0] }}
+        transition={{
+          duration: 5,
+          repeat: Infinity,
+          ease: "easeInOut",
+          delay: 0.2,
+        }}
+      >
+        <Image
+          src="/mock/DICIONÁRIO-02.png"
+          alt="Icon 1"
+          width={150}
+          height={150}
+          sizes="100vw"
+          unoptimized
+          className="object-contain"
+          style={{ width: "150px", height: "auto" }}
+        />
+      </motion.div>
+
+      <motion.div
+        className="absolute top-90 right-15 z-40"
+        animate={{ y: [0, -14, 0] }}
+        transition={{
+          duration: 5.5,
+          repeat: Infinity,
+          ease: "easeInOut",
+          delay: 0.7,
+        }}
+      >
+        <Image
+          src="/mock/DICIONÁRIO-01.png"
+          alt="Icon 2"
+          width={200}
+          height={200}
+          sizes="100vw"
+          unoptimized
+          className="object-contain"
+          style={{ width: "200px", height: "auto" }}
+        />
+      </motion.div>
+    </div>
+  );
+}
