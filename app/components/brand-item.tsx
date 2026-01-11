@@ -10,7 +10,7 @@ export function BrandItem() {
 
   return (
     <Link
-      className="cursor-pointer text-lg font-bold text-gray-900 no-underline md:text-2xl"
+      className="cursor-pointer text-sm font-bold text-gray-900 no-underline md:text-2xl"
       href={ROUTES.home}
     >
       <div className="flex items-center gap-2 md:gap-4">
