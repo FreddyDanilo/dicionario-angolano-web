@@ -7,7 +7,7 @@ export function PhoneMockImages() {
   return (
     <div className="mt relative mt-[-30%] ml-32">
       <motion.div
-        className="absolute top-0 right-[-70%] min-h-[600px] min-w-[800px]"
+        className="absolute top-0 right-[-70%] max-h-[300px] min-h-[300px] max-w-[500px] min-w-[500px]"
         animate={{ y: [-45, -55, -45] }}
         transition={{
           duration: 6,
@@ -28,7 +28,7 @@ export function PhoneMockImages() {
       </motion.div>
 
       <motion.div
-        className="absolute right-[-35%] min-h-[754px] min-w-[852px]"
+        className="absolute right-[-35%] max-h-[754px] min-h-[754px] min-w-[632px]"
         animate={{ y: [0, -20, 0] }}
         transition={{
           duration: 7,

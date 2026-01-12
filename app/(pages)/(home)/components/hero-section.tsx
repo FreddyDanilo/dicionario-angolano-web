@@ -32,7 +32,7 @@ export function HeroSection({ totalVisitors }: HeroSectionProps) {
           <div className="grid gap-6">
             <Link
               href="/words"
-              className="mx-auto flex w-fit items-center gap-2 rounded-full bg-red-600 px-6 py-2 font-semibold text-white transition-all hover:bg-red-700 md:mx-0"
+              className="mx-auto flex w-fit items-center gap-2 rounded-full bg-[#821A21] px-6 py-2 font-semibold text-white transition-all hover:bg-[#CF2C37] md:mx-0"
             >
               {t("home.hero.explore")}
               <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
