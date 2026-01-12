@@ -10,9 +10,15 @@ import { useLanguage } from "@/app/context/language-context";
 const app = data as AppVersion;
 
 type AppVersion = {
-  version: string;
-  news: string[];
-  date?: string;
+  android: {
+    version: string;
+    news: string[];
+  };
+  ios: {
+    version: string;
+    news: string[];
+  };
+  date: string;
 };
 
 export function AboutSection() {
