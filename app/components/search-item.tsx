@@ -1,8 +1,8 @@
 "use client";
 
-import { SearchIcon } from "lucide-react";
-import { useSearch } from "@/hooks/use-search";
 import { useLanguage } from "@/app/context/language-context";
+import { useSearch } from "@/hooks/use-search";
+import { SearchIcon } from "lucide-react";
 
 interface Props {
   isMobile?: boolean;
@@ -37,7 +37,7 @@ export function SearchItem({ isMobile, onSearchSubmit }: Props) {
         required
         autoComplete="off"
         aria-label={t("menu.search.field_aria")}
-        className="w-[240px] rounded-xl bg-gray-100 py-2 pr-4 pl-12 font-semibold text-black transition-all group-hover:bg-gray-100 placeholder:font-semibold placeholder:text-gray-700 valid:w-[260px] valid:bg-gray-100 focus:outline-gray-300 group-hover:md:w-[260px]"
+        className="w-60 rounded-xl bg-gray-100 py-2 pr-4 pl-12 font-semibold text-black transition-all group-hover:bg-gray-100 placeholder:font-semibold placeholder:text-gray-700 valid:w-[260px] valid:bg-gray-100 focus:outline-gray-300 group-hover:md:w-[260px]"
       />
     </form>
   );

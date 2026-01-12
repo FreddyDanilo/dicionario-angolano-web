@@ -14,12 +14,12 @@ export function SearchMobileItem() {
   return (
     <Fragment>
       <button
-        className="flex h-11 w-11 items-center justify-center rounded-xl bg-gray-100 hover:bg-gray-200"
+        className="flex h-9 w-9 items-center justify-center rounded-xl bg-gray-100 hover:bg-gray-200"
         aria-label={t("menu.search.open")}
         aria-expanded={isSearchOpen}
         onClick={handleToogleSearch}
       >
-        <SearchIcon size={22} aria-hidden="true" />
+        <SearchIcon size={18} aria-hidden="true" />
       </button>
 
       {isSearchOpen && (

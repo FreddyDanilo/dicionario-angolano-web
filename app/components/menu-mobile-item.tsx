@@ -38,7 +38,6 @@ type MenuItem = {
 };
 
 const menuItems: MenuItem[] = [
-  
   { href: "/", labelKey: "menu.home", icon: HomeIcon, section: "main" },
   {
     href: ROUTES.about_us,
@@ -60,7 +59,6 @@ const menuItems: MenuItem[] = [
     section: "main",
   },
 
-  
   {
     href: ROUTES.educational_resources,
     labelKey: "menu.educational_resources",
@@ -92,7 +90,6 @@ const menuItems: MenuItem[] = [
     section: "educational",
   },
 
-  
   {
     href: ROUTES.search,
     labelKey: "menu.advanced_search",
@@ -118,7 +115,6 @@ const menuItems: MenuItem[] = [
     section: "tools",
   },
 
-  
   {
     href: URL.google_play,
     labelKey: "menu.app_google_play",
@@ -133,7 +129,6 @@ const menuItems: MenuItem[] = [
     section: "external",
   },
 
-  
   {
     href: ROUTES.disclaimer,
     labelKey: "menu.disclaimer",
@@ -197,16 +192,16 @@ export function MenuMobileItem() {
 
   return (
     <button
-      className="relative grid h-11 w-11 place-items-center rounded-xl bg-gray-100 hover:bg-gray-200"
+      className="relative grid h-9 w-9 place-items-center rounded-xl bg-gray-100 hover:bg-gray-200"
       onClick={handleToggleMenu}
       aria-label={isMenuOpen ? t("menu.close_menu") : t("menu.open_menu")}
       aria-expanded={isMenuOpen}
       aria-controls="mobile-menu"
     >
       {!isMenuOpen && (
-        <CgMenuRightAlt size={22} color="#202020" aria-hidden="true" />
+        <CgMenuRightAlt size={18} color="#202020" aria-hidden="true" />
       )}
-      {isMenuOpen && <XIcon size={22} color="#202020" aria-hidden="true" />}
+      {isMenuOpen && <XIcon size={18} color="#202020" aria-hidden="true" />}
 
       {isMenuOpen && (
         <nav

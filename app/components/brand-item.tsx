@@ -20,7 +20,7 @@ export function BrandItem() {
           height={0}
           alt={t("home.hero.title")}
           sizes="100vw"
-          className="aspect-square w-11 rounded-md md:w-[28px]"
+          className="aspect-square w-7 rounded-md md:w-10"
           title="Angolino"
         />
         <span>{t("menu.brand")}</span>
