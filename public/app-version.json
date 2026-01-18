@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": "9.0.1",
-    "news": ["+5 palavras adicionadas"]
+    "version": "9.0.2",
+    "news": ["Performance melhorada"]
   },
   "ios": {
-    "version": "9.0.1",
-    "news": ["+5 palavras adicionadas"]
+    "version": "9.0.2",
+    "news": ["Performance melhorada"]
   },
-  "date": "02.12.2025"
+  "date": "18.01.2026"
 }
