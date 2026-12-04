@@ -6,7 +6,7 @@ import { ScrollToTop } from "@/shared/ui/scroll-to-top";
 import { LanguageProvider } from "@/app/context/language-context";
 import { Metadata } from "next";
 import { i18n, type Locale } from "@/i18n.config";
-import { Space_Grotesk } from "next/font/google";
+import localFont from "next/font/local";
 import "../globals.css";
 import { AdSenseScript } from "@/shared/ui/ads/adsense-script";
 import { serializeJsonLd } from "@/shared/helpers/json-ld";
@@ -15,11 +15,11 @@ import { imageLicenseFields } from "@/shared/helpers/image-license";
 
 export const dynamicParams = false;
 
-const space_grotesk = Space_Grotesk({
+const space_grotesk = localFont({
+  src: "../../fonts/SpaceGrotesk-Latin.woff2",
   variable: "--font-space-grotesk",
-  subsets: ["latin"],
-  // Only the weights actually used in the UI (300/light was unused).
-  weight: ["400", "500", "600", "700"],
+  weight: "400 700",
+  style: "normal",
   preload: true,
   display: "swap",
 });
