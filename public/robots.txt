@@ -1,0 +1,97 @@
+# robots.txt - Dicionário Angolano
+#
+# IMPORTANT (RFC 9309): a crawler obeys ONLY the most specific group that
+# matches its user-agent. A `user-agent: googlebot` block containing just
+# `allow: /` therefore cancels every disallow rule in the `*` group for Google.
+# That is why this file keeps a single set of rules under `*` and only adds
+# separate groups for bots that must behave differently.
+#
+# Also note: every public route is locale-prefixed (/pt/... or /en/...), so
+# disallow patterns must include the locale or they never match anything.
+
+user-agent: *
+allow: /
+
+# --- Private / non-content areas -------------------------------------------
+# Admin area (also behind authentication).
+disallow: /pt/dashboard
+disallow: /en/dashboard
+disallow: /pt/dashboard/
+disallow: /en/dashboard/
+disallow: /pt/login
+disallow: /en/login
+
+# Internal API routes.
+disallow: /api/
+
+# Utility pages with no search value.
+disallow: /pt/unsubscribe
+disallow: /en/unsubscribe
+disallow: /pt/newsletter/unsubscribe
+disallow: /en/newsletter/unsubscribe
+disallow: /pt/~offline
+disallow: /en/~offline
+
+# NOTE: /word and /blog/search are deliberately NOT disallowed. They carry a
+# `noindex` meta tag, and a robots.txt block would stop crawlers from ever
+# reading it - Google can index a blocked URL if other pages link to it.
+#
+# /_next/ is deliberately allowed: Googlebot needs the CSS and JS there to
+# render the page correctly.
+
+# --- Sitemaps ---------------------------------------------------------------
+sitemap: https://dicionarioangolano.com/sitemap.xml
+sitemap: https://dicionarioangolano.com/news-sitemap.xml
+
+# ===========================================================================
+# AI / scraper bots
+# These groups are independent of the rules above: they only remove content
+# from AI training and SEO-tool crawlers, and have no effect on Google Search,
+# Google Images or Google News rankings.
+# ===========================================================================
+
+user-agent: semrushbot
+disallow: /
+
+user-agent: ahrefsbot
+disallow: /
+
+user-agent: mj12bot
+disallow: /
+
+user-agent: bytespider
+disallow: /
+
+user-agent: amazonbot
+disallow: /
+
+user-agent: ccbot
+disallow: /
+
+user-agent: claudebot
+disallow: /
+
+user-agent: anthropic-ai
+disallow: /
+
+user-agent: gptbot
+disallow: /
+
+user-agent: omgilibot
+disallow: /
+
+user-agent: petalbot
+disallow: /
+
+user-agent: dotbot
+disallow: /
+
+user-agent: dataforseobot
+disallow: /
+
+user-agent: facebookbot
+disallow: /
+
+# Rota privada da missão de recompensa.
+disallow: /pt/recompensa
+disallow: /en/recompensa
