@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  /* Navbar height (`h-20`). Shared so the blog hero can subtract it. */
+  --navbar-height: 5rem;
+
+  /*
+   * Blog chrome between the top of the viewport and the featured posts: the
+   * wrapper's `p-4` top padding (1rem) + the breadcrumbs' `text-sm` line
+   * (1.25rem) + one `gap-4` (1rem).
+   */
+  --blog-hero-above: 3.25rem;
+
+  /*
+   * The `gap-4` kept free under the featured posts, on top of the space above:
+   * the block stops a rhythm step short of the fold instead of touching it.
+   */
+  --blog-hero-below: 1rem;
+}
+
+#scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+  overflow-x: auto;
+}
+
+@layer utilities {
+  .animate-gradient {
+    animation: gradient 4s ease infinite;
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.5s ease-in-out forwards;
+  }
+
+  .line-clamp-2 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+  }
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes fade-in {
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
