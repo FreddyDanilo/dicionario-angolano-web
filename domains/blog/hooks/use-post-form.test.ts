@@ -4,8 +4,6 @@ import { uploadFile } from "@/infrastructure/actions/upload.actions";
 import { upsertPost } from "@/domains/blog/actions/post.actions";
 import { PostFormData } from "@/domains/blog/domain/post.schema";
 
-jest.mock("canvas", () => ({}));
-
 jest.mock("@/infrastructure/actions/upload.actions", () => ({
   uploadFile: jest.fn(),
 }));
