@@ -19,25 +19,42 @@
  * already newer than every clip.
  */
 const { ZipArchive } = require("archiver");
+const crypto = require("crypto");
 const fs = require("fs");
 const path = require("path");
 
 const AUDIOS_DIR = path.resolve("public/audios");
 const OUTPUT_PATH = path.resolve("public/audios.zip");
+// Persisted inside `.next/cache` so Vercel's Build Cache restores it across deploys.
+const CACHE_DIR = path.resolve(".next/cache/audios-zip");
+const CACHE_ZIP_PATH = path.join(CACHE_DIR, "audios.zip");
+const CACHE_HASH_PATH = path.join(CACHE_DIR, "fingerprint.txt");
 
-function newestMtimeMs(directory) {
+function computeDirectoryFingerprint(directory) {
+  const entries = [];
   let newest = 0;
 
-  for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
-    const full = path.join(directory, entry.name);
-    if (entry.isDirectory()) {
-      newest = Math.max(newest, newestMtimeMs(full));
-    } else {
-      newest = Math.max(newest, fs.statSync(full).mtimeMs);
+  const walk = (dir) => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        walk(full);
+      } else {
+        const stat = fs.statSync(full);
+        newest = Math.max(newest, stat.mtimeMs);
+        entries.push(`${path.relative(directory, full)}:${stat.size}`);
+      }
     }
-  }
+  };
 
-  return newest;
+  walk(directory);
+  entries.sort();
+  const hash = crypto
+    .createHash("sha256")
+    .update(entries.join("\n"))
+    .digest("hex");
+
+  return { hash, newest };
 }
 
 async function main() {
@@ -46,13 +63,26 @@ async function main() {
     return;
   }
 
-  const newestSource = newestMtimeMs(AUDIOS_DIR);
+  const { hash, newest: newestSource } = computeDirectoryFingerprint(AUDIOS_DIR);
 
   if (fs.existsSync(OUTPUT_PATH)) {
     const archiveMtime = fs.statSync(OUTPUT_PATH).mtimeMs;
     if (archiveMtime >= newestSource) {
       console.log(
         `[audios-zip] up to date (${(fs.statSync(OUTPUT_PATH).size / 1048576).toFixed(1)} MB) - skipping`,
+      );
+      return;
+    }
+  }
+
+  // Fast path for Vercel builds: restore from `.next/cache` when audio list is unchanged.
+  if (fs.existsSync(CACHE_ZIP_PATH) && fs.existsSync(CACHE_HASH_PATH)) {
+    const cachedHash = fs.readFileSync(CACHE_HASH_PATH, "utf8").trim();
+    if (cachedHash === hash) {
+      fs.copyFileSync(CACHE_ZIP_PATH, OUTPUT_PATH);
+      const size = fs.statSync(OUTPUT_PATH).size;
+      console.log(
+        `[audios-zip] restored from .next/cache (${(size / 1048576).toFixed(1)} MB)`,
       );
       return;
     }
@@ -76,6 +106,14 @@ async function main() {
     archive.directory(AUDIOS_DIR, false);
     void archive.finalize();
   });
+
+  try {
+    fs.mkdirSync(CACHE_DIR, { recursive: true });
+    fs.copyFileSync(OUTPUT_PATH, CACHE_ZIP_PATH);
+    fs.writeFileSync(CACHE_HASH_PATH, `${hash}\n`);
+  } catch {
+    // Cache persistence is best-effort.
+  }
 
   const size = fs.statSync(OUTPUT_PATH).size;
   console.log(`[audios-zip] built public/audios.zip (${(size / 1048576).toFixed(1)} MB)`);

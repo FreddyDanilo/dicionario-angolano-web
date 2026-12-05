@@ -8,7 +8,6 @@ import {
   Quote,
   Star,
 } from "lucide-react";
-import { SiAppstore, SiGoogleplay } from "react-icons/si";
 import { useEffect, useRef, useState } from "react";
 import { useLanguage } from "@/app/context/language-context";
 import { formatStoreDate } from "@/shared/helpers/store-date";
@@ -25,15 +24,45 @@ type Props = {
  * its mark) turns an anonymous testimonial into a verifiable one. Reviews are
  * copied verbatim from the store, so the low ratings are shown too.
  */
+function GooglePlayIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      width="13"
+      height="13"
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      className={className}
+      aria-hidden="true"
+    >
+      <path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z" />
+    </svg>
+  );
+}
+
+function AppStoreIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      width="13"
+      height="13"
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      className={className}
+      aria-hidden="true"
+    >
+      <path d="M11.624 7.222c-.876 0-2.232-.996-3.66-.96-1.884.024-3.612 1.092-4.584 2.784-1.956 3.396-.504 8.412 1.404 11.172.936 1.344 2.04 2.856 3.504 2.808 1.404-.06 1.932-.912 3.636-.912 1.692 0 2.172.912 3.66.876 1.512-.024 2.472-1.368 3.396-2.724 1.068-1.56 1.512-3.072 1.536-3.156-.036-.012-2.94-1.128-2.976-4.488-.024-2.808 2.292-4.152 2.4-4.212-1.32-1.932-3.348-2.148-4.056-2.196-1.848-.144-3.396 1.008-4.26 1.008zm3.12-2.832c.78-.936 1.296-2.244 1.152-3.552-1.116.048-2.46.744-3.264 1.68-.72.828-1.344 2.16-1.176 3.444 1.236.096 2.508-.636 3.288-1.572z" />
+    </svg>
+  );
+}
+
 function SourceBadge({ source }: { source: StoreReview["source"] }) {
   const isPlay = source === "google-play";
 
   return (
     <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/80 px-3 py-1.5 text-xs font-medium text-gray-600">
       {isPlay ? (
-        <SiGoogleplay size={13} className="text-[#01875f]" aria-hidden="true" />
+        <GooglePlayIcon className="text-[#01875f]" />
       ) : (
-        <SiAppstore size={13} className="text-[#0d96f6]" aria-hidden="true" />
+        <AppStoreIcon className="text-[#0d96f6]" />
       )}
       <span>{isPlay ? "Google Play" : "App Store"}</span>
     </span>

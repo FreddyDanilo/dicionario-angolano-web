@@ -28,7 +28,6 @@ import {
 } from "lucide-react";
 import { Link } from "@/shared/ui/link";
 import { useState } from "react";
-import { CgMenuRightAlt } from "react-icons/cg";
 import { LucideIcon } from "lucide-react";
 
 type MenuItem = {
@@ -207,7 +206,18 @@ export function MenuMobileItem() {
       aria-controls="mobile-menu"
     >
       {!isMenuOpen && (
-        <CgMenuRightAlt size={18} color="#202020" aria-hidden="true" />
+        <svg
+          width="18"
+          height="18"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="#202020"
+          strokeWidth="2"
+          strokeLinecap="round"
+          aria-hidden="true"
+        >
+          <path d="M4 6h16M4 12h16M10 18h10" />
+        </svg>
       )}
       {isMenuOpen && <XIcon size={18} color="#202020" aria-hidden="true" />}
 

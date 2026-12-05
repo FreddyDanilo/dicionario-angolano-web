@@ -1,0 +1,23 @@
+# Local backups, non-build scripts, tests, and docs not needed by Vercel builds
+.db-backup
+.demo-data.json
+docs
+*.md
+.github
+coverage
+jest.config.ts
+jest.setup.ts
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.ts
+scripts/migrate-to-firestore.ts
+scripts/firebase-smoke.ts
+scripts/fetch-store-reviews.mjs
+scripts/submit-indexnow.js
+scripts/generate-thumbs.js
+*firebase-adminsdk*.json
+*service-account*.json
+credentials*.json
+*.db
+*.sqlite
+*.sqlite3

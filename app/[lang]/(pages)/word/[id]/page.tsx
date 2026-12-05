@@ -2,14 +2,13 @@ import { BannerSquareAds } from "@/shared/ui/ads/banner-square-ads";
 import { BannerHorizontalAds } from "@/shared/ui/ads/banner-horizontal-ads";
 import { Newsletter } from "@/domains/newsletter/presentation/newsletter";
 import { RandomWord } from "@/domains/dictionary/presentation/random-word";
-import { ROUTES } from "@/shared/constants/urls";
-import { getWord, getRandomWordsPool, getWords } from "@/domains/dictionary/data-access/word.queries";
+import { getWord, getRandomWordsPool } from "@/domains/dictionary/data-access/word.queries";
 import { Metadata } from "next";
 import { getStandardMetadata, siteOrigin } from "@/shared/helpers/seo";
 import { serializeJsonLd } from "@/shared/helpers/json-ld";
 import { wordIllustrationUrl } from "@/shared/helpers/media";
 import { imageLicenseFields } from "@/shared/helpers/image-license";
-import { redirect } from "next/navigation";
+import { notFound } from "next/navigation";
 import { WordDetailBreadcrumbs } from "../components/word-detail-breadcrumbs";
 import { WordDetails } from "../components/word-details";
 import contentManifest from "@/assets/content-manifest.json";
@@ -17,24 +16,23 @@ import contentManifest from "@/assets/content-manifest.json";
 import { Locale } from "@/i18n.config";
 
 /*
- * Fully static. The dictionary is a committed JSON snapshot: this page's
- * content CANNOT change between deployments, so a daily ISR revalidation was
- * ~1,738 pointless regenerations + ISR writes every day (~28% of the Hobby
- * ISR budget, spent on nothing). Content updates when the file does - on
- * deploy. `dynamicParams = false` means every valid path is prerendered.
+ * On-demand static generation with permanent caching (`revalidate = false`).
+ *
+ * Prerendering all ~1,738 word pages at build time produced ~443 MB of build
+ * artifacts and scaled linearly with dictionary growth. With `dynamicParams = true`
+ * and `revalidate = false`, each word page is generated once on first request
+ * (in ~20ms from the in-memory JSON snapshot) and cached permanently on the CDN
+ * until the next deploy. Unknown words return a clean 404 via `notFound()`.
  */
 export const revalidate = false;
-export const dynamicParams = false;
+export const dynamicParams = true;
 
 /** Real content date (git-derived) instead of the ISR regeneration time. */
 const CONTENT_UPDATED_AT =
   contentManifest.sources.words ?? contentManifest.latestContentChange;
 
 export async function generateStaticParams() {
-  const { words } = getWords();
-  return words.map((w) => ({
-    id: w.word,
-  }));
+  return [];
 }
 
 interface Props {
@@ -120,7 +118,7 @@ export default async function WordPage(props: Props) {
   const { word } = getWord({ word: id });
   const isPt = lang === 'pt';
 
-  if (!word) return redirect(ROUTES.words);
+  if (!word) notFound();
 
   const randomWordPool = getRandomWordsPool(30);
 

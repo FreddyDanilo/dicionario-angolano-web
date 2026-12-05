@@ -34,7 +34,6 @@
     "**/*.ts",
     "**/*.tsx",
     ".next/types/**/*.ts",
-    "scripts/generate-thumbs.js",
     ".next/dev/types/**/*.ts"
   ],
   "exclude": [

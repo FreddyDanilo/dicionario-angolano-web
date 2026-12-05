@@ -12,8 +12,7 @@ import { AdSenseScript } from "@/shared/ui/ads/adsense-script";
 import { serializeJsonLd } from "@/shared/helpers/json-ld";
 import { siteOrigin as SITE_ORIGIN } from "@/shared/helpers/seo";
 import { imageLicenseFields } from "@/shared/helpers/image-license";
-
-export const dynamicParams = false;
+import { notFound } from "next/navigation";
 
 const space_grotesk = localFont({
   src: "../../fonts/SpaceGrotesk-Latin.woff2",
@@ -115,7 +114,10 @@ export default async function RootLayout({
   params: Promise<{ lang: string }>;
 }>) {
   const { lang } = await params;
-  const initialLang = (i18n.locales.includes(lang as any) ? lang : i18n.defaultLocale) as Locale;
+  if (!i18n.locales.includes(lang as Locale)) {
+    notFound();
+  }
+  const initialLang = lang as Locale;
 
   const isPtLocale = initialLang === "pt";
 

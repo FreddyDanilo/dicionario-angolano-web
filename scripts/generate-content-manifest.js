@@ -68,18 +68,20 @@ function resolveDate(relativePath) {
   return gitDateFor(relativePath) ?? mtimeFor(relativePath);
 }
 
-async function collectImageDimensions() {
-  const dimensions = {};
-
-  let sharp;
+function loadExistingDimensions() {
   try {
-    sharp = require("sharp");
+    return JSON.parse(fs.readFileSync(IMAGE_DIMENSIONS_PATH, "utf8"));
   } catch {
-    console.warn("[content-manifest] sharp unavailable - skipping image dimensions");
-    return dimensions;
+    return {};
   }
+}
 
-  const walk = async (directory) => {
+async function collectImageDimensions() {
+  const existing = loadExistingDimensions();
+  const dimensions = {};
+  const toMeasure = [];
+
+  const collectFiles = (directory) => {
     let entries;
     try {
       entries = fs.readdirSync(directory, { withFileTypes: true });
@@ -91,37 +93,78 @@ async function collectImageDimensions() {
       const fullPath = path.join(directory, entry.name);
 
       if (entry.isDirectory()) {
-        await walk(fullPath);
+        collectFiles(fullPath);
         continue;
       }
 
       if (!/\.(webp|png|jpe?g|avif)$/i.test(entry.name)) continue;
 
-      try {
-        const metadata = await sharp(fullPath).metadata();
-        if (!metadata.width || !metadata.height) continue;
+      const publicPath = `/${path
+        .relative(path.resolve("public"), fullPath)
+        .split(path.sep)
+        .join("/")}`;
 
-        // Key by the public URL path so consumers just prepend the origin.
-        const publicPath = `/${path
-          .relative(path.resolve("public"), fullPath)
-          .split(path.sep)
-          .join("/")}`;
-
-        dimensions[publicPath] = {
-          width: metadata.width,
-          height: metadata.height,
-        };
-      } catch {
-        // Unreadable file: skip it rather than fail the build.
+      // Incremental: reuse committed dimensions when already measured.
+      const cached = existing[publicPath];
+      if (cached && typeof cached.width === "number" && typeof cached.height === "number") {
+        dimensions[publicPath] = cached;
+      } else {
+        toMeasure.push({ fullPath, publicPath });
       }
     }
   };
 
   for (const directory of IMAGE_DIRECTORIES) {
-    await walk(path.resolve(directory));
+    collectFiles(path.resolve(directory));
   }
 
-  return dimensions;
+  if (toMeasure.length === 0) {
+    return { dimensions, measured: 0 };
+  }
+
+  let sharp;
+  try {
+    sharp = require("sharp");
+  } catch {
+    console.warn("[content-manifest] sharp unavailable - skipping new image dimensions");
+    return { dimensions, measured: 0 };
+  }
+
+  // Measure only new/missing images in parallel chunks.
+  const CONCURRENCY = 16;
+  let measured = 0;
+
+  for (let i = 0; i < toMeasure.length; i += CONCURRENCY) {
+    const batch = toMeasure.slice(i, i + CONCURRENCY);
+    await Promise.all(
+      batch.map(async ({ fullPath, publicPath }) => {
+        try {
+          const metadata = await sharp(fullPath).metadata();
+          if (!metadata.width || !metadata.height) return;
+          dimensions[publicPath] = {
+            width: metadata.width,
+            height: metadata.height,
+          };
+          measured++;
+        } catch {
+          // Unreadable file: skip it rather than fail the build.
+        }
+      }),
+    );
+  }
+
+  return { dimensions, measured };
+}
+
+function writeIfChanged(filePath, content) {
+  try {
+    if (fs.readFileSync(filePath, "utf8") === content) return false;
+  } catch {
+    // File does not exist yet.
+  }
+  fs.mkdirSync(path.dirname(filePath), { recursive: true });
+  fs.writeFileSync(filePath, content);
+  return true;
 }
 
 async function main() {
@@ -149,20 +192,16 @@ async function main() {
     sources,
   };
 
-  fs.mkdirSync(path.dirname(OUTPUT_PATH), { recursive: true });
-  fs.writeFileSync(OUTPUT_PATH, `${JSON.stringify(manifest, null, 2)}\n`);
+  writeIfChanged(OUTPUT_PATH, `${JSON.stringify(manifest, null, 2)}\n`);
 
-  const imageDimensions = await collectImageDimensions();
-  fs.writeFileSync(
-    IMAGE_DIMENSIONS_PATH,
-    `${JSON.stringify(imageDimensions)}\n`,
-  );
+  const { dimensions: imageDimensions, measured } = await collectImageDimensions();
+  writeIfChanged(IMAGE_DIMENSIONS_PATH, `${JSON.stringify(imageDimensions)}\n`);
 
   console.log(
     `[content-manifest] words=${sources.words || "?"} latest=${latest || "?"}`,
   );
   console.log(
-    `[content-manifest] measured ${Object.keys(imageDimensions).length} image(s)`,
+    `[content-manifest] ${Object.keys(imageDimensions).length} image(s) (${measured} newly measured)`,
   );
 }
 

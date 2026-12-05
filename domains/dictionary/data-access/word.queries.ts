@@ -10,25 +10,64 @@ import { Word, WordMeaning } from "@/domains/dictionary/domain/word";
  * build-time JSON snapshot and must stay free of database/runtime imports.
  */
 
+const allWords = data.words as Word[];
+
+const wordsByLowercase = new Map<string, Word>();
+for (const item of allWords) {
+  wordsByLowercase.set(item.word.toLocaleLowerCase(), item);
+}
+
+const sortedWords = [...allWords].sort((a, b) =>
+  a.word.localeCompare(b.word),
+);
+
+const nonSensitiveWords = sortedWords.filter((w) => !w.isSensitive);
+
+function safeDecode(value: string): string {
+  try {
+    return decodeURIComponent(value);
+  } catch {
+    return value;
+  }
+}
+
 export const getWord = cache(({ word }: { word?: string | string[] }) => {
+  if (word === undefined) return { word: undefined };
+  const key = safeDecode(String(word)).toLocaleLowerCase();
   return {
-    word: data.words.find(
-      (item) =>
-        item.word.toLocaleLowerCase() ===
-        decodeURIComponent(String(word))?.toLocaleString().toLocaleLowerCase(),
-    ),
+    word: wordsByLowercase.get(key),
   };
 });
-const sortedWords = data.words.sort((a, b) =>
-  a.word.localeCompare(b.word),
-) as Word[];
+
 export function getWords() {
   return {
     words: sortedWords,
   };
 }
 export function getTotalWords() {
-  return { totalWords: data.words.length };
+  return { totalWords: allWords.length };
+}
+
+/**
+ * Deterministic evenly-spaced sample across the non-sensitive dictionary.
+ *
+ * WHY DETERMINISTIC AT BUILD TIME:
+ * Using `Math.random()` inside SSG pages mutates the SHA-256 hash of every
+ * generated `.html` and `.rsc` file on every build, defeating Vercel's
+ * content-addressed output deduplication and forcing full re-uploads.
+ * The client components (`RandomWord`, `RandomWords`) still randomize on
+ * mount in `useEffect`, so user experience is unchanged.
+ */
+function sampleDeterministically<T>(items: T[], size: number): T[] {
+  if (size <= 0 || items.length === 0) return [];
+  if (items.length <= size) return items.slice();
+
+  const result: T[] = [];
+  const step = items.length / size;
+  for (let i = 0; i < size; i++) {
+    result.push(items[Math.floor(i * step)]);
+  }
+  return result;
 }
 
 /** Word pool for the "Random Word" widget.
@@ -43,31 +82,38 @@ export type RandomWordPoolItem = {
   meanings: string[];
   englishMeanings: string[];
 };
+
+const defaultRandomWordPool: RandomWordPoolItem[] = sampleDeterministically(
+  nonSensitiveWords,
+  30,
+).map(({ word, meanings, englishMeanings }) => ({
+  word,
+  meanings,
+  englishMeanings: englishMeanings ?? [],
+}));
+
 export function getRandomWordsPool(size = 30): RandomWordPoolItem[] {
-  const nonSensitive = (data.words as Word[]).filter((w) => !w.isSensitive);
-  const shuffled = nonSensitive
-    .map((item) => ({ item, sort: Math.random() }))
-    .sort((a, b) => a.sort - b.sort)
-    .map(({ item }) => item);
-  return shuffled
-    .slice(0, size)
-    .map(({ word, meanings, englishMeanings }) => ({
+  if (size === 30) return defaultRandomWordPool;
+  return sampleDeterministically(nonSensitiveWords, size).map(
+    ({ word, meanings, englishMeanings }) => ({
       word,
       meanings,
       englishMeanings: englishMeanings ?? [],
-    }));
+    }),
+  );
 }
 
+const defaultRandomWordsListPool: Word[] = sampleDeterministically(
+  nonSensitiveWords,
+  60,
+);
+
 /** Word pool for the "Random Words" list (grid).
- * Same principle: server picks the pool, client shuffles.
+ * Same principle: server picks a deterministic pool, client shuffles on mount.
  */
 export function getRandomWordsListPool(size = 60): Word[] {
-  const nonSensitive = (data.words as Word[]).filter((w) => !w.isSensitive);
-  const shuffled = nonSensitive
-    .map((item) => ({ item, sort: Math.random() }))
-    .sort((a, b) => a.sort - b.sort)
-    .map(({ item }) => item);
-  return shuffled.slice(0, size);
+  if (size === 60) return defaultRandomWordsListPool;
+  return sampleDeterministically(nonSensitiveWords, size);
 }
 interface Props {
   query: string;

@@ -20,13 +20,34 @@ const xmlCache = (seconds) => [
 const nextConfig = {
   reactStrictMode: true,
 
+  serverExternalPackages: ["sharp"],
+
+  typescript: {
+    tsconfigPath: "tsconfig.build.json",
+    ignoreBuildErrors: process.env.SKIP_TYPECHECK === "1",
+  },
+
+  outputFileTracingExcludes: {
+    "*": [
+      "./public/words/**",
+      "./public/audios/**",
+      "./public/uploads/**",
+      "./public/audios.zip",
+      "./scripts/**",
+      "./.db-backup/**",
+      "./**/*.test.*",
+      "./node_modules/canvas/**",
+      "./node_modules/jest/**",
+      "./node_modules/typescript/**",
+    ],
+  },
+
   experimental: {
     // 1 MB is plenty for the forms on this site; the previous 10 MB limit was
     // an unnecessary DoS and bandwidth-cost surface for server actions.
     serverActions: { bodySizeLimit: "1mb" },
     optimizePackageImports: [
       "lucide-react",
-      "react-icons",
       "framer-motion",
       "date-fns",
       "clsx",

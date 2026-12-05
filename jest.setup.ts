@@ -12,9 +12,9 @@ import { TextDecoder, TextEncoder } from "node:util";
 import { webcrypto } from "node:crypto";
 
 class JSDOMTextEncoder extends TextEncoder {
-  encode(input?: string): Uint8Array {
+  encode(input?: string): Uint8Array<ArrayBuffer> {
     const buf = super.encode(input);
-    return new Uint8Array(buf.buffer, buf.byteOffset, buf.byteLength);
+    return new Uint8Array(buf);
   }
 }
 
