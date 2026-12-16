@@ -4,10 +4,10 @@ import { Word, WordMeaning } from "@/domains/dictionary/domain/word";
 
 /*
  * PERF: this module used to import `logFailedSearch` from a "use server" file.
- * That single import dragged Prisma (a 19.4 MB query engine), `cookies()` and
- * `headers()` into every one of the ~18 public page bundles that read the
- * dictionary - for a call site that is commented out. The dictionary is a
- * build-time JSON snapshot and must stay free of database/runtime imports.
+ * That server-action import pulled the data layer, `cookies()` and `headers()`
+ * into every one of the ~18 public page bundles that read the dictionary - for
+ * a call site that is commented out. The dictionary is a build-time JSON
+ * snapshot and must stay free of database/runtime imports.
  */
 
 const allWords = data.words as Word[];

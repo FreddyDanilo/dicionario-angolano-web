@@ -1,8 +1,7 @@
 /**
- * Domain types that used to be re-exported from `@prisma/client`.
+ * Domain types independent of the data source.
  *
- * Keeping them here removes the Prisma dependency from the presentation layer
- * and documents the shape the Firestore documents are mapped to.
+ * They document the shape the Firestore documents are mapped to.
  */
 
 export interface Category {

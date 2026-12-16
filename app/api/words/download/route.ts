@@ -1,6 +1,5 @@
-import { promises as fs } from "fs";
-import path from "path";
 import { NextResponse } from "next/server";
+import wordsData from "@/assets/database/words.json";
 
 /**
  * Serves the dictionary snapshot as a download.
@@ -15,15 +14,7 @@ export const revalidate = false;
 
 export async function GET() {
   try {
-    const filePath = path.join(
-      process.cwd(),
-      "assets",
-      "database",
-      "words.json",
-    );
-    const fileBuffer = await fs.readFile(filePath);
-
-    return new NextResponse(new Uint8Array(fileBuffer), {
+    return new NextResponse(JSON.stringify(wordsData), {
       headers: {
         "Content-Disposition": 'attachment; filename="words.json"',
         "Content-Type": "application/json; charset=utf-8",

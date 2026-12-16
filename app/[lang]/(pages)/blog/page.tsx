@@ -7,9 +7,10 @@ import { getBlogLatestPosts } from "@/domains/blog/data-access/post.queries";
 import { BlogLatestPostsByCategory } from "./components/blog-latest-posts-by-category";
 
 /*
- * Fully static: the blog content lives in the committed SQLite snapshot, so it
- * only changes on deploy. A daily ISR revalidation regenerated ~130 pages and
- * burned ISR writes for content that could not have changed.
+ * Fully static: the blog content is read at build time from Firestore (or the
+ * local mock store), so it only changes on deploy. A daily ISR revalidation
+ * regenerated ~130 pages and burned ISR writes for content that could not
+ * have changed.
  */
 export const revalidate = false;
 import { getStandardMetadata } from "@/shared/helpers/seo";

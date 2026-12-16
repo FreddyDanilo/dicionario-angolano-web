@@ -13,9 +13,10 @@ import { MistakeFound } from "@/shared/ui/mistake-found";
 import { SharePage } from "@/shared/ui/share-page";
 import { unstable_noStore } from "next/cache";
 /*
- * Fully static: the blog content lives in the committed SQLite snapshot, so it
- * only changes on deploy. A daily ISR revalidation regenerated ~130 pages and
- * burned ISR writes for content that could not have changed.
+ * Fully static: the blog content is read at build time from Firestore (or the
+ * local mock store), so it only changes on deploy. A daily ISR revalidation
+ * regenerated ~130 pages and burned ISR writes for content that could not
+ * have changed.
  */
 export const revalidate = false;
 import { PostCategories } from "@/app/[lang]/(pages)/blog/components/post-categories";

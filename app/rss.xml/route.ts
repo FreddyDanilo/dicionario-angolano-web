@@ -3,8 +3,8 @@ import { Feed } from "feed";
 
 /**
  * PERF/COST: without a static opt-in Next renders this handler on every
- * request, invoking a function and querying Prisma each time. `revalidate`
- * makes it an ISR route that is prerendered at build time and refreshed
+ * request, invoking a function and querying the data layer each time.
+ * `revalidate` makes it an ISR route that is prerendered at build time and refreshed
  * hourly, so the CDN serves virtually all traffic.
  */
 export const revalidate = 3600;

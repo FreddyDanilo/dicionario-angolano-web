@@ -4,6 +4,14 @@ import { useLanguage } from "@/app/context/language-context";
 import { motion } from "framer-motion";
 import CountUp from "react-countup";
 
+/*
+ * react-countup é CommonJS e o Vite/Workers o entrega como um objeto com
+ * `default` aninhado. Desembrulhar evita "Element type is invalid" no SSR do
+ * Worker sem mudar o comportamento do Next.js local.
+ */
+const CountUpComponent =
+  (CountUp as unknown as { default?: typeof CountUp }).default ?? CountUp;
+
 interface TotalVisitorsProps {
   count: number;
 }
@@ -39,7 +47,7 @@ export function TotalVisitors({ count }: TotalVisitorsProps) {
 
       <div className="flex items-center gap-1.5 text-sm font-medium text-gray-600">
         <span className="flex items-center font-bold text-gray-900">
-          <CountUp end={count} duration={2} />
+          <CountUpComponent end={count} duration={2} />
         </span>
         <span>{t("home.hero.monthly_visitors")}</span>
       </div>

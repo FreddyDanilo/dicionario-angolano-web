@@ -106,6 +106,41 @@ shared/             # Componentes de UI reutilizáveis e utilitários
 - Leia [CONTRIBUTING.md](CONTRIBUTING.md) para saber como contribuir com código ou novas palavras.
 - Encontrou uma vulnerabilidade de segurança? Consulte [SECURITY.md](SECURITY.md).
 
+## Deploy na Cloudflare
+
+Produção roda na Cloudflare Workers em <https://dicionarioangolano.com>, pelo Worker
+`dicionario-angolano-web`. `www.dicionarioangolano.com` redireciona 301 para o
+domínio canônico e HTTP é redirecionado para HTTPS.
+
+O fluxo local principal continua sendo o Next.js:
+
+```bash
+npm run dev       # Next.js local (Turbopack)
+npm run build     # build Next.js local
+```
+
+O fluxo Cloudflare fica em scripts separados e usa vinext + Vite 8:
+
+```bash
+pnpm run dev:vinext    # desenvolvimento com Cloudflare Vite plugin
+pnpm run build:vinext  # build local do Worker
+pnpm run start:vinext  # preview local do build do Worker
+pnpm run deploy:vinext # build + deploy manual
+```
+
+O Workers Builds publica automaticamente a cada push na branch `main`:
+
+- build command: **vazio** (o deploy command já executa o build)
+- deploy command: `pnpm run deploy:vinext`
+- previews, Preview URLs e `workers.dev`: desativados (somente produção)
+- Node 24 (`.nvmrc`), gerenciador de pacotes pnpm (`packageManager`)
+- cache: Workers KV (`VINEXT_KV_CACHE`), sem R2/Response Store
+- variáveis de build e secrets do runtime: configurados no Workers Builds e
+  declarados em `cloudflare.config.ts`; nenhum valor fica no repositório
+
+O deploy manual vai para os dois Custom Domains já configurados. Os registros de
+e-mail (MX/TXT) e os subdomínios existentes não são alterados pelo deploy.
+
 ## Licença
 
 Distribuído sob a licença **MIT**. Veja [LICENSE](LICENSE) para mais informações.

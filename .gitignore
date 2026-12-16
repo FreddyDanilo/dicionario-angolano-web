@@ -44,17 +44,6 @@ credentials*.json
 *.pfx
 
 # ---------------------------------------------------------------
-# local database files & backups
-# ---------------------------------------------------------------
-*.db
-*.db-journal
-*.db-shm
-*.db-wal
-*.sqlite
-*.sqlite3
-.db-backup/
-
-# ---------------------------------------------------------------
 # local demo mode state (persisted locally during development)
 # ---------------------------------------------------------------
 .demo-data.json
@@ -77,8 +66,9 @@ next-env.d.ts
 # npm local cache (CI/sandbox)
 .npm-cache
 
-# local SQLite snapshot kept for rollback (never committed)
-.db-backup
-
 # internal implementation plans & docs (never committed)
 /docs/
+/dist/
+.vinext/
+.cloudflare/
+.dev.vars*

@@ -32,9 +32,10 @@ export async function generateStaticParams() {
 }
 
 /*
- * Fully static: the blog content lives in the committed SQLite snapshot, so it
- * only changes on deploy. A daily ISR revalidation regenerated ~130 pages and
- * burned ISR writes for content that could not have changed.
+ * Fully static: the blog content is read at build time from Firestore (or the
+ * local mock store), so it only changes on deploy. A daily ISR revalidation
+ * regenerated ~130 pages and burned ISR writes for content that could not
+ * have changed.
  */
 export const revalidate = false;
 

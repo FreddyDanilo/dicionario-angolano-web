@@ -78,7 +78,7 @@ export default function RewardIsland({
           visibilityState: present ? "visible" : "hidden",
         }),
       });
-      const data = await res.json().catch(() => ({}));
+      const data: any = await res.json().catch(() => ({}));
       if (res.ok && data.ok) {
         if (typeof data.remainingMs === "number") {
           const remaining = Math.max(0, data.remainingMs);
@@ -117,7 +117,7 @@ export default function RewardIsland({
           visibilityState: present ? "visible" : "hidden",
         }),
       });
-      const data = await res.json().catch(() => ({}));
+      const data: any = await res.json().catch(() => ({}));
       if (res.ok && data.ok) {
         setStars(Number(data.stars ?? 0));
         setCapped(data.credited !== true);

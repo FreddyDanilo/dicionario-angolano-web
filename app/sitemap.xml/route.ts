@@ -131,7 +131,7 @@ function renderImages(images: SitemapImage[] | undefined): string {
 
 export async function GET() {
   try {
-    const [wordsData, categoriesData, prismaPosts, prismaCategories] =
+    const [wordsData, categoriesData, blogPosts, blogCategories] =
       await Promise.all([
         getWords(),
         getCategories(),
@@ -142,7 +142,7 @@ export async function GET() {
     // Blog freshness now comes from the posts themselves (Firestore has no
     // file mtime to read at build time).
     const blogLastMod =
-      prismaPosts
+      blogPosts
         .map((post) => new Date(post.updatedAt))
         .filter((date) => !Number.isNaN(date.getTime()))
         .sort((a, b) => b.getTime() - a.getTime())[0]
@@ -207,7 +207,7 @@ export async function GET() {
     }
 
     // Blog articles.
-    for (const post of prismaPosts) {
+    for (const post of blogPosts) {
       const cover = post.coverUrl
         ? post.coverUrl.startsWith("http")
           ? post.coverUrl
@@ -250,7 +250,7 @@ export async function GET() {
     }
 
     // Blog category pages and their paginated listings.
-    for (const category of prismaCategories) {
+    for (const category of blogCategories) {
       entries.push({
         path: `blog/categories/${encodeURIComponent(category.slug)}`,
         lastModified: blogLastMod,
@@ -259,7 +259,7 @@ export async function GET() {
       });
 
       try {
-        const postsCount = prismaPosts.filter((post) =>
+        const postsCount = blogPosts.filter((post) =>
           post.categories.some((item) => item.slug === category.slug),
         ).length;
         const totalPages = Math.ceil(postsCount / 16);

@@ -34,7 +34,6 @@ const nextConfig = {
       "./public/uploads/**",
       "./public/audios.zip",
       "./scripts/**",
-      "./.db-backup/**",
       "./**/*.test.*",
       "./node_modules/canvas/**",
       "./node_modules/jest/**",

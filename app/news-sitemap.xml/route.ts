@@ -35,18 +35,9 @@ async function buildNewsEntries(): Promise<NewsEntry[]> {
   const since = Date.now() - NEWS_WINDOW_MS;
 
   /*
-   * ⚠️ The 48-hour window is applied IN JAVASCRIPT, not in the SQL `where`.
-   *
-   * This database stores `Post.createdAt` as SQLite TEXT while Prisma binds a
-   * JS Date as an INTEGER. In SQLite every TEXT value sorts greater than every
-   * INTEGER one, so `where: { createdAt: { gte: since } }` matches EVERY row -
-   * verified: it returned all 56 posts, including articles from March 2025.
-   * A news sitemap containing year-old articles is discarded by Google News,
-   * which defeats its entire purpose.
-   *
-   * The dataset is tiny (tens of posts) and ordering by `createdAt` is still
-   * correct because all values share the same TEXT type, so filtering after
-   * the fetch is both correct and cheap.
+   * The 48-hour window is applied in JavaScript. The public post set is small
+   * (tens of posts), so fetching it and filtering by parsed `createdAt` is
+   * cheap and keeps the cutoff explicit regardless of the data source.
    */
   const posts = await getPublicPosts();
 
