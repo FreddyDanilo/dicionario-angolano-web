@@ -1,8 +1,12 @@
 import { bindings, defineConfig, defineWorker } from "cf/config";
+import { createWorkersCacheConfig } from "@vinext/cloudflare/cache/config";
+
+const cache = await createWorkersCacheConfig();
 
 export default defineConfig({
   accountId: "ddc04c7ae428e7079cbc22bbdb1fd116",
   worker: defineWorker({
+    ...cache,
     name: "dicionario-angolano-web",
     workersDev: false,
     previewUrls: false,
@@ -16,8 +20,8 @@ export default defineConfig({
       runWorkerFirst: ["/*", "!/_next/static/*", "!/*/_next/static/*"],
     },
     env: {
+      ...cache.env,
       ASSETS: bindings.assets(),
-      VINEXT_KV_CACHE: bindings.kv(),
       JWT_SECRET: bindings.secret(),
       NEXT_PUBLIC_GA: bindings.secret(),
       NEXT_GA_PROPERTY_ID: bindings.secret(),
@@ -41,5 +45,6 @@ export default defineConfig({
       DEMO_MODE: bindings.secret(),
       NEXT_PUBLIC_DEMO_MODE: bindings.secret(),
     },
+    exports: { ...cache.exports },
   }),
 });

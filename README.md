@@ -134,7 +134,8 @@ O Workers Builds publica automaticamente a cada push na branch `main`:
 - deploy command: `pnpm run deploy:vinext`
 - previews, Preview URLs e `workers.dev`: desativados (somente produção)
 - Node 24 (`.nvmrc`), gerenciador de pacotes pnpm (`packageManager`)
-- cache: Workers KV (`VINEXT_KV_CACHE`), sem R2/Response Store
+- cache de resposta: Workers Cache (`workersCacheCdnAdapter()`), sem KV,
+  R2/Response Store nem a cota diária de escrita do KV
 - variáveis de build e secrets do runtime: configurados no Workers Builds e
   declarados em `cloudflare.config.ts`; nenhum valor fica no repositório
 
