@@ -1,19 +1,25 @@
 "use client";
 
-import { useEffect, useLayoutEffect } from "react";
+import { useEffect, useLayoutEffect, useRef } from "react";
+import { usePathname } from "next/navigation";
+import { hasAnchorTarget } from "@/shared/helpers/scroll-anchor";
 
 /**
- * Fallback for the inline scroll-restoration script in `app/[lang]/layout.tsx`.
+ * Keeps navigations starting at the top of the page.
  *
- * That script pins the page to the top while the offset the browser restored
- * from a previous version of the page is being applied - that is what stops a
- * page from opening at the bottom. This component covers the engines the
- * script cannot help, mainly Safari/iOS, which do not implement
- * `history.scrollRestoration`, by resetting the position after hydration.
+ * Two things live here:
  *
- * It runs once per *document*, never on client-side navigation: Next.js
- * scrolls to the top on push navigations and the browser restores the offset
- * on back/forward, so touching it here would fight that.
+ * 1. A fallback for the inline scroll-restoration script in
+ *    `app/[lang]/layout.tsx`, for engines without `history.scrollRestoration`
+ *    (mainly Safari/iOS). It resets the position after hydration.
+ * 2. The reset for client-side App Router navigations. Since Next.js 16,
+ *    `<Link>` deliberately keeps the current scroll offset when the new page
+ *    is already visible in the viewport. A word page's content starts below
+ *    the navbar, so navigating between two word pages after a small scroll
+ *    left the next word at the same offset instead of at its title.
+ *
+ * Back/forward navigations and real anchors (including scroll-to-text
+ * fragments) keep their position.
  */
 const useIsomorphicLayoutEffect =
   typeof window === "undefined" ? useEffect : useLayoutEffect;
@@ -31,14 +37,52 @@ function isBackForwardNavigation() {
 }
 
 export function ScrollToTop() {
+  const pathname = usePathname();
+  const previousPathname = useRef<string | null>(null);
+  const cameFromPopState = useRef(false);
+
+  useEffect(() => {
+    const onPopState = () => {
+      cameFromPopState.current = true;
+    };
+    // A popstate that does not change the pathname (e.g. closing the AdSense
+    // vignette with the browser back button) must not make the next click
+    // navigation look like a back/forward one.
+    const clearPopState = () => {
+      cameFromPopState.current = false;
+    };
+    window.addEventListener("popstate", onPopState);
+    window.addEventListener("pointerdown", clearPopState, true);
+    window.addEventListener("keydown", clearPopState, true);
+    return () => {
+      window.removeEventListener("popstate", onPopState);
+      window.removeEventListener("pointerdown", clearPopState, true);
+      window.removeEventListener("keydown", clearPopState, true);
+    };
+  }, []);
+
   useIsomorphicLayoutEffect(() => {
+    const isFirstRender = previousPathname.current === null;
+    const pathnameChanged = previousPathname.current !== pathname;
+    previousPathname.current = pathname;
+
+    if (!isFirstRender && !pathnameChanged) return;
+
     /*
-     * A fragment is an explicit deep link (an in-page anchor, or the
-     * `#:~:text=` fragment Google appends to some results) and must keep its
-     * target.
+     * A fragment that resolves to an anchor (or a scroll-to-text fragment)
+     * is an explicit deep link and must keep its target. `#google_vignette`
+     * is not an anchor even though it is a hash - see scroll-anchor.ts.
      */
-    if (window.location.hash) return;
-    if (isBackForwardNavigation()) return;
+    if (window.location.hash && hasAnchorTarget(window.location.hash)) return;
+
+    if (isFirstRender) {
+      // On a full document load, let the browser restore back/forward entries.
+      if (isBackForwardNavigation()) return;
+    } else if (cameFromPopState.current) {
+      // Client-side back/forward: leave Next.js' scroll restoration alone.
+      cameFromPopState.current = false;
+      return;
+    }
 
     const scrollToTop = () => window.scrollTo(0, 0);
 
@@ -48,7 +92,7 @@ export function ScrollToTop() {
     const frame = requestAnimationFrame(scrollToTop);
 
     return () => cancelAnimationFrame(frame);
-  }, []);
+  }, [pathname]);
 
   return null;
 }

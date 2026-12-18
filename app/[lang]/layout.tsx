@@ -198,7 +198,7 @@ export default async function RootLayout({
       </head>
       <body className={space_grotesk.className}>
         {/*
-          SCROLL RESTORATION - must stay the first thing in <body>.
+          SCROLL TO THE TOP - must stay the first thing in <body>.
 
           Browsers save the scroll offset of a history entry and restore it on
           reload / reopen / cross-site back. That offset belongs to a previous
@@ -216,8 +216,13 @@ export default async function RootLayout({
           `ScrollToTop` below is the fallback for browsers without
           `history.scrollRestoration` (Safari/iOS).
 
-          A `back_forward` document load and a URL with a fragment both keep
-          their restored/anchored position on purpose.
+          A `back_forward` document load and a fragment that resolves to an
+          anchor (or a scroll-to-text fragment) keep their restored/anchored
+          position on purpose. A hash that has no element, notably AdSense's
+          `#google_vignette`, is NOT a deep link: it used to skip the reset
+          and leave word pages at the previous scroll offset. Anchor checks
+          wait for DOMContentLoaded because this script runs before the page
+          body has been parsed.
 
           This is a plain inline script with no `src`/`async`, so React leaves
           it where it is (it is not hoisted into <head> and cannot collide with
@@ -226,12 +231,20 @@ export default async function RootLayout({
         <script
           dangerouslySetInnerHTML={{
             __html: `(function () {
+  function isAnchorHash(hash) {
+    if (!hash || hash === "#" || hash === "#google_vignette") return false;
+    if (hash.indexOf(":~:text=") !== -1) return true;
+    var id = hash.slice(1);
+    try { id = decodeURIComponent(id); } catch (error) {}
+    return !!document.getElementById(id);
+  }
   var navigationType = "navigate";
   try {
     navigationType = performance.getEntriesByType("navigation")[0].type;
   } catch (error) {}
   var keepPosition = navigationType === "back_forward" && !location.hash;
-  var pinUntil = keepPosition || location.hash ? 0 : performance.now() + 2000;
+  var pinUntil = 0;
+  var cancelled = false;
   function enableNativeRestoration() {
     if ("scrollRestoration" in history) history.scrollRestoration = "auto";
   }
@@ -240,6 +253,7 @@ export default async function RootLayout({
   }
   function stopPinning() {
     pinUntil = 0;
+    cancelled = true;
     enableNativeRestoration();
   }
   ["pointerdown", "touchstart", "keydown", "wheel"].forEach(function (type) {
@@ -248,11 +262,28 @@ export default async function RootLayout({
   addEventListener("load", function () {
     setTimeout(stopPinning, 1000);
   }, { once: true });
-  (function pinToTop() {
-    if (performance.now() > pinUntil) return;
+  function pinToTop() {
+    if (cancelled || performance.now() > pinUntil) return;
     window.scrollTo(0, 0);
     requestAnimationFrame(pinToTop);
-  })();
+  }
+  function startPinning() {
+    if (cancelled || keepPosition) return;
+    pinUntil = performance.now() + 2000;
+    pinToTop();
+  }
+  function startWhenReady() {
+    if (cancelled || keepPosition) return;
+    if (location.hash && isAnchorHash(location.hash)) return;
+    startPinning();
+  }
+  if (!location.hash) {
+    startPinning();
+  } else if (document.readyState === "loading") {
+    addEventListener("DOMContentLoaded", startWhenReady, { once: true });
+  } else {
+    startWhenReady();
+  }
 })();`,
           }}
         />
