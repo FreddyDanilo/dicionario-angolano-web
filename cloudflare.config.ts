@@ -13,7 +13,7 @@ export default defineConfig({
     entrypoint: "vinext/server/fetch-handler",
     compatibilityDate: "2026-12-16",
     domains: ["dicionarioangolano.com", "www.dicionarioangolano.com"],
-    observability: { enabled: true },
+    observability: { enabled: false },
     assets: {
       htmlHandling: "none",
       notFoundHandling: "none",
