@@ -13,7 +13,7 @@ export default defineConfig({
     entrypoint: "vinext/server/fetch-handler",
     compatibilityDate: "2026-12-16",
     compatibilityFlags: ["nodejs_compat"],
-    limits: { cpuMs: 30000 },
+    limits: { cpuMs: 5000 },
     domains: ["dicionarioangolano.com", "www.dicionarioangolano.com"],
     observability: {
       enabled: true,
