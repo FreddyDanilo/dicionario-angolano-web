@@ -103,8 +103,8 @@ const nextConfig = {
         headers: immutableCache,
       },
       {
-        // Rota privada da missão: nunca em cache, nunca indexada, sem referrer.
-        source: "/:lang(pt|en)/recompensa",
+        // Private mission route: never cached, never indexed, no referrer.
+        source: "/:lang(pt|en)/rewards",
         headers: [
           { key: "Cache-Control", value: "private, no-store, max-age=0" },
           { key: "X-Robots-Tag", value: "noindex, nofollow" },
@@ -114,6 +114,16 @@ const nextConfig = {
       {
         source: "/api/reward/:path*",
         headers: [{ key: "Cache-Control", value: "no-store, max-age=0" }],
+      },
+    ];
+  },
+
+  async redirects() {
+    return [
+      {
+        source: "/:lang(pt|en)/recompensa",
+        destination: "/:lang/rewards",
+        permanent: true,
       },
     ];
   },

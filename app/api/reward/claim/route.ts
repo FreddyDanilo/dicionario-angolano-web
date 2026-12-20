@@ -26,7 +26,7 @@ export async function POST(req: Request) {
 
   const rl = await rateLimit("reward-claim", { limit: 10, windowMs: 60_000 });
   if (!rl.ok) {
-    return NextResponse.redirect(new URL(`/pt/recompensa?estado=invalido`, req.url), 303);
+    return NextResponse.redirect(new URL(`/pt/rewards?status=invalid`, req.url), 303);
   }
 
   const form = await req.formData().catch(() => null);
@@ -35,7 +35,7 @@ export async function POST(req: Request) {
   const lang = rawLang === "en" || rawLang === "pt" ? String(rawLang) : i18n.defaultLocale;
 
   if (typeof token !== "string" || !TOKEN_RE.test(token)) {
-    return NextResponse.redirect(new URL(`/${lang}/recompensa?estado=invalido`, req.url), 303);
+    return NextResponse.redirect(new URL(`/${lang}/rewards?status=invalid`, req.url), 303);
   }
 
   try {
@@ -43,7 +43,7 @@ export async function POST(req: Request) {
       sid: string;
       sessionToken: string;
     };
-    const res = NextResponse.redirect(new URL(`/${lang}/recompensa`, req.url), 303);
+    const res = NextResponse.redirect(new URL(`/${lang}/rewards`, req.url), 303);
     res.cookies.set(REWARD_COOKIE, `${claim.sid}.${claim.sessionToken}`, {
       httpOnly: true,
       secure: true,
@@ -54,7 +54,10 @@ export async function POST(req: Request) {
     return res;
   } catch (e) {
     const status = (e as { status?: number }).status ?? 500;
-    const estado = status === 410 ? "expirado" : "invalido";
-    return NextResponse.redirect(new URL(`/${lang}/recompensa?estado=${estado}`, req.url), 303);
+    const rewardStatus = status === 410 ? "expired" : "invalid";
+    return NextResponse.redirect(
+      new URL(`/${lang}/rewards?status=${rewardStatus}`, req.url),
+      303,
+    );
   }
 }

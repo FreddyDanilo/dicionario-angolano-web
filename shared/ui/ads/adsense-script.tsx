@@ -7,10 +7,9 @@ const ADSENSE_CLIENT = "ca-pub-2085200373687174";
 
 /**
  * Routes where AdSense (including Auto Ads / Vignettes / Anchors) must never
- * load: private admin routes and the incentivized `/recompensa` mission page
- * (loading Auto Ads on an incentivized page violates AdSense policies).
+ * load: private admin and authentication routes.
  */
-const AD_FREE_PREFIXES = ["/dashboard", "/login", "/recompensa"];
+const AD_FREE_PREFIXES = ["/dashboard", "/login"];
 
 function stripLocale(pathname: string): string {
   return pathname.replace(/^\/(pt|en)(?=\/|$)/, "");

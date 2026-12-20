@@ -40,5 +40,5 @@ export const ROUTES = {
   potential_policy_violations: "/potential-policy-violations",
   api: "/api",
   open_source: "/open-source",
-  rewards: "/recompensa",
+  rewards: "/rewards",
 };

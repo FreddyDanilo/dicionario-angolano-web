@@ -25,7 +25,7 @@ interface AdSlotProps {
 }
 
 /** Routes that must never show advertising. */
-const AD_FREE_PREFIXES = ["/dashboard", "/login", "/recompensa"];
+const AD_FREE_PREFIXES = ["/dashboard", "/login"];
 
 /** Remove um prefixo de locale (`/pt`, `/en`) antes de comparar. */
 function stripLocale(pathname: string): string {
