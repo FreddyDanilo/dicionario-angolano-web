@@ -12,9 +12,9 @@ export const AD_SLOTS = {
   horizontal: process.env.NEXT_PUBLIC_ADSENSE_SLOT_HORIZONTAL || "1761193907",
   square: process.env.NEXT_PUBLIC_ADSENSE_SLOT_SQUARE || "8089323756",
   sidebarSticky:
-    process.env.NEXT_PUBLIC_ADSENSE_SLOT_SIDEBAR_STICKY || "8089323756",
-  inArticle: process.env.NEXT_PUBLIC_ADSENSE_SLOT_IN_ARTICLE || "1761193907",
-  multiplex: process.env.NEXT_PUBLIC_ADSENSE_SLOT_MULTIPLEX || "1761193907",
+    process.env.NEXT_PUBLIC_ADSENSE_SLOT_SIDEBAR_STICKY || "8860556586",
+  inArticle: process.env.NEXT_PUBLIC_ADSENSE_SLOT_IN_ARTICLE || "7224554638",
+  multiplex: process.env.NEXT_PUBLIC_ADSENSE_SLOT_MULTIPLEX || "7537058590",
 } as const;
 
 interface BannerHorizontalAdsProps {
