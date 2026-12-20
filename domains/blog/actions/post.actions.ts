@@ -102,7 +102,12 @@ export async function upsertPost(data: UpsertPost) {
 
     updateTag("posts");
     updateTag("categories");
-    revalidatePath("/dashboard/posts");
+    revalidatePath("/pt/dashboard/posts");
+    revalidatePath("/en/dashboard/posts");
+    revalidatePath("/pt/blog");
+    revalidatePath("/en/blog");
+    revalidatePath(`/pt/blog/${post.slug}`);
+    revalidatePath(`/en/blog/${post.slug}`);
 
     return { success: true };
   } catch (error) {
@@ -129,7 +134,12 @@ export async function deletePost(postId: number) {
 
     updateTag("posts");
     updateTag("categories");
-    revalidatePath("/dashboard/posts");
+    revalidatePath("/pt/dashboard/posts");
+    revalidatePath("/en/dashboard/posts");
+    revalidatePath("/pt/blog");
+    revalidatePath("/en/blog");
+    revalidatePath(`/pt/blog/${post.slug}`);
+    revalidatePath(`/en/blog/${post.slug}`);
 
     return { success: true, message: "Post deletado com sucesso!" };
   } catch (error) {

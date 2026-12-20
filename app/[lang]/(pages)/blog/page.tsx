@@ -7,12 +7,10 @@ import { getBlogLatestPosts } from "@/domains/blog/data-access/post.queries";
 import { BlogLatestPostsByCategory } from "./components/blog-latest-posts-by-category";
 
 /*
- * Fully static: the blog content is read at build time from Firestore (or the
- * local mock store), so it only changes on deploy. A daily ISR revalidation
- * regenerated ~130 pages and burned ISR writes for content that could not
- * have changed.
+ * ISR cached on Cloudflare Workers Cache for 1 hour so dashboard post edits
+ * appear automatically without requiring a full redeploy.
  */
-export const revalidate = false;
+export const revalidate = 3600;
 import { getStandardMetadata } from "@/shared/helpers/seo";
 
 type Props = { params: Promise<{ lang: string }> };

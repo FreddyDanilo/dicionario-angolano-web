@@ -26,7 +26,7 @@ import contentManifest from "@/assets/content-manifest.json";
  *    containing `&` or `]]>` can no longer invalidate the whole document (an
  *    invalid sitemap means none of its URLs get crawled).
  */
-export const dynamic = "force-static";
+export const revalidate = 3600;
 
 const BASE_URL = "https://dicionarioangolano.com";
 

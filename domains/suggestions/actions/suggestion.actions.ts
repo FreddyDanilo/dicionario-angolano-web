@@ -35,7 +35,8 @@ export async function updateSuggestionStatus(
 
   try {
     await updateSuggestion(id, { status });
-    revalidatePath("/dashboard/suggestions");
+    revalidatePath("/pt/dashboard/suggestions");
+    revalidatePath("/en/dashboard/suggestions");
     return { success: true };
   } catch (error) {
     unstable_rethrow(error);

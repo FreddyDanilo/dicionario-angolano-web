@@ -67,13 +67,15 @@ export async function updateNewsletterSubscriber(
   try {
     if (data.deleted) {
       await updateSubscriber(id, { deletedAt: new Date() });
-      revalidatePath("/dashboard/newsletter");
+      revalidatePath("/pt/dashboard/newsletter");
+      revalidatePath("/en/dashboard/newsletter");
       return { success: true, message: "Assinante removido com sucesso." };
     }
 
     if (data.status) {
       await updateSubscriber(id, { status: data.status, deletedAt: null });
-      revalidatePath("/dashboard/newsletter");
+      revalidatePath("/pt/dashboard/newsletter");
+      revalidatePath("/en/dashboard/newsletter");
       return { success: true, message: `Status atualizado para ${data.status}.` };
     }
 
@@ -90,7 +92,8 @@ export async function deleteSubscriberPermanent(id: string) {
 
   try {
     await removeSubscriber(id);
-    revalidatePath("/dashboard/newsletter");
+    revalidatePath("/pt/dashboard/newsletter");
+    revalidatePath("/en/dashboard/newsletter");
     return { success: true, message: "Assinante apagado permanentemente." };
   } catch (error) {
     unstable_rethrow(error);
