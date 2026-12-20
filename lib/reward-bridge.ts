@@ -1,4 +1,4 @@
-import crypto from "crypto";
+import crypto from "node:crypto";
 import { shouldUseMockStore } from "@/lib/mocks/demo-mode";
 
 const BRIDGE_URL =

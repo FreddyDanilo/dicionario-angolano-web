@@ -20,8 +20,6 @@ const xmlCache = (seconds) => [
 const nextConfig = {
   reactStrictMode: true,
 
-  serverExternalPackages: ["sharp"],
-
   typescript: {
     tsconfigPath: "tsconfig.build.json",
     ignoreBuildErrors: process.env.SKIP_TYPECHECK === "1",
@@ -49,7 +47,6 @@ const nextConfig = {
       "lucide-react",
       "framer-motion",
       "date-fns",
-      "clsx",
     ],
   },
 

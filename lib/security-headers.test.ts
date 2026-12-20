@@ -13,7 +13,7 @@ describe("buildSecurityHeaders", () => {
     expect(headerMap["Cross-Origin-Resource-Policy"]).toBe("same-site");
     expect(headerMap["X-DNS-Prefetch-Control"]).toBe("on");
     expect(headerMap["Permissions-Policy"]).toContain("camera=()");
-    expect(headerMap["Permissions-Policy"]).toContain("microphone=()");
+    expect(headerMap["Permissions-Policy"]).toContain("microphone=(self)");
   });
 
   it("should configure strict CSP for production without unsafe-eval or localhost", () => {

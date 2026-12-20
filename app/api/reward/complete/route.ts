@@ -3,7 +3,6 @@ import { cookies } from "next/headers";
 import { rewardBridge } from "@/lib/reward-bridge";
 import { REWARD_COOKIE, parseRewardCookie, sameOrigin } from "@/lib/reward-cookie";
 
-export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 export async function POST(req: Request) {

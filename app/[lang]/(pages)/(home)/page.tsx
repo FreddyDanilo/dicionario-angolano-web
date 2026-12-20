@@ -67,7 +67,7 @@ export default async function HomePage(props: Props) {
             <RandomWords pool={randomWordsListPool} />
           </div>
 
-          <div className="md:top-24` grid gap-4 md:sticky">
+          <div className="grid gap-4 md:sticky md:top-24">
             <RandomWord pool={randomWordPool} />
             <BannerSquareAds />
           </div>

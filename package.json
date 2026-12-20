@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "next dev --turbopack",
-    "prebuild": "node scripts/generate-content-manifest.js && node scripts/generate-audios-zip.js",
+    "prebuild": "node scripts/generate-content-manifest.js & node scripts/generate-audios-zip.js & wait",
     "build": "next build",
     "thumbs:generate": "node scripts/generate-thumbs.js",
     "typecheck": "tsc --noEmit",
@@ -20,10 +20,10 @@
     "validate:structured-data": "echo 'Acesse: https://search.google.com/test/rich-results?url=https://dicionarioangolano.com/blog/'",
     "firebase:smoke": "tsx --env-file=.env --env-file=.env.local scripts/firebase-smoke.ts",
     "dev:vinext": "vite dev --port 3001",
-    "prebuild:vinext": "node scripts/generate-content-manifest.js && node scripts/generate-audios-zip.js",
+    "prebuild:vinext": "node scripts/generate-content-manifest.js & node scripts/generate-audios-zip.js & wait",
     "build:vinext": "vite build",
     "start:vinext": "vite preview",
-    "deploy:vinext": "node scripts/generate-content-manifest.js && node scripts/generate-audios-zip.js && vinext-cloudflare deploy"
+    "deploy:vinext": "node scripts/generate-content-manifest.js & node scripts/generate-audios-zip.js & wait && vinext-cloudflare deploy"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.9.1",
@@ -41,7 +41,6 @@
     "react-hook-form": "^7.82.0",
     "react-server-dom-webpack": "^19.3.1",
     "sanitize-html": "^2.17.6",
-    "sharp": "^0.35.3",
     "vinext": "^1.4.9",
     "zod": "^4.4.3"
   },
@@ -69,6 +68,7 @@
     "postcss": "^8.5.19",
     "prettier": "^3.9.5",
     "prettier-plugin-tailwindcss": "^0.8.1",
+    "sharp": "^0.35.3",
     "tailwindcss": "^4.3.3",
     "ts-jest": "^29.4.11",
     "tsx": "^4.23.15",

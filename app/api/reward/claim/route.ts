@@ -4,7 +4,6 @@ import { REWARD_COOKIE, REWARD_COOKIE_MAX_AGE } from "@/lib/reward-cookie";
 import { rateLimit } from "@/lib/rate-limit";
 import { i18n } from "@/i18n.config";
 
-export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 const TOKEN_RE = /^[0-9a-f-]{36}\.[A-Za-z0-9_-]{43}$/;

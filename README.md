@@ -134,8 +134,12 @@ O Workers Builds publica automaticamente a cada push na branch `main`:
 - deploy command: `pnpm run deploy:vinext`
 - previews, Preview URLs e `workers.dev`: desativados (somente produção)
 - Node 24 (`.nvmrc`), gerenciador de pacotes pnpm (`packageManager`)
-- cache de resposta: Workers Cache (`workersCacheCdnAdapter()`), sem KV,
-  R2/Response Store nem a cota diária de escrita do KV
+- cache de resposta: Workers Cache (`workersCacheCdnAdapter()`), sem KV nem
+  R2/Response Store; mídia estática (`words/`, `audios/`, `uploads/`, `team/`,
+  `ads.txt`, `robots.txt`) servida direto do Cloudflare Assets CDN (`public/_headers`)
+- armazenamento de uploads do painel (imagens e áudios): Cloudflare R2
+  (`dicionario-angolano-media`, servido via `/api/media/*`)
+- observabilidade: Workers Logs com amostragem de 10% (`headSamplingRate: 0.1`)
 - variáveis de build e secrets do runtime: configurados no Workers Builds e
   declarados em `cloudflare.config.ts`; nenhum valor fica no repositório
 

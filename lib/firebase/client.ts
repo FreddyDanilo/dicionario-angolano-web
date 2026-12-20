@@ -1,5 +1,5 @@
 import { getFirebaseConfig } from "./config";
-import { getAccessToken } from "./token";
+import { getAccessToken, resetAccessTokenCache } from "./token";
 import { decodeFields, documentId, encodeFields, type FirestoreValue } from "./codec";
 import { shouldUseMockStore } from "@/lib/mocks/demo-mode";
 import {
@@ -71,7 +71,6 @@ async function request<T>(path: string, init: RequestInit = {}, retry = true): P
   });
 
   if (response.status === 401 && retry) {
-    const { resetAccessTokenCache } = await import("./token");
     resetAccessTokenCache();
     return request<T>(path, init, false);
   }

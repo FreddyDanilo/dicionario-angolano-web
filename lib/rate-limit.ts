@@ -76,10 +76,13 @@ async function resolveClientKey(action: string): Promise<string | null> {
   try {
     const headersList = await headers();
 
-    // On Vercel `x-forwarded-for` is set by the platform edge and its first
-    // entry is the real client. `x-real-ip` is the fallback.
+    // On Cloudflare Workers `cf-connecting-ip` is set by the platform edge and
+    // cannot be spoofed by clients. Fall back to `x-forwarded-for` / `x-real-ip`
+    // for local development and other proxies.
+    const cfIp = headersList.get("cf-connecting-ip")?.trim();
     const forwarded = headersList.get("x-forwarded-for");
     const ip =
+      cfIp ||
       (forwarded ? forwarded.split(",")[0]?.trim() : undefined) ||
       headersList.get("x-real-ip")?.trim() ||
       "unknown";
