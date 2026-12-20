@@ -310,7 +310,7 @@ export default async function RootLayout({
                 <div>{children}</div>
               </main>
               <Footer />
-              <GoogleAnalytics />
+              <GoogleAnalytics lang={initialLang} />
             </div>
           </LanguageProvider>
         </ToastProvider>

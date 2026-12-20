@@ -152,8 +152,6 @@ export function WordDetails({ word, lang }: Props) {
 
  <SharePage title={word.word} />
 
- <BannerHorizontalAds />
-
  {/* Visible page image - required for the illustration to be eligible in
      Google Images (an og:image alone is not indexed as page content).
      It sits at the end of the article, after the share actions and the ad. */}

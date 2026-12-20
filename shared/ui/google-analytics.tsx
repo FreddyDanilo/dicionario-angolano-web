@@ -1,8 +1,9 @@
 import Script from "next/script";
 import { Fragment } from "react";
 
-export function GoogleAnalytics() {
+export function GoogleAnalytics({ lang = "pt" }: { lang?: string }) {
   if (process.env.NODE_ENV !== "production") return null;
+  const swgLang = lang === "en" ? "en" : "pt-BR";
 
   return (
     <Fragment>
@@ -33,7 +34,7 @@ export function GoogleAnalytics() {
               type: "NewsArticle",
               isPartOfType: ["Product"],
               isPartOfProductId: "CAowqJu7DA:openaccess",
-              clientOptions: { theme: "light", lang: "pt-BR" },
+              clientOptions: { theme: "light", lang: "${swgLang}" },
             });
           });
         `}

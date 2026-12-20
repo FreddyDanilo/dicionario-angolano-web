@@ -22,8 +22,12 @@ import { PostAuthor } from "../components/post-author";
 import { Suspense } from "react";
 import { sanitizeContent } from "@/shared/helpers/sanitize-content";
 import { BlogRelatedPosts } from "@/domains/blog/presentation/blog-related-posts";
-import { BannerHorizontalAds } from "@/shared/ui/ads/banner-horizontal-ads";
-import { BannerSquareAds } from "@/shared/ui/ads/banner-square-ads";
+import {
+  BannerHorizontalAds,
+  BannerInArticleAds,
+  BannerMultiplexAds,
+  BannerSidebarStickyAds,
+} from "@/shared/ui/ads/banner-horizontal-ads";
 
 import { getPublicPosts } from "@/domains/blog/data-access/post.repository";
 
@@ -86,6 +90,10 @@ export default async function PostPage({ params }: Props) {
   }
 
   const randomWordPool = getRandomWordsPool(30);
+  const sanitizedHtml = sanitizeContent(post.content);
+  const paragraphParts = sanitizedHtml.split(/(?<=<\/p>)/i).filter(Boolean);
+  const firstMidIndex = paragraphParts.length >= 4 ? 2 : -1;
+  const secondMidIndex = paragraphParts.length >= 8 ? 6 : -1;
 
   return (
     <main className="mx-auto grid max-w-[1080px] grid-cols-1 items-start gap-4 p-4 md:grid-cols-[1fr_360px]">
@@ -125,18 +133,52 @@ export default async function PostPage({ params }: Props) {
 
         <BannerHorizontalAds />
 
-        <div
-          className="grid gap-4"
-          dangerouslySetInnerHTML={{
-            __html: sanitizeContent(post.content),
-          }}
-        />
+        {firstMidIndex > 0 ? (
+          <div className="grid gap-4">
+            <div
+              className="grid gap-4"
+              dangerouslySetInnerHTML={{
+                __html: paragraphParts.slice(0, firstMidIndex).join(""),
+              }}
+            />
+            <BannerInArticleAds />
+            {secondMidIndex > firstMidIndex ? (
+              <>
+                <div
+                  className="grid gap-4"
+                  dangerouslySetInnerHTML={{
+                    __html: paragraphParts.slice(firstMidIndex, secondMidIndex).join(""),
+                  }}
+                />
+                <BannerInArticleAds />
+                <div
+                  className="grid gap-4"
+                  dangerouslySetInnerHTML={{
+                    __html: paragraphParts.slice(secondMidIndex).join(""),
+                  }}
+                />
+              </>
+            ) : (
+              <div
+                className="grid gap-4"
+                dangerouslySetInnerHTML={{
+                  __html: paragraphParts.slice(firstMidIndex).join(""),
+                }}
+              />
+            )}
+          </div>
+        ) : (
+          <div
+            className="grid gap-4"
+            dangerouslySetInnerHTML={{
+              __html: sanitizedHtml,
+            }}
+          />
+        )}
 
         <MistakeFound />
 
         <Download />
-
-        <BannerHorizontalAds />
 
         <Suspense>
           <BlogRelatedPosts
@@ -145,12 +187,12 @@ export default async function PostPage({ params }: Props) {
           />
         </Suspense>
 
-        <BannerHorizontalAds />
+        <BannerMultiplexAds />
       </article>
 
       <aside className="grid gap-4 md:sticky md:top-[96px]">
         <RandomWord pool={randomWordPool} />
-        <BannerSquareAds />
+        <BannerSidebarStickyAds />
       </aside>
 
       <SchemaOrg

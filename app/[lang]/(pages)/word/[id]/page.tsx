@@ -1,5 +1,8 @@
-import { BannerSquareAds } from "@/shared/ui/ads/banner-square-ads";
-import { BannerHorizontalAds } from "@/shared/ui/ads/banner-horizontal-ads";
+import {
+  BannerHorizontalAds,
+  BannerMultiplexAds,
+  BannerSidebarStickyAds,
+} from "@/shared/ui/ads/banner-horizontal-ads";
 import { Newsletter } from "@/domains/newsletter/presentation/newsletter";
 import { RandomWord } from "@/domains/dictionary/presentation/random-word";
 import { getWord, getRandomWordsPool } from "@/domains/dictionary/data-access/word.queries";
@@ -225,12 +228,12 @@ export default async function WordPage(props: Props) {
 
         <aside className="grid gap-4 md:sticky md:top-24" aria-label="Sidebar">
           <RandomWord pool={randomWordPool} />
-          <BannerSquareAds />
+          <BannerSidebarStickyAds />
         </aside>
       </div>
 
       <div className="mx-auto mb-4 w-full max-w-[1080px] px-4">
-        <BannerHorizontalAds />
+        <BannerMultiplexAds />
       </div>
 
       <Newsletter />

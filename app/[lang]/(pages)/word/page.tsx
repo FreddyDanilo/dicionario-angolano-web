@@ -11,6 +11,7 @@ import { Metadata } from "next";
 import { Fragment } from "react";
 import { RandomWords } from "../(home)/components/random-words";
 import { WordDetails } from "./components/word-details";
+import { BannerSidebarStickyAds } from "@/shared/ui/ads/banner-horizontal-ads";
 
 interface Props {
   searchParams: Promise<{ query: string }>;
@@ -137,6 +138,7 @@ export default async function WordPage({ searchParams, params }: Props) {
 
       <div className="grid gap-4 md:sticky md:top-24">
         <RandomWord pool={randomWordPool} />
+        <BannerSidebarStickyAds />
       </div>
     </div>
   );

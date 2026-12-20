@@ -18,12 +18,14 @@ interface AdSlotProps {
   layoutKey?: string;
   /** Reserved height in px - prevents layout shift while the ad loads. */
   minHeight?: number;
+  /** IntersectionObserver rootMargin (default 150px for high Active View). */
+  rootMargin?: string;
   className?: string;
   fullWidthResponsive?: boolean;
 }
 
 /** Routes that must never show advertising. */
-const AD_FREE_PREFIXES = ["/dashboard", "/login"];
+const AD_FREE_PREFIXES = ["/dashboard", "/login", "/recompensa"];
 
 /** Remove um prefixo de locale (`/pt`, `/en`) antes de comparar. */
 function stripLocale(pathname: string): string {
@@ -54,6 +56,7 @@ export function AdSlot({
   layout,
   layoutKey,
   minHeight = 100,
+  rootMargin = "150px 0px",
   className,
   fullWidthResponsive = true,
 }: AdSlotProps) {
@@ -101,12 +104,12 @@ export function AdSlot({
           }
         }
       },
-      { rootMargin: "400px 0px", threshold: 0 },
+      { rootMargin, threshold: 0 },
     );
 
     observer.observe(node);
     return () => observer.disconnect();
-  }, [enabled, pathname]);
+  }, [enabled, pathname, rootMargin]);
 
   // Development: show a visible placeholder so layout work stays accurate.
   if (!isProduction) {
@@ -135,7 +138,11 @@ export function AdSlot({
         key={`${pathname}-${slot}`}
         ref={insRef as React.RefObject<HTMLModElement>}
         className="adsbygoogle block w-full"
-        style={{ display: "block", minHeight }}
+        style={{
+          display: "block",
+          minHeight,
+          textAlign: layout === "in-article" ? "center" : undefined,
+        }}
         data-ad-client="ca-pub-2085200373687174"
         data-ad-slot={slot}
         data-ad-format={format}

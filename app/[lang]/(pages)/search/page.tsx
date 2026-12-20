@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import { SearchContent } from "./components/search-content";
+import { BannerHorizontalAds } from "@/shared/ui/ads/banner-horizontal-ads";
 import { getStandardMetadata } from "@/shared/helpers/seo";
 
 type Props = { params: Promise<{ lang: string }> };
@@ -26,5 +27,12 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 }
 
 export default function AdvancedSearchPage() {
-  return <SearchContent />;
+  return (
+    <>
+      <SearchContent />
+      <div className="mx-auto w-full max-w-[1080px] px-4 pb-6">
+        <BannerHorizontalAds />
+      </div>
+    </>
+  );
 }

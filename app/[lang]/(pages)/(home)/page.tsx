@@ -1,5 +1,7 @@
-import { BannerHorizontalAds } from "@/shared/ui/ads/banner-horizontal-ads";
-import { BannerSquareAds } from "@/shared/ui/ads/banner-square-ads";
+import {
+  BannerHorizontalAds,
+  BannerSidebarStickyAds,
+} from "@/shared/ui/ads/banner-horizontal-ads";
 
 import { Newsletter } from "@/domains/newsletter/presentation/newsletter";
 import { RandomWord } from "@/domains/dictionary/presentation/random-word";
@@ -69,7 +71,7 @@ export default async function HomePage(props: Props) {
 
           <div className="grid gap-4 md:sticky md:top-24">
             <RandomWord pool={randomWordPool} />
-            <BannerSquareAds />
+            <BannerSidebarStickyAds />
           </div>
         </div>
       </div>

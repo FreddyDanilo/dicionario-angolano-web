@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import { FAQContent } from "./components/faq-content";
+import { BannerHorizontalAds } from "@/shared/ui/ads/banner-horizontal-ads";
 import { getStandardMetadata } from "@/shared/helpers/seo";
 
 export const dynamic = "force-static";
@@ -29,5 +30,12 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 }
 
 export default function FAQPage() {
-  return <FAQContent />;
+  return (
+    <>
+      <FAQContent />
+      <div className="mx-auto w-full max-w-[1080px] px-4 pb-6">
+        <BannerHorizontalAds />
+      </div>
+    </>
+  );
 }

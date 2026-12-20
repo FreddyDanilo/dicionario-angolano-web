@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import { LanguageHistoryContent } from "./components/language-history-content";
+import { BannerHorizontalAds } from "@/shared/ui/ads/banner-horizontal-ads";
 import { getStandardMetadata } from "@/shared/helpers/seo";
 
 export const dynamic = "force-static";
@@ -26,5 +27,12 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 }
 
 export default function LanguageHistoryPage() {
-  return <LanguageHistoryContent />;
+  return (
+    <>
+      <LanguageHistoryContent />
+      <div className="mx-auto w-full max-w-[1080px] px-4 pb-6">
+        <BannerHorizontalAds />
+      </div>
+    </>
+  );
 }

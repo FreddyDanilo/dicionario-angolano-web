@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import { StudyGuidesContent } from "./components/study-guides-content";
+import { BannerHorizontalAds } from "@/shared/ui/ads/banner-horizontal-ads";
 import { getStandardMetadata } from "@/shared/helpers/seo";
 
 export const dynamic = "force-static";
@@ -28,5 +29,12 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 }
 
 export default function StudyGuidesPage() {
-  return <StudyGuidesContent />;
+  return (
+    <>
+      <StudyGuidesContent />
+      <div className="mx-auto w-full max-w-[1080px] px-4 pb-6">
+        <BannerHorizontalAds />
+      </div>
+    </>
+  );
 }
