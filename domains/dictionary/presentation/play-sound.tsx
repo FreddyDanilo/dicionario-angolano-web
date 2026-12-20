@@ -14,10 +14,15 @@ export function PlaySound({ audio }: Props) {
     return null;
   }
 
+  const audioSrc =
+    audio.startsWith("/") || audio.startsWith("http://") || audio.startsWith("https://")
+      ? audio
+      : `/audios/${audio}`;
+
   return (
     <div>
       <audio ref={audioRef}>
-        <source src={`/audios/${audio}`} type="audio/mpeg" />O seu navegador não
+        <source src={audioSrc} type="audio/mpeg" />O seu navegador não
         suporta o elemento de áudio.
       </audio>
 

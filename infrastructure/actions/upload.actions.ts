@@ -1,13 +1,12 @@
 "use server";
 
-import fs, { writeFile, mkdir } from "fs/promises";
-import crypto from "node:crypto";
-import path, { join } from "path";
-import { existsSync } from "fs";
-import sharp from "sharp";
+import { unstable_rethrow } from "next/navigation";
 import { verifyAuth, verifyRole } from "@/lib/auth-server";
+import { getMediaBucket } from "@/lib/cloudflare/r2";
 
 const MAX_AUDIO_SIZE = 5 * 1024 * 1024; // 5 MB
+const MAX_IMAGE_SIZE = 10 * 1024 * 1024; // 10 MB
+
 const ALLOWED_AUDIO_EXTENSIONS = new Set(["mp3", "wav", "ogg", "m4a", "opus"]);
 const ALLOWED_AUDIO_MIME = new Set([
   "audio/mpeg",
@@ -21,12 +20,34 @@ const ALLOWED_AUDIO_MIME = new Set([
   "audio/opus",
 ]);
 
+const IMAGE_EXTENSION_BY_MIME: Record<string, string> = {
+  "image/webp": "webp",
+  "image/avif": "avif",
+  "image/png": "png",
+  "image/jpeg": "jpg",
+  "image/jpg": "jpg",
+  "image/gif": "gif",
+};
+
+const IMMUTABLE_CACHE = "public, max-age=31536000, immutable";
+
+function sanitizeSlug(input: string, fallback: string): string {
+  return (
+    input
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/[^a-z0-9]/g, "-")
+      .replace(/-+/g, "-")
+      .replace(/^-|-$/g, "") || fallback
+  );
+}
+
 /**
- * SECURITY: this action previously had NO authorization check, no size limit
- * and no type whitelist, and it derived the file extension straight from the
- * user-supplied filename - an unauthenticated arbitrary file write into
- * `public/audios/`. It now requires an authenticated EDITOR+ session, caps the
- * size, whitelists the extension and never lets user input reach the path.
+ * Uploads pronunciation audio to Cloudflare R2 (`MEDIA_BUCKET`).
+ *
+ * Workers-native: uses Web APIs (`File.arrayBuffer()`, `crypto.randomUUID()`)
+ * and R2 bindings instead of local filesystem writes.
  */
 export async function uploadAudio(formData: FormData) {
   try {
@@ -50,46 +71,43 @@ export async function uploadAudio(formData: FormData) {
     const extension = rawExtension.replace(/[^a-z0-9]/g, "");
 
     const mimeOk =
-      ALLOWED_AUDIO_MIME.has(file.type) || file.type === "application/octet-stream";
+      ALLOWED_AUDIO_MIME.has(file.type) ||
+      file.type === "application/octet-stream";
 
     if (!ALLOWED_AUDIO_EXTENSIONS.has(extension) || !mimeOk) {
       throw new Error("Formato de áudio não suportado.");
     }
 
-    const sanitizedTitle =
-      originalName
-        .toLowerCase()
-        .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "")
-        .replace(/[^a-z0-9]/g, "-")
-        .replace(/-+/g, "-")
-        .replace(/^-|-$/g, "") || "audio";
-
-    const uploadDir = join(process.cwd(), "public", "audios");
-    if (!existsSync(uploadDir)) {
-      await mkdir(uploadDir, { recursive: true });
+    const bucket = await getMediaBucket();
+    if (!bucket) {
+      throw new Error(
+        "Armazenamento de mídia (Cloudflare R2) não configurado neste ambiente.",
+      );
     }
 
+    const sanitizedTitle = sanitizeSlug(originalName, "audio");
     let filename = `${sanitizedTitle}.${extension}`;
 
-    // Defence in depth: the resolved path must stay inside uploadDir.
-    const resolveInDir = (name: string) => {
-      const resolved = path.resolve(uploadDir, name);
-      if (!resolved.startsWith(path.resolve(uploadDir) + path.sep)) {
-        throw new Error("Nome de ficheiro inválido.");
-      }
-      return resolved;
-    };
-
-    if (existsSync(resolveInDir(filename))) {
+    if (await bucket.head(`audios/${filename}`)) {
       const timestamp = Date.now().toString().slice(-6);
       filename = `${sanitizedTitle}-${timestamp}.${extension}`;
     }
 
-    const buffer = Buffer.from(await file.arrayBuffer());
-    await writeFile(resolveInDir(filename), buffer);
+    const contentType =
+      file.type && file.type !== "application/octet-stream"
+        ? file.type
+        : extension === "mp3"
+          ? "audio/mpeg"
+          : `audio/${extension}`;
 
-    return { success: true, filename };
+    await bucket.put(`audios/${filename}`, await file.arrayBuffer(), {
+      httpMetadata: {
+        contentType,
+        cacheControl: IMMUTABLE_CACHE,
+      },
+    });
+
+    return { success: true, filename: `/api/media/audios/${filename}` };
   } catch (error) {
     unstable_rethrow(error);
     console.error("Error uploading audio:", error);
@@ -100,113 +118,93 @@ export async function uploadAudio(formData: FormData) {
     };
   }
 }
-import { unstable_rethrow } from "next/navigation";
 
+/**
+ * Uploads an image to Cloudflare R2 (`MEDIA_BUCKET`).
+ *
+ * Workers-native: eliminates `sharp` (native C++ binary) and `fs` writes so
+ * uploads work reliably in Cloudflare Workers production.
+ */
 export async function uploadFile(
   formData: FormData,
-  hasSmall: boolean | null = true,
-  imageTitle?: string
+  _hasSmall: boolean | null = true,
+  imageTitle?: string,
 ) {
   try {
     await verifyAuth();
-    const file = formData.get("file") as File;
+    const file = formData.get("file");
 
-    if (!file) {
+    if (!(file instanceof File)) {
       throw new Error("Nenhum arquivo enviado.");
     }
 
-    const MAX_SIZE = 10 * 1024 * 1024;
-    if (file.size > MAX_SIZE) {
+    if (file.size === 0) {
+      throw new Error("O ficheiro está vazio.");
+    }
+
+    if (file.size > MAX_IMAGE_SIZE) {
       throw new Error("O ficheiro excede o limite de 10MB.");
     }
 
-    if (!file.type.startsWith("image/")) {
-      throw new Error("Apenas imagens são permitidas.");
+    const extension = IMAGE_EXTENSION_BY_MIME[file.type];
+    if (!extension) {
+      throw new Error("Apenas imagens (WebP, AVIF, PNG, JPEG, GIF) são permitidas.");
     }
 
-    const uploadDir = path.join(process.cwd(), "public/uploads");
-    await fs.mkdir(uploadDir, { recursive: true });
+    const bucket = await getMediaBucket();
+    if (!bucket) {
+      throw new Error(
+        "Armazenamento de mídia (Cloudflare R2) não configurado neste ambiente.",
+      );
+    }
 
-    const fileBuffer = Buffer.from(await file.arrayBuffer());
     const baseName = crypto.randomUUID();
-    let finalName = `${baseName}.webp`;
-    
+    let finalName = `${baseName}.${extension}`;
+
     if (imageTitle) {
-      const slugifiedTitle = imageTitle
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, "-")
-        .replace(/^-|-$/g, "");
-      finalName = `${slugifiedTitle}__${baseName}.webp`;
+      const slugifiedTitle = sanitizeSlug(imageTitle, "imagem");
+      finalName = `${slugifiedTitle}__${baseName}.${extension}`;
     }
 
-    const finalFullPath = path.join(uploadDir, finalName);
+    await bucket.put(`uploads/${finalName}`, await file.arrayBuffer(), {
+      httpMetadata: {
+        contentType: file.type,
+        cacheControl: IMMUTABLE_CACHE,
+      },
+    });
 
-    const image = sharp(fileBuffer);
-    const metadata = await image.metadata();
-    
-    let width = metadata.width || 0;
-    let height = metadata.height || 0;
-
-    const maxWidth = 1920;
-    const maxHeight = 1080;
-
-    if (width > maxWidth || height > maxHeight) {
-      await image.resize({
-        width: maxWidth,
-        height: maxHeight,
-        fit: 'inside',
-        withoutEnlargement: true
-      });
-    }
-
-    await image
-      .webp({ quality: 80 })
-      .toFile(finalFullPath);
-
-    if (hasSmall) {
-      /*
-       * Listing thumbnail, not a hero image.
-       *
-       * These were 854px / quality 80, which averaged 70 KB - a 16-post blog
-       * listing therefore pulled ~1.1 MB of images, the dominant cost in Vercel
-       * Fast Data Transfer. At 640px / quality 72 the same set is ~72% smaller
-       * with no visible difference in the listing grid.
-       */
-      const smallWidth = 640;
-      const smallPath = path.join(uploadDir, `small.${finalName}`);
-
-      await sharp(fileBuffer)
-        .resize({
-          width: smallWidth,
-          withoutEnlargement: true
-        })
-        .webp({ quality: 72, effort: 6 })
-        .toFile(smallPath);
-    }
-
-    return `/uploads/${finalName}`;
-  } catch (error: any) {
+    return `/api/media/uploads/${finalName}`;
+  } catch (error: unknown) {
     unstable_rethrow(error);
     console.error("Upload error details:", error);
-    throw new Error(error.message || "Problema no processamento da imagem.");
+    throw new Error(
+      error instanceof Error
+        ? error.message
+        : "Problema no processamento da imagem.",
+    );
   }
 }
 
 export async function getUploadedMedia() {
   try {
     await verifyAuth();
-    const uploadDir = path.join(process.cwd(), "public/uploads");
-    if (!existsSync(uploadDir)) return [];
+    const bucket = await getMediaBucket();
+    if (!bucket) return [];
 
-    const files = await fs.readdir(uploadDir);
-    const mediaFiles: any[] = [];
+    const { objects } = await bucket.list({ prefix: "uploads/", limit: 200 });
+    const mediaFiles: {
+      id: string;
+      url: string;
+      name: string;
+      snippet: string;
+      createdAt: number;
+    }[] = [];
 
-    for (const file of files) {
-      if (file.startsWith("small.")) continue;
-      if (!file.endsWith(".webp") && !file.endsWith(".png") && !file.endsWith(".jpg") && !file.endsWith(".jpeg")) continue;
+    for (const object of objects) {
+      const file = object.key.replace(/^uploads\//, "");
+      if (!file || file.startsWith("small.")) continue;
+      if (!/\.(webp|avif|png|jpe?g|gif)$/i.test(file)) continue;
 
-      const stat = await fs.stat(path.join(uploadDir, file));
-      
       let name = "Imagem";
       if (file.includes("__")) {
         const parts = file.split("__");
@@ -214,8 +212,7 @@ export async function getUploadedMedia() {
         name = name.charAt(0).toUpperCase() + name.slice(1);
       }
 
-      const url = `/uploads/${file}`;
-      
+      const url = `/api/media/uploads/${file}`;
       const snippet = `<div style="display: flex; justify-content: center; gap: 8px; flex-direction: column;align-items: center">
   <img alt="${name}" src="${url}" style="max-width: 100%; height: auto; object-fit: contain; width: 100%; max-height: 500px;" />
   <span style="font-size: 10px; text-align: center">${name}</span>
@@ -226,7 +223,7 @@ export async function getUploadedMedia() {
         url,
         name,
         snippet,
-        createdAt: stat.birthtimeMs || stat.mtimeMs,
+        createdAt: object.uploaded.getTime(),
       });
     }
 

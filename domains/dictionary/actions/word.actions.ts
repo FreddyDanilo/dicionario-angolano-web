@@ -1,30 +1,70 @@
 "use server";
 
-import { readFile, writeFile } from "fs/promises";
-import path, { join } from "path";
-import { AddWord } from "@/domains/dictionary/domain/word.schema";
+import wordsSnapshot from "@/assets/database/words.json";
+import { AddWord, EditWord, EditWordSchema } from "@/domains/dictionary/domain/word.schema";
 import { Word } from "@/domains/dictionary/domain/word";
 import { verifyRole } from "@/lib/auth-server";
-import fs from "fs";
-import { EditWord, EditWordSchema } from "@/domains/dictionary/domain/word.schema";
 import { getWordsSearched } from "@/domains/dictionary/data-access/word.queries";
 import { unstable_rethrow } from "next/navigation";
 import { createRevision } from "@/domains/dictionary/data-access/revision.repository";
 import { ROLE_HIERARCHY } from "@/lib/auth";
 import { rateLimit } from "@/lib/rate-limit";
+import { listDocuments, setDocument } from "@/lib/firebase/client";
+import { revalidatePath } from "next/cache";
+
+const WORD_OVERRIDES_COLLECTION = "word_overrides";
+
+interface WordOverrideDoc {
+  word: string;
+  deleted?: boolean;
+  data?: Word;
+  updatedAt: string;
+  updatedBy: string;
+}
+
+function normalizeWordKey(word: string): string {
+  return word.trim().toLocaleLowerCase();
+}
+
+function toDocId(word: string): string {
+  return encodeURIComponent(normalizeWordKey(word));
+}
+
+async function getEffectiveWordsMap(): Promise<Map<string, Word>> {
+  const map = new Map<string, Word>();
+  for (const entry of wordsSnapshot.words as Word[]) {
+    map.set(normalizeWordKey(entry.word), entry);
+  }
+
+  const overrides = await listDocuments<WordOverrideDoc>(WORD_OVERRIDES_COLLECTION);
+  for (const doc of overrides) {
+    const key = normalizeWordKey(doc.word || decodeURIComponent(doc.id));
+    if (doc.deleted) {
+      map.delete(key);
+    } else if (doc.data) {
+      map.set(key, doc.data);
+    }
+  }
+
+  return map;
+}
+
+function revalidateWordDashboard() {
+  revalidatePath("/pt/dashboard/words");
+  revalidatePath("/en/dashboard/words");
+  revalidatePath("/pt/dashboard/revisions");
+  revalidatePath("/en/dashboard/revisions");
+}
 
 export async function addWord(data: AddWord, bypassRevision = false) {
-  const user = await verifyRole(['SUPER_ADMIN', 'ADMIN', 'EDITOR', 'AUTHOR']);
+  const user = await verifyRole(["SUPER_ADMIN", "ADMIN", "EDITOR", "AUTHOR"]);
   if (!user) return { success: false, message: "Não autorizado" };
 
   const isAuthor = ROLE_HIERARCHY[user.role] === ROLE_HIERARCHY.AUTHOR;
 
   /*
-   * SECURITY: `bypassRevision` is a client-supplied argument. It used to let an
-   * AUTHOR skip the review queue entirely and write straight into
-   * assets/database/words.json. The flag is now only honoured for EDITOR and
-   * above; for an AUTHOR it is ignored. `approveRevision` still works because
-   * it is already restricted to EDITOR+ callers.
+   * SECURITY: `bypassRevision` is a client-supplied argument. It is only
+   * honoured for EDITOR and above; for an AUTHOR it is ignored.
    */
   const canBypassRevision = bypassRevision && !isAuthor;
 
@@ -32,32 +72,20 @@ export async function addWord(data: AddWord, bypassRevision = false) {
   AddWordSchema.parse(data);
 
   try {
-    const wordsFilePath = join(
-      process.cwd(),
-      "assets",
-      "database",
-      "words.json",
-    );
+    const wordsMap = await getEffectiveWordsMap();
 
-    const fileContent = await readFile(wordsFilePath, "utf8");
-    const wordsData = JSON.parse(fileContent);
-
-    const wordExists = wordsData.words.some(
-      (word: Word) => word.word.toLowerCase() === data.word.toLowerCase(),
-    );
-
-    if (wordExists) {
+    if (wordsMap.has(normalizeWordKey(data.word))) {
       throw new Error("Esta palavra já existe no dicionário");
     }
 
     if (isAuthor && !canBypassRevision) {
-
       await createRevision({
         word: data.word,
         payload: data as any,
         authorId: user.userId,
         status: "PENDING",
       });
+      revalidateWordDashboard();
       return { success: true, message: "Palavra enviada para revisão com sucesso!" };
     }
 
@@ -76,14 +104,19 @@ export async function addWord(data: AddWord, bypassRevision = false) {
       antonyms: data.antonyms || [],
     };
 
-    wordsData.words.push(newWord);
-
-    wordsData.words.sort((a: Word, b: Word) => a.word.localeCompare(b.word));
-
-    await writeFile(wordsFilePath, JSON.stringify(wordsData, null, 2), "utf8");
+    await setDocument<WordOverrideDoc>(
+      WORD_OVERRIDES_COLLECTION,
+      toDocId(newWord.word),
+      {
+        word: newWord.word,
+        deleted: false,
+        data: newWord,
+        updatedAt: new Date().toISOString(),
+        updatedBy: user.userId,
+      },
+    );
 
     if (!isAuthor && !bypassRevision) {
-
       await createRevision({
         word: data.word,
         payload: data as any,
@@ -92,6 +125,7 @@ export async function addWord(data: AddWord, bypassRevision = false) {
       }).catch((e) => console.error("Error logging historical approval", e));
     }
 
+    revalidateWordDashboard();
     return { success: true, message: "Palavra adicionada com sucesso!" };
   } catch (error) {
     unstable_rethrow(error);
@@ -105,12 +139,17 @@ export async function addWord(data: AddWord, bypassRevision = false) {
     };
   }
 }
+
 export interface EditWordResult {
   success: boolean;
   message: string;
 }
-export async function editWord(data: EditWord, bypassRevision = false): Promise<EditWordResult> {
-  const user = await verifyRole(['SUPER_ADMIN', 'ADMIN', 'EDITOR', 'AUTHOR']);
+
+export async function editWord(
+  data: EditWord,
+  bypassRevision = false,
+): Promise<EditWordResult> {
+  const user = await verifyRole(["SUPER_ADMIN", "ADMIN", "EDITOR", "AUTHOR"]);
   if (!user) return { success: false, message: "Não autorizado" };
 
   const isAuthor = ROLE_HIERARCHY[user.role] === ROLE_HIERARCHY.AUTHOR;
@@ -120,66 +159,37 @@ export async function editWord(data: EditWord, bypassRevision = false): Promise<
 
   try {
     const validatedData = EditWordSchema.parse(data);
+    const wordsMap = await getEffectiveWordsMap();
 
-    const wordsFilePath = path.join(
-      process.cwd(),
-      "assets",
-      "database",
-      "words.json",
-    );
+    const originalKey = normalizeWordKey(validatedData.originalWord);
+    const nextKey = normalizeWordKey(validatedData.word);
 
-    if (!fs.existsSync(wordsFilePath)) {
-      return {
-        success: false,
-        message: "Arquivo de palavras não encontrado",
-      };
-    }
-
-    const fileContent = fs.readFileSync(wordsFilePath, "utf-8");
-    const wordsData = JSON.parse(fileContent);
-
-    if (!wordsData.words || !Array.isArray(wordsData.words)) {
-      return {
-        success: false,
-        message: "Estrutura do arquivo de palavras inválida",
-      };
-    }
-
-    const wordIndex = wordsData.words.findIndex(
-      (word: { word: string }) => word.word === validatedData.originalWord,
-    );
-
-    if (wordIndex === -1) {
+    if (!wordsMap.has(originalKey)) {
       return {
         success: false,
         message: "Palavra não encontrada",
       };
     }
 
-    if (validatedData.word !== validatedData.originalWord) {
-      const existingWord = wordsData.words.find(
-        (word: { word: string }) => word.word === validatedData.word,
-      );
-      if (existingWord) {
-        return {
-          success: false,
-          message: "Já existe uma palavra com este nome",
-        };
-      }
+    if (nextKey !== originalKey && wordsMap.has(nextKey)) {
+      return {
+        success: false,
+        message: "Já existe uma palavra com este nome",
+      };
     }
 
     if (isAuthor && !canBypassRevision) {
-
       await createRevision({
         word: validatedData.word,
         payload: { ...validatedData, isEdit: true } as any,
         authorId: user.userId,
         status: "PENDING",
       });
+      revalidateWordDashboard();
       return { success: true, message: "Edição enviada para revisão com sucesso!" };
     }
 
-    const updatedWord = {
+    const updatedWord: Word = {
       word: validatedData.word,
       syllables: validatedData.syllables,
       author: validatedData.author,
@@ -194,16 +204,34 @@ export async function editWord(data: EditWord, bypassRevision = false): Promise<
       antonyms: validatedData.antonyms || [],
     };
 
-    wordsData.words[wordIndex] = updatedWord;
+    const nowIso = new Date().toISOString();
 
-    fs.writeFileSync(
-      wordsFilePath,
-      JSON.stringify(wordsData, null, 2),
-      "utf-8",
+    if (nextKey !== originalKey) {
+      await setDocument<WordOverrideDoc>(
+        WORD_OVERRIDES_COLLECTION,
+        toDocId(validatedData.originalWord),
+        {
+          word: validatedData.originalWord,
+          deleted: true,
+          updatedAt: nowIso,
+          updatedBy: user.userId,
+        },
+      );
+    }
+
+    await setDocument<WordOverrideDoc>(
+      WORD_OVERRIDES_COLLECTION,
+      toDocId(updatedWord.word),
+      {
+        word: updatedWord.word,
+        deleted: false,
+        data: updatedWord,
+        updatedAt: nowIso,
+        updatedBy: user.userId,
+      },
     );
 
     if (!isAuthor && !bypassRevision) {
-
       await createRevision({
         word: validatedData.word,
         payload: { ...validatedData, isEdit: true } as any,
@@ -212,6 +240,7 @@ export async function editWord(data: EditWord, bypassRevision = false): Promise<
       }).catch((e) => console.error("Error logging historical approval", e));
     }
 
+    revalidateWordDashboard();
     return {
       success: true,
       message: "Palavra atualizada com sucesso",
@@ -225,54 +254,39 @@ export async function editWord(data: EditWord, bypassRevision = false): Promise<
     };
   }
 }
+
 export interface DeleteWordResult {
   success: boolean;
   message: string;
 }
+
 export async function deleteWord(
   wordToDelete: string,
 ): Promise<DeleteWordResult> {
-  await verifyRole(['SUPER_ADMIN', 'ADMIN', 'EDITOR']);
+  const user = await verifyRole(["SUPER_ADMIN", "ADMIN", "EDITOR"]);
   try {
-    const wordsFilePath = path.join(
-      process.cwd(),
-      "assets",
-      "database",
-      "words.json",
-    );
+    const wordsMap = await getEffectiveWordsMap();
+    const targetKey = normalizeWordKey(wordToDelete);
 
-    if (!fs.existsSync(wordsFilePath)) {
-      return {
-        success: false,
-        message: "Arquivo de palavras não encontrado",
-      };
-    }
-
-    const fileContent = fs.readFileSync(wordsFilePath, "utf-8");
-    const data = JSON.parse(fileContent);
-
-    if (!data.words || !Array.isArray(data.words)) {
-      return {
-        success: false,
-        message: "Estrutura do arquivo de palavras inválida",
-      };
-    }
-
-    const wordIndex = data.words.findIndex(
-      (word: { word: string }) => word.word === wordToDelete,
-    );
-
-    if (wordIndex === -1) {
+    if (!wordsMap.has(targetKey)) {
       return {
         success: false,
         message: "Palavra não encontrada",
       };
     }
 
-    data.words.splice(wordIndex, 1);
+    await setDocument<WordOverrideDoc>(
+      WORD_OVERRIDES_COLLECTION,
+      toDocId(wordToDelete),
+      {
+        word: wordToDelete,
+        deleted: true,
+        updatedAt: new Date().toISOString(),
+        updatedBy: user.userId,
+      },
+    );
 
-    fs.writeFileSync(wordsFilePath, JSON.stringify(data, null, 2), "utf-8");
-
+    revalidateWordDashboard();
     return {
       success: true,
       message: "Palavra removida com sucesso",
@@ -286,6 +300,7 @@ export async function deleteWord(
     };
   }
 }
+
 export async function getSearchSuggestions(query: string) {
   if (typeof query !== "string" || query.length < 2) return [];
 
