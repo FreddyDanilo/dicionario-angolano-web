@@ -13,6 +13,7 @@ export default defineConfig({
     entrypoint: "vinext/server/fetch-handler",
     compatibilityDate: "2026-12-16",
     compatibilityFlags: ["nodejs_compat"],
+    limits: { cpuMs: 30000 },
     domains: ["dicionarioangolano.com", "www.dicionarioangolano.com"],
     observability: {
       enabled: true,
@@ -51,6 +52,11 @@ export default defineConfig({
         "!/android-chrome-*.webp",
         "!/apple-store-*.svg",
         "!/google-play-*.svg",
+        "!/favicon.ico",
+        "!/manifest.json",
+        "!/sitemap.xml",
+        "!/sitemaps/*",
+        "!/apple-touch-icon*.png",
       ],
     },
     env: {
