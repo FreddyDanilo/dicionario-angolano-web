@@ -54,8 +54,6 @@ export default defineConfig({
         "!/google-play-*.svg",
         "!/favicon.ico",
         "!/manifest.json",
-        "!/sitemap.xml",
-        "!/sitemaps/*",
         "!/apple-touch-icon*.png",
       ],
     },

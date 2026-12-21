@@ -90,6 +90,15 @@ const LOCALE_EXEMPT_EXACT = new Set([
 ]);
 
 export default async function proxy(request: NextRequest) {
+  const host = request.headers.get("host")?.toLowerCase();
+  if (host === "www.dicionarioangolano.com") {
+    const canonicalUrl = new URL(
+      `${request.nextUrl.pathname}${request.nextUrl.search}`,
+      "https://dicionarioangolano.com",
+    );
+    return NextResponse.redirect(canonicalUrl, 301);
+  }
+
   const pathname = request.nextUrl.pathname;
   const { appPath, locale } = stripLocale(pathname);
   const lang = locale ?? i18n.defaultLocale;
@@ -151,7 +160,7 @@ export default async function proxy(request: NextRequest) {
     );
     newUrl.search = request.nextUrl.search;
 
-    return NextResponse.redirect(newUrl);
+    return NextResponse.redirect(newUrl, 301);
   }
 
   return NextResponse.next();

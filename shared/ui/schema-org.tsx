@@ -115,7 +115,7 @@ export function SchemaOrg({
         },
         articleSection: "Cultura e Linguística",
         wordCount: description ? description.split(" ").length : 0,
-        inLanguage: "pt-AO",
+        inLanguage: "pt",
         about: {
           "@type": "Thing",
           name: "Português de Angola",
@@ -151,7 +151,7 @@ export function SchemaOrg({
           name: "Dicionário Angolano",
           logo: logo({ width: 200, height: 60 }),
         },
-        inLanguage: "pt-AO",
+        inLanguage: "pt",
         about: {
           "@type": "Language",
           name: "Português Angolano",

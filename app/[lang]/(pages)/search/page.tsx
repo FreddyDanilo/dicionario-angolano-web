@@ -12,8 +12,12 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     lang,
     title: isPt ? "Busca Avançada" : "Search",
     description: isPt ? "Use nossa busca avançada para encontrar palavras e expressões específicas no Dicionário angolano. Filtre por categoria, tipo de palavra e muito mais." : "Search for words and expressions in the Angolan Dictionary.",
-    url: "https://dicionarioangolano.com/search",
+    url: `https://dicionarioangolano.com/${lang}/search`,
   }),
+  robots: {
+    index: false,
+    follow: true,
+  },
   keywords: [
     "busca avançada",
     "pesquisa",

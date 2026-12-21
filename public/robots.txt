@@ -31,6 +31,11 @@ disallow: /pt/newsletter/unsubscribe
 disallow: /en/newsletter/unsubscribe
 disallow: /pt/~offline
 disallow: /en/~offline
+# Rota privada da missão de recompensa (e alias antigo).
+disallow: /pt/rewards
+disallow: /en/rewards
+disallow: /pt/recompensa
+disallow: /en/recompensa
 
 # NOTE: /word and /blog/search are deliberately NOT disallowed. They carry a
 # `noindex` meta tag, and a robots.txt block would stop crawlers from ever
@@ -91,7 +96,3 @@ disallow: /
 
 user-agent: facebookbot
 disallow: /
-
-# Rota privada da missão de recompensa.
-disallow: /pt/recompensa
-disallow: /en/recompensa

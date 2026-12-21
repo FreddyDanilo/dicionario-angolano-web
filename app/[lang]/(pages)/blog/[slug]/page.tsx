@@ -200,7 +200,7 @@ export default async function PostPage({ params }: Props) {
         title={`${post.title} - Dicionário angolano`}
         description={post.resume}
         url={`https://dicionarioangolano.com/${lang}/blog/${post.slug}`}
-        image={`https://dicionarioangolano.com${post.smallCoverUrl}`}
+        image={`https://dicionarioangolano.com${post.coverUrl || post.smallCoverUrl}`}
         author={post.author}
         datePublished={new Date(post.createdAt).toISOString()}
         dateModified={post.updatedAt ? new Date(post.updatedAt).toISOString() : new Date(post.createdAt).toISOString()}

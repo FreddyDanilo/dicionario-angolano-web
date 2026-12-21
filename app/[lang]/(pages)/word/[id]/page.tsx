@@ -166,7 +166,7 @@ export default async function WordPage(props: Props) {
         termCode: word.word,
         url: pageUrl,
         image: { "@id": `${pageUrl}#primaryimage` },
-        inLanguage: lang === "en" ? "en" : "pt-AO",
+        inLanguage: lang === "en" ? "en" : "pt",
         inDefinedTermSet: {
           "@type": "DefinedTermSet",
           "@id": `${siteOrigin}/#dictionary`,
@@ -195,7 +195,7 @@ export default async function WordPage(props: Props) {
         height: { "@type": "QuantitativeValue", value: 630 },
         encodingFormat: "image/webp",
         representativeOfPage: true,
-        inLanguage: lang === "en" ? "en" : "pt-AO",
+        inLanguage: lang === "en" ? "en" : "pt",
         // Licence/credit/creator metadata Search Console reports as missing otherwise.
         ...imageLicenseFields(illustrationLang),
         ...(CONTENT_UPDATED_AT ? { datePublished: CONTENT_UPDATED_AT } : {}),
