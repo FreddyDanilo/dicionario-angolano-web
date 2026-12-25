@@ -33,10 +33,10 @@ export function ContactContent() {
               {t("contact.other_forms.email.text")}
             </p>
             <a
-              href="mailto:contato@dicionarioangolano.com"
+              href="mailto:contact@dicionarioangolano.com"
               className="text-[#821A21] hover:underline"
             >
-              contato@dicionarioangolano.com
+              contact@dicionarioangolano.com
             </a>
           </div>
 

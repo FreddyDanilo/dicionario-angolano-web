@@ -32,7 +32,7 @@ describe("useContactForm", () => {
     );
 
     expect(mockNavigateTo).toHaveBeenCalledWith(
-      `mailto:suporte@dicionarioangolano.com?subject=${expectedSubject}&body=${expectedBody}`,
+      `mailto:support@dicionarioangolano.com?subject=${expectedSubject}&body=${expectedBody}`,
     );
   });
 });

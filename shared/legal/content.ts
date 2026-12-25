@@ -39,7 +39,7 @@ export const LEGAL_CONTENT: Record<
         },
         {
           "type": "paragraph",
-          "text": "A Aplicação é desenvolvida e operada por Freddy Danilo Campos João, desenvolvedor independente, com residência em Angola (o «Desenvolvedor»). Contacto de suporte e de privacidade: suporte@freddydanilo.com."
+          "text": "A Aplicação é desenvolvida e operada por Freddy Danilo Campos João, desenvolvedor independente, com residência em Angola (o «Desenvolvedor»). Contacto de suporte e de privacidade: support@freddydanilo.com."
         },
         {
           "type": "link",
@@ -231,7 +231,7 @@ export const LEGAL_CONTENT: Record<
         },
         {
           "type": "paragraph",
-          "text": "O suporte da Aplicação é prestado pelo Desenvolvedor. Para questões sobre estes Termos, escreva para suporte@freddydanilo.com."
+          "text": "O suporte da Aplicação é prestado pelo Desenvolvedor. Para questões sobre estes Termos, escreva para support@freddydanilo.com."
         },
         {
           "type": "heading",
@@ -256,7 +256,7 @@ export const LEGAL_CONTENT: Record<
         },
         {
           "type": "paragraph",
-          "text": "O responsável pelo tratamento é Freddy Danilo Campos João, desenvolvedor independente, com residência em Angola. Contacto para questões de privacidade e exercício de direitos: suporte@freddydanilo.com."
+          "text": "O responsável pelo tratamento é Freddy Danilo Campos João, desenvolvedor independente, com residência em Angola. Contacto para questões de privacidade e exercício de direitos: support@freddydanilo.com."
         },
         {
           "type": "heading",
@@ -410,7 +410,7 @@ export const LEGAL_CONTENT: Record<
         {
           "type": "list",
           "items": [
-            "Para exercer direitos, escreva para suporte@freddydanilo.com; respondemos no prazo de 30 dias.",
+            "Para exercer direitos, escreva para support@freddydanilo.com; respondemos no prazo de 30 dias.",
             "Para revogar o consentimento de anúncios, use «Privacidade e dados» na Aplicação.",
             "Para apagar os dados locais, elimine os itens no histórico/favoritos ou desinstale a Aplicação.",
             "Pode apresentar reclamação à Agência de Proteção de Dados de Angola (APD) ou à autoridade de controlo do seu país."
@@ -455,7 +455,7 @@ export const LEGAL_CONTENT: Record<
         },
         {
           "type": "paragraph",
-          "text": "Versão atual: 13 de novembro de 2026. Para questões sobre esta Política, escreva para suporte@freddydanilo.com."
+          "text": "Versão atual: 13 de novembro de 2026. Para questões sobre esta Política, escreva para support@freddydanilo.com."
         }
       ]
     }
@@ -488,7 +488,7 @@ export const LEGAL_CONTENT: Record<
         },
         {
           "type": "paragraph",
-          "text": "The App is developed and operated by Freddy Danilo Campos João, an independent developer residing in Angola (the \"Developer\"). Support and privacy contact: suporte@freddydanilo.com."
+          "text": "The App is developed and operated by Freddy Danilo Campos João, an independent developer residing in Angola (the \"Developer\"). Support and privacy contact: support@freddydanilo.com."
         },
         {
           "type": "link",
@@ -680,7 +680,7 @@ export const LEGAL_CONTENT: Record<
         },
         {
           "type": "paragraph",
-          "text": "Support for the App is provided by the Developer. For questions about these Terms, write to suporte@freddydanilo.com."
+          "text": "Support for the App is provided by the Developer. For questions about these Terms, write to support@freddydanilo.com."
         },
         {
           "type": "heading",
@@ -705,7 +705,7 @@ export const LEGAL_CONTENT: Record<
         },
         {
           "type": "paragraph",
-          "text": "The controller is Freddy Danilo Campos João, an independent developer residing in Angola. Privacy contact and rights requests: suporte@freddydanilo.com."
+          "text": "The controller is Freddy Danilo Campos João, an independent developer residing in Angola. Privacy contact and rights requests: support@freddydanilo.com."
         },
         {
           "type": "heading",
@@ -859,7 +859,7 @@ export const LEGAL_CONTENT: Record<
         {
           "type": "list",
           "items": [
-            "To exercise your rights, write to suporte@freddydanilo.com; we reply within 30 days.",
+            "To exercise your rights, write to support@freddydanilo.com; we reply within 30 days.",
             "To withdraw ad consent, use \"Privacy and data\" in the App.",
             "To delete local data, remove items from history/favourites or uninstall the App.",
             "You may lodge a complaint with Angola's Data Protection Agency (APD) or your local supervisory authority."
@@ -904,7 +904,7 @@ export const LEGAL_CONTENT: Record<
         },
         {
           "type": "paragraph",
-          "text": "Current version: 13 November 2026. For questions about this Policy, write to suporte@freddydanilo.com."
+          "text": "Current version: 13 November 2026. For questions about this Policy, write to support@freddydanilo.com."
         }
       ]
     }

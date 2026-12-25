@@ -6,7 +6,7 @@ export function useContactForm() {
     const subject = "Contato do Usuário- Dicionário angolano";
     const body = `Nome: ${formData.name}\nE-mail: ${formData.email}\nMensagem: ${formData.message}`;
 
-    const mailtoLink = `mailto:suporte@dicionarioangolano.com?subject=${encodeURIComponent(
+    const mailtoLink = `mailto:support@dicionarioangolano.com?subject=${encodeURIComponent(
       subject,
     )}&body=${encodeURIComponent(body)}`;
 

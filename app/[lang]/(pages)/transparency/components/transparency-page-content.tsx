@@ -89,10 +89,10 @@ export function TransparencyPageContent() {
             {t("transparency.sections.contact.email_label")}
           </span>{" "}
           <Link
-            href="mailto:suporte@dicionarioangolano.com"
+            href="mailto:support@dicionarioangolano.com"
             className="hover:underline"
           >
-            suporte@dicionarioangolano.com
+            support@dicionarioangolano.com
           </Link>
         </p>
 
