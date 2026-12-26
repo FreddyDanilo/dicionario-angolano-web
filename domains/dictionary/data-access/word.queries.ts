@@ -1,6 +1,11 @@
 import data from "@/assets/database/words.json";
 import { cache } from "react";
 import { Word, WordMeaning } from "@/domains/dictionary/domain/word";
+import {
+  buildAngolanSearchIndex,
+  searchAngolanDictionary,
+  type IndexedWord,
+} from "./pt-ao-search";
 
 /*
  * PERF: this module used to import `logFailedSearch` from a "use server" file.
@@ -118,144 +123,35 @@ export function getRandomWordsListPool(size = 60): Word[] {
 interface Props {
   query: string;
 }
-const replaceVariants = (query: string): string[] => {
-  const replacements = [
-    { from: "kw", to: "cu" },
-    { from: "cu", to: "kw" },
-    { from: "cu", to: "qu" },
-    { from: "qu", to: "cu" },
-    { from: "qu", to: "kw" },
-    { from: "kw", to: "qu" },
-    { from: "k", to: "c" },
-    { from: "c", to: "k" },
-    { from: "w", to: "u" },
-    { from: "u", to: "w" },
-    { from: "u", to: "ú" },
-    { from: "ú", to: "u" },
-    { from: "lu", to: "lú" },
-    { from: "lú", to: "lu" },
-    { from: "u", to: "o" },
-    { from: "o", to: "u" },
-    { from: "ó", to: "o" },
-    { from: "o", to: "ó" },
-    { from: "y", to: "i" },
-    { from: "i", to: "y" },
-    { from: "ch", to: "x" },
-    { from: "x", to: "ch" },
-    { from: "esca", to: "sca" },
-    { from: "sca", to: "esca" },
-    { from: "est", to: "xt" },
-    { from: "xt", to: "est" },
-    { from: "que", to: "ke" },
-    { from: "ke", to: "que" },
-    { from: "qui", to: "ki" },
-    { from: "ki", to: "qui" },
-    { from: "é", to: "e" },
-    { from: "e", to: "é" },
-    { from: "e", to: "i" },
-    { from: "i", to: "e" },
-    { from: "ché", to: "xé" },
-    { from: "ché", to: "xe" },
-    { from: "xé", to: "ché" },
-    { from: "xé", to: "che" },
-    { from: "ué", to: "wé" },
-    { from: "ue", to: "wé" },
-    { from: "ue", to: "we" },
-    { from: "wé", to: "ué" },
-    { from: "we", to: "ué" },
-    { from: "we", to: "ue" },
-    { from: "c", to: "ç" },
-    { from: "ç", to: "c" },
-    { from: "c", to: "ss" },
-    { from: "ss", to: "c" },
-    { from: "ç", to: "ss" },
-    { from: "ss", to: "ç" },
-    { from: "ss", to: "s" },
-    { from: "s", to: "ss" },
-  ];
 
-  return [
-    query,
-    ...replacements.map(({ from, to }) => query.replace(from, to)),
-  ];
-};
-const normalizeString = (value: string) => value.toLowerCase().trim();
-let allMeanings: WordMeaning[] | null = null;
-let allEnglishMeanings: WordMeaning[] | null = null;
+let cachedSearchIndex: IndexedWord<Word>[] | null = null;
 
-const initializeMeanings = () => {
-  if (allMeanings !== null && allEnglishMeanings !== null) return;
-  
-  allMeanings = [];
-  allEnglishMeanings = [];
-  
-  data.words.map((wordData) => {
-    wordData.meanings.map((mean) => {
-      const meanArray = mean.split(",");
+function getSearchIndex(): IndexedWord<Word>[] {
+  if (!cachedSearchIndex) {
+    cachedSearchIndex = buildAngolanSearchIndex(sortedWords);
+  }
+  return cachedSearchIndex;
+}
 
-      meanArray.map((value) =>
-        allMeanings!.push({
-          word: wordData.word,
-          definition: value.toLocaleLowerCase().trim(),
-          examples: wordData.examples as any,
-          audio: wordData.audio,
-          isSensitive: wordData.isSensitive,
-        }),
-      );
-    });
-
-    wordData.englishMeanings.map((mean) => {
-      const englishMeaningsArray = mean.split(",");
-
-      englishMeaningsArray.map((value) =>
-        allEnglishMeanings!.push({
-          word: wordData.word,
-          definition: value.toLocaleLowerCase().trim(),
-          examples: wordData.examples as any,
-          audio: wordData.audio,
-          isSensitive: wordData.isSensitive,
-        }),
-      );
-    });
-  });
-};
 export const getWordsSearched = cache(({ query }: Props) => {
-  if (!query) return { words: [], meanings: [], englishMeanings: [] };
+  if (!query || !query.trim()) {
+    return { words: [], synonyms: [] as WordMeaning[], meanings: [] as WordMeaning[], englishMeanings: [] as WordMeaning[] };
+  }
 
-  const normalizedQuery = normalizeString(query);
-  const queryVariants = replaceVariants(normalizedQuery).map(normalizeString);
+  const result = searchAngolanDictionary(getSearchIndex(), query);
 
-  const filteredWords = data.words.filter(({ word }) =>
-    queryVariants.some((variant) => normalizeString(word).startsWith(variant)),
-  ) as Word[];
-
-  const filteredWordList = filteredWords.map(({ word }) =>
-    normalizeString(word),
-  );
-
-  initializeMeanings();
-
-  const filteredMeanings = allMeanings!.filter(({ definition }) =>
-    queryVariants.some(
-      (variant) =>
-        normalizeString(definition).startsWith(variant) &&
-        !filteredWordList.some(
-          (word) => normalizeString(definition) === normalizeString(word),
-        ),
-    ),
-  );
-
-  const filteredEnglishMeanings = allEnglishMeanings!.filter(({ definition }) =>
-    queryVariants.some((variant) => normalizeString(definition).startsWith(variant)),
-  );
-
-  // if (filteredWords.length === 0 && filteredMeanings.length === 0 && filteredEnglishMeanings.length === 0) {
-  //   logFailedSearch(query);
-  // }
+  const toWordMeaning = (item: Word, definition: string): WordMeaning => ({
+    word: item.word,
+    definition,
+    examples: item.examples,
+    audio: item.audio,
+    isSensitive: item.isSensitive,
+  });
 
   return {
-    words: filteredWords,
-    meanings: filteredMeanings,
-    englishMeanings: filteredEnglishMeanings,
+    words: result.words,
+    synonyms: result.synonyms.map((s) => toWordMeaning(s.item, s.text)),
+    meanings: result.means.map((m) => toWordMeaning(m.item, m.text)),
+    englishMeanings: result.englishMeanings.map((e) => toWordMeaning(e.item, e.text)),
   };
 });

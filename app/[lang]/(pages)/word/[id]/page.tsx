@@ -162,7 +162,11 @@ export default async function WordPage(props: Props) {
         "@type": "DefinedTerm",
         "@id": `${pageUrl}#term`,
         name: word.word,
-        description: word.meanings.join("; "),
+        description: (
+          isPt || !word.englishMeanings?.length
+            ? word.meanings
+            : word.englishMeanings
+        ).join("; "),
         termCode: word.word,
         url: pageUrl,
         image: { "@id": `${pageUrl}#primaryimage` },

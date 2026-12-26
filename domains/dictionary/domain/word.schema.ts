@@ -23,6 +23,10 @@ export const AddWordSchema = z.object({
   description: z
     .string()
     .max(500, "A descrição deve ter no máximo 500 caracteres"),
+  englishDescription: z
+    .string()
+    .max(500, "A descrição em inglês deve ter no máximo 500 caracteres")
+    .optional(),
   partOfSpeech: z
     .array(
       z.string().min(3, "A classe gramatical deve ter pelo menos 3 caracteres").max(50, "A classe gramatical deve ter no máximo 50 caracteres")
@@ -83,6 +87,7 @@ export const EditWordSchema = z.object({
     .min(1, "Pelo menos um exemplo é obrigatório"),
   audio: z.string(),
   description: z.string(),
+  englishDescription: z.string().optional(),
   isSensitive: z.boolean().default(false),
   synonyms: z.array(z.string()),
   antonyms: z.array(z.string()),

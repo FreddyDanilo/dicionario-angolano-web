@@ -5,6 +5,7 @@ export interface Word {
   audio: string;
   examples: Example[];
   description: string;
+  englishDescription?: string;
   isSensitive: boolean;
   syllables: string;
   partOfSpeech: string[];

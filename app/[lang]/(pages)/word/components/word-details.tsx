@@ -132,9 +132,12 @@ export function WordDetails({ word, lang }: Props) {
  </section>
  )}
 
- {word.description && (
+ {(word.description || word.englishDescription) && (
  <section>
- <WordDescription description={word.description} />
+ <WordDescription
+ description={word.description || word.englishDescription || ""}
+ englishDescription={word.englishDescription}
+ />
  </section>
  )}
 

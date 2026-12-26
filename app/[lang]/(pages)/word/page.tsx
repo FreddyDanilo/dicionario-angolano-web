@@ -59,7 +59,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 export default async function WordPage({ searchParams, params }: Props) {
   const { query } = await searchParams;
   const { lang } = await params;
-  const { words, meanings, englishMeanings } = getWordsSearched({ query });
+  const { words, synonyms, meanings, englishMeanings } = getWordsSearched({ query });
   const randomWordPool = getRandomWordsPool(30);
   const randomWordsListPool = getRandomWordsListPool(60);
 
@@ -96,6 +96,22 @@ export default async function WordPage({ searchParams, params }: Props) {
               </div>
             )}
 
+            {synonyms.length > 0 && (
+              <div className="grid gap-2">
+                <p className="flex items-center gap-2 font-bold">
+                  Busca baseada nos sinónimos
+                </p>
+
+                <div
+                  className={`grid gap-4 ${synonyms.length === 1 ? "" : "md:grid-cols-2"}`}
+                >
+                  {synonyms.map((item, index) => (
+                    <WordWithMeanItem key={item.word + "-syn-" + index} item={item} />
+                  ))}
+                </div>
+              </div>
+            )}
+
             {meanings.length > 0 && (
               <div className="grid gap-2">
                 <p className="flex items-center gap-2 font-bold">
@@ -103,7 +119,7 @@ export default async function WordPage({ searchParams, params }: Props) {
                 </p>
 
                 <div
-                  className={`grid gap-4 ${meanings.length === 1 ? "" : "md:grid-cols-2"}`}
+                  className={`grid gap-4 ${englishMeanings.length === 1 ? "" : "md:grid-cols-2"}`}
                 >
                   {meanings.map((item, index) => (
                     <WordWithMeanItem key={item.word + index} item={item} />
@@ -120,7 +136,7 @@ export default async function WordPage({ searchParams, params }: Props) {
                 </p>
 
                 <div
-                  className={`grid gap-4 ${meanings.length === 1 ? "" : "md:grid-cols-2"}`}
+                  className={`grid gap-4 ${englishMeanings.length === 1 ? "" : "md:grid-cols-2"}`}
                 >
                   {englishMeanings.map((item, index) => (
                     <WordWithMeanItem key={item.word + index} item={item} />
