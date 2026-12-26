@@ -2,6 +2,7 @@
 
 import { Link } from "@/shared/ui/link";
 import { URL } from "@/shared/constants/urls";
+import { trackEvent } from "@/shared/helpers/analytics";
 import Image from "next/image";
 import { useLanguage } from "@/app/context/language-context";
 
@@ -14,7 +15,12 @@ export function Download() {
       <p className="font-bold">{language === "en" ? "App" : "Aplicativo"}</p>
 
       <div className="flex flex-wrap justify-end gap-2">
-        <Link href={URL.google_play} target="_blank" aria-label={language === "en" ? "Download on Google Play" : "Baixar no Google Play"}>
+        <Link
+          href={URL.google_play}
+          target="_blank"
+          onClick={() => trackEvent("app_download_click", { store: "google_play", screen: "download_card" })}
+          aria-label={language === "en" ? "Download on Google Play" : "Baixar no Google Play"}
+        >
           <Image
             src={`/google-play${suffix}.svg`}
             width={150}
@@ -25,7 +31,12 @@ export function Download() {
           />
         </Link>
 
-        <Link href={URL.app_store} target="_blank" aria-label={language === "en" ? "Download on App Store" : "Baixar na App Store"}>
+        <Link
+          href={URL.app_store}
+          target="_blank"
+          onClick={() => trackEvent("app_download_click", { store: "app_store", screen: "download_card" })}
+          aria-label={language === "en" ? "Download on App Store" : "Baixar na App Store"}
+        >
           <Image
             src={`/apple-store${suffix}.svg`}
             width={150}

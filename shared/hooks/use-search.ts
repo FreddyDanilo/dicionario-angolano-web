@@ -1,5 +1,6 @@
 import { useSearchSuggestions } from "./use-search-suggestions";
 import { ROUTES } from "@/shared/constants/urls";
+import { trackEvent } from "@/shared/helpers/analytics";
 import { usePathname, useRouter } from "next/navigation";
 import { FormEvent, useEffect, useState } from "react";
 
@@ -48,6 +49,11 @@ export function useSearch({ onSearchSubmit }: Props) {
     const trimmed = query.trim();
     if (trimmed.length < 2) return;
 
+    trackEvent("search", {
+      search_term: trimmed,
+      screen: isBlogContext ? "blog" : "dictionary",
+    });
+
     onSearchSubmit?.();
 
     if (isBlogContext) {
@@ -62,6 +68,7 @@ export function useSearch({ onSearchSubmit }: Props) {
   };
 
   const handleSuggestionClick = (suggestion: string) => {
+    trackEvent("search", { search_term: suggestion, screen: "autocomplete" });
     onSearchSubmit?.();
     router.push(ROUTES.word + `/${suggestion}`);
     setQuery("");

@@ -1,6 +1,7 @@
 "use client";
 
 import { useLanguage } from "@/app/context/language-context";
+import { setAnalyticsUserProperties, trackEvent } from "@/shared/helpers/analytics";
 import { useState, useRef, useEffect } from "react";
 import { ChevronDown, Globe } from "lucide-react";
 
@@ -47,6 +48,8 @@ export function LanguageSwitcher() {
               <button
                 key={lang.code}
                 onClick={() => {
+                  trackEvent("language_changed", { locale: lang.code });
+                  setAnalyticsUserProperties({ app_language: lang.code });
                   setLanguage(lang.code as any);
                   setIsOpen(false);
                 }}

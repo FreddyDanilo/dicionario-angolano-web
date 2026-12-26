@@ -1,6 +1,7 @@
 "use client";
 
 import { sharePage } from "@/shared/helpers/share-page";
+import { trackEvent } from "@/shared/helpers/analytics";
 import { Mail } from "lucide-react";
 import { useLanguage } from "@/app/context/language-context";
 
@@ -68,7 +69,14 @@ export function SharePage({ title }: ShareProps) {
           <button
             key={button.platform}
             className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-xl border border-transparent bg-gray-100 text-gray-700 transition-all hover:border-gray-300"
-            onClick={() => sharePage(button.platform, title)}
+            onClick={() => {
+              trackEvent("share", {
+                content_type: "word",
+                item_id: title,
+                method: button.platform,
+              });
+              sharePage(button.platform, title);
+            }}
             aria-label={`Partilhar no ${button.platform}`}
           >
             {button.icon}

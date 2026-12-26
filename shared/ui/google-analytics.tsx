@@ -3,22 +3,29 @@ import { Fragment } from "react";
 
 export function GoogleAnalytics({ lang = "pt" }: { lang?: string }) {
   if (process.env.NODE_ENV !== "production") return null;
+  const gaId = process.env.NEXT_PUBLIC_GA;
   const swgLang = lang === "en" ? "en" : "pt-BR";
+  const safeLang = lang === "en" ? "en" : "pt";
 
   return (
     <Fragment>
-      <Script
-        strategy="afterInteractive"
-        src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA}`}
-      />
-      <Script id="google-analytics" strategy="afterInteractive">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', '${process.env.NEXT_PUBLIC_GA}');
-        `}
-      </Script>
+      {gaId ? (
+        <>
+          <Script
+            strategy="afterInteractive"
+            src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}
+          />
+          <Script id="google-analytics" strategy="afterInteractive">
+            {`
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('set', 'user_properties', { app_language: '${safeLang}' });
+              gtag('config', '${gaId}');
+            `}
+          </Script>
+        </>
+      ) : null}
 
       <Script
         async
