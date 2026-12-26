@@ -25,7 +25,7 @@ export function TermsOfUseContent() {
         </p>
       </header>
 
-      <LegalDocument blocks={document.blocks} />
+      <LegalDocument blocks={document.blocks} locale={language} />
 
       <SchemaOrg
         type="website"
