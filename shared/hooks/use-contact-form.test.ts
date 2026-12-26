@@ -25,7 +25,7 @@ describe("useContactForm", () => {
     });
 
     const expectedSubject = encodeURIComponent(
-      "Contato do Usuário- Dicionário angolano",
+      "Contacto do Utilizador - Dicionário Angolano",
     );
     const expectedBody = encodeURIComponent(
       "Nome: John Doe\nE-mail: john@example.com\nMensagem: Hello there",

@@ -39,8 +39,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
       template: isPt ? "%s | Dicionário angolano" : "%s | Angolan Dictionary",
     },
     description: isPt
-      ? "O maior dicionário online de português angolano, com milhares de palavras e expressões exclusivas de Angola. Explore significados, exemplos de uso, áudio pronúncia e artigos culturais."
-      : "The largest online dictionary of Angolan Portuguese, with thousands of words and expressions exclusive to Angola. Explore meanings, usage examples, audio pronunciation, and cultural articles.",
+      ? "Dicionário online de português de Angola com significados, exemplos do dia a dia, pronúncia em áudio e artigos culturais."
+      : "Online dictionary of Angolan Portuguese with clear meanings, everyday examples, audio pronunciation, and cultural articles.",
     openGraph: {
       url: "https://dicionarioangolano.com",
       type: "website",

@@ -1,13 +1,13 @@
 export const about = {
   title: "Sobre",
   intro_1:
-    "O Dicionário angolano é um projeto dedicado à preservação e promoção do português angolano. Nosso objetivo é fornecer uma plataforma para que todos possam aprender e entender melhor as palavras e expressões que fazem parte da rica cultura linguística de Angola.",
+    "O Dicionário Angolano nasceu para registar e explicar o português falado em Angola. O objetivo é simples: dar a qualquer pessoa um lugar claro e gratuito para aprender as palavras e expressões do nosso dia a dia.",
   intro_2:
-    "Não se trata de gírias, mas de palavras autênticas do nosso português, muitas das quais têm origem nas línguas nacionais de Angola. É importante ressaltar que estas palavras fazem parte da identidade e herança cultural do povo angolano.",
+    "Muitas destas palavras vêm diretamente das línguas nacionais de Angola, como o Kimbundu, o Umbundu e o Kikongo, e fazem parte da história e da identidade do povo angolano.",
   team: {
-    title: "Nossa Equipa",
+    title: "A Nossa Equipa",
     description:
-      "Conheça as pessoas que dão vida ao projeto Dicionário Angolano, que dedicam tempo, talento e carinho para valorizar e preservar a língua portuguesa de Angola. Juntos, construímos um espaço de partilha, aprendizagem e orgulho para todos.",
+      "Conhece as pessoas que ajudam a construir o Dicionário Angolano, dedicando tempo e conhecimento para manter viva e bem documentada a forma como falamos em Angola.",
     hierarchy: {
       founder: "Fundador",
       honorary: "Menção Honrosa",
@@ -21,11 +21,11 @@ export const about = {
       friend: "Grande Amigo do Projeto",
       dedicated: "Parceiro Dedicado",
       valuable: "Colaborador Valioso",
-      engaged: "Participante Engajado",
+      engaged: "Participante Ativo",
       supporter: "Apoiante do Projeto",
       active: "Contribuidor Ativo",
       contributor: "Contribuidor",
-      founder_dev: "Fundador & Desenvolvedor",
+      founder_dev: "Fundador e Programador",
       special_contrib: "Contribuidor Especial",
     },
     member_count_one: "membro",
@@ -37,12 +37,11 @@ export const about = {
     dedication_by: "por",
   },
   join: {
-    title: "Junte-se à Nossa Missão",
+    title: "Queres contribuir?",
     description_1:
-      "Interessado em contribuir para o Dicionário angolano? Estamos sempre à procura de linguistas, pesquisadores, contribuidores e entusiastas da língua portuguesa de Angola.",
-    contact_text: "Entre em contacto connosco através da nossa",
+      "Tens palavras novas, correções ou áudios de pronúncia para partilhar? Estamos sempre abertos a quem queira ajudar a melhorar o dicionário.",
+    contact_text: "Fala connosco através da nossa",
     contact_link: "página de contacto",
-    contact_suffix:
-      "para saber mais sobre como pode fazer parte da nossa equipa.",
+    contact_suffix: "para saber como participar.",
   },
 };

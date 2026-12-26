@@ -12,7 +12,9 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   ...getStandardMetadata({
     lang,
     title: isPt ? "Transparência" : "Transparency",
-    description: isPt ? "Saiba tudo sobre como o Dicionário angolano opera, desde os nossos objetivos até as práticas que mantêm a confiança dos nossos usuários. A transparência é uma prioridade para nós." : "Transparency reports from the Angolan Dictionary.",
+    description: isPt
+      ? "Saiba como o Dicionário Angolano funciona, como o projeto é mantido e quais os nossos compromissos com a qualidade e a privacidade dos utilizadores."
+      : "Learn how the Angolan Dictionary operates, how it is funded, and our commitments to quality and user privacy.",
     url: "https://dicionarioangolano.com/transparency",
   }),
   keywords: [

@@ -2,16 +2,16 @@ export const study_guides = {
   title: "Study Guides",
   meta_title: "Study Guides - Angolan Dictionary",
   meta_description:
-    "Structured study guides to learn Angolan Portuguese progressively. From beginner to advanced, with practical exercises and memorization tips.",
+    "Structured study guides to learn Angolan Portuguese step by step, from beginner to advanced, with practical exercises and memorization tips.",
   h1: "Study Guides",
   intro:
-    "Learn Angolan Portuguese in a structured and progressive way. Our guides are organized by difficulty levels and include practical exercises, memorization techniques, and cultural context.",
+    "Learn Angolan Portuguese in a clear, progressive way. Our guides are organized by level and include practical exercises, memorization techniques, and cultural context.",
   guides: {
     title: "Guides by Level",
     beginner: {
       title: "First Steps in Angolan Portuguese",
       level: "Beginner",
-      description: "Learn essential words and their variations",
+      description: "Learn everyday essential words and their variations",
       duration: "2-3 weeks",
       topics: {
         title: "Topics Covered",
@@ -20,7 +20,7 @@ export const study_guides = {
           1: "Everyday words",
           2: "Numbers and colors in Angolan context",
           3: "Basic courtesy expressions",
-          4: "Differences with Brazilian/European Portuguese",
+          4: "Differences with European and Brazilian Portuguese",
         },
       },
       exercises: {
@@ -29,14 +29,14 @@ export const study_guides = {
           0: "Memorization of 50 essential words",
           1: "Pronunciation exercises with audio",
           2: "Basic contextualized dialogues",
-          3: "Practice complex dialogues",
+          3: "Practice with longer dialogues",
         },
       },
     },
     intermediate: {
       title: "Expanding Cultural Vocabulary",
       level: "Intermediate",
-      description: "Explore words related to culture and traditions",
+      description: "Learn words connected to Angolan culture, music, and traditions",
       duration: "4-5 weeks",
       topics: {
         title: "Topics Covered",
@@ -61,7 +61,7 @@ export const study_guides = {
     advanced: {
       title: "Linguistic and Cultural Mastery",
       level: "Advanced",
-      description: "Delve into nuances and regional variations",
+      description: "Study regional variations and formal vs. informal usage",
       duration: "6-8 weeks",
       topics: {
         title: "Topics Covered",
@@ -92,33 +92,33 @@ export const study_guides = {
         "Review words at increasing intervals: 1 day, 3 days, 1 week, 1 month",
     },
     context: {
-      title: "Cultural Contextualization",
+      title: "Cultural Context",
       description:
         "Always learn words within their cultural and historical context",
     },
     active_practice: {
       title: "Active Practice",
       description:
-        "Use words in conversations, texts, and real-life everyday situations",
+        "Use words in conversations, writing, and real everyday situations",
     },
   },
   weekly_plan: {
     title: "Weekly Study Plan",
     intro:
-      "Follow this structured plan to maximize your learning. Dedicate 30-45 minutes per day for best results.",
+      "Follow this weekly plan to build steady progress. Set aside 30-45 minutes per day for consistent results.",
     days: {
       monday: {
         day: "Monday",
         activities: {
           0: "Review 10 words from the previous week",
           1: "Learn 5 new words",
-          2: "Listen to pronunciation audios",
+          2: "Listen to pronunciation audio",
         },
       },
       tuesday: {
         day: "Tuesday",
         activities: {
-          0: "Study new slang",
+          0: "Study informal expressions",
           1: "Read a blog article",
           2: "Do writing exercises",
         },
@@ -134,16 +134,16 @@ export const study_guides = {
       thursday: {
         day: "Thursday",
         activities: {
-          0: "Review learned slang",
-          1: "Explore related words",
-          2: "Create own sentences",
+          0: "Review learned expressions",
+          1: "Check related words",
+          2: "Write your own sentences",
         },
       },
       friday: {
         day: "Friday",
         activities: {
-          0: "General weekly review",
-          1: "Knowledge test",
+          0: "Weekly review",
+          1: "Knowledge check",
           2: "Plan next week",
         },
       },
@@ -153,7 +153,7 @@ export const study_guides = {
     title: "Complementary Resources",
     blog: {
       title: "Educational Blog",
-      description: "In-depth articles on Angolan culture and linguistics",
+      description: "Articles on Angolan culture, history, and linguistics",
       link_text: "Read articles →",
     },
   },

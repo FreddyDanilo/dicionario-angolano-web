@@ -3,7 +3,7 @@ export const footer = {
     title: "Angolan Dictionary",
     subtitle: "Angolan Portuguese",
     description:
-      "Be surprised to discover the true meaning behind the words that bring Angolan culture to life.",
+      "Independent dictionary dedicated to the words, expressions, and pronunciation of Portuguese spoken in Angola.",
   },
   sections: {
     navigation: "Navigation",

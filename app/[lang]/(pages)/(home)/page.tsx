@@ -35,7 +35,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
         : "Angolan Portuguese Dictionary",
       description: isPt
         ? "O maior dicionário online de português angolano, com milhares de palavras e expressões exclusivas de Angola. Explore significados, exemplos de uso, áudio pronúncia e artigos culturais. Ideal para estudantes, professores, pesquisadores e amantes da cultura angolana. Atualizações diárias e conteúdo verificado por especialistas."
-        : "The largest online dictionary of Angolan Portuguese, with thousands of words and expressions exclusive to Angola. Explore meanings, usage examples, audio pronunciation, and cultural articles. Ideal for students, teachers, researchers, and lovers of Angolan culture. Daily updates and content verified by experts.",
+        : "Online dictionary of Angolan Portuguese with over 937 words and expressions used in Angola. Check definitions, real examples, audio pronunciation, and cultural articles.",
       url: "https://dicionarioangolano.com",
       image: "https://dicionarioangolano.com/banner.webp",
     }),
@@ -90,8 +90,8 @@ export default async function HomePage(props: Props) {
         type="website"
         title={isPt ? "Dicionário de Português de Angola" : "Angolan Portuguese Dictionary"}
         description={isPt
-          ? "Mergulhe nas expressões vibrantes e únicas do português angolano com o nosso dicionário exclusivo."
-          : "Dive into the vibrant and unique expressions of Angolan Portuguese with our exclusive dictionary."}
+          ? "Consulta significados, exemplos reais, áudio e sinónimos de palavras e expressões do português de Angola."
+          : "Look up meanings, real-life examples, audio pronunciation, and synonyms for Angolan Portuguese words and expressions."}
         url="https://dicionarioangolano.com"
         image="https://dicionarioangolano.com/banner.webp"
       />

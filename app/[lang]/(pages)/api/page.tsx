@@ -11,8 +11,10 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   return {
   ...getStandardMetadata({
     lang,
-    title: isPt ? "API para Desenvolvedores" : "API",
-    description: isPt ? "Acessa o banco de dados do dicionário angolano gratuitamente." : "Access the Angolan Dictionary API to integrate our words and meanings into your application.",
+    title: isPt ? "API para Programadores" : "API",
+    description: isPt
+      ? "Aceda gratuitamente à base de dados do Dicionário Angolano."
+      : "Access the Angolan Dictionary API to integrate our words and meanings into your application.",
     url: "https://dicionarioangolano.com/api",
     noindex: true,
   }),

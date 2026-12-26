@@ -2,10 +2,10 @@ export const faq = {
   title: "Frequently Asked Questions",
   meta_title: "FAQ - Angolan Dictionary",
   meta_description:
-    "Find answers to the most common questions about the Angolan Dictionary. Learn how to use, contribute, and more.",
+    "Quick answers to common questions about Dicionário Angolano: searching words, using the mobile app, contributing, and accessing the API.",
   h1: "Frequently Asked Questions",
   intro:
-    "Check out the most frequently asked questions about the Angolan Dictionary.",
+    "Straightforward answers to the most common questions about Dicionário Angolano.",
   categories: {
     about: "About the Dictionary",
     how_to_use: "How to Use",
@@ -17,67 +17,67 @@ export const faq = {
     q1: {
       question: "What is the Angolan Dictionary?",
       answer:
-        "The Angolan Dictionary is a free online tool that preserves and promotes Angolan Portuguese. Our goal is to document words, expressions, and meanings unique to Angola's linguistic culture.",
+        "It is a free online dictionary dedicated to documenting and explaining words, idioms, and everyday slang spoken in Angola.",
     },
     q2: {
       question: "How many words does the dictionary have?",
       answer:
-        "Currently, our dictionary contains thousands of words and expressions from Angolan Portuguese. We are constantly adding new words through community contributions.",
+        "The dictionary currently has over 930 Angolan Portuguese words and expressions, with new reviewed entries added regularly.",
     },
     q3: {
       question: "Is the dictionary free?",
       answer:
-        "Yes! The Angolan Dictionary is completely free. We believe linguistic knowledge should be accessible to everyone.",
+        "Yes. Both the website and the mobile app are free to use.",
     },
     q4: {
       question: "How can I search for a word?",
       answer:
-        "You can search for words using the search bar at the top of the page. Type the word you are looking for, and the system will show relevant results, including alternative spellings.",
+        "Type the word in the search bar at the top of the page. Results include exact matches, meanings, and alternative spellings.",
     },
     q5: {
-      question: "What if I don't know the correct spelling?",
+      question: "What if I don't know the exact spelling?",
       answer:
-        "Our search system is intelligent! Even if you type a different spelling, we can find the word. For example, if you search for 'cuanza', you will find 'kwanza'.",
+        "No problem. Our search handles common Angolan phonetic spellings. For example, searching 'cuanza' will bring up 'Kwanza'.",
     },
     q6: {
       question: "How do categories work?",
       answer:
-        "Words are organized by initial letter. You can navigate through categories by clicking on the letters of the alphabet or accessing the categories page.",
+        "Entries are grouped alphabetically. You can browse by letter or open the categories page.",
     },
     q7: {
-      question: "Can I use the dictionary on mobile?",
+      question: "Can I use the dictionary on my phone?",
       answer:
-        "Yes! Our site is responsive and works perfectly on mobile phones. We also have an app available on the Google Play Store.",
+        "Yes. The website works cleanly on any phone, and our free mobile app is available on both Google Play (Android) and the App Store (iOS).",
     },
     q8: {
       question: "How can I contribute new words?",
       answer:
-        "You can contribute through our suggestion form. All contributions are reviewed before being added to the dictionary.",
+        "Send your suggestions through the contribute or contact page. Every entry is reviewed before publication.",
     },
     q9: {
       question: "Can I suggest corrections?",
       answer:
-        "Of course! If you find any error or have a suggestion for improvement, use the 'Error found?' button available on word pages.",
+        "Of course. If you spot a mistake or want to improve a definition, click the 'Found an error?' button on any word page.",
     },
     q10: {
       question: "Where do the dictionary words come from?",
       answer:
-        "Our words come from various sources: Angolan literature, community contributions, linguistic research, and documented everyday use of the Portuguese language in Angola.",
+        "Entries come from everyday speech in Angola, music, Angolan literature, and contributions from native speakers.",
     },
     q11: {
       question: "Are all words exclusively Angolan?",
       answer:
-        "We focus on words and expressions that are specific or have particular usage in Angola, but we also include standard Portuguese words when they have special meanings in the Angolan context.",
+        "We focus on words and expressions native to Angola, as well as standard Portuguese words that carry a distinct local meaning in Angola.",
     },
     q12: {
       question: "Does the site work offline?",
       answer:
-        "The main site requires an internet connection. However, our mobile app offers some offline functionalities.",
+        "The website requires an internet connection, while our Android and iOS app stores the dictionary locally and works offline.",
     },
     q13: {
-      question: "Can I integrate the dictionary into my site?",
+      question: "Can I integrate the dictionary into my own project?",
       answer:
-        "Yes! We offer a public API for developers who want to integrate the Angolan Dictionary into their projects. You can download our full database on our API page.",
+        "Yes. We provide a public API and full database download on our API page.",
     },
   },
 };

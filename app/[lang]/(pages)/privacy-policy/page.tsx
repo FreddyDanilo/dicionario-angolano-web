@@ -12,7 +12,9 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   ...getStandardMetadata({
     lang,
     title: isPt ? "Política de Privacidade" : "Privacy Policy",
-    description: isPt ? "Mergulhe nas expressões vibrantes e únicas do português angolano com o nosso dicionário exclusivo. Surpreenda-se ao descobrir o verdadeiro significado por trás das palavras que dão vida à cultura de Angola. Seja você estudante, professor, pesquisador, jornalista ou tradutor, esta ferramenta essencial vai te conectar profundamente com a alma linguística e cultural do país. Não perca a chance de enriquecer seu vocabulário e entender Angola como nunca antes!" : "Read our privacy policy.",
+    description: isPt
+      ? "Consulta como o Dicionário Angolano recolhe, protege e utiliza os dados dos utilizadores no site e na app."
+      : "Read how Dicionário Angolano collects, protects, and uses user data across the website and mobile app.",
     url: "https://dicionarioangolano.com/privacy-policy",
   }),
   keywords: ["angolino", "angolano", "dicionário", "angola", "mwangolé"],

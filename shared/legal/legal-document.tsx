@@ -15,8 +15,8 @@ function OperatorLegalCard({ locale }: { locale: LegalLocale }) {
         cui: "CUI",
         regCom: "Reg. Com.",
         address: "Morada",
-        email: "E-mail",
-        anpc: "ANPC — Resolução Alternativa de Litígios (SAL)",
+        email: "Email",
+        anpc: "ANPC - Resolução Alternativa de Litígios (SAL)",
       }
     : {
         title: "Operator Identification",
@@ -25,7 +25,7 @@ function OperatorLegalCard({ locale }: { locale: LegalLocale }) {
         regCom: "Trade Reg.",
         address: "Address",
         email: "Email",
-        anpc: "ANPC — Alternative Dispute Resolution (SAL)",
+        anpc: "ANPC - Alternative Dispute Resolution (SAL)",
       };
 
   return (

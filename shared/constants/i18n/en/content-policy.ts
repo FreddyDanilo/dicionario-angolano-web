@@ -37,7 +37,7 @@ export const content_policy = {
   },
   moderation: {
     title: "3. Content Moderation",
-    text: "We implement a robust moderation system to ensure quality:",
+    text: "We follow a manual review process to keep the dictionary accurate:",
     list: [
       "Manual review of all community contributions",
       "Verification by Angolan linguistics experts",

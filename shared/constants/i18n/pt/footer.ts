@@ -1,9 +1,9 @@
 export const footer = {
   brand: {
-    title: "Dicionário angolano",
+    title: "Dicionário Angolano",
     subtitle: "Português de Angola",
     description:
-      "Surpreenda-se ao descobrir o verdadeiro significado por trás das palavras que dão vida à cultura de Angola.",
+      "Dicionário independente dedicado às palavras, expressões e pronúncias do português falado em Angola.",
   },
   sections: {
     navigation: "Navegação",
@@ -11,6 +11,6 @@ export const footer = {
   },
   copyright: {
     text: "Todos os direitos reservados.",
-    slogan: "Preservando e promovendo o português angolano",
+    slogan: "A documentar e preservar o português de Angola",
   },
 };

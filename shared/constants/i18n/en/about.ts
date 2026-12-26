@@ -1,13 +1,13 @@
 export const about = {
   title: "About",
   intro_1:
-    "The Angolan Dictionary is a project dedicated to the preservation and promotion of Angolan Portuguese. Our goal is to provide a platform for everyone to learn and better understand the words and expressions that are part of Angola's rich linguistic culture.",
+    "The Angolan Dictionary is an independent project created to document and preserve Angolan Portuguese. Our goal is to offer a clear, reliable reference where anyone can look up words, expressions, and everyday terms used across Angola.",
   intro_2:
-    "It is not about slang, but authentic words of our Portuguese, many of which originate from Angola's national languages. It is important to highlight that these words are part of the identity and cultural heritage of the Angolan people.",
+    "These are not merely slang words, but real terms of our Portuguese, many rooted in Angola's national languages. They are part of our daily speech, identity, and cultural heritage.",
   team: {
     title: "Our Team",
     description:
-      "Meet the people who bring the Angolan Dictionary project to life, dedicating time, talent, and care to value and preserve the Portuguese language of Angola. Together, we build a space for sharing, learning, and pride for everyone.",
+      "Meet the people who build and maintain the Angolan Dictionary, contributing their time and knowledge to document the Portuguese spoken in Angola.",
     hierarchy: {
       founder: "Founder",
       honorary: "Honorable Mention",
@@ -37,11 +37,11 @@ export const about = {
     dedication_by: "by",
   },
   join: {
-    title: "Join Our Mission",
+    title: "Join the Project",
     description_1:
-      "Interested in contributing to the Angolan Dictionary? We are always looking for linguists, researchers, contributors, and enthusiasts of the Angolan Portuguese language.",
-    contact_text: "Contact us through our",
+      "Want to contribute to the Angolan Dictionary? We welcome linguists, researchers, teachers, and anyone who speaks and knows Angolan Portuguese.",
+    contact_text: "Reach out through our",
     contact_link: "contact page",
-    contact_suffix: "to learn more about how you can be part of our team.",
+    contact_suffix: "to find out how you can collaborate with the team.",
   },
 };

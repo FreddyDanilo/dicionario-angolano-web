@@ -1,15 +1,15 @@
 export const contact = {
-  title: "Contato",
-  meta_title: "Contato - Dicionário angolano",
+  title: "Contacto",
+  meta_title: "Contacto - Dicionário Angolano",
   meta_description:
-    "Entre em contato com a equipe do Dicionário angolano para dúvidas, sugestões ou comentários. Estamos aqui para ajudar!",
-  h1: "Entre em Contato",
+    "Entre em contacto com a equipa do Dicionário Angolano para dúvidas, sugestões de palavras ou correções.",
+  h1: "Entre em Contacto",
   intro:
-    "Se você tiver dúvidas, sugestões ou comentários sobre o Dicionário angolano, ficaremos felizes em ouvir você. Por favor, seja gentil, pois, às vezes, nossas mães leem nossos e-mails. Preencha o formulário abaixo para entrar em contato conosco.",
+    "Tem dúvidas, sugestões de novas palavras ou quer corrigir uma definição no Dicionário Angolano? Fale connosco através do formulário abaixo. Seja simpático, porque às vezes as nossas mães leem os nossos emails.",
   other_forms: {
-    title: "Outras Formas de Contato",
+    title: "Outras Formas de Contacto",
     email: {
-      title: "E-mail",
+      title: "Email",
       text: "Para sugestões e dúvidas gerais:",
     },
     social: {
@@ -18,18 +18,18 @@ export const contact = {
   },
   response_time: {
     title: "Tempo de Resposta",
-    text: "Respondemos normalmente em até 5 dias úteis. Para questões urgentes, utilize nossas redes sociais para um contato mais rápido.",
+    text: "Respondemos normalmente em até 5 dias úteis. Para questões urgentes, fale connosco pelas redes sociais para uma resposta mais rápida.",
   },
   form: {
-    name_label: "Seu nome *",
-    name_placeholder: "Seu nome completo",
-    email_label: "Seu email *",
+    name_label: "O seu nome *",
+    name_placeholder: "O seu nome completo",
+    email_label: "O seu email *",
     email_placeholder: "seu@email.com",
     message_label: "Mensagem *",
     message_placeholder:
-      "Escreva sua sugestão ou correção para melhorar a definição",
+      "Escreva a sua sugestão ou correção para melhorar a definição",
     message_help:
-      "Ajude-nos a melhor a definição ou adicione informações relevantes",
+      "Ajude-nos a melhorar a definição ou adicione informações relevantes",
     submit_button: "Enviar Sugestão",
     required_fields: "* Campos obrigatórios",
   },

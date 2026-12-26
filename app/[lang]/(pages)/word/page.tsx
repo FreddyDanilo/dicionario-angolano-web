@@ -49,7 +49,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
         : "Search the Angolan Portuguese dictionary",
     description: isPt
       ? "Pesquise milhares de palavras e expressões exclusivas do português de Angola: significados, exemplos de uso, sinónimos e pronúncia."
-      : "Search thousands of words and expressions unique to Angolan Portuguese: meanings, usage examples, synonyms and pronunciation.",
+      : "Search over 937 words and expressions from Angolan Portuguese: meanings, usage examples, synonyms, and pronunciation.",
     url: `https://dicionarioangolano.com/${lang}/word`,
     keywords: trimmedQuery ? [trimmedQuery] : undefined,
     noindex: true,

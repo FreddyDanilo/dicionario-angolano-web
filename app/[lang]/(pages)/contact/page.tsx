@@ -12,8 +12,10 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   return {
   ...getStandardMetadata({
     lang,
-    title: isPt ? "Contato" : "Contact",
-    description: isPt ? "Entre em contato com a equipe do Dicionário angolano para dúvidas, sugestões ou comentários. Estamos aqui para ajudar!" : "Get in touch with the Angolan Dictionary team.",
+    title: isPt ? "Contacto" : "Contact",
+    description: isPt
+      ? "Fala connosco se tiveres dúvidas, sugestões de novas palavras ou correções para o Dicionário Angolano."
+      : "Get in touch with the Dicionário Angolano team for questions, word suggestions, or corrections.",
     url: "https://dicionarioangolano.com/contact",
   }),
   keywords: [

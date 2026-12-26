@@ -15,9 +15,9 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   ...getStandardMetadata({
     lang,
     title: isPt ? "Todas as Palavras - Dicionário Angolano" : "All Words - Angolan Dictionary",
-    description: isPt 
-      ? "Explore o maior Dicionário de Português de Angola. Descubra expressões culturais e o autêntico vocabulário angolano com traduções detalhadas." 
-      : "Explore the largest Angolan Portuguese Dictionary. Discover cultural expressions and authentic Angolan vocabulary with detailed translations.",
+    description: isPt
+      ? "Consulta a lista completa de palavras e expressões do português de Angola, com significados, exemplos de uso e pronúncia em áudio."
+      : "Browse the full list of Angolan Portuguese words and expressions with meanings, usage examples, and audio pronunciation.",
     url: "https://dicionarioangolano.com/words",
   }),
   keywords: ["angolino", "angolano", "dicionário", "angola", "mwangolé", "palavras angolanas", "angolan words"],

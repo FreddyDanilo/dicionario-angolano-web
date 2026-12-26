@@ -14,7 +14,9 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   ...getStandardMetadata({
     lang,
     title: isPt ? "Sobre" : "About",
-    description: isPt ? "Dicionário angolano é um projeto dedicado à preservação do português angolano, proporcionando um dicionário único com palavras e expressões da rica cultura de Angola. Descubra mais sobre nosso trabalho e como preservamos a língua." : "Angolan Dictionary is a project dedicated to the preservation of Angolan Portuguese, providing a unique dictionary with words and expressions of the rich culture of Angola. Discover more about our work and how we preserve the language.",
+    description: isPt
+      ? "Conhece o projeto Dicionário Angolano, a equipa por trás da iniciativa e como documentamos o português falado em Angola."
+      : "Learn about Dicionário Angolano, the people behind the project, and how we document Angolan Portuguese.",
     url: "https://dicionarioangolano.com/about-us",
   }),
   keywords: [

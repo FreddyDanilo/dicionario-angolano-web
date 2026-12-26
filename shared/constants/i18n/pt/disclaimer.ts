@@ -1,35 +1,35 @@
 export const disclaimer = {
-  title: "Disclaimer",
+  title: "Aviso Legal",
   last_update: "Última atualização:",
   intro:
-    "O Dicionário Angolano é uma plataforma dedicada à preservação e promoção do português angolano, com o objetivo de fornecer um recurso para a aprendizagem e compreensão das palavras e expressões da cultura linguística de Angola.",
+    "O Dicionário Angolano é um projeto dedicado à documentação e divulgação do português falado em Angola, criado para ajudar a compreender palavras e expressões do dia a dia.",
   sections: {
     liability: {
       title: "Limitação de Responsabilidade",
-      text: "O conteúdo deste site, incluindo as definições de palavras e expressões, é fornecido apenas para fins informativos. Embora nos esforcemos para garantir a precisão e relevância das informações, não garantimos que o conteúdo seja totalmente exato, completo ou atualizado. O uso das informações aqui apresentadas é por sua conta e risco.",
+      text: "O conteúdo deste site, incluindo definições, exemplos e artigos, é fornecido apenas para fins informativos e educativos. Embora revamos cuidadosamente o acervo, não garantimos que toda a informação esteja sempre completa ou isenta de erros. A utilização da informação é da responsabilidade do leitor.",
     },
     external_links: {
       title: "Links para Sites de Terceiros",
-      text: "Este site pode conter links para sites externos, que não estão sob o controle do Dicionário Angolano. Não nos responsabilizamos pelo conteúdo desses sites e fornecemos esses links apenas como uma conveniência para os usuários.",
+      text: "Este site pode incluir ligações para páginas externas que não são controladas pelo Dicionário Angolano. Não nos responsabilizamos pelo conteúdo ou práticas desses sites.",
     },
     content_use: {
-      title: "Uso do Conteúdo",
-      text: "O conteúdo deste site, incluindo as palavras e expressões, é protegido por direitos autorais. É proibido reproduzir, distribuir ou usar o conteúdo para fins comerciais sem permissão prévia.",
+      title: "Utilização do Conteúdo",
+      text: "O conteúdo editorial deste site está protegido por direitos de autor. A reprodução para fins comerciais requer autorização prévia.",
     },
     privacy: {
       title: "Política de Privacidade e Dados Pessoais",
-      text_prefix: "Ao utilizar o Dicionário Angolano, você concorda com nossa",
+      text_prefix: "Ao utilizar o Dicionário Angolano, concorda com a nossa",
       link: "Política de Privacidade",
       text_suffix:
-        ", que rege a coleta e uso de dados pessoais. Para mais informações, consulte nossa página de",
+        ", que explica a recolha e utilização de dados pessoais. Para mais informações, consulte também a nossa página de",
     },
     queries: {
       title: "Consultas e Resultados",
-      text: "O algoritmo de busca e as definições fornecidas no Dicionário Angolano são baseados em fontes de dados variadas, incluindo contribuições da comunidade e fontes externas. No entanto, as palavras podem ter diferentes variantes ou significados regionais e o Dicionário Angolano não assume responsabilidade por qualquer interpretação errônea ou uso incorreto das palavras.",
+      text: "As definições e os resultados de pesquisa baseiam-se na nossa base de dados editorial e em contribuições da comunidade. Como o uso das palavras pode variar entre províncias e contextos, o Dicionário Angolano não se responsabiliza por interpretações ou utilizações indevidas.",
     },
     changes: {
-      title: "Alterações ao Disclaimer",
-      text: "O Dicionário Angolano reserva-se o direito de alterar este disclaimer a qualquer momento, e recomenda que os usuários revisem esta página periodicamente para se manterem informados sobre as alterações.",
+      title: "Alterações a Este Aviso",
+      text: "O Dicionário Angolano reserva-se o direito de atualizar este aviso legal sempre que necessário. Recomendamos a consulta periódica desta página.",
     },
   },
 };

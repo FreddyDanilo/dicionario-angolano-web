@@ -11,7 +11,7 @@ export const educational_resources = {
     dictionary: {
       title: "Lexical Collection",
       description:
-        "Thousands of popular words and expressions, recorded and documented by the community.",
+        "Over 937 popular words and expressions, recorded and documented by the community.",
       features: {
         0: "Authentic definitions",
         1: "Real-life usage examples",

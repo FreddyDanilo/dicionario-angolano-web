@@ -206,7 +206,7 @@ export const LEGAL_CONTENT: Record<
         },
         {
           "type": "link",
-          "text": "ANPC — Resolução Alternativa de Litígios (SAL)",
+          "text": "ANPC - Resolução Alternativa de Litígios (SAL)",
           "url": "https://anpc.ro/ce-este-sal/"
         },
         {
@@ -312,7 +312,7 @@ export const LEGAL_CONTENT: Record<
         },
         {
           "type": "paragraph",
-          "text": "A Aplicação mostra anúncios através do Google AdMob e dos seus parceiros de mediação publicitária, incluindo a Meta Audience Network (Meta Platforms, Inc. / Meta Platforms Ireland Limited). Antes de qualquer pedido de anúncio, é apresentado o formulário de consentimento do Google (UMP). No iOS, pode também ser pedida autorização para rastreio (App Tracking Transparency — ATT), cujo estado é transmitido à Meta Audience Network para que os anúncios possam ser personalizados apenas quando autorizados."
+          "text": "A Aplicação mostra anúncios através do Google AdMob e dos seus parceiros de mediação publicitária, incluindo a Meta Audience Network (Meta Platforms, Inc. / Meta Platforms Ireland Limited). Antes de qualquer pedido de anúncio, é apresentado o formulário de consentimento do Google (UMP). No iOS, pode também ser pedida autorização para rastreio (App Tracking Transparency - ATT), cujo estado é transmitido à Meta Audience Network para que os anúncios possam ser personalizados apenas quando autorizados."
         },
         {
           "type": "list",
@@ -425,12 +425,12 @@ export const LEGAL_CONTENT: Record<
             "Para exercer direitos, escreva para support@dicionarioangolano.com; respondemos no prazo de 30 dias.",
             "Para revogar o consentimento de anúncios, use «Privacidade e dados» na Aplicação.",
             "Para apagar os dados locais, elimine os itens no histórico/favoritos ou desinstale a Aplicação.",
-            "Pode apresentar reclamação à Autoridade Nacional de Supervisão do Tratamento de Dados Pessoais da Roménia (ANSPDCP — dataprotection.ro), à Agência de Proteção de Dados de Angola (APD — apd.ao) ou à autoridade de controlo do seu país."
+            "Pode apresentar reclamação à Autoridade Nacional de Supervisão do Tratamento de Dados Pessoais da Roménia (ANSPDCP - dataprotection.ro), à Agência de Proteção de Dados de Angola (APD - apd.ao) ou à autoridade de controlo do seu país."
           ]
         },
         {
           "type": "link",
-          "text": "ANSPDCP — Autoridade de Proteção de Dados da Roménia",
+          "text": "ANSPDCP - Autoridade de Proteção de Dados da Roménia",
           "url": "https://www.dataprotection.ro/"
         },
         {
@@ -672,7 +672,7 @@ export const LEGAL_CONTENT: Record<
         },
         {
           "type": "link",
-          "text": "ANPC — Alternative Dispute Resolution (SAL)",
+          "text": "ANPC - Alternative Dispute Resolution (SAL)",
           "url": "https://anpc.ro/ce-este-sal/"
         },
         {
@@ -778,7 +778,7 @@ export const LEGAL_CONTENT: Record<
         },
         {
           "type": "paragraph",
-          "text": "The App shows ads via Google AdMob and its mediation partners, including Meta Audience Network (Meta Platforms, Inc. / Meta Platforms Ireland Limited). Before any ad request, Google's consent form (UMP) is presented. On iOS, you may also be asked for tracking permission (App Tracking Transparency — ATT), whose status is passed to Meta Audience Network so ads are personalised only when authorised."
+          "text": "The App shows ads via Google AdMob and its mediation partners, including Meta Audience Network (Meta Platforms, Inc. / Meta Platforms Ireland Limited). Before any ad request, Google's consent form (UMP) is presented. On iOS, you may also be asked for tracking permission (App Tracking Transparency - ATT), whose status is passed to Meta Audience Network so ads are personalised only when authorised."
         },
         {
           "type": "list",
@@ -891,12 +891,12 @@ export const LEGAL_CONTENT: Record<
             "To exercise your rights, write to support@dicionarioangolano.com; we reply within 30 days.",
             "To withdraw ad consent, use \"Privacy and data\" in the App.",
             "To delete local data, remove items from history/favourites or uninstall the App.",
-            "You may lodge a complaint with Romania's National Supervisory Authority for Personal Data Processing (ANSPDCP — dataprotection.ro), Angola's Data Protection Agency (APD — apd.ao), or your local supervisory authority."
+            "You may lodge a complaint with Romania's National Supervisory Authority for Personal Data Processing (ANSPDCP - dataprotection.ro), Angola's Data Protection Agency (APD - apd.ao), or your local supervisory authority."
           ]
         },
         {
           "type": "link",
-          "text": "ANSPDCP — Romanian Data Protection Authority",
+          "text": "ANSPDCP - Romanian Data Protection Authority",
           "url": "https://www.dataprotection.ro/"
         },
         {

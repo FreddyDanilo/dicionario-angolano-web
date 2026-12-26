@@ -1,80 +1,82 @@
 export const educational_resources = {
-  title: "Recursos Culturais & Educativos",
-  meta_title: "Recursos Culturais - Dicionário Angolano",
+  title: "Recursos Culturais e Educativos",
+  meta_title: "Recursos Culturais e Educativos - Dicionário Angolano",
   meta_description:
-    "Explore os recursos do Dicionário Angolano para compreender a cultura, a expressão e o quotidiano de Angola. Uma ferramenta essencial para linguistas, criadores e curiosos.",
-  h1: "Recursos Culturais",
+    "Descubra os recursos do Dicionário Angolano para compreender a língua, a cultura e o dia a dia de Angola.",
+  h1: "Recursos Culturais e Educativos",
   intro:
-    "O Dicionário Angolano é mais do que uma plataforma de palavras; é uma ferramenta viva para compreender a cultura, a expressão e o quotidiano de Angola. Abaixo, detalhamos como diferentes públicos podem tirar o máximo partido do nosso acervo.",
+    "O Dicionário Angolano reúne palavras, exemplos, áudios e materiais de apoio para compreender o português falado em Angola. Veja abaixo como diferentes públicos podem usar o nosso acervo.",
   main_resources: {
     title: "O que oferecemos",
     dictionary: {
       title: "Acervo Lexical",
       description:
-        "Milhares de palavras e expressões populares, registadas e documentadas pela comunidade.",
+        "Mais de 937 palavras e expressões angolanas, documentadas e revistas pela comunidade.",
       features: {
-        0: "Definições autênticas",
-        1: "Exemplos de uso no dia-a-dia",
-        2: "Áudios de pronúncia nativa",
+        0: "Definições claras e verificadas",
+        1: "Exemplos reais do dia a dia",
+        2: "Áudios de pronúncia angolana",
         3: "Contexto cultural de Angola",
       },
       link_text: "Pesquisar palavras",
     },
     blog: {
-      title: "Blog Cultural & Linguístico",
+      title: "Blog Cultural e Linguístico",
       description:
-        "Artigos aprofundados sobre as origens das expressões e tradições orais angolanas.",
+        "Artigos sobre a origem das expressões, história e tradições orais de Angola.",
       features: {
-        0: "Etimologia e origens de palavras",
-        1: "Histórias do quotidiano angolano",
+        0: "Etimologia e origem das palavras",
+        1: "Histórias do dia a dia angolano",
         2: "Entrevistas e crónicas",
         3: "Curiosidades da língua",
       },
       link_text: "Ler artigos",
     },
     audio: {
-      title: "Pronúncia & Fonética",
-      description: "Recursos em áudio essenciais para captar a musicalidade e o sotaque único das expressões angolanas.",
+      title: "Pronúncia e Fonética",
+      description:
+        "Gravações em áudio para ouvir a pronúncia e a entoação das expressões angolanas.",
       features: {
         0: "Gravações de falantes nativos",
-        1: "Entonação correta das expressões",
+        1: "Entoação natural das expressões",
         2: "Perceção de ênfases regionais",
-        3: "Integração direta nas definições",
+        3: "Integração direta nas páginas das palavras",
       },
       link_text: "Ouvir exemplos",
     },
     study_guides: {
       title: "Pesquisa Académica",
       description:
-        "Apoio a teses e estudos linguísticos sobre as variantes do português em África.",
+        "Apoio a trabalhos académicos e estudos linguísticos sobre o português em África.",
       features: {
-        0: "Base de dados em crescimento",
-        1: "Mapeamento de neologismos",
+        0: "Base de dados em crescimento contínuo",
+        1: "Registo de neologismos",
         2: "Preservação da herança oral",
-        3: "Registo de expressões contemporâneas",
+        3: "Documentação de expressões atuais",
       },
       link_text: "Ver métricas",
     },
     exercises: {
-      title: "Comunidade & Contribuição",
+      title: "Comunidade e Contribuição",
       description:
-        "O dicionário é construído por todos. Ajude a preservar a nossa cultura popular.",
+        "O dicionário cresce com a ajuda dos leitores. Participe enviando novas palavras ou correções.",
       features: {
         0: "Sugestão de novas palavras",
-        1: "Revisão e debate de significados",
-        2: "Partilha de provérbios",
-        3: "Votação e validação",
+        1: "Revisão e melhoria de definições",
+        2: "Partilha de provérbios e expressões",
+        3: "Validação pela equipa",
       },
       link_text: "Sugerir palavra",
     },
     teacher: {
       title: "Para Criadores de Conteúdo",
-      description: "Para guionistas, escritores e criativos que pretendem dar autenticidade às suas obras.",
+      description:
+        "Útil para guionistas, escritores e comunicadores que querem escrever diálogos fiéis à fala angolana.",
       features: {
-        0: "Inspiração para diálogos reais",
-        1: "Vocabulário das ruas de Luanda",
-        2: "Compreensão de referências culturais",
-        3: "Tradução de expressões complexas",
+        0: "Referência para diálogos naturais",
+        1: "Vocabulário usado nas ruas de Luanda e noutras províncias",
+        2: "Contexto cultural das expressões",
+        3: "Equivalências em português formal",
       },
       link_text: "Explorar termos",
     },
@@ -86,13 +88,13 @@ export const educational_resources = {
       description: "Base lexical para análise sociolinguística da variante angolana.",
       content: {
         0: "Documentação de neologismos",
-        1: "Análise de evolução da linguagem",
+        1: "Acompanhamento da evolução da língua",
         2: "Preservação histórica",
       },
     },
     students: {
-      title: "Curiosos e Turistas",
-      description: "Ferramenta essencial para compreender as conversas locais e integrar-se.",
+      title: "Curiosos e Visitantes",
+      description: "Referência prática para perceber as conversas locais no dia a dia.",
       content: {
         0: "Significado de palavras locais",
         1: "Dicas de pronúncia",
@@ -102,32 +104,32 @@ export const educational_resources = {
     },
     researchers: {
       title: "Angolanos na Diáspora",
-      description: "Para matar a saudade e manter o contacto vivo com as raízes.",
+      description: "Para matar a saudade e manter o contacto vivo com a língua de casa.",
       content: {
-        0: "Relembrar a linguagem de casa",
-        1: "Partilhar cultura com a nova geração",
+        0: "Relembrar expressões de casa",
+        1: "Partilhar a cultura com as novas gerações",
         2: "Acompanhar novas expressões",
         3: "Contribuir à distância",
       },
     },
   },
   how_to_use: {
-    title: "Tire o máximo partido",
+    title: "Como tirar o máximo partido",
     beginners: {
       title: "Primeiros Passos",
       steps: {
-        0: "Pesquise por uma palavra que ouviu e não percebeu.",
-        1: "Oiça o áudio para captar a pronúncia correta.",
-        2: "Leia os exemplos para perceber o contexto da rua.",
-        3: "Explore palavras relacionadas para alargar o vocabulário.",
+        0: "Pesquise uma palavra que ouviu e não percebeu.",
+        1: "Ouça o áudio para captar a pronúncia correta.",
+        2: "Leia os exemplos para ver como se usa numa conversa.",
+        3: "Consulte os sinónimos e palavras relacionadas para alargar o vocabulário.",
       },
     },
     advanced: {
-      title: "Exploração Profunda",
+      title: "Exploração Avançada",
       steps: {
-        0: "Leia os nossos artigos de fundo no blog.",
-        1: "Torne-se um colaborador ativo sugerindo novas expressões.",
-        2: "Valide as submissões de outras pessoas da comunidade.",
+        0: "Leia os artigos completos no blog.",
+        1: "Torne-se colaborador sugerindo novas expressões.",
+        2: "Envie correções sempre que notar algo que possa melhorar.",
       },
     },
   },
