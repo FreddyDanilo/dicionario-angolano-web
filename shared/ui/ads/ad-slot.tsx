@@ -80,6 +80,11 @@ export function AdSlot({
 
     const push = () => {
       if (pushedRef.current) return;
+      if (node.getAttribute("data-adsbygoogle-status")) {
+        pushedRef.current = true;
+        return;
+      }
+      if (node.getBoundingClientRect().width <= 0) return;
       pushedRef.current = true;
       try {
         (window.adsbygoogle = window.adsbygoogle || []).push({});
@@ -97,7 +102,7 @@ export function AdSlot({
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
-          if (entry.isIntersecting) {
+          if (entry.isIntersecting && entry.boundingClientRect.width > 0) {
             push();
             observer.disconnect();
             return;

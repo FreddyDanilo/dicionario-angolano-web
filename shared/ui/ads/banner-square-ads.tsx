@@ -2,6 +2,7 @@
 
 import clsx from "clsx";
 import { AdSlot } from "./ad-slot";
+import { AD_SLOTS } from "./banner-horizontal-ads";
 
 interface BannerSquareAdsProps {
   className?: string;
@@ -14,7 +15,7 @@ interface BannerSquareAdsProps {
 export function BannerSquareAds({ className }: BannerSquareAdsProps) {
   return (
     <AdSlot
-      slot="8089323756"
+      slot={AD_SLOTS.square}
       format="auto"
       minHeight={280}
       className={clsx("py-2", className)}
