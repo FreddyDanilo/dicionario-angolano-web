@@ -14,6 +14,11 @@ import {
 
 const emailSchema = z.string().trim().toLowerCase().email();
 
+const RESEND_EMAILS_ENDPOINT = "https://api.resend.com/emails";
+const DEFAULT_NEWSLETTER_FROM_EMAIL =
+  "Dicionário Angolano <newsletter@dicionarioangolano.com>";
+const NEWSLETTER_BATCH_SIZE = 10;
+
 export async function sendNewsletter(data: { subject: string; content: string }) {
   await verifyRole(["SUPER_ADMIN", "ADMIN"]);
 
@@ -22,17 +27,78 @@ export async function sendNewsletter(data: { subject: string; content: string })
       return { success: false, message: "Assunto e conteúdo são obrigatórios." };
     }
 
-    const subscribersCount = (await listActiveSubscribers()).filter(
-      (subscriber) => subscriber.status === "activated",
-    ).length;
+    const resendApiKey = process.env.RESEND_API_KEY?.trim();
+    if (!resendApiKey) {
+      return {
+        success: false,
+        message: "Newsletter email provider is not configured (missing RESEND_API_KEY)",
+      };
+    }
 
-    console.log(`Simulated sending newsletter to ${subscribersCount} subscribers.`);
-    console.log(`Subject: ${data.subject}`);
-    console.log(`Content length: ${data.content.length} chars`);
+    const fromEmail =
+      process.env.NEWSLETTER_FROM_EMAIL?.trim() || DEFAULT_NEWSLETTER_FROM_EMAIL;
+
+    const activeSubscribers = (await listActiveSubscribers()).filter(
+      (subscriber) => subscriber.status === "activated",
+    );
+
+    if (activeSubscribers.length === 0) {
+      return {
+        success: true,
+        message: "Não existem subscritores ativos para envio.",
+      };
+    }
+
+    let sentCount = 0;
+    let failedCount = 0;
+
+    for (let i = 0; i < activeSubscribers.length; i += NEWSLETTER_BATCH_SIZE) {
+      const batch = activeSubscribers.slice(i, i + NEWSLETTER_BATCH_SIZE);
+      const results = await Promise.allSettled(
+        batch.map(async (subscriber) => {
+          const response = await fetch(RESEND_EMAILS_ENDPOINT, {
+            method: "POST",
+            headers: {
+              Authorization: `Bearer ${resendApiKey}`,
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify({
+              from: fromEmail,
+              to: [subscriber.email],
+              subject: data.subject,
+              html: data.content,
+            }),
+          });
+
+          if (!response.ok) {
+            const errorBody = await response.text().catch(() => "");
+            throw new Error(
+              `Resend API error ${response.status}${errorBody ? `: ${errorBody}` : ""}`,
+            );
+          }
+        }),
+      );
+
+      for (const result of results) {
+        if (result.status === "fulfilled") {
+          sentCount += 1;
+        } else {
+          failedCount += 1;
+          console.error("Failed to send newsletter email:", result.reason);
+        }
+      }
+    }
+
+    if (failedCount > 0) {
+      return {
+        success: false,
+        message: `Newsletter enviada para ${sentCount} de ${activeSubscribers.length} subscritores (${failedCount} falharam).`,
+      };
+    }
 
     return {
       success: true,
-      message: `Newsletter agendada com sucesso para ${subscribersCount} subscritores ativos!`,
+      message: `Newsletter enviada com sucesso para ${sentCount} subscritores ativos!`,
     };
   } catch (error) {
     unstable_rethrow(error);
