@@ -167,5 +167,11 @@ export default async function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/((?!api/|_next/static|_next/image|assets|favicon.ico|.*\\..*).*)"],
+  matcher: [
+    // Auth guards for localized dashboard & login pages.
+    "/:lang(pt|en)/dashboard/:path*",
+    "/:lang(pt|en)/login",
+    // Unprefixed paths that need a locale redirect (skip already-prefixed /pt/* and /en/* public pages).
+    "/((?!pt(?:/|$)|en(?:/|$)|api/|_next/static|_next/image|assets|favicon.ico|.*\\..*).*)",
+  ],
 };

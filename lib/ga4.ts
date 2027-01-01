@@ -21,6 +21,17 @@ import { importPKCS8, SignJWT } from "jose";
 const TOKEN_URL = "https://oauth2.googleapis.com/token";
 const GA4_SCOPE = "https://www.googleapis.com/auth/analytics.readonly";
 const GA4_ENDPOINT = "https://analyticsdata.googleapis.com/v1beta";
+const GA4_TOKEN_CACHE_KEY = "https://internal-cache.local/oauth/ga4-access-token";
+const GA4_REPORT_TTL_SECONDS = 21600; // 6 hours
+
+function getEdgeCache(): Cache | null {
+  try {
+    const c = (globalThis as unknown as { caches?: { default?: Cache } }).caches;
+    return c?.default ?? null;
+  } catch {
+    return null;
+  }
+}
 
 interface ServiceAccountConfig {
   clientEmail: string;
@@ -69,6 +80,22 @@ async function getAccessToken(config: ServiceAccountConfig): Promise<string> {
     return cachedToken.value;
   }
 
+  const edgeCache = getEdgeCache();
+  if (edgeCache) {
+    try {
+      const hit = await edgeCache.match(GA4_TOKEN_CACHE_KEY);
+      if (hit) {
+        const parsed = (await hit.json()) as { value: string; expiresAt: number };
+        if (parsed?.value && parsed.expiresAt > now + 60) {
+          cachedToken = parsed;
+          return parsed.value;
+        }
+      }
+    } catch {
+      // Ignore cache read error.
+    }
+  }
+
   const key = await importPKCS8(config.privateKey, "RS256");
 
   const assertion = await new SignJWT({ scope: GA4_SCOPE })
@@ -103,6 +130,23 @@ async function getAccessToken(config: ServiceAccountConfig): Promise<string> {
     expiresAt: now + (data.expires_in ?? 3600),
   };
 
+  if (edgeCache) {
+    const ttl = Math.max(60, cachedToken.expiresAt - Math.floor(Date.now() / 1000) - 120);
+    try {
+      await edgeCache.put(
+        GA4_TOKEN_CACHE_KEY,
+        new Response(JSON.stringify(cachedToken), {
+          headers: {
+            "Content-Type": "application/json",
+            "Cache-Control": `public, max-age=${ttl}`,
+          },
+        }),
+      );
+    } catch {
+      // Best-effort edge cache write.
+    }
+  }
+
   return cachedToken.value;
 }
 
@@ -119,6 +163,20 @@ export async function runGa4Report({
 }: Ga4ReportRequest): Promise<string[] | null> {
   const config = readConfig();
   if (!config) return null;
+
+  const edgeCache = getEdgeCache();
+  const reportCacheKey = `https://internal-cache.local/ga4/report/${encodeURIComponent(config.propertyId)}/${encodeURIComponent(startDate)}/${encodeURIComponent(endDate)}/${encodeURIComponent(metrics.join(","))}`;
+
+  if (edgeCache) {
+    try {
+      const hit = await edgeCache.match(reportCacheKey);
+      if (hit) {
+        return (await hit.json()) as string[];
+      }
+    } catch {
+      // Ignore cache read error.
+    }
+  }
 
   try {
     const token = await getAccessToken(config);
@@ -150,7 +208,24 @@ export async function runGa4Report({
     const row = data.rows?.[0];
     if (!row?.metricValues) return null;
 
-    return row.metricValues.map((metric) => metric.value ?? "0");
+    const values = row.metricValues.map((metric) => metric.value ?? "0");
+    if (edgeCache) {
+      try {
+        await edgeCache.put(
+          reportCacheKey,
+          new Response(JSON.stringify(values), {
+            headers: {
+              "Content-Type": "application/json",
+              "Cache-Control": `public, max-age=${GA4_REPORT_TTL_SECONDS}`,
+            },
+          }),
+        );
+      } catch {
+        // Best-effort edge cache write.
+      }
+    }
+
+    return values;
   } catch (error) {
     console.error("Error fetching GA4 report:", error);
     return null;

@@ -11,6 +11,7 @@ import { getFirebaseConfig } from "./config";
  */
 
 const TOKEN_URL = "https://oauth2.googleapis.com/token";
+const EDGE_CACHE_KEY = "https://internal-cache.local/oauth/firebase-access-token";
 
 const SCOPES = [
   "https://www.googleapis.com/auth/datastore",
@@ -26,6 +27,15 @@ interface CachedToken {
 let cached: CachedToken | null = null;
 let inflight: Promise<string> | null = null;
 
+function getEdgeCache(): Cache | null {
+  try {
+    const c = (globalThis as unknown as { caches?: { default?: Cache } }).caches;
+    return c?.default ?? null;
+  } catch {
+    return null;
+  }
+}
+
 export async function getAccessToken(): Promise<string> {
   const now = Math.floor(Date.now() / 1000);
 
@@ -36,11 +46,51 @@ export async function getAccessToken(): Promise<string> {
   // Collapse concurrent refreshes (a single render can hit several queries).
   if (inflight) return inflight;
 
-  inflight = requestToken().finally(() => {
+  inflight = resolveToken(now).finally(() => {
     inflight = null;
   });
 
   return inflight;
+}
+
+async function resolveToken(now: number): Promise<string> {
+  // Check Workers Cache API (survives isolate evictions within a PoP).
+  const edgeCache = getEdgeCache();
+  if (edgeCache) {
+    try {
+      const hit = await edgeCache.match(EDGE_CACHE_KEY);
+      if (hit) {
+        const data = (await hit.json()) as CachedToken;
+        if (data?.value && data.expiresAt > now + 60) {
+          cached = data;
+          return data.value;
+        }
+      }
+    } catch {
+      // Ignore cache read errors and fall through to token exchange.
+    }
+  }
+
+  const token = await requestToken();
+
+  if (edgeCache && cached) {
+    const ttl = Math.max(60, cached.expiresAt - Math.floor(Date.now() / 1000) - 120);
+    try {
+      await edgeCache.put(
+        EDGE_CACHE_KEY,
+        new Response(JSON.stringify(cached), {
+          headers: {
+            "Content-Type": "application/json",
+            "Cache-Control": `public, max-age=${ttl}`,
+          },
+        }),
+      );
+    } catch {
+      // Best-effort edge cache write.
+    }
+  }
+
+  return token;
 }
 
 async function requestToken(): Promise<string> {
